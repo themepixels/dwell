@@ -1,0 +1,152 @@
+.multipage-body .order-list {
+  padding: 0;
+  padding-left: 1rem;
+  margin: 0;
+}
+.multipage-body .order-list > li {
+  padding-left: 0.5rem;
+}
+.multipage-body .order-list > li::marker {
+  font-weight: bold;
+}
+.multipage-body.to-pdf {
+  width: 435pt;
+  font-size: 8.1pt;
+  line-height: 1.25;
+  padding-left: 16pt;
+  word-spacing: -1pt;
+}
+.multipage-body.to-pdf .page {
+  padding: 0;
+  width: auto;
+  margin: 0;
+  height: 750px;
+}
+.multipage-body.to-pdf .page:first-child {
+  padding-top: 10px;
+  margin-bottom: 50px;
+}
+.multipage-body.to-pdf .page.num-bottom-center::after {
+  top: auto;
+  bottom: 0;
+  font-size: 8pt;
+}
+.multipage-body.to-pdf .page.num-bottom-center:first-child::after {
+  bottom: -2pt;
+}
+.multipage-body.to-pdf .page.h-760 {
+  height: 760px;
+}
+.multipage-body.to-pdf .card-body .row > div {
+  padding: 3.5pt 5pt;
+}
+.multipage-body.to-pdf .card {
+  font-size: 8pt !important;
+  line-height: 1.2;
+}
+.multipage-body.to-pdf .card-header {
+  padding: 3pt 4pt;
+}
+.multipage-body.to-pdf .card-item > span {
+  padding: 1pt 2pt 2pt;
+  line-height: 1.3;
+}
+.multipage-body.to-pdf .row:not(.no-gutters) {
+  margin-right: -6pt;
+  margin-left: -6pt;
+}
+.multipage-body.to-pdf .row:not(.no-gutters) > div {
+  padding-left: 6pt;
+  padding-right: 6pt;
+}
+.multipage-body.to-pdf .pl-16 {
+  padding-left: 10px;
+}
+.multipage-body.to-pdf .content-riskrelease p {
+  line-height: 1.24;
+  margin-bottom: 12px;
+}
+.multipage-body.to-pdf .content-compact {
+  line-height: 1.18;
+}
+
+.card {
+  border: 1px solid #000;
+}
+.card span[contenteditable=true] {
+  outline: none;
+}
+.card .input-field:not(.bd-b) {
+  border-bottom: 0;
+}
+.card:not(.card-basic) span[contenteditable=true] {
+  font-weight: 700;
+}
+
+.card-header {
+  padding: 10px;
+  background-color: #f7f8fc;
+  border-bottom: 1px solid #000;
+  font-weight: 700;
+}
+
+.card-body .row > div {
+  padding: 8px 10px;
+}
+.card-body .row > div + div {
+  border-left: 1px solid #000;
+}
+.card-body .row + .row {
+  border-top: 1px solid #000;
+}
+.card-body.bd-b {
+  border-bottom: 1px solid #000;
+}
+
+.pet-group .card-pet + .card-pet {
+  margin-top: 25px;
+}
+
+.pl-10 {
+  padding-left: 10px;
+}
+
+.pl-12 {
+  padding-left: 12px;
+}
+
+.pl-15 {
+  padding-left: 15px;
+}
+
+.pl-16 {
+  padding-left: 16px;
+}
+
+.lh-4 {
+  line-height: 1.4;
+}
+
+.marker-bold > li::marker {
+  font-weight: bold;
+}
+
+.position-inside {
+  list-style-position: inside;
+}
+
+.fs-13 {
+  font-size: 13px;
+}
+
+.fs-22 {
+  font-size: 22px;
+}
+
+.lh-3 {
+  line-height: 1.3;
+}
+
+.border-top-0 {
+  border-top: 0 !important;
+}

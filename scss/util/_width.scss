@@ -1,0 +1,119 @@
+/* ###### Width   ###### */
+
+
+//width mixin
+@mixin make-width($num, $viewport: "") {
+  $p: $num + "%";
+
+  @if $viewport == "" {
+    $viewport: "-";
+  } @else {
+    $viewport: "-" + $viewport + "-";
+  }
+
+  .wd#{$viewport}#{$num} { width: #{$num}px; }
+  .wd#{$viewport}#{$num}p { width: #{$p}; }
+  .mx-wd#{$viewport}#{$num}p { max-width: #{$p}; }
+  .mn-wd#{$viewport}#{$num}p { min-width: #{$p}; }
+
+  .wd#{$viewport}#{$num}-f { width: #{$num}px !important; }
+  .wd#{$viewport}#{$num}p-f { width: #{$p} !important; }
+  .mx-wd#{$viewport}#{$num}p-f { max-width: #{$p} !important; }
+  .mn-wd#{$viewport}#{$num}p-f { min-width: #{$p} !important; }
+}
+
+$num: 5;
+@while $num <= 100 {
+  @include make-width($num);
+  $num: $num + 5;
+}
+
+$num: 150;
+@while $num <= 1000 {
+  .wd-#{$num} { width: #{$num}px; }
+  .wd-#{$num}-f { width: #{$num}px !important; }
+
+  .mn-wd-#{$num} { width: #{$num}px; }
+  .mx-wd-#{$num} { width: #{$num}px; }
+  $num: $num + 50;
+}
+
+@mixin do-make-width($viewport, $num, $max, $plus) {
+  @while $num <= $max {
+    @include make-width($num,$viewport);
+    $num: $num + $plus;
+  }
+}
+
+@media (min-width: 480px) {
+  @include do-make-width("xs",5,100,5);
+  @include do-make-width("xs",150,1000,50);
+
+  .wd-xs-auto { width: auto; }
+  .wd-xs-auto-f { width: auto !important; }
+}
+
+@include media-breakpoint-up(sm) {
+  @include do-make-width("sm",5,100,5);
+  @include do-make-width("sm",150,1000,50);
+
+  .wd-sm-auto { width: auto; }
+  .wd-sm-auto-f { width: auto !important; }
+  .mx-wd-sm-650 { max-width: 650px; }
+}
+
+@include media-breakpoint-up(md) {
+  @include do-make-width("md",5,100,5);
+  @include do-make-width("md",150,1000,50);
+
+  .wd-md-auto { width: auto; }
+  .wd-md-auto-f { width: auto !important; }
+}
+
+@include media-breakpoint-up(lg) {
+  @include do-make-width("lg",5,100,5);
+  @include do-make-width("lg",150,1000,50);
+
+  .wd-lg-auto { width: auto; }
+  .wd-lg-auto-f { width: auto !important; }
+}
+
+@include media-breakpoint-up(xl) {
+  @include do-make-width("xl",5,100,5);
+  @include do-make-width("xl",150,1000,50);
+
+  .wd-xl-auto { width: auto; }
+  .wd-xl-auto { width: auto !important; }
+}
+
+// Viewport width
+.wd-100v { width: 100vw; }
+.mn-wd-0-f { min-width: 0 !important; }
+.mn-wd-100 { min-width: 100px !important; }
+.mn-wd-110 { min-width: 110px !important; }
+.mn-wd-120 { min-width: 120px !important; }
+.mn-wd-130 { min-width: 130px !important; }
+.mn-wd-140 { min-width: 140px !important; }
+.mn-wd-150 { min-width: 150px !important; }
+.mn-wd-160 { min-width: 160px !important; }
+.mn-wd-200 { min-width: 200px !important; }
+.mn-wd-250 { min-width: 250px !important; }
+
+.mx-wd-650-f { max-width: 650px !important; }
+.mx-wd-980 { max-width: 980px; }
+
+.wd-12 { width: 12px; }
+.wd-16 { width: 16px; }
+.wd-42 { width: 42px; }
+.wd-120 { width: 120px; }
+.wd-180 { width: 180px; }
+.wd-210 { width: 210px; }
+.wd-220 { width: 220px; }
+.wd-230 { width: 230px; }
+.wd-320 { width: 320px; }
+
+.w-40 { width: 40%; }
+
+.wd-2p { width: 2%; }
+.wd-3p { width: 3%; }
+.wd-8p { width: 8%; }

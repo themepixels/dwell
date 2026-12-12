@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-pp pp-show">
+
+    <div class="pp-panel">
+      <div class="pp-header">
+        <div class="dropdown">
+          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-layout-grid-fill"></i> <span id="activeProperty">Ravenwood Heights</span></a>
+          <div id="ppDropdownMenu" class="dropdown-menu">
+            <div class="dropdown-menu-header"><i class="ri-community-line"></i> Property Switcher</div>
+            <div class="dropdown-search">
+              <i class="ri-search-line"></i>
+              <input type="text" class="form-control" placeholder="Search properties...">
+            </div><!-- dropdown-search -->
+            <a href="" class="dropdown-item active"><span>Ravenwood Heights</span></a>
+            <a href="" class="dropdown-item"><span>San Milan</span></a>
+            <a href="" class="dropdown-item"><span>San Travesia</span></a>
+            <a href="" class="dropdown-item"><span>Aviva at Goodyear</span></a>
+            <a href="" class="dropdown-item"><span>The Scottsdale Grand</span></a>
+          </div><!-- dropdown-menu -->
+        </div><!-- pp-dropdown -->
+
+        <a href="" class="pp-back"><i class="ri-arrow-left-line"></i></a>
+        <div class="pp-subtitle">
+          <h6>1B Units</h6>
+          <span></span>
+        </div><!-- pp-subtitle -->
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div id="ppBody" class="pp-body">
+
+        <div id="answerAssist" class="pp-content show">
+          <div id="ppChatWrapper" class="pp-chat-wrapper">
+            <ul class="pp-chat-group">
+              <li id="chatWelcome" class="pp-chat-item d-none">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="tx-18">Good Morning, Jake</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author">
+                  <div class="avatar"><i class="ri-rocket-fill"></i></div>
+                  <span class="tx-medium">Hobbes</span>
+                  <span class="mg-l-5 op-7">Aug 20, 05:30pm</span>
+                </div>
+              </li>
+              <li id="chatNew" class="pp-chat-item response d-none">
+                <div class="card card-chat">
+                  <div class="card-body"></div>
+                </div>
+              </li>
+              <li id="chatTyping" class="pp-chat-item">
+                <div class="response-typing ml-0">
+                  <div class="spinner">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce3"></div>
+                  </div><!-- spinner -->
+                </div><!-- response-typing -->
+              </li>
+            </ul>
+          </div>
+
+          <div id="cardAnswerAssistBackdrop" class="card-chat-ai-backdrop"></div>
+          <div id="cardAnswerAssist" class="card card-chat-ai">
+            <div class="card-header">
+              <i class="ri-stack-line"></i>
+              Answer Assist AI
+            </div><!-- card-header -->
+            <div class="card-body">
+              <a href="#propertyInfo" class="chat-ai-item" data-key="65"><div>Property Info</div> <span>A</span></a>
+              <a href="#leasingRental" class="chat-ai-item" data-key="83"><div>Leasing &amp; Rental Criteria</div> <span>S</span></a>
+              <a href="#availableUnits" class="chat-ai-item" data-key="68"><div>Available Units</div> <span>D</span></a>
+              <a href="#amenities" class="chat-ai-item" data-key="70"><div>Amenities</div><span>F</span></a>
+              <a href="#team" class="chat-ai-item" data-key="74"><div>Team</div><span>J</span></a>
+              <a href="#sisterCommunities" class="chat-ai-item" data-key="75"><div>Sister Communities</div><span>K</span></a>
+              <a href="#neighborhood" class="chat-ai-item" data-key="78"><div>Neighborhood</div><span>N</span></a>
+              <a href="#gallery" class="chat-ai-item" data-key="86"><div>Gallery</div><span>V</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Office Hours</div> <span><i class="ri-command-line"></i></span><span>A</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Application Fees</div> <span><i class="ri-command-line"></i></span><span>S</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Security Deposit</div> <span><i class="ri-command-line"></i></span><span>D</span></a>
+              <a href="" class="chat-ai-item d-none"><div>1 Bed</div> <span><i class="ri-command-line"></i></span><span>F</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Nearby Communities</div> <span><i class="ri-command-line"></i></span><span>H</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Pet Fees</div> <span><i class="ri-command-line"></i></span><span>P</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Pet Policy</div> <span><i class="ri-command-line"></i></span><span>S</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Pet Deposit</div> <span><i class="ri-command-line"></i></span><span>D</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Pet Restrictions</div> <span><i class="ri-command-line"></i></span><span>H</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Apartment Features</div> <span><i class="ri-command-line"></i></span><span>A</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Apartment Details</div> <span><i class="ri-command-line"></i></span><span>K</span></a>
+              <a href="" class="chat-ai-item d-none"><div>Income Requirement</div> <span><i class="ri-command-line"></i></span><span>I</span></a>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+        <div id="propertyInfo" class="pp-content pp-content-two">
+          <div class="card card-chat">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Office Hours</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Mon-Fri</span>
+                <span class="text-dark tx-medium">9:00am-6:00pm</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Sat</span>
+                <span class="text-dark tx-medium">11:00am-4:00pm</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Sun</span>
+                <span class="text-dark tx-medium">Closed</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Contact</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Phone</span>
+                <span class="text-dark tx-medium">(480) 324-5233</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Email</span>
+                <span class="text-dark tx-medium">ravenheights@mark-taylor.com</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Location</span>
+              </div>
+
+              <div class="d-flex justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Address</span>
+                <span class="text-dark tx-medium w-50 text-right">7501 E McDowell Rd, Scottsdale AZ, 85257</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Cross Streets</span>
+                <span class="text-dark tx-medium w-50 text-right">North Miller Rd and East McDowell St</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Submarket</span>
+                <span class="text-dark tx-medium">South Scottsdale</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">About</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Year Built</span>
+                <span class="text-dark tx-medium">2012 (8 years old)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Total Units</span>
+                <span class="text-dark tx-medium">389</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">About</span>
+                <span class="text-dark tx-medium">Description Community</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-block text-color-03 mb-1">Insider Knowledge</span>
+                <ul class="p-0 ml-3 mb-0">
+                  <li>Hybrid community with multiple offerings</li>
+                  <li>Built in 2020</li>
+                  <li>Recently renovated in 2023 with repainted buildings and extended garden</li>
+                </ul>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Other Insider Knowledge</span>
+              </div>
+
+
+              <div class="tx-sans tx-13">
+                <ul class="p-0 ml-3 mb-0">
+                  <li>New question added for San Milan property, applicable to San Cer and other MT properties.</li>
+                  <li class="mt-1">City's sales tax rate is 1.5%</li>
+                </ul>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- pp-content -->
+        <div id="leasingRental" class="pp-content pp-content-two">
+          <div class="card card-chat">
+            <div class="card-body">
+              <div class="d-flex align-items-center mg-b-10">
+                <span class="tx-16 text-dark tx-semibold">Rental Criteria</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Rental History:</span>
+                <span class="d-inline text-color-03">1 year of good rental history or proof of home ownership</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Income:</span>
+                <span class="d-inline text-color-03">Household income of 2.5 times the rental amount</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Credit/Background:</span>
+                <span class="d-inline text-color-03">Satisfactory credit status and pass criminal background screening</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Applications:</span>
+                <span class="d-inline text-color-03">All applicants 18 years or older are required to complete an application</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Identification:</span>
+                <span class="d-inline text-color-03">All applicants are require to show government issued ID</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mg-b-10">
+                <span class="tx-16 text-dark tx-semibold">Deposit Options</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Refundable:</span>
+                <span class="d-inline text-color-03">$900 deposit for approved or $1,300 for conditionally approved + 3rd party renter’s insurance required</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Non-Refundable:</span>
+                <span class="d-inline text-color-03">$450 one-time fee for approved or $960 for conditionally approved + must use ePremium as renter’s insurance provider</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Pet Deposit:</span>
+                <span class="d-inline text-color-03">An additional deposit is required for Pets. $400 for refundable option and $275 for Non-Refundable option.</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Application Fees</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Applicants:</span>
+                <span class="text-dark tx-medium">$50.00 fee (per applicant)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Guarantors:</span>
+                <span class="text-dark tx-medium">$50.00 fee (per guarantor)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Admin Fee:</span>
+                <span class="text-dark tx-medium">$250.00 fee (one-time charge)</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Pet Fees</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Pet Rent:</span>
+                <span class="text-dark tx-medium">$75.00 (per pet, per month)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Pet Fee:</span>
+                <span class="text-dark tx-medium">$50.00 fee (one-time charge)</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Other Rent Items</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Valet Waste</span>
+                <span class="text-dark tx-medium">$40.00 (per month)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">MT Plus</span>
+                <span class="text-dark tx-medium">$150.00 (per month)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Premium Parking</span>
+                <span class="text-dark tx-medium">$50.00 (per month)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Garage (5x5)</span>
+                <span class="text-dark tx-medium">$85.00 (per month)</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Garage (10x15)</span>
+                <span class="text-dark tx-medium">$125.00 (per month)</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+        </div><!-- pp-content -->
+        <div id="availableUnits" class="pp-content">
+          <div class="row row-xs mg-b-15">
+            <div class="col-6">
+              <label class="text-secondary">Unit</label>
+              <select class="custom-select">
+                <option value="">All</option>
+              </select>
+            </div><!-- col -->
+            <div class="col-6">
+              <label class="text-secondary">Availability</label>
+              <select class="custom-select">
+                <option value="">Any</option>
+              </select>
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <div class="d-flex align-items-center justify-content-between">
+            <span>Show units with specials only</span>
+            <div id="showSpecials" class="form-switcher inactive"></div>
+          </div>
+
+          <hr>
+
+          <h6 class="tx-16 text-dark mb-3"># 1 Bed (6)</h6>
+
+          <div class="card card-units">
+            <div class="card-header">
+              <div>
+                <h6>1B | 1 Bed</h6>
+                <div class="d-flex align-items-center">1 Bed <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 970 SqFt</div>
+              </div>
+              <img src="../assets/img/floor-example.png" alt="">
+            </div><!-- card-header -->
+            <table class="table table-pp">
+              <thead>
+                <tr>
+                  <th>Unit</th>
+                  <th>Rent</th>
+                  <th>Available</th>
+                  <th>&nbsp;</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="has-special">
+                  <th>1000</th>
+                  <td><span class="highlight">$2,200</span></td>
+                  <td>Now</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr>
+                  <th>1010</th>
+                  <td>$2,250</td>
+                  <td>Now</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr>
+                  <th>1020</th>
+                  <td>$2,175</td>
+                  <td>Sep 22, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr>
+                  <th>1030</th>
+                  <td>$2,200</td>
+                  <td>Sep 30, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr class="more d-none">
+                  <th>1040</th>
+                  <td>$2,120</td>
+                  <td>Oct 01, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr class="more d-none">
+                  <th>1050</th>
+                  <td>$2,320</td>
+                  <td>Oct 05, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr class="more d-none">
+                  <th>1060</th>
+                  <td>$2,240</td>
+                  <td>Oct 10, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr class="more d-none">
+                  <th>1080</th>
+                  <td>$1,900</td>
+                  <td>Oct 10, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tr class="more d-none">
+                  <th>1090</th>
+                  <td>$2,300</td>
+                  <td>Oct 15, 2022</td>
+                  <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                </tr>
+                <tfoot>
+                  <tr>
+                    <td colspan="4" class="text-center"><a href="" class="view-all-units">View All</a></td>
+                  </tr>
+                </tfoot>
+              </tbody>
+            </table>
+          </div><!-- card -->
+
+          <div id="notSpecials">
+            <div class="card card-units mg-t-10">
+              <div class="card-header">
+                <div>
+                  <h6>1Bc | 1 Bed</h6>
+                  <div class="d-flex align-items-center">1 Bed <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 1000 SqFt</div>
+                </div>
+                <img src="../assets/img/floor-example.png" alt="">
+              </div><!-- card-header -->
+              <table class="table table-pp">
+                <thead>
+                  <tr>
+                    <th>Unit</th>
+                    <th>Rent</th>
+                    <th>Available</th>
+                    <th>&nbsp;</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>1090</th>
+                    <td>$2,200</td>
+                    <td>Sep 1, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr>
+                    <th>1099</th>
+                    <td>$2,250</td>
+                    <td>Nov 31, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- card -->
+
+            <hr>
+
+            <h6 class="tx-16 text-dark mb-3"># 2 Beds (4)</h6>
+
+            <div class="card card-units">
+              <div class="card-header">
+                <div>
+                  <h6>2B | 2 Beds</h6>
+                  <div class="d-flex align-items-center">2 Beds <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 1,400 SqFt</div>
+                </div>
+                <img src="../assets/img/floor-example.png" alt="">
+              </div><!-- card-header -->
+              <table class="table table-pp">
+                <thead>
+                  <tr>
+                    <th>Unit</th>
+                    <th>Rent</th>
+                    <th>Available</th>
+                    <th>&nbsp;</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>2022</th>
+                    <td>$2,700</td>
+                    <td>Now</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr>
+                    <th>2050</th>
+                    <td>$2,650</td>
+                    <td>Now</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr>
+                    <th>2079</th>
+                    <td>$2,775</td>
+                    <td>Oct 22, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr>
+                    <th>2015</th>
+                    <td>$3,125</td>
+                    <td>Nov 6, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr>
+                    <th>2016</th>
+                    <td>$3,200</td>
+                    <td>Nov 10, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr class="more d-none">
+                    <th>2017</th>
+                    <td>$3,200</td>
+                    <td>Nov 10, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr class="more d-none">
+                    <th>2018</th>
+                    <td>$3,000</td>
+                    <td>Nov 10, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr class="more d-none">
+                    <th>2019</th>
+                    <td>$3,000</td>
+                    <td>Nov 10, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tr class="more d-none">
+                    <th>2020</th>
+                    <td>$3,000</td>
+                    <td>Nov 10, 2022</td>
+                    <td><a href="" class="link-unit-view"><i class="ri-arrow-right-circle-line"></i></a></td>
+                  </tr>
+                  <tfoot>
+                    <tr>
+                      <td colspan="4" class="text-center"><a href="" class="view-all-units">View All</a></td>
+                    </tr>
+                  </tfoot>
+                </tbody>
+              </table>
+            </div><!-- card -->
+          </div>
+        </div><!-- pp-content -->
+        <div id="unitView" class="pp-content pp-content-two pp-content-unit">
+          <div id="navWrapperUnit" class="nav-wrapper">
+            <nav class="nav nav-line">
+              <a href="" class="nav-link active" data-toggle="tab">1000</a>
+              <a href="" class="nav-link" data-toggle="tab">1010</a>
+              <a href="" class="nav-link" data-toggle="tab">1020</a>
+              <a href="" class="nav-link" data-toggle="tab">1030</a>
+            </nav>
+          </div><!-- nav-wrapper -->
+
+          <div class="card card-apartment">
+            <div class="card-header">
+              <h6>Apartment 1000 | 1B</h6>
+              <div class="d-flex align-items-center">1 Bed <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 970 SqFt</div>
+
+              <div class="img-preview">
+                <img src="../assets/img/floor-example.png" class="img-fluid" alt="">
+                <a href=""><i class="ri-code-view"></i></a>
+              </div>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <h6># Rent & Deposit</h6>
+              <p><strong>Rent starting at:</strong> $2,200</p>
+              <p><strong>Deposit starting at:</strong> $960 (or $270 with ePremium)</p>
+              <p><strong>Available date:</strong> Now</p>
+              <hr>
+              <h6># Location</h6>
+              <p><strong>Unit number:</strong> 1000</p>
+              <p><strong>Located in building:</strong> 2</p>
+              <p><strong>On floor:</strong> 6</p>
+              <hr>
+              <h6># Features</h6>
+              <ul>
+                <li>Feature A</li>
+                <li>Feature B</li>
+                <li>Feature C</li>
+                <li>Feature D</li>
+                <li>Feature E</li>
+              </ul>
+              <hr>
+              <h6># Promotion</h6>
+              <p class="mg-b-5-f"><strong>Special Offer:</strong> Get 1 month FREE when you sign a new lease by Oct 31, 2022!!</p>
+              <p><strong>Restrictions:</strong> New residents only. Must sign 12+ month lease to lock in offer.</p>
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- pp-content -->
+        <div id="amenities" class="pp-content pp-content-two">
+          <div class="card card-chat">
+            <div class="card-body">
+              <div class="d-flex align-items-center mg-b-10">
+                <span class="tx-16 text-dark tx-semibold">Community Features</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Gated Entry:</span>
+                <span class="d-inline text-color-03">Elegant entry with controlled access gate for extra privacy.</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Swimming Pool:</span>
+                <span class="d-inline text-color-03">Elegant entry with controlled access gate for extra privacy.</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Dog Park:</span>
+                <span class="d-inline text-color-03">Dog Park and Dog Run</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Patrol:</span>
+                <span class="d-inline text-color-03">OnSite Courtesy Patrol</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Office:</span>
+                <span class="d-inline text-color-03">Business center with Macs &amp; PCs</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mg-b-10">
+                <span class="tx-16 text-dark tx-semibold">Apartment Features</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Ceilings:</span>
+                <span class="d-inline text-color-03">Nine-foot ceilings with ceiling fans</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Washer/Dryer:</span>
+                <span class="d-inline text-color-03">Full-sized in unit washer and dryer</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Closets:</span>
+                <span class="d-inline text-color-03">Spacious walk-in closets with mirrored doors</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Flooring:</span>
+                <span class="d-inline text-color-03">Vinyl wood plank flooring</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Kitchen Appliances:</span>
+                <span class="d-inline text-color-03">Dishwasher, built-in microwave, glass-top stove and refrigerator with ice maker.</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Amenity Hours</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Clubhouse</span>
+                <span class="text-dark tx-medium">7:00am-10:00pm</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Fitness Center</span>
+                <span class="text-dark tx-medium">Open 24 hours, 7 days a week</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Pool</span>
+                <span class="text-dark tx-medium">Open 24 hours, 7 days a week</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Quiet Hours</span>
+                <span class="text-dark tx-medium">10:00pm-6:00am</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Moving &amp; Transfer</span>
+                <span class="text-dark tx-medium">9:00am-7:00pm</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Parking</span>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Residents</span>
+                <span class="text-dark tx-medium">Assigned, covered parking</span>
+              </div>
+              <hr class="row-divider-sm">
+              <div class="d-flex align-items-center justify-content-between tx-sans tx-13">
+                <span class="text-color-03">Guests</span>
+                <span class="text-dark tx-medium">Allowed, In any unassigned space</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mg-b-10">
+                <span class="tx-16 text-dark tx-semibold">Utilities</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <span class="d-inline text-dark tx-medium">Utility Billing Policy:</span>
+                <span class="d-inline text-color-03">Resident is responsible for Electric, Water, Trash, Gas, Sewer, Valet Trash</span>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- pp-content -->
+        <div id="team" class="pp-content">
+
+          <div class="card card-chat card-pp">
+            <div class="card-body">
+              <div class="d-flex align-items-center mg-b-10">
+                <span class="tx-16 text-dark tx-semibold">Team Members</span>
+              </div>
+              <div class="media-team">
+                <div class="avatar offline bg-indigo"><span>JT</span></div>
+                <div class="media-body">
+                  <h6>Ally Johnson</h6>
+                  <div class="d-flex align-items-center">Property Manager <span class="circle-divider"></span> On-site</div>
+                </div><!-- media-body -->
+              </div><!-- media-team -->
+              <div class="media-team">
+                <div class="avatar offline bg-dark"><span>MC</span></div>
+                <div class="media-body">
+                  <h6>Morgan Clarence</h6>
+                  <div class="d-flex align-items-center">Property Agent <span class="circle-divider"></span> On-site</div>
+                </div><!-- media-body -->
+              </div><!-- media-team -->
+              <div class="media-team">
+                <div class="avatar online bg-success"><span>MM</span></div>
+                <div class="media-body">
+                  <h6>Maryanne McRemotely</h6>
+                  <div class="d-flex align-items-center">Property Agent <span class="circle-divider"></span> Virtual</div>
+                </div><!-- media-body -->
+              </div><!-- media-team -->
+              <div class="media-team">
+                <div class="avatar offline bg-orange"><span>BL</span></div>
+                <div class="media-body">
+                  <h6>Barry Leaser</h6>
+                  <div class="d-flex align-items-center">Property Agent <span class="circle-divider"></span> Virtual</div>
+                </div><!-- media-body -->
+              </div><!-- media-team -->
+              <div class="media-team">
+                <div class="avatar online bg-secondary"><span>CT</span></div>
+                <div class="media-body">
+                  <h6>Cory Testing</h6>
+                  <div class="d-flex align-items-center">Property Agent <span class="circle-divider"></span> On-site</div>
+                </div><!-- media-body -->
+              </div><!-- media-team -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- pp-content -->
+        <div id="sisterCommunities" class="pp-content">
+          <div class="d-flex align-items-center mb-3">
+            <span class="tx-16 text-dark tx-semibold">Nearby</span>
+          </div>
+          <div class="card card-chat card-pp">
+            <div class="card-body tx-sans">
+              <h6 class="tx-semibold text-color-01">Allegro at La Entrada</h6>
+              <span class="text-color-02 mb-1">3402 Grand Avenue, Scottsdale, AZ 64344</span>
+              <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                <span>(480) 423-6266</span>
+                <span class="badge-dot badge-xs bg-secondary"></span>
+                <span>2.2 mi from property</span>
+              </div>
+
+              <hr class="row-divider">
+
+              <p class="tx-medium mb-2">Unit Types Offered</p>
+              <div class="d-flex align-items-center">
+                <span class="badge">1 Bed</span>
+                <span class="badge">2 Bed</span>
+                <span class="badge">3 Bed</span>
+              </div>
+
+              <hr class="row-divider">
+
+              <p class="tx-medium mb-2">Available Units (11)</p>
+              <table class="table table-pp table-bd tx-13">
+                <thead>
+                  <tr>
+                    <th>Unit Type</th>
+                    <th>Starting At</th>
+                    <th>Count</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1 Bed</td>
+                    <td>$2,200</td>
+                    <td>4</td>
+                  </tr>
+                  <tr>
+                    <td>2 Bed</td>
+                    <td>$2,250</td>
+                    <td>6</td>
+                  </tr>
+                  <tr>
+                    <td>3 Bed</td>
+                    <td>$2,175</td>
+                    <td>1</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat card-pp mg-t-15">
+            <div class="card-body tx-sans">
+              <h6 class="tx-semibold text-color-01">San Milan</h6>
+              <span class="text-color-02 mb-1">313 E Evans St, Scottsdale, AZ 62442</span>
+              <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                <span>(480) 733-6363</span>
+                <span class="badge-dot badge-xs bg-secondary"></span>
+                <span>4.9 mi from property</span>
+              </div>
+
+              <hr class="row-divider">
+
+              <p class="tx-medium mb-2">Unit Types Offered</p>
+              <div class="d-flex align-items-center">
+                <span class="badge">1 Bed</span>
+                <span class="badge">2 Bed</span>
+                <span class="badge">3 Bed</span>
+              </div>
+
+              <hr class="row-divider">
+
+              <p class="tx-medium mb-2">Available Units (3)</p>
+              <table class="table table-pp table-bd">
+                <thead>
+                  <tr>
+                    <th>Unit Type</th>
+                    <th>Starting At</th>
+                    <th>Count</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1 Bed</td>
+                    <td>$2,100</td>
+                    <td>1</td>
+                  </tr>
+                  <tr>
+                    <td>2 Bed</td>
+                    <td>$2,450</td>
+                    <td>1</td>
+                  </tr>
+                  <tr>
+                    <td>3 Bed</td>
+                    <td>$3,275</td>
+                    <td>1</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+
+        </div><!-- pp-content -->
+        <div id="neighborhood" class="pp-content">
+          <div class="card card-chat">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Places To Eat</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Bitters Cocktail Bar & Food</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+              <hr class="row-divider">
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Duke's Sports Bar and Grill</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+              <hr class="row-divider">
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Fry’s Green Vegan Veggie Stand M...</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Places To Shop</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Scottsdale Fashion Square</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Places To Explore</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Scottsdale Waterfront</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+              <hr class="row-divider">
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Eldorado Park</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Schools</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Yavapai Elementary School</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Places To Go</span>
+              </div>
+
+              <div class="tx-sans tx-13">
+                <h6 class="text-color-01">Scottsdale Northwest Bank</h6>
+                <span class="text-color-02 mb-1">7501 E McDowell Rd, Scottsdale, AZ 64344</span>
+                <div class="d-flex align-items-center gap-2 tx-12 text-color-03">
+                  <span>(480) 222-4245</span>
+                  <span class="badge-dot badge-xs bg-secondary"></span>
+                  <span>5.2 mi from property</span>
+                </div>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+        </div><!-- pp-content -->
+        <div id="gallery" class="pp-content">
+          <div class="card card-chat">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">Community Map</span>
+              </div>
+              <img src="../assets/img/g1.png" class="img-fluid" alt="">
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">1B | 1 Bed</span>
+              </div>
+              <div class="img-preview">
+                <img src="../assets/img/floorplan1.jpg" class="img-fluid" alt="">
+                <a href=""><i class="ri-code-view"></i></a>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">1B-c | 1 Bed</span>
+              </div>
+              <div class="img-preview">
+                <img src="../assets/img/floorplan2.jpg" class="img-fluid" alt="">
+                <a href=""><i class="ri-code-view"></i></a>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-chat mg-t-15">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <span class="tx-16 text-dark tx-semibold">2A | 2 Bed</span>
+              </div>
+              <div class="img-preview">
+                <img src="../assets/img/floorplan3.jpg" class="img-fluid" alt="">
+                <a href=""><i class="ri-code-view"></i></a>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+        </div><!-- pp-content -->
+        <div id="addNewLead" class="pp-content">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" class="form-control" placeholder="Enter First Name">
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" class="form-control" placeholder="Enter Last Name">
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="text" class="form-control" placeholder="Enter Email Address">
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="text" class="form-control" placeholder="Enter Phone Number">
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Move-In Date</label>
+            <input type="text" class="form-control" placeholder="Enter Move-in Date">
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Floor Plan</label>
+            <select class="custom-select">
+              <option value="">Select Floor Plan(s)</option>
+            </select>
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Source</label>
+            <select class="custom-select">
+              <option value="">Select Source</option>
+            </select>
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Owner</label>
+            <select class="custom-select">
+              <option value="">Select Owner</option>
+            </select>
+          </div><!-- form-group -->
+
+          <button class="btn btn-primary btn-block">Add New Lead</button>
+        </div><!-- pp-content -->
+        <div id="addNewTour" class="pp-content">
+          <div class="form-group">
+            <label>Tour Type</label>
+            <select class="custom-select">
+              <option value="">Select Tour Type</option>
+            </select>
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Linked To</label>
+            <select class="custom-select">
+              <option value="">Select Lead</option>
+            </select>
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Assigned To</label>
+            <select class="custom-select">
+              <option value="">Select Owner</option>
+            </select>
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Showing Unit(s)</label>
+            <select class="custom-select">
+              <option value="">Select Unit(s)</option>
+            </select>
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Tour Date</label>
+            <input type="text" class="form-control" placeholder="Enter Tour Date">
+          </div><!-- form-group -->
+          <div class="form-group">
+            <label>Description</label>
+            <textarea class="form-control" rows="3" placeholder="Add Tour Details"></textarea>
+          </div><!-- form-group -->
+          <div class="form-group d-flex align-items-center">
+            <div class="custom-control custom-checkbox">
+              <input type="checkbox" class="custom-control-input" id="customCheck1" checked>
+              <label class="custom-control-label" for="customCheck1">Send tour confirmation followup</label>
+            </div>
+            <div class="d-flex tx-16 lh-1 mg-l-5 op-6"><i class="ri-information-line"></i></div>
+          </div><!-- form-group -->
+          <button class="btn btn-primary btn-block">Add Tour</button>
+        </div><!-- pp-content -->
+
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="ppPreview" class="pp-preview d-none">
+      <a href="" id="ppPreviewClose" class="pp-preview-close"><i class="ri-close-line"></i> Close</a>
+      <div class="pp-preview-content">
+        <div id="carouselExampleControls" class="carousel slide" data-ride="false">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <h6 class="text-center mg-b-5">1B</h6>
+              <div class="d-flex align-items-center justify-content-center mg-b-20">1 Bed <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 970 SqFt</div>
+              <img src="../assets/img/floor-example2.png" class="img-fluid" alt="">
+            </div>
+            <div class="carousel-item">
+              <h6 class="text-center mg-b-5">1B</h6>
+              <div class="d-flex align-items-center justify-content-center mg-b-20">1 Bed <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 970 SqFt</div>
+              <img src="../assets/img/floor-example2.png" class="img-fluid" alt="">
+            </div>
+            <div class="carousel-item">
+              <h6 class="text-center mg-b-5">1B</h6>
+              <div class="d-flex align-items-center justify-content-center mg-b-20">1 Bed <span class="circle-divider"></span> 1 Bath <span class="circle-divider"></span> 970 SqFt</div>
+              <img src="../assets/img/floor-example2.png" class="img-fluid" alt="">
+            </div>
+          </div>
+          <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"><i class="ri-arrow-left-circle-line"></i></span>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"><i class="ri-arrow-right-circle-line"></i></span>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+      </div><!-- pp-preview-content -->
+    </div><!-- pp-preview -->
+
+    <div class="content">
+      <div style="width:90vw;margin:40px auto;">
+        <div style="background-color:#e8e9ec;height:50px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:100px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:50px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:200px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:500px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:300px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:1000px;margin-bottom:20px;"></div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        const pps = new PerfectScrollbar('#ppBody', {
+          suppressScrollX: true
+        });
+
+        const ppc = new PerfectScrollbar('#ppChatWrapper', {
+          suppressScrollX: true
+        });
+
+        new PerfectScrollbar('#navWrapperUnit', {
+          suppressScrollY: true
+        });
+
+        $('body').on('click', '#menuPropertyProfile', function(e){
+          e.preventDefault();
+          $('body').toggleClass('pp-show');
+        });
+
+        var activeProperty = $('#activeProperty').text();
+        $('.pp-subtitle span').text(activeProperty);
+
+        // Property Profile close
+        $('.pp-close').on('click', function(e){
+          e.preventDefault();
+          $('body').removeClass('pp-show');
+        });
+
+        // Property Dropdown
+        $('#ppDropdownMenu .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          var text = $(this).text();
+          $('#activeProperty').text(text);
+
+          $(this).addClass('active');
+          $(this).siblings('.dropdown-item').removeClass('active');
+
+          $('.pp-subtitle span').text(text);
+        });
+
+        // Property Back to home
+        $('.pp-back').on('click', function(e){
+          e.preventDefault();
+
+          if($('#unitView').hasClass('show')) {
+            $('#unitView').removeClass('show');
+            $('#availableUnits').addClass('show');
+            $('.pp-subtitle h6').text('Available Units');
+
+          } else {
+            $('#answerAssist').siblings().removeClass('show');
+            $('#answerAssist').addClass('show');
+
+            $('.pp-header').removeClass('sub');
+
+            $('#ppBody').scrollTop(0);
+          }
+        });
+
+
+        const comm = [17, 91, 93, 224];
+
+        $(document).on('keydown', function(e){
+          if(comm.includes(e.keyCode)) {
+            localStorage.setItem('command', e.keyCode);
+          } else {
+            if(!$(e.target).hasClass('form-control')) {
+
+              // CMD+K - open property profile
+              if(localStorage.getItem('command') && e.keyCode == 75) {
+                console.log(e.keyCode);
+                $('body').addClass('pp-show');
+              } else {
+
+                // Single shortcut key to every sub page
+                var s = $('.pp-item[data-key="' + e.keyCode + '"]');
+                s.trigger('click');
+              }
+
+              e.preventDefault();
+            }
+
+            // Back to previous page
+            if(localStorage.getItem('command') && e.keyCode == 66) {
+              $('.pp-back').trigger('click');
+              e.preventDefault();
+            }
+          }
+
+          // Esc - closing property profile
+          if(e.keyCode == 27) {
+            $('body').removeClass('pp-show');
+          }
+        });
+
+        // releasing command button
+        $(document).on('keyup', function(e){
+          if(comm.includes(e.keyCode)) {
+            localStorage.removeItem('command');
+          }
+        });
+
+        // Available Units
+        $('#showSpecials').bind('click', function(){
+          $('#notSpecials').toggleClass('d-none');
+
+          $('.has-special').siblings().toggleClass('d-none');
+        });
+
+        $('.link-unit-view').on('click', function(e){
+          e.preventDefault();
+
+          $('.pp-header').addClass('sub');
+          $('.pp-subtitle h6').text('1B Units');
+          $('.pp-home').addClass('d-none');
+          $('#unitView').addClass('show');
+          $('#availableUnits').removeClass('show');
+        });
+
+        $('.card-units .table-pp tbody tr').on('click', function(){
+          $('.link-unit-view').trigger('click');
+        });
+
+        $('.img-preview').on('click', function(e){
+          e.preventDefault();
+          $('#ppPreview').removeClass('d-none');
+        })
+
+        $('#ppPreviewClose').on('click', function(e){
+          e.preventDefault();
+          $('#ppPreview').addClass('d-none');
+        });
+
+        // Available Units: View All
+        $('.view-all-units').on('click', function(e){
+          e.preventDefault();
+          var txt = $(this).text();
+          if(txt == 'View All') {
+            $(this).closest('tfoot').siblings('tbody').find('.more').removeClass('d-none');
+            $(this).text('View Less');
+          } else {
+            $(this).closest('tfoot').siblings('tbody').find('.more').addClass('d-none');
+            $(this).text('View All');
+          }
+
+          pps.update();
+        });
+
+
+
+        //////////////////////////////////////////
+
+        //--------- on refresh
+
+        setTimeout(function(){
+          $('#chatTyping').addClass('d-none');
+          $('#chatWelcome').removeClass('d-none');
+        }, 500);
+
+        setTimeout(function(){
+          $('#cardAnswerAssist').addClass('show');
+          $('#cardAnswerAssistBackdrop').addClass('show');
+          $('#askInput').focus().val('');
+        }, 700);
+
+        //------------------------
+
+        $('.chat-ai-item').on('click', function(e){
+          e.preventDefault();
+
+          var target = $(this).attr('href');
+          var text = $(this).find('div').text();
+
+          if(target != '') {
+            $(target).addClass('show');
+            $(target).siblings().removeClass('show');
+
+            $('.pp-header').addClass('sub');
+            $('.pp-subtitle h6').text(text);
+
+            $('#ppBody').scrollTop(0);
+            pps.update();
+
+          } else {
+            addNewChat(text);
+            defaultOption();
+          }
+
+        });
+
+        $('#askInput').on('change keyup', function(e){
+          var keyword = $(this).val();
+          keyword = keyword.toLowerCase();
+
+          if(keyword == '') {
+            // back to default list
+            $('.chat-ai-item').each(function(){
+              if($(this).attr('href') == '') $(this).addClass('d-none');
+              else $(this).removeClass('d-none');
+            });
+          } else {
+            // filter list
+            $('.chat-ai-item').each(function(){
+              var text = $(this).find('div').text().toLowerCase();
+              var isMatch = text.search(keyword);
+
+              if(isMatch < 0) $(this).addClass('d-none');
+              else $(this).removeClass('d-none');
+            });
+          }
+        });
+
+        $('#askInput').on('focusin', function(e){
+          $('#cardAnswerAssist').addClass('show');
+          $('#cardAnswerAssistBackdrop').addClass('show');
+        });
+
+        $('#askInput').on('keydown', function(e){
+          if(e.key === 'Enter') {
+            var keyword = $(this).val();
+            if(keyword != '') addNewChat(keyword);
+
+            defaultOption();
+          }
+        });
+
+        function defaultOption() {
+          // back to default list
+          $('.chat-ai-item').each(function(){
+            if($(this).attr('href') == '') $(this).addClass('d-none');
+            else $(this).removeClass('d-none');
+          });
+
+          $('#askInput').focus().val('');
+        }
+
+        function addNewChat(keyword) {
+          var chatItem = $('#chatNew').clone();
+
+          chatItem.removeAttr('id');
+          chatItem.appendTo('.pp-chat-group');
+          chatItem.removeClass('d-none');
+          chatItem.find('.card-body').text(keyword);
+        }
+
+        // close answer assist ai
+        $(document).on('click touchstart', function(e){
+          e.stopPropagation();
+
+          // close switch property panel
+          var propMenu = $(e.target).closest('#cardAnswerAssist').length;
+          var headerLogo = $(e.target).closest('.pp-chat-footer').length;
+
+          if(!propMenu && !headerLogo) {
+            $('#cardAnswerAssist').removeClass('show');
+            $('#cardAnswerAssistBackdrop').removeClass('show');
+          }
+        });
+
+
+
+      });
+    </script>
+  </body>
+</html>

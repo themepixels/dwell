@@ -1,0 +1,11 @@
+{
+  "apps": [
+    {
+      "name": "Server",
+      "script": "node server.js",
+      "env": {
+        "CRM_HOST": "https://my.gounion.com"
+      }
+    }
+  ]
+}

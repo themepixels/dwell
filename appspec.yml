@@ -1,0 +1,22 @@
+version: 0.0
+os: linux
+files:
+  - source: /
+    destination: /home/ubuntu/design
+hooks:
+  BeforeInstall:
+    - location: deployment/install_dependencies
+      timeout: 300
+      runas: root
+  AfterInstall:
+    - location: deployment/build_project
+      timeout: 6000
+      runas: ubuntu
+  ApplicationStart:
+    - location: deployment/start_server
+      timeout: 300
+      runas: ubuntu
+  ApplicationStop:
+    - location: deployment/stop_server
+      timeout: 300
+      runas: ubuntu

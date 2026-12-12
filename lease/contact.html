@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union Lease</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/lease.min.css">
+  </head>
+  <body class="user-logged">
+
+    <div class="ls-content content-payment">
+      <div class="ls-body">
+        <div class="container">
+          <h6 class="ls-page-title mg-b-30">Contact</h6>
+
+          <div class="row">
+            <div class="col-3">
+              <h6 class="text-secondary mg-b-10">Property Address</h6>
+              <p class="mg-b-5">1720 E Broadway Rd<br>Tempe, Arizona 85282<br>(480) 573-6202</p>
+              <a href="">Directions to San Marbeya</a>
+
+              <br><br><br>
+
+              <h6 class="text-secondary">Office Hours</h6>
+              <p>M-F: 9am - 6pm<br>Sat: 9am - 5pm<br>Sun: 10am - 4pm</p>
+            </div>
+            <div class="col-9">
+              <div class="card card-contact">
+                <div class="card-body pd-40">
+                  <div class="formpanel">
+                    <div class="form-group bind">
+                      <label>To:</label>
+                      <input type="text" class="form-control" value="Emerson Mill Avenue Leasing Office">
+                    </div><!-- form-group -->
+
+                    <div class="form-group bind">
+                      <label>From:</label>
+                      <input type="text" class="form-control" placeholder="">
+                    </div><!-- form-group -->
+                    <div class="form-group">
+                      <input type="text" class="form-control" placeholder="Subject">
+                    </div><!-- form-group -->
+                    <div class="form-group">
+                      <textarea class="form-control" rows="5" placeholder="Message"></textarea>
+                    </div><!-- form-group -->
+                    <div class="d-flex justify-content-end">
+                      <button id="sendContact" class="btn btn-primary">Send Message</button>
+                    </div>
+                  </div><!-- formpanel -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+
+        </div><!-- container -->
+      </div><!-- ls-body -->
+    </div><!-- ls-content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+
+    <script src="../assets/js/lease.js"></script>
+    <script src="../assets/js/prospect-chat.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('#sendContact').on('click', function(){
+          window.location.href = 'contact2.html';
+        });
+      });
+    </script>
+  </body>
+</html>

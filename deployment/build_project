@@ -1,0 +1,6 @@
+#!/bin/bash
+cd /home/ubuntu/design
+sudo chown ubuntu:ubuntu /home/ubuntu/design
+
+source /home/ubuntu/design/deployment/load_npm
+npm install

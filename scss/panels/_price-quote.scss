@@ -1,0 +1,15 @@
+
+.modal-content-price-quote {
+  .custom-select {
+    border-color: $border-color;
+    border-radius: 4px;
+    height: 42px;
+    color: $secondary;
+
+    &.onfocus { color: $body-color; }
+  }
+}
+
+.modal-price-quote-template {
+  .highlighted { background-color: rgba($yellow, .25); }
+}

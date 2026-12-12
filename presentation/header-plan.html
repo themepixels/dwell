@@ -1,0 +1,71 @@
+<div class="dw-header">
+  <div class="dw-header-body">
+    <a href="" class="dw-property-menu ml-0 mr-2"><i class="ri-menu-unfold-fill"></i><span class="tx-medium">POD 1</span></a>
+    <ul class="dwp-group">
+      <li class="dwp-item">
+        <div class="dwp-link">
+          <span>Commons</span>
+          <span>uc</span>
+        </div>
+        <label>Union Commons</label>
+      </li>
+      <li class="dwp-item">
+        <div class="dwp-link">
+          <span>Quarters</span>
+          <span>uq</span>
+        </div>
+        <label>Union Quarters</label>
+      </li>
+      <li class="dwp-item">
+        <div class="dwp-link">
+          <span>Residences</span>
+          <span>ur</span>
+        </div>
+        <label>Union Residences</label>
+      </li>
+    </ul>
+
+    <div class="dropdown dropdown-profile ml-auto">
+      <a href="" data-toggle="dropdown" class="dropdown-link"><span class="profile-initial">TE</span></a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <div class="dropdown-menu-header">
+          <div class="dropdown-profile-initial">TE</div>
+          <h6>Travis Espitia</h6>
+          <small>travis.espetia@gounion.com</small>
+          <small>Agent ID: 1234</small>
+        </div><!-- dropdown-menu-header -->
+        <div class="dropdown-divider"></div>
+        <a href="../tasks/login.html" class="dropdown-item"><i class="ri-logout-box-r-line"></i> Logout</a>
+      </div><!-- dropdown-menu-->
+    </div><!-- dropdown -->
+
+  </div><!-- dw-header-body -->
+</div><!-- dw-header -->
+
+<div id="dwBackdrop" class="dw-backdrop"></div>
+<script>
+
+  // show dropdown profile
+  $('#dropdownLinkProfile').on('click', function(e){
+    e.preventDefault();
+    $('#dropdownMenuProfile').toggleClass('show');
+    $('#dropdownMenuProfile').closest('.dropdown').toggleClass('show');
+  });
+
+  // hide dropdown profile
+  $(document).on('click touchstart', function(e){
+    e.stopPropagation();
+
+    if(!$(e.target).closest('#dropdownMenuProfile').length && !$(e.target).closest('#dropdownLinkProfile').length) {
+      $('#dropdownMenuProfile').removeClass('show');
+      $('#dropdownMenuProfile').closest('.dropdown').removeClass('show');
+      $('#dropdownMenuProfile').attr('aria-expanded', 'false');
+    }
+  });
+
+  $('.dropdown-switch').on('click', '.form-onoff', function(){
+    $(this).toggleClass('active');
+    $(this).closest('.dropdown-switch').toggleClass('active');
+  });
+
+</script>

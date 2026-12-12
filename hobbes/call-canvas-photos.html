@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="bg-gray-100">
+
+
+    <a id="pcMenu" href="#" class="proschat-menu">
+      <i class="ri-question-answer-fill"></i>
+      <span class="unread-count">3</span>
+    </a>
+
+    <div id="pcPanel" class="proschat-panel show">
+      <div class="proschat-header">
+        <div class="avatar online"><i class="ri-rocket-2-fill"></i></div>
+        <div class="proschat-agent">
+          <h6>Taylor</h6>
+          <div class="agent-type"><span>Agent</span></div>
+        </div><!-- proschat-agent -->
+        <a href="" id="pcClose" class="proschat-close ml-auto"><i class="ri-close-fill"></i></a>
+      </div><!-- proschat-header -->
+      <div id="proschatBody" class="proschat-body">
+        <ul id="responseGroup" class="response-group">
+          <li class="response-item response-item-welcome">
+            <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+            <div class="card card-response-welcome">
+              <h5>Welcome to</h5>
+              <h3>Emerson Mill Avenue</h3>
+              <p>What can I help you with today?</p>
+            </div><!-- card -->
+          </li>
+          <li id="responseTyping" class="response-item">
+            <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+            <div class="response-typing">
+              <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+              </div><!-- spinner -->
+            </div><!-- response-typing -->
+          </li>
+          <li id="responsePhotos" class="response-item show">
+            <div class="proschat-item-wrapper proschat-photo-wrapper">
+              <h5 class="text-dark tx-semibold mb-3">Photos</h5>
+              <nav class="nav nav-line pb-1 mb-3">
+                <a href="#photoPool" data-toggle="tab" class="nav-link active" data-toggle="tab">Pool</a>
+                <a href="#photoCommunity" data-toggle="tab" class="nav-link" data-toggle="tab">Community</a>
+                <a href="#photoApartments" data-toggle="tab" class="nav-link" data-toggle="tab">Apartments</a>
+              </nav>
+              <div class="proschat-dot">
+                <a id="prevProsItem" href="" class="mg-r-2"><i class="ri-arrow-left-s-fill"></i></a>
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <a id="nextProsItem" href="" class="mg-l-2"><i class="ri-arrow-right-s-fill"></i></a>
+              </div><!-- proschat-dot -->
+              <div class="tab-content">
+                <div id="photoPool" class="tab-pane active show">
+                  <div id="proschatItems" class="items">
+                  <div class="proschat-item">
+                    <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                    <div class="proschat-item-body" data-toggle="photopreview">
+                      <img src="../assets/img/img13.jpg" class="img-fluid" alt="">
+                    </div><!-- proschat-item-body -->
+                  </div><!-- proschat-item -->
+                  <div class="proschat-item">
+                    <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                    <div class="proschat-item-body" data-toggle="photopreview">
+                      <img src="../assets/img/img17.png" class="img-fluid" alt="">
+                    </div><!-- proschat-item-body -->
+                  </div><!-- proschat-item -->
+                  <div class="proschat-item">
+                    <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                    <div class="proschat-item-body" data-toggle="photopreview">
+                      <img src="../assets/img/img15.jpg" class="img-fluid" alt="">
+                    </div><!-- proschat-item-body -->
+                  </div><!-- proschat-item -->
+                </div>
+                </div>
+                <div id="photoCommunity" class="tab-pane">
+                  <div id="proschatItems2" class="items">
+                    <div class="proschat-item">
+                      <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                      <div class="proschat-item-body" data-toggle="photopreview">
+                        <img src="../assets/img/img2.png" class="img-fluid" alt="">
+                      </div><!-- proschat-item-body -->
+                    </div><!-- proschat-item -->
+                    <div class="proschat-item">
+                      <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                      <div class="proschat-item-body" data-toggle="photopreview">
+                        <img src="../assets/img/img10.jpg" class="img-fluid" alt="">
+                      </div><!-- proschat-item-body -->
+                    </div><!-- proschat-item -->
+                    <div class="proschat-item">
+                      <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                      <div class="proschat-item-body" data-toggle="photopreview">
+                        <img src="../assets/img/img12.jpg" class="img-fluid" alt="">
+                      </div><!-- proschat-item-body -->
+                    </div><!-- proschat-item -->
+                  </div>
+                </div>
+                <div id="photoApartments" class="tab-pane">
+                  <div id="proschatItems3" class="items">
+                    <div class="proschat-item">
+                      <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                      <div class="proschat-item-body" data-toggle="photopreview">
+                        <img src="../assets/img/img14.jpg" class="img-fluid" alt="">
+                      </div><!-- proschat-item-body -->
+                    </div><!-- proschat-item -->
+                    <div class="proschat-item">
+                      <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                      <div class="proschat-item-body" data-toggle="photopreview">
+                        <img src="../assets/img/img15.jpg" class="img-fluid" alt="">
+                      </div><!-- proschat-item-body -->
+                    </div><!-- proschat-item -->
+                    <div class="proschat-item">
+                      <a href="" class="btn btn-white btn-xs btn-icon"><i class="ri-share-forward-line"></i></a>
+                      <div class="proschat-item-body" data-toggle="photopreview">
+                        <img src="../assets/img/img13.jpg" class="img-fluid" alt="">
+                      </div><!-- proschat-item-body -->
+                    </div><!-- proschat-item -->
+                  </div>
+                </div>
+              </div><!-- tab-content -->
+            </div>
+          </li>
+          <li class="response-item response-item-tour">
+            <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+            <div class="card-response card-response-type">
+              <div class="form-group">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>1 of 9:</span> <strong>Tour Type</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="d-flex">
+                  <div class="dropdown dropup flex-fill mg-r-8">
+                    <a href="" class="dropdown-link btn btn-white" data-toggle="dropdown" data-display="static">Choose tour type</a>
+                    <div class="dropdown-menu">
+                      <a href="" class="dropdown-item">
+                        <strong>In Person</strong>
+                        <span>On property, guided in-person by a property team member</span>
+                      </a>
+                      <a href="" class="dropdown-item">
+                        <strong>Guided Virtual Tour</strong>
+                        <span>From your computer, guided by a property team member</span>
+                      </a>
+                      <a href="" class="dropdown-item">
+                        <strong>Virtual Tour</strong>
+                        <span>From your computer, view now</span>
+                      </a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                  <button class="btn btn-secondary btn-icon btn-type-submit"><i class="ri-arrow-right-line"></i></button>
+                </div>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-date">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>2 of 9:</span> <strong>Date</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="row row-xs">
+                  <div class="col-10">
+                    <div id="datepicker"></div>
+                  </div><!-- col -->
+                  <div class="col">
+                    <button data-type="date" class="btn btn-primary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button>
+                  </div><!-- col -->
+                </div><!-- row -->
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-time">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>3 of 9:</span> <strong>Time</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="row row-xs">
+                  <div class="col">
+                    <select class="custom-select" name="hour">
+                      <option value="12">12</option>
+                      <option value="01">01</option>
+                      <option value="02">02</option>
+                      <option value="03">03</option>
+                      <option value="04">04</option>
+                      <option value="05">05</option>
+                      <option value="06">06</option>
+                      <option value="07">07</option>
+                      <option value="08">08</option>
+                      <option value="09">09</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                    </select>
+                  </div><!-- col -->
+                  <div class="col">
+                    <select class="custom-select" name="minute">
+                      <option value="00">00</option>
+                      <option value="30">30</option>
+                    </select>
+                  </div><!-- col -->
+                  <div class="col">
+                    <select class="custom-select" name="ampm">
+                      <option value="AM">AM</option>
+                      <option value="PM">PM</option>
+                    </select>
+                  </div><!-- col -->
+                  <div class="col-2"><button data-type="time" class="btn btn-primary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button></div>
+                </div><!-- row -->
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-name">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>2 of 7:</span><span class="d-none">4 of 9:</span> <strong>Name</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="row row-xs">
+                  <div class="col-5"><input type="text" class="form-control" name="fname" placeholder="Firstname"></div>
+                  <div class="col-5"><input type="text" class="form-control" name="lname" placeholder="Lastname"></div>
+                  <div class="col"><button data-type="name" class="btn btn-secondary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button></div>
+                </div>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-email">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>3 of 7:</span><span class="d-none">5 of 9:</span> <strong>Email address</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="d-flex">
+                  <input type="email" class="form-control flex-fill mg-r-8" placeholder="Email address">
+                  <button data-type="email" class="btn btn-secondary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button>
+                </div>
+                <small>By providing your email address, you agree to Terms of Use and <a href="">Privacy Policy</a> and consent to be contacted via email.</small>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-phone">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>4 of 7:</span><span class="d-none">6 of 9:</span> <strong>Phone</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="d-flex">
+                  <input type="text" class="form-control flex-fill mg-r-8" placeholder="Phone number">
+                  <button data-type="phone" class="btn btn-secondary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button>
+                </div>
+                <small>By providing your phone number, you agree to Terms of Use and <a href="">Privacy Policy</a> and consent to be contacted via email.</small>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-move">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>5 of 7:</span><span class="d-none">7 of 9:</span> <strong>Move-in Date</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="row row-xs">
+                  <div class="col-10">
+                    <div id="datepicker1"></div>
+                  </div><!-- col -->
+                  <div class="col">
+                    <button data-type="move" class="btn btn-primary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button>
+                  </div><!-- col -->
+                </div><!-- row -->
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-bedrooms">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>6 of 7:</span><span class="d-none">8 of 9:</span> <strong>Bedrooms</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="d-flex">
+                  <select class="custom-select flex-fill mg-r-8">
+                    <option value="">Choose bedrooms</option>
+                    <option value="1">1 Bedroom</option>
+                    <option value="2">2 Bedrooms</option>
+                    <option value="3">3 Bedrooms</option>
+                    <option value="4">4 Bedrooms</option>
+                  </select>
+                  <button data-type="bedrooms" class="btn btn-secondary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button>
+                </div>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+            <div class="card-response card-response-floor">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>7 of 7:</span><span class="d-none">9 of 9:</span> <strong>Floor Plan</strong></label>
+                  <a class="cancel-tour" href="">Cancel tour</a>
+                </div>
+                <div class="d-flex">
+                  <select class="custom-select flex-fill mg-r-8">
+                    <option value="">Choose floor plan</option>
+                    <option value="1A">1A</option>
+                    <option value="2A">2A</option>
+                    <option value="3B">3B</option>
+                    <option value="4B">4B</option>
+                  </select>
+                  <button data-type="floor" class="btn btn-primary btn-icon btn-tour-submit"><i class="ri-arrow-right-line"></i></button>
+                </div>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+          </li>
+          <li class="response-item response-item-name">
+            <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+            <div class="card-response card-response-form">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>1 of 3:</span> <strong>What is your name?</strong></label>
+                  <a href="" class="link-thanks">No thanks</a>
+                </div>
+                <div class="form-field">
+                  <input id="inputFullName" type="text" class="form-control" placeholder="Write your full name">
+                  <button id="btnSubmitName" class="btn btn-primary btn-icon"><i class="ri-arrow-right-line"></i></button>
+                </div><!-- form-field -->
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+          </li>
+          <li class="response-item response-item-email">
+            <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+            <div class="card-response card-response-form">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>2 of 3:</span> <strong>Email address</strong></label>
+                  <a href="">No thanks</a>
+                </div>
+                <div class="form-field">
+                  <input id="inputEmailAddress" type="text" class="form-control" placeholder="Your email address">
+                  <button id="btnSubmitEmail" class="btn btn-primary btn-icon"><i class="ri-arrow-right-line"></i></button>
+                </div><!-- form-field -->
+                <small>By providing your email address, you agree to Terms of Use and Privacy Policy and consent to be contacted via email.</small>
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+          </li>
+          <li class="response-item response-item-comment">
+            <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+            <div class="card-response card-response-form">
+              <div class="form-group mg-b-0">
+                <div class="form-label">
+                  <label class="mg-b-0"><span>3 of 3:</span> <strong>Comment (optional)</strong></label>
+                  <a href="">No thanks</a>
+                </div>
+                <div class="form-field">
+                  <input id="inputComment" type="text" class="form-control" placeholder="Wrie some comment">
+                  <button id="btnSubmitComment" class="btn btn-primary btn-icon"><i class="ri-arrow-right-line"></i></button>
+                </div><!-- form-field -->
+              </div><!-- form-group -->
+            </div><!-- card-response -->
+          </li>
+          <li id="responseOptions" class="response-options">
+            <label class="option-label mg-t-15">Choose one of options below</label>
+            <div class="row row-xs">
+              <div class="col-4">
+                <div id="pcScheduleTour" class="card card-response-option">
+                  <i class="ri-map-pin-line"></i>
+                  <label>Schedule a Tour</label>
+                </div><!-- card -->
+              </div><!-- col -->
+              <div class="col-4">
+                <div id="pcResidentAccess" class="card card-response-option">
+                  <i class="ri-lock-2-line"></i>
+                  <label>Resident Access</label>
+                </div><!-- card -->
+              </div><!-- col -->
+              <div class="col-4">
+                <div id="pcPricesAvailability" class="card card-response-option">
+                  <i class="ri-price-tag-line"></i>
+                  <label>Prices / Availability</label>
+                </div><!-- card -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div id="pcViewPhotos" class="card card-response-option">
+                  <i class="ri-image-line"></i>
+                  <label>View Photos</label>
+                </div><!-- card -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div id="pcAskQuestion" class="card card-response-option">
+                  <i class="ri-question-line"></i>
+                  <label>I have a Question</label>
+                </div><!-- card -->
+              </div><!-- col -->
+            </div><!-- row -->
+          </li>
+        </ul><!-- response-group -->
+      </div><!-- proschat-body -->
+      <div class="proschat-chatbox">
+        <input id="inputQuestion" type="text" class="form-control" placeholder="Write your question">
+        <button id="btnSubmitQuestion" class="btn btn-primary btn-icon"><i class="ri-send-plane-fill"></i></button>
+      </div><!-- proschat-chatbox -->
+      <div class="proschat-footer">Powered by: <a href="">Union</a></div>
+    </div><!-- proschat-panel -->
+
+    <div id="ppPreview" class="pp-preview d-none">
+      <a href="" id="ppPreviewClose" class="pp-preview-close"><i class="ri-close-line"></i> Close</a>
+      <div class="pp-preview-content">
+        <div id="carouselExampleControls" class="carousel carousel-fade" data-ride="false">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../assets/img/img13.jpg" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img17.png" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img15.jpg" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img2.png" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img10.jpg" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img12.jpg" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img14.jpg" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img15.jpg" alt="">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/img/img13.jpg" alt="">
+            </div>
+          </div>
+          <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"><i class="ri-arrow-left-circle-line"></i></span>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"><i class="ri-arrow-right-circle-line"></i></span>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+      </div><!-- pp-preview-content -->
+    </div><!-- pp-preview -->
+
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+
+
+    <script src="../assets/js/prospect-chat.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('#btnCloseQuestion').on('click', function(e){
+          e.preventDefault();
+
+          $('.proschat-panel').removeClass('show-chatbox');
+
+          setTimeout(function(){
+            $('#responseOptions').removeClass('d-none').addClass('show');
+          }, 1000);
+        });
+
+        // implement perfect scrollbar to proschat items
+        const pci = new PerfectScrollbar('#proschatItems', {
+          suppressScrollY: true
+        });
+
+        var objDiv = document.getElementById('proschatBody');
+        objDiv.scrollTop = objDiv.scrollHeight;
+
+
+        // Horizontal scroll/drag items
+        const slider = document.querySelector('.items');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        slider.addEventListener('mousedown', (e) => {
+          isDown = true;
+          slider.classList.add('active');
+          startX = e.pageX - slider.offsetLeft;
+          scrollLeft = slider.scrollLeft;
+        });
+
+        slider.addEventListener('mouseleave', () => {
+          isDown = false;
+          slider.classList.remove('active');
+        });
+
+        slider.addEventListener('mouseup', () => {
+          isDown = false;
+          slider.classList.remove('active');
+        });
+
+        slider.addEventListener('mousemove', (e) => {
+          if(!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - slider.offsetLeft;
+          const walk = (x - startX) * 1; //scroll-fast
+          slider.scrollLeft = scrollLeft - walk;
+          //console.log(walk);
+        });
+
+        // highlight to each item when scroll
+        $('#proschatBody').on('scroll', '#proschatItems', function() {
+          //var mw = Math.floor((this.scrollWidth - this.clientWidth) / 6);
+          console.log(this.scrollLeft);
+          if(this.scrollLeft < 73) {
+            $('.proschat-dot span').removeClass('active');
+            $('.proschat-dot span:first-of-type').addClass('active');
+          } else if(this.scrollLeft < 280) {
+            $('.proschat-dot span').removeClass('active');
+            $('.proschat-dot span:nth-of-type(2)').addClass('active');
+          } else if(this.scrollLeft < 490) {
+            $('.proschat-dot span').removeClass('active');
+            $('.proschat-dot span:nth-of-type(3)').addClass('active');
+          } else if(this.scrollLeft < 697) {
+            $('.proschat-dot span').removeClass('active');
+            $('.proschat-dot span:nth-of-type(4)').addClass('active');
+          } else if(this.scrollLeft < 903) {
+            $('.proschat-dot span').removeClass('active');
+            $('.proschat-dot span:nth-of-type(5)').addClass('active');
+          } else if(this.scrollLeft > 903) {
+            $('.proschat-dot span').removeClass('active');
+            $('.proschat-dot span:last-of-type').addClass('active');
+          }
+        });
+
+        $('#proschatBody').on('dragstart', '.carousel-inner', function(){
+          return false
+        });
+
+        $('#proschatBody').on('slid.bs.carousel', '.carousel', function (i) {
+          var active = $(this).find('.carousel-item.active');
+          if(active.is(':last-child')) {
+            $(this).find('.carousel-control-next').addClass('d-none');
+          } else {
+            $(this).find('.carousel-control-next').removeClass('d-none');
+          }
+
+          if(active.is(':first-child')) {
+            $(this).find('.carousel-control-prev').addClass('d-none');
+          } else {
+            $(this).find('.carousel-control-prev').removeClass('d-none');
+          }
+        });
+
+        $('#proschatBody').on('click', '#prevProsItem', function(e){
+          e.preventDefault();
+          var active = $(this).siblings('.active');
+          if(!active.is(':first-of-type')) {
+            active.removeClass('active').prev().addClass('active');
+          }
+        });
+
+        $('#proschatBody').on('click', '#nextProsItem', function(e){
+          e.preventDefault();
+          var active = $(this).siblings('.active');
+          if(!active.is(':last-of-type')) {
+            active.removeClass('active').next().addClass('active');
+          }
+        });
+
+        $('#proschatBody').on('click', '.dropdown-multi .dropdown-item', function(e){
+          e.preventDefault();
+
+          var label = $(this).text();
+          $(this).toggleClass('active');
+
+          if(label == 'All') {
+            $(this).siblings().removeClass('active');
+            $(this).closest('.dropdown').find('.dropdown-link span').text(': All');
+            $(this).closest('.dropdown').find('.dropdown-link').removeClass('active');
+          } else {
+            $(this).closest('.dropdown-menu').find('.dropdown-item:first-child').removeClass('active');
+
+            var count = $(this).closest('.dropdown-menu').find('.active').length;
+            $(this).closest('.dropdown').find('.dropdown-link span').text(count);
+
+            if(!count) {
+              $(this).closest('.dropdown-menu').find('.dropdown-item:first-child').addClass('active');
+              $(this).closest('.dropdown').find('.dropdown-link span').text(': All');
+            } else {
+              $(this).closest('.dropdown').find('.dropdown-link').addClass('active');
+            }
+          }
+        });
+
+        $('#proschatBody').on('click', '[data-toggle="photopreview"]', function(e){
+          e.preventDefault();
+          $('#ppPreview').removeClass('d-none');
+        })
+
+        $('#ppPreviewClose').on('click', function(e){
+          e.preventDefault();
+          $('#ppPreview').addClass('d-none');
+        });
+      });
+    </script>
+  </body>
+</html>

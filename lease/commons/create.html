@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../../assets/img/favicon.png">
+
+    <title>Union Lease</title>
+
+    <!-- Vendor CSS -->
+    <link href="../../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../../assets/css/commons.min.css">
+  </head>
+  <body>
+
+    <div class="header">
+      <div class="container">
+        <div>Call today: <strong>(480) 907-3832</strong></div>
+        <div>Location: <strong>101 W 5th St , Tempe, Arizona 85281</strong></div>
+        <p>Proudly managed by <img src="../../assets/img/mt-logo.png" alt="Mark Taylor"></p>
+      </div>
+    </div><!-- header -->
+
+    <div class="navbar">
+      <div class="container">
+        <a href="" class="menu-link"><i class="ri-menu-2-fill"></i></a>
+        <div class="navbar-logo">
+          <img src="../../assets/img/commons.png">
+        </div>
+
+        <nav class="nav">
+          <a href="" class="nav-link">Promotions</a>
+          <a href="" class="nav-link">Gallery</a>
+          <a href="" class="nav-link">Floor Plans</a>
+          <a href="" class="nav-link">Amenities</a>
+          <a href="" class="nav-link">Neighborhood</a>
+          <a href="" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="" class="btn">
+          <div><span>Apply Now</span></div>
+          <div><span>Logout</span></div>
+        </a>
+      </div><!-- container -->
+    </div><!-- navbar -->
+
+    <div class="titlebar">
+      <img src="../../assets/img/commons-bg.jpg" class="titlebar-bg" alt="">
+      <div class="container">
+        <h4>Union Commons Applicant Portal</h4>
+      </div><!-- container -->
+    </div><!-- titlebar -->
+
+    <div class="lease-app">
+      <div class="container">
+        <div class="d-flex">
+          <div class="flex-fill pr-3">
+
+            <h3 class="text-color-01 tx-semibold tx-spacing--5 mb-1 text-indent--2">Create Account</h3>
+            <p class="text-color-03 mb-4">Create your applicant portal account. You'll use this account to finish your application and track your application progress.</p>
+
+            <hr class="mt-2 mb-5">
+
+            <div id="createAccountPanel">
+              <div class="row">
+                <div class="col-9">
+                  <div class="mb-4">
+                    <label class="d-block text-color-02 tx-14 tx-medium mb-2">Email Address</label>
+                    <input type="text" class="form-control" placeholder="Enter your email address">
+                  </div>
+                  <div class="mb-4">
+                    <label class="d-block text-color-02 tx-14 tx-medium mb-2">Create Password</label>
+                    <input type="password" class="form-control" placeholder="Enter your password">
+                  </div>
+
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc1">
+                    <label class="custom-control-label" for="cc1">I agree to the <a href="">Terms of Service</a></label>
+                  </div>
+                </div><!-- col -->
+              </div><!-- row -->
+
+              <hr class="mt-5 mb-3">
+              <div class="page-pager mg-t-20">
+                <a href="create.html?created=success" class="btn btn-primary tx-medium ml-auto">Create &amp; Continue</a>
+              </div><!-- page-pager -->
+            </div>
+
+            <div id="createdAccountPanel" class="d-none">
+              <div class="alert alert-success px-4 py-4">
+                <h5 class="tx-18 tx-semibold">Account created successfully!</h5>
+                <div>Confirmation email sent to <span class="tx-medium">yourname@youremail.com</span></div>
+              </div><!-- alert -->
+              <hr class="mt-5 mb-3">
+              <div class="page-pager justify-content-end mg-t-20">
+                <a href="" class="btn btn-outline tx-medium px-4">Exit</a>
+                <a href="pets.html" class="btn btn-primary tx-medium px-4 ml-2">Continue</a>
+              </div><!-- page-pager -->
+            </div>
+
+          </div>
+
+          <div class="lease-app-sidebar pl-3">
+            <div id="cardFloorPlan" class="card card-plan-selected rounded-bottom-none">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between">
+                  <h6 class="tx-semibold tx-15 text-color-01 mb-0">Floor Plan: 1B</h6>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+            <div id="cardUnit" class="card card-plan-selected rounded-bottom-none">
+              <div class="card-body">
+                <div class="d-flex justify-content-between mb-3">
+                  <h6 class="tx-semibold tx-15 text-color-01 mb-0">Unit: 512</h6>
+                  <a href="unit.html" class="link d-none">
+                    <i class="ri-pencil-line"></i> <span>Edit</span>
+                  </a>
+                </div>
+                <ul class="list-group list-group-lease">
+                  <li class="list-group-item"><span class="text-color-03">Rent</span><span class="text-color-01 tx-semibold">$2,120/month</span></li>
+                  <li class="list-group-item">
+                    <span class="text-color-03">Deposit</span>
+                    <span id="valDeposit" class="text-color-01 tx-semibold">$900 refundable</span>
+                  </li>
+                </ul>
+              </div><!-- card-body -->
+            </div><!-- card -->
+            <div id="cardLength" class="card card-plan-selected rounded-bottom-none">
+              <div class="card-body">
+                <div class="d-flex justify-content-between">
+                  <h6 class="tx-semibold tx-15 text-color-01 mb-0">Lease length: 15 months</h6>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+            <div id="cardOptions" class="card card-plan-selected">
+              <div class="card-body">
+                <div class="d-flex justify-content-between mb-3">
+                  <h6 class="tx-semibold tx-15 text-color-01 mb-0">Added Options</h6>
+                </div>
+                <ul class="list-group list-group-lease">
+                  <li class="list-group-item">
+                    <span class="text-color-03">Carport</span>
+                    <span class="text-color-01 tx-semibold">$250/month</span>
+                  </li>
+                </ul>
+              </div><!-- card-body -->
+            </div><!-- card -->
+
+            <div class="mt-3">
+              <div class="card card-plan-selected">
+                <div class="card-body">
+                  <ul class="list-group list-group-lease lh-8">
+                    <li class="list-group-item tx-15-f"><span class="text-color-01 tx-semibold">Monthly Total</span><span class="text-color-01 tx-semibold ls--0-5">$2,066.50</span></li>
+                    <li class="list-group-item"><span class="text-color-02">Valet Waste Disposal</span><span class="text-color-01 tx-medium">$66.00</span></li>
+                    <li class="list-group-item"><span class="text-color-02">Application Fees</span><span class="text-color-01 tx-medium">$261.00</span></li>
+                    <li class="list-group-item"><span class="text-color-02">Tax (10%)</span><span class="text-color-01 tx-medium">$26.10</span></li>
+                    <li class="list-group-item"><span class="text-color-02">New Security Deposit(monthly)</span><span class="text-color-01 tx-medium">$900.50</span></li>
+                    <li class="list-group-item"><span class="text-color-02">New Security Deposit(fee)</span><span class="text-color-01 tx-medium">$50.00</span></li>
+                    <li class="list-group-item"><span class="text-color-02">New Security Deposit(deposit)</span><span class="text-color-01 tx-medium">$1,000.00</span></li>
+                    <li class="list-group-item tx-15-f"><span class="text-color-01 tx-semibold">Due Today</span><span class="text-color-01 tx-semibold">$287.10</span></li>
+                  </ul>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div>
+
+            <div class="mt-3">
+              <div class="alert alert-primary lh-1">
+                <a href="#modalRentalCriteria" data-toggle="modal" class="d-flex align-items-center justify-content-center">
+                  <i class="ri-book-marked-line tx-16 lh-1 mr-1"></i>
+                  <span class="tx-medium">Rental Criteria &amp; Unit Availability</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- container -->
+    </div><!-- lease-app -->
+
+    <div class="modal modal-agreement fade" id="modalRentalCriteria" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header pt-4 px-4 pb-0 border-bottom-0">
+            <h5 class="tx-20 tx-semibold text-color-01 mb-1">Union Commons Rental Policies</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body tx-14 p-4">
+            <nav class="nav nav-tab mb-4">
+              <a href="#tabRentalCriteria" data-toggle="tab" class="nav-link active">Rental Criteria</a>
+              <a href="#tabUnitAvailability" data-toggle="tab" class="nav-link">Unit Availability</a>
+            </nav>
+            <div class="tab-content text-color-03">
+              <div id="tabRentalCriteria" class="tab-pane active show">
+                <div class="mb-4">
+                  <p class="tx-15 tx-medium text-color-01 mb-1">Rental Application Qualifications</p>
+                  <ul class="pl-3">
+                    <li>1 year of good rental history or proof of home ownership</li>
+                  </ul>
+                </div>
+                <div class="mb-4">
+                  <p class="tx-15 tx-medium text-color-01 mb-1">Application Fee Schedule</p>
+                  <ul class="pl-3">
+                    <li>Applicant application fee is $60.00 (per applicant)</li>
+                  </ul>
+                </div>
+              </div><!-- tab-pane -->
+              <div id="tabUnitAvailability" class="tab-pane">
+                <div class="mb-4">
+                  <p class="tx-15 tx-medium text-color-01 mb-1">Current unit base rent rates</p>
+                  <p class="mb-0">Unit pricing rent are current as of 04/12/2023. Unit pricing rates are valid for new residents only.</p>
+                </div>
+                <div class="mb-4">
+                  <p class="tx-15 tx-medium text-color-01 mb-1">Unit amenity add-ons</p>
+                  <p class="mb-0">Certain units come with special amenities.</p>
+                </div>
+              </div>
+            </div><!-- tab-content -->
+          </div>
+          <div class="modal-footer d-flex justify-content-center px-4 pb-4 pt-0 border-top-0">
+            <button type="button" class="btn btn-outline tx-14 text-color-02 tx-medium px-4" data-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <script src="../../lib/jquery/jquery.min.js"></script>
+    <script src="../../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../../lib/feather-icons/feather.min.js"></script>
+
+    <script src="../../assets/js/prospect-chat.js"></script>
+    <script>
+      $(function() {
+        'use strict'
+
+        $.urlParam = function(name){
+          var results = new RegExp('[\?&]' + name + '=([^&#]*)').exec(window.location.href);
+          return results[1] || 0;
+        }
+
+        if($.urlParam('created')) {
+          $('#createAccountPanel').addClass('d-none');
+          $('#createdAccountPanel').removeClass('d-none');
+        }
+
+      });
+    </script>
+  </body>
+</html>

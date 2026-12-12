@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-catalog">
+
+    <div class="content content-pipeline">
+      <div class="container-fluid">
+
+        <div class="navbar-one mb-4">
+          <div class="navbar-one-header">
+            <nav class="nav mr-auto">
+              <a href="prospects.html" class="nav-link active"><i class="ri-contacts-fill"></i> <span>Prospects</span> <small>75</small></a>
+              <a href="applications.html" class="nav-link"><i class="ri-file-list-3-line"></i> <span>Applications</span></a>
+              <a href="residents.html" class="nav-link"><i class="ri-group-line"></i> <span>Residents</span></a>
+              <a href="units.html" class="nav-link"><i class="ri-building-line"></i> <span>Units</span></a>
+            </nav>
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input id="inputSearch" type="text" class="form-control" placeholder="Search Prospects">
+            </div><!-- form-search -->
+            <a href="#modalNewLead" data-toggle="modal" class="btn btn-primary mg-l-5 mg-lg-l-10"><i class="ri-add-circle-fill mr-2"></i> New lead</a>
+          </div><!-- navbar-one-header -->
+          <div class="navbar-one-body">
+            <label class="text-secondary mb-0 mr-2 op-8">Filter:</label>
+            <nav class="nav">
+              <a href="" data-toggle="tab" class="nav-link active">Active Prospects</a>
+              <a href="" data-toggle="tab" class="nav-link">My Active Prospects</a>
+              <a href="" data-toggle="tab" class="nav-link">All Prospects</a>
+              <a href="" data-toggle="tab" class="nav-link more">More Filters</a>
+            </nav>
+          </div><!-- navbar-one-body -->
+        </div><!-- navbar-one -->
+
+        <div class="section-collapse mb-2">
+          <h6 class="tx-16 lh-5 mb-0">Active Prospects</h6>
+          <span class="text-secondary">26 results</span>
+        </div>
+        <div class="table-responsive">
+          <table id="tableActiveProspects" class="table table-alpha table-lead table-tasks mg-b-0">
+            <thead>
+              <tr>
+                <th><div id="checkAll" class="form-checkbox"><input type="checkbox" name="checkall"></div></th>
+                <th><span class="sort">Name</span></th>
+                <th><span class="sort">Stage</span></th>
+                <th><span class="sort">Owner</span></th>
+                <th><span class="sort">Acquisition Date</span></th>
+                <th><span class="sort">Floor plan</span></th>
+                <th><span class="sort">Task due</span></th>
+                <th><span class="sort">Move-in date</span></th>
+                <th><span class="sort">Source</span></th>
+                <th class="text-right"><i class="ri-menu-2-line tx-18 lh-1 pos-relative t-3"></i></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Loman</td>
+                <td><span class="badge badge-outline-primary">Inquiry</span></td>
+                <td>gerald.gonzalez@mark-taylor.com</td>
+                <td>Jan 15, 2021 9:43 AM</td>
+                <td>1A</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 15, 2021</td>
+                <td>Jan 29, 2021</td>
+                <td>Google PPC</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Muskopf</td>
+                <td><span class="badge badge-outline-pink">Contact made</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Jan 15, 2021 11:11 AM</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-success mr-1"></span> Jan 16, 2021</td>
+                <td>Jan 20, 2021</td>
+                <td>Standalone</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Adams</td>
+                <td><span class="badge badge-outline-pink">Contact made</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Jan 18, 2021 3:18 PM</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-warning mr-1"></span> Jan 15, 2021</td>
+                <td>Feb 15, 2021</td>
+                <td>Google PPC</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Osborne</td>
+                <td><span class="badge badge-outline-success">Tour completed</span></td>
+                <td>(you) john-smith@mark-taylor.com</td>
+                <td>Jan 15, 2021 11:11 AM</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 14, 2021</td>
+                <td>Feb 30, 2021</td>
+                <td>Apartments.com</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Legge</td>
+                <td><span class="badge badge-outline-orange">Tour set</span></td>
+                <td>roxanne.hernandez@mark-taylor.com</td>
+                <td>Jan 18, 2021 3:18 PM</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-gray-400 mr-1"></span> Jan 17, 2021</td>
+                <td>Feb 9, 2021</td>
+                <td>MT.com</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Loman</td>
+                <td><span class="badge badge-outline-primary">Inquiry</span></td>
+                <td>gerald.gonzalez@mark-taylor.com</td>
+                <td>Jan 15, 2021 9:43 AM</td>
+                <td>1A</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 15, 2021</td>
+                <td>Jan 29, 2021</td>
+                <td>Google PPC</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Muskopf</td>
+                <td><span class="badge badge-outline-pink">Contact made</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Jan 15, 2021 11:11 AM</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-success mr-1"></span> Jan 16, 2021</td>
+                <td>Jan 20, 2021</td>
+                <td>Standalone</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Adams</td>
+                <td><span class="badge badge-outline-pink">Contact made</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Jan 18, 2021 3:18 PM</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-warning mr-1"></span> Jan 15, 2021</td>
+                <td>Feb 15, 2021</td>
+                <td>Google PPC</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Osborne</td>
+                <td><span class="badge badge-outline-success">Tour completed</span></td>
+                <td>(you) john-smith@mark-taylor.com</td>
+                <td>Jan 15, 2021 11:11 AM</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-warning mr-1"></span> Jan 14, 2021</td>
+                <td>Feb 30, 2021</td>
+                <td>Apartments.com</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tom Legge</td>
+                <td><span class="badge badge-outline-orange">Tour set</span></td>
+                <td>roxanne.hernandez@mark-taylor.com</td>
+                <td>Jan 18, 2021 3:18 PM</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-gray-400 mr-1"></span> Jan 17, 2021</td>
+                <td>Feb 9, 2021</td>
+                <td>MT.com</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <div class="content-navbar flex-column flex-sm-row align-items-center pd-10 pd-l-20">
+          <div class="pager-num mg-sm-r-auto mg-b-10 mg-sm-b-0 d-none">
+            Show
+            <select class="custom-select">
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="30">30</option>
+              <option value="50">50</option>
+            </select>
+            items
+          </div><!-- pager-num -->
+          <span class="pager-count text-secondary">Showing 5 of 26 results</span>
+          <a href="#tableActiveProspects" class="pager-more tx-medium mx-auto">More results <i class="ri-arrow-down-s-line"></i></a>
+          <ul class="pagination pagination-lead mg-b-0 d-none">
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">4</a></li>
+            <li class="page-item"><a class="page-link" href="#">5</a></li>
+            <li class="page-item">
+              <a class="page-link" href="#" aria-label="Next">
+                <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+              </a>
+            </li>
+          </ul>
+        </div><!-- content-navbar -->
+
+        <br><br>
+
+        <div class="section-collapse mb-2">
+          <h6 class="tx-16 lh-5 mb-0">All Filters</h6>
+          <span class="text-secondary">244 results</span>
+        </div>
+        <div class="table-responsive">
+          <table id="tableAllFilters" class="table table-alpha table-lead table-tasks mg-b-0">
+            <thead>
+              <tr>
+                <th><div class="form-checkbox"><input type="checkbox" name="checkall"></div></th>
+                <th><span class="sort">Type</span></th>
+                <th><span class="sort">Name</span></th>
+                <th><span class="sort">Stage</span></th>
+                <th><span class="sort">Owner</span></th>
+                <th><span class="sort">Property</span></th>
+                <th><span class="sort">Floor plan</span></th>
+                <th><span class="sort">Task due</span></th>
+                <th><span class="sort">Next task</span></th>
+                <th class="text-right"><i class="ri-menu-2-line tx-18 lh-1 pos-relative t-3"></i></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Unit</td>
+                <td>42A | Tom Loman</td>
+                <td><span class="badge badge-outline-primary">Lease Sent</span></td>
+                <td>gerald.gonzalez@mark-taylor.com</td>
+                <td>Union Commons</td>
+                <td>1A</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 15, 2021</td>
+                <td>Maintenance</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Resident</td>
+                <td>42A | Tom Muskopf</td>
+                <td><span class="badge badge-outline-orange">Lease Signed</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Union Commons</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-success mr-1"></span> Jan 16, 2021</td>
+                <td>Send Renewal Agreement</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Application</td>
+                <td>42A | Tom Adams</td>
+                <td><span class="badge badge-outline-orange">Lease Signed</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-warning mr-1"></span> Jan 15, 2021</td>
+                <td>Countersign Lease</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Application</td>
+                <td>42A | Tom Osborne</td>
+                <td><span class="badge badge-outline-success">Renewal Started</span></td>
+                <td>john.smith@mark-taylor.com</td>
+                <td>Union Quarters</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 14, 2021</td>
+                <td>Approve Application</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Unit</td>
+                <td>23D | Tom Legge</td>
+                <td><span class="badge badge-outline-orange">Renewal Sent</span></td>
+                <td>roxanne.hernandez@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-gray-400 mr-1"></span> Jan 17, 2021</td>
+                <td>Maintenance</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Unit</td>
+                <td>42A | Tom Loman</td>
+                <td><span class="badge badge-outline-primary">Lease Sent</span></td>
+                <td>gerald.gonzalez@mark-taylor.com</td>
+                <td>Union Commons</td>
+                <td>1A</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 15, 2021</td>
+                <td>Maintenance</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Resident</td>
+                <td>42A | Tom Muskopf</td>
+                <td><span class="badge badge-outline-orange">Lease Signed</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Union Commons</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-success mr-1"></span> Jan 16, 2021</td>
+                <td>Send Renewal Agreement</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Application</td>
+                <td>42A | Tom Adams</td>
+                <td><span class="badge badge-outline-orange">Lease Signed</span></td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-warning mr-1"></span> Jan 15, 2021</td>
+                <td>Countersign Lease</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Application</td>
+                <td>42A | Tom Osborne</td>
+                <td><span class="badge badge-outline-success">Renewal Started</span></td>
+                <td>john.smith@mark-taylor.com</td>
+                <td>Union Quarters</td>
+                <td>2B</td>
+                <td><span class="badge-dot bg-danger mr-1"></span> Jan 14, 2021</td>
+                <td>Approve Application</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr class="d-none">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Unit</td>
+                <td>23D | Tom Legge</td>
+                <td><span class="badge badge-outline-orange">Renewal Sent</span></td>
+                <td>roxanne.hernandez@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>1F</td>
+                <td><span class="badge-dot bg-gray-400 mr-1"></span> Jan 17, 2021</td>
+                <td>Maintenance</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+        <div class="content-navbar flex-column flex-sm-row align-items-center pd-10 pd-l-20">
+          <div class="pager-num mg-sm-r-auto mg-b-10 mg-sm-b-0 d-none">
+            Show
+            <select class="custom-select">
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="30">30</option>
+              <option value="50">50</option>
+            </select>
+            items
+          </div><!-- pager-num -->
+          <span class="pager-count text-secondary">Showing 5 of 244 results</span>
+          <a href="#tableAllFilters" class="pager-more tx-medium mx-auto">More results <i class="ri-arrow-down-s-line"></i></a>
+          <ul class="pagination pagination-lead mg-b-0 d-none">
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">4</a></li>
+            <li class="page-item"><a class="page-link" href="#">5</a></li>
+            <li class="page-item">
+              <a class="page-link" href="#" aria-label="Next">
+                <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+              </a>
+            </li>
+          </ul>
+        </div><!-- content-navbar -->
+
+        <br><br><br><br><br><br><br><br>
+
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-more-filter fade" id="modalBulkEdit" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title mg-b-0-f">Bulk Edit Leads</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="form-group">
+              <label class="form-label">Lead property to update</label>
+              <select class="custom-select">
+                  <option value="1" selected>Stage</option>
+                  <option value="2">Status</option>
+                  <option value="3">Owner</option>
+                </select>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Stage value</label>
+              <select class="custom-select">
+                  <option value="">Choose one</option>
+                  <option value="1">Inquiry</option>
+                  <option value="2">Contact made</option>
+                  <option value="3">Tour set</option>
+                  <option value="4">Tour completed</option>
+                  <option value="5">Application pending</option>
+                </select>
+            </div><!-- form-group -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Save changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('[data-toggle="tooltip"]').tooltip({
+          container: $('.content')
+        });
+
+        $('#inputSearch').on('keyup', function(e){
+          if(e.keyCode == 13) {
+            window.location.href = 'prospects-search.html';
+          }
+        });
+
+        $('.pager-more').on('click', function(e){
+          e.preventDefault();
+          $(this).siblings('.pager-num').removeClass('d-none');
+          $(this).siblings('.pagination').removeClass('d-none');
+
+          $(this).siblings('.pager-count').addClass('d-none');
+          $(this).addClass('d-none');
+
+          var table = $(this).attr('href');
+          $(table).find('tr').removeClass('d-none');
+        });
+
+      });
+    </script>
+  </body>
+</html>

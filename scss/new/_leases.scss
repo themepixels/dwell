@@ -1,0 +1,70 @@
+._un-lease {
+  .dw-header { left: 64px; }
+
+  .qc-min-group { display: none; }
+
+  .leftbar-body {
+    height: 100%;
+    padding: 14px 0;
+
+    .nav { justify-content: flex-start; }
+  }
+
+  .dropdown-notification .dropdown-menu { width: 360px; }
+
+  .dropdown-profile {
+    > .dropdown-menu { width: 250px; }
+
+    .dropdown-menu-header h6 {
+      font-size: 16px;
+      color: $dark;
+      margin-bottom: 3px;
+    }
+  }
+
+  .leadbar-pager {
+    width: 80px;
+
+    + .lead-toolbar-body { margin-left: 80px; }
+  }
+
+  .content-lease {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+  }
+
+  .content-body {
+    padding: 20px;
+    height: calc(100% - 78px);
+    position: relative;
+    overflow-y: auto;
+  }
+
+  .content-navbar .form-search { width: 260px; }
+
+  .table-tasks {
+    thead th {
+      font-size: 14px;
+
+      span::before,
+      span::after {
+        font-size: 18px;
+        right: -7px;
+      }
+
+      span::before { top: -0.5px; }
+      span::after { top: 5.5px; }
+    }
+
+    tbody td {
+      font-size: 14px;
+      padding: 12px 10px;
+      vertical-align: middle;
+    }
+  }
+}

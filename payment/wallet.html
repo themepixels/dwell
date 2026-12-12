@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/lease.min.css">
+  </head>
+  <body class="user-logged">
+
+    <div class="db-content pd-x-0-f mg-t-20 mg-lg-t-65">
+      <div class="container container-pp">
+        <div class="media-main">
+          <div class="media-left">
+            <nav class="nav nav-pills nav-payportal">
+              <a href="current.html" class="nav-link"><i class="ri-bill-line"></i> Current Billing</a>
+              <a href="history.html" class="nav-link"><i class="ri-history-line"></i> Billing History</a>
+              <a href="wallet.html" class="nav-link active"><i class="ri-wallet-3-line"></i> Wallet</a>
+              <a href="autopay-settings.html" class="nav-link"><i class="ri-settings-4-line"></i> Autopay Settings</a>
+            </nav>
+          </div><!-- media-left -->
+          <div class="media-body">
+            <div class="d-flex">
+              <a id="ppMenu" href="" class="pp-menu"><i class="ri-arrow-left-s-line"></i></a>
+              <div>
+                <h4 class="db-subheader-title mg-b-10">Wallet</h4>
+                <h6 class="tx-16 tx-normal text-secondary mg-b-30">Manage your bank and card information.</h6>
+              </div>
+            </div>
+
+            <div class="wallet-content">
+              <div class="row">
+                <div class="col">
+                  <label class="content-label">Bank Accounts</label>
+                  <ul class="wallet-group">
+                    <li class="wallet-account-item">
+                      <div class="wallet-icon"><i class="ri-bank-fill"></i></div>
+                      <h6 class="wallet-detail">Chase checking - ending 6868 <span>(Default)</span></h6>
+                      <nav class="nav nav-icon">
+                        <a href="#modalBankEdit" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+                        <a href="#modalBankDelete" data-toggle="modal"><i class="ri-delete-bin-line"></i></a>
+                      </nav>
+                    </li>
+                    <li class="wallet-account-item">
+                      <a href="#modalBank" data-toggle="modal" class="btn btn-outline-primary btn-add-wallet"><i class="ri-add-circle-fill"></i> Add New Bank Account</a>
+                    </li>
+                  </ul>
+
+                  <br><br>
+
+                  <label class="content-label">Cards</label>
+                  <ul class="wallet-group">
+                    <li class="wallet-account-item">
+                      <div class="wallet-icon"><i class="ri-bank-card-fill"></i></div>
+                      <h6 class="wallet-detail">Debit card - ending 3456 <span>(<a href="" class="make-default">Make default</a>)</span></h6>
+                      <nav class="nav nav-icon">
+                        <a href="#modalCardEdit" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+                        <a href="#modalCardDelete" data-toggle="modal"><i class="ri-delete-bin-line"></i></a>
+                      </nav>
+                    </li>
+                    <li class="wallet-account-item">
+                      <div class="wallet-icon"><i class="ri-bank-card-fill"></i></div>
+                      <h6 class="wallet-detail">Credit card - ending 1234 <span>(<a href="" class="make-default">Make default</a>)</span></h6>
+                      <nav class="nav nav-icon">
+                        <a href="#modalCardEdit" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+                        <a href="#modalCardDelete" data-toggle="modal"><i class="ri-delete-bin-line"></i></a>
+                      </nav>
+                    </li>
+                    <li class="wallet-account-item">
+                      <a href="#modalCard" data-toggle="modal" class="btn btn-outline-primary btn-add-wallet"><i class="ri-add-circle-fill"></i> Add New Card</a>
+                    </li>
+                  </ul>
+
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- wallet-content -->
+          </div><!-- media-body -->
+        </div><!-- media-main -->
+      </div><!-- container -->
+    </div><!-- db-content -->
+
+    <div class="modal modal-paywith fade" id="modalBank" tabindex="-1" aria-labelledby="modalBankLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalBankLabel">Add Bank Account</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="row row-xs">
+              <div class="col-6">
+                <div class="form-group">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control" placeholder="Enter first name">
+                </div><!-- form-group -->
+              </div><!-- col -->
+              <div class="col">
+                <div class="form-group">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control" placeholder="Enter last name">
+                </div><!-- form-group -->
+              </div><!-- col -->
+            </div><!-- row -->
+            <div class="form-group">
+              <label class="form-label">Account Type</label>
+              <select class="custom-select">
+                <option value="">Select account type</option>
+                <option value="Checking">Checking</option>
+                <option value="Savings">Savings</option>
+              </select>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Routing Number</label>
+              <input type="text" class="form-control" placeholder="Enter routing number">
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Account Number</label>
+              <input type="text" class="form-control" placeholder="Enter your account number">
+            </div><!-- form-group -->
+          </div>
+          <div class="modal-footer">
+            <a href="" class="btn btn-white" data-dismiss="modal">Cancel</a>
+            <a href="payment-success.html" class="btn btn-primary">Add Bank Account</a>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-paywith fade" id="modalBankEdit" tabindex="-1" aria-labelledby="modalBankLabel2" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalBankLabel2">Edit Bank Account</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="row row-xs">
+              <div class="col-6">
+                <div class="form-group">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control" placeholder="Enter first name">
+                </div><!-- form-group -->
+              </div><!-- col -->
+              <div class="col">
+                <div class="form-group">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control" placeholder="Enter last name">
+                </div><!-- form-group -->
+              </div><!-- col -->
+            </div><!-- row -->
+            <div class="form-group">
+              <label class="form-label">Account Type</label>
+              <select class="custom-select">
+                <option value="">Select account type</option>
+                <option value="Checking">Checking</option>
+                <option value="Savings">Savings</option>
+              </select>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Routing Number</label>
+              <input type="text" class="form-control" placeholder="Enter routing number">
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Account Number</label>
+              <input type="text" class="form-control" placeholder="Enter your account number">
+            </div><!-- form-group -->
+          </div>
+          <div class="modal-footer">
+            <a href="" class="btn btn-white" data-dismiss="modal">Cancel</a>
+            <a href="payment-success.html" class="btn btn-primary">Save changes</a>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-paywith fade" id="modalCard" tabindex="-1" aria-labelledby="modalCardLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalCardLabel">Add Card</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body pd-20">
+            <h6 class="mg-b-15 tx-semibold">Card Information</h6>
+            <div class="form-group">
+              <label class="form-label">Cardholder Name</label>
+              <input type="text" class="form-control" placeholder="Enter name as it appears on card">
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Card Number</label>
+              <input type="text" class="form-control" placeholder="Enter Card Number">
+            </div><!-- form-group -->
+            <div class="row row-xs">
+              <div class="col-5">
+                <div class="form-group">
+                  <label class="form-label">Expiration Date</label>
+                  <input type="text" class="form-control" placeholder="Month/Year">
+                </div><!-- form-group -->
+              </div><!-- col -->
+              <div class="col-4">
+                <div class="form-group">
+                  <label class="form-label">Security Code</label>
+                  <input type="text" class="form-control" placeholder="000">
+                </div><!-- form-group -->
+              </div><!-- col -->
+              <div class="col-3">
+                <div class="form-group">
+                  <label class="form-label">Zip Code</label>
+                  <input type="text" class="form-control" placeholder="00000">
+                </div><!-- form-group -->
+              </div><!-- col -->
+            </div><!-- row -->
+            <div class="form-group mg-b-0">
+              <div class="custom-control custom-checkbox">
+                <input type="checkbox" class="custom-control-input" id="customCheck1">
+                <label class="custom-control-label tx-14 pd-t-2" for="customCheck1">Add as your backup payment (optional)</label>
+              </div>
+            </div><!-- form-group -->
+
+            <small class="text-muted op-6">Prepaid cards can't be used for backup payments</small>
+
+            <div class="mg-b-20"></div>
+
+            <h6 class="mg-b-15 tx-semibold">Billing Address</h6>
+            <div class="custom-control custom-radio">
+              <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input" checked>
+              <label class="custom-control-label" for="customRadio1">Use home address</label>
+            </div>
+            <div id="homeBilling" class="pd-t-10 pd-l-25 text-secondary">
+              100 Main St.,<br>
+              Phoenix, AZ 85028, USA
+            </div>
+            <br>
+            <div class="custom-control custom-radio">
+              <input type="radio" id="customRadio2" name="customRadio" class="custom-control-input">
+              <label class="custom-control-label" for="customRadio2">Use different billing address</label>
+            </div>
+
+            <div id="anotherBilling" class="pd-t-10 pd-l-25 d-none">
+              <div class="form-group mg-b-20">
+                <input type="text" class="form-control mg-b-20" placeholder="Street Address">
+                <input type="text" class="form-control" placeholder="Building, Apt #, etc. (optional)">
+              </div><!-- form-group -->
+              <div class="row row-sm form-group">
+                <div class="col-7">
+                  <input type="text" class="form-control" placeholder="Enter City">
+                </div><!-- col -->
+                <div class="col-5">
+                  <select class="custom-select">
+                    <option value="">Choose state</option>
+                    <option value="alab">Alabama</option>
+                    <option value="alas">Alaska</option>
+                    <option value="ari">Arizona</option>
+                    <option value="ark">Arkansas</option>
+                    <option value="ca">California</option>
+                    <option value="col">Colorado</option>
+                    <option value="con">Connecticut</option>
+                    <option value="d">Delaware</option>
+                    <option value="f">Florida</option>
+                    <option value="g">Georgia</option>
+                    <option value="h">Hawaii</option>
+                    <option value="id">Idaho</option>
+                    <option value="il">Illinois</option>
+                    <option value="in">Indiana</option>
+                    <option value="io">Iowa</option>
+                    <option value="ka">Kansas</option>
+                    <option value="ke">Kentucky</option>
+                    <option value="l">Louisiana</option>
+                    <option value="mai">Maine</option>
+                    <option value="mar">Maryland</option>
+                    <option value="mas">Massachusetts</option>
+                    <option value="mic">Michigan</option>
+                    <option value="min">Minnesota</option>
+                    <option value="missi">Mississippi</option>
+                    <option value="misso">Missouri</option>
+                    <option value="m">Montana</option>
+                    <option value="neb">Nebraska</option>
+                    <option value="nev">Nevada</option>
+                    <option value="new h">New Hampshire</option>
+                    <option value="new j">New Jersey</option>
+                    <option value="new m">New Mexico</option>
+                    <option value="new y">New York</option>
+                    <option value="north c">North Carolina</option>
+                    <option value="north d">North Dakota</option>
+                    <option value="oh">Ohio</option>
+                    <option value="ok">Ohio</option>
+                    <option value="or">Oregon</option>
+                    <option value="p">Pennsylvania</option>
+                    <option value="r">Rhode Island</option>
+                    <option value="south c">South Carolina</option>
+                    <option value="south d">South Dakota</option>
+                    <option value="ten">Tennessee</option>
+                    <option value="tex">Texas</option>
+                    <option value="u">Utah</option>
+                    <option value="ve">Vermont</option>
+                    <option value="vi">Virginia</option>
+                    <option value="wa">Washington</option>
+                    <option value="we">West Virginia</option>
+                    <option value="wi">Wisconsin</option>
+                    <option value="wy">Wyoming</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+              <div class="row row-sm form-group">
+                <div class="col-8">
+                  <select class="custom-select">
+                    <option value="">Choose country</option>
+                    <option value="us" selected>United States</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col">
+                  <input type="text" class="form-control" placeholder="Zip Code">
+                </div><!-- col -->
+              </div><!-- row -->
+            </div>
+
+          </div>
+          <div class="modal-footer">
+            <a href="" class="btn btn-white" data-dismiss="modal">Cancel</a>
+            <a href="payment-success.html" class="btn btn-primary">Add Card</a>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-paywith fade" id="modalCardEdit" tabindex="-1" aria-labelledby="modalCardLabel2" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalCardLabel2">Edit Card</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body pd-20">
+            <h6 class="mg-b-15 tx-semibold">Card Information</h6>
+            <div class="form-group">
+              <label class="form-label">Cardholder Name</label>
+              <input type="text" class="form-control" placeholder="Enter name as it appears on card">
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Card Number</label>
+              <input type="text" class="form-control" placeholder="Enter Card Number">
+            </div><!-- form-group -->
+            <div class="row row-xs">
+              <div class="col-5">
+                <div class="form-group">
+                  <label class="form-label">Expiration Date</label>
+                  <input type="text" class="form-control" placeholder="Month/Year">
+                </div><!-- form-group -->
+              </div><!-- col -->
+              <div class="col-4">
+                <div class="form-group">
+                  <label class="form-label">Security Code</label>
+                  <input type="text" class="form-control" placeholder="000">
+                </div><!-- form-group -->
+              </div><!-- col -->
+              <div class="col-3">
+                <div class="form-group">
+                  <label class="form-label">Zip Code</label>
+                  <input type="text" class="form-control" placeholder="00000">
+                </div><!-- form-group -->
+              </div><!-- col -->
+            </div><!-- row -->
+            <div class="form-group mg-b-0">
+              <div class="custom-control custom-checkbox">
+                <input type="checkbox" class="custom-control-input" id="customCheck2">
+                <label class="custom-control-label tx-14 pd-t-2" for="customCheck1">Add as your backup payment (optional)</label>
+              </div>
+            </div><!-- form-group -->
+
+            <small class="text-muted op-6">Prepaid cards can't be used for backup payments</small>
+
+            <div class="mg-b-20"></div>
+
+            <h6 class="mg-b-15 tx-semibold">Billing Address</h6>
+            <div class="custom-control custom-radio">
+              <input type="radio" id="customRadio3" name="customRadio2" class="custom-control-input" checked>
+              <label class="custom-control-label" for="customRadio3">Use home address</label>
+            </div>
+            <div id="homeBilling2" class="pd-t-10 pd-l-25 text-secondary">
+              100 Main St.,<br>
+              Phoenix, AZ 85028, USA
+            </div>
+            <br>
+            <div class="custom-control custom-radio">
+              <input type="radio" id="customRadio4" name="customRadio2" class="custom-control-input">
+              <label class="custom-control-label" for="customRadio4">Use different billing address</label>
+            </div>
+
+            <div id="anotherBilling2" class="pd-t-10 pd-l-25 d-none">
+              <div class="form-group mg-b-20">
+                <input type="text" class="form-control mg-b-20" placeholder="Street Address">
+                <input type="text" class="form-control" placeholder="Building, Apt #, etc. (optional)">
+              </div><!-- form-group -->
+              <div class="row row-sm form-group">
+                <div class="col-7">
+                  <input type="text" class="form-control" placeholder="Enter City">
+                </div><!-- col -->
+                <div class="col-5">
+                  <select class="custom-select">
+                    <option value="">Choose state</option>
+                    <option value="alab">Alabama</option>
+                    <option value="alas">Alaska</option>
+                    <option value="ari">Arizona</option>
+                    <option value="ark">Arkansas</option>
+                    <option value="ca">California</option>
+                    <option value="col">Colorado</option>
+                    <option value="con">Connecticut</option>
+                    <option value="d">Delaware</option>
+                    <option value="f">Florida</option>
+                    <option value="g">Georgia</option>
+                    <option value="h">Hawaii</option>
+                    <option value="id">Idaho</option>
+                    <option value="il">Illinois</option>
+                    <option value="in">Indiana</option>
+                    <option value="io">Iowa</option>
+                    <option value="ka">Kansas</option>
+                    <option value="ke">Kentucky</option>
+                    <option value="l">Louisiana</option>
+                    <option value="mai">Maine</option>
+                    <option value="mar">Maryland</option>
+                    <option value="mas">Massachusetts</option>
+                    <option value="mic">Michigan</option>
+                    <option value="min">Minnesota</option>
+                    <option value="missi">Mississippi</option>
+                    <option value="misso">Missouri</option>
+                    <option value="m">Montana</option>
+                    <option value="neb">Nebraska</option>
+                    <option value="nev">Nevada</option>
+                    <option value="new h">New Hampshire</option>
+                    <option value="new j">New Jersey</option>
+                    <option value="new m">New Mexico</option>
+                    <option value="new y">New York</option>
+                    <option value="north c">North Carolina</option>
+                    <option value="north d">North Dakota</option>
+                    <option value="oh">Ohio</option>
+                    <option value="ok">Ohio</option>
+                    <option value="or">Oregon</option>
+                    <option value="p">Pennsylvania</option>
+                    <option value="r">Rhode Island</option>
+                    <option value="south c">South Carolina</option>
+                    <option value="south d">South Dakota</option>
+                    <option value="ten">Tennessee</option>
+                    <option value="tex">Texas</option>
+                    <option value="u">Utah</option>
+                    <option value="ve">Vermont</option>
+                    <option value="vi">Virginia</option>
+                    <option value="wa">Washington</option>
+                    <option value="we">West Virginia</option>
+                    <option value="wi">Wisconsin</option>
+                    <option value="wy">Wyoming</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+              <div class="row row-sm form-group">
+                <div class="col-8">
+                  <select class="custom-select">
+                    <option value="">Choose country</option>
+                    <option value="us" selected>United States</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col">
+                  <input type="text" class="form-control" placeholder="Zip Code">
+                </div><!-- col -->
+              </div><!-- row -->
+            </div>
+
+          </div>
+          <div class="modal-footer">
+            <a href="" class="btn btn-white" data-dismiss="modal">Cancel</a>
+            <a href="payment-success.html" class="btn btn-primary">Save Changes</a>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation" id="modalBankDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title mg-b-15">Confirm Delete</h5>
+            <p class="modal-text">Are you sure you want to delete bank account <strong>Chase checking 6868</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-danger" data-dismiss="modal">Continue delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-confirmation" id="modalCardDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title mg-b-15">Confirm Delete</h5>
+            <p class="modal-text">Are you sure you want to delete card <strong>Debit card - ending 3456</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-danger" data-dismiss="modal">Continue delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+
+    <script src="../assets/js/lease.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.nav-icon a').tooltip();
+
+        $('#customRadio1').on('click', function(){
+          $('#anotherBilling').addClass('d-none');
+          $('#homeBilling').removeClass('d-none');
+        });
+
+        $('#customRadio2').on('click', function(){
+          $('#anotherBilling').removeClass('d-none');
+          $('#homeBilling').addClass('d-none');
+        });
+
+        $('#customRadio3').on('click', function(){
+          $('#anotherBilling2').addClass('d-none');
+          $('#homeBilling2').removeClass('d-none');
+        });
+
+        $('#customRadio4').on('click', function(){
+          $('#anotherBilling2').removeClass('d-none');
+          $('#homeBilling2').addClass('d-none');
+        });
+
+        // Make default
+        $('.wallet-detail').on('click', '.make-default', function(e){
+          e.preventDefault();
+
+          $('.wallet-detail').each(function(){
+            console.log($(this).find('span a').length);
+            if(!$(this).find('span a').length) {
+              $(this).find('span').html('(<a href="" class="make-default">Make default</a>)');
+            }
+          });
+
+          $(this).parent().html('(Default)');
+        });
+
+
+      });
+    </script>
+  </body>
+</html>

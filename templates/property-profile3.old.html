@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Dwell</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="modal modal-property-profile fade" id="modalPropertyProfile" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div class="wd-250">
+              <div class="dropdown dropdown-properties">
+                <a href="" data-toggle="dropdown" class="dropdown-link dropdown-selected">San Travesia</a>
+                <div class="dropdown-menu">
+                  <label>Nearby Sister Communities</label>
+                  <a href="" class="dropdown-item selected">San Travesia</a>
+                  <a href="" class="dropdown-item">San Portales</a>
+                  <a href="" class="dropdown-item">San Milan</a>
+                  <a href="" class="dropdown-item">San Posado</a>
+                  <label>All Sister Communities</label>
+                  <a href="" class="dropdown-item">Aviva</a>
+                  <a href="" class="dropdown-item">Azul at Spectrum</a>
+                  <a href="" class="dropdown-item">Allegro</a>
+                  <a href="" class="dropdown-item">Banyan at Washington</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div><!-- modal-header -->
+          <div class="modal-body">
+            <div class="media">
+              <div class="media-sidebar">
+                <p>P: (480) 663-3300<br>E: san-travesia@mark-taylor.com</p>
+                <p>7501 E McDowell Rd<br>Scottsdale AZ, 85257</p>
+                <ul class="media-list">
+                  <li><span>M - F</span><span>9:00am - 6:00pm</span></li>
+                  <li><span>Sat</span><span>9:00am - 5:00pm</span></li>
+                  <li><span>Sun</span><span>10:00am - 4:00pm</span></li>
+                </ul>
+
+                <hr class="mg-y-20">
+
+                <div class="mg-b-10">
+                  <input type="text" class="form-control required" placeholder="First Name">
+                </div>
+                <div class="mg-b-10">
+                  <input type="text" class="form-control required" placeholder="Last Name">
+                </div>
+                <div class="mg-b-10">
+                  <input type="text" class="form-control required" placeholder="Phone Number">
+                </div>
+                <div class="mg-b-10">
+                  <input type="text" class="form-control required" placeholder="Email Address">
+                </div>
+                <div class="mg-b-10">
+                  <select class="custom-select">
+                    <option value="Lease Term">Lease Term</option>
+                  </select>
+                </div>
+                <div class="row row-xs mg-b-10">
+                  <div class="col"><input type="text" class="form-control" placeholder="Beds"></div>
+                  <div class="col"><input type="text" class="form-control" placeholder="Baths"></div>
+                </div>
+                <div class="mg-b-15">
+                  <textarea class="form-control" rows="4" placeholder="Add Notes Here..."></textarea>
+                </div>
+                <div class="mg-b-10">
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="ck1" value="option1">
+                    <label class="form-check-label" for="ck1">Dog</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="ck2" value="option2">
+                    <label class="form-check-label" for="ck2">Cat</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="ck3" value="option3">
+                    <label class="form-check-label" for="ck3">Bird</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="ck0" value="option4">
+                    <label class="form-check-label" for="ck0">Other</label>
+                  </div>
+                </div>
+                <div id="otherPet" class="mg-b-10 d-none">
+                  <input type="text" class="form-control" placeholder="Other Pet">
+                </div>
+                <div class="mg-b-10">
+                  <select class="custom-select">
+                    <option value="">Source</option>
+                    <option value="">Apartments.com</option>
+                    <option value="">ApartmentList.com</option>
+                    <option value="">Bing</option>
+                    <option value="">Google</option>
+                    <option value="">Standalone</option>
+                    <option value="">Yelp</option>
+                    <option value="">Zillow</option>
+                  </select>
+                </div>
+                <div class="mg-b-10">
+                  <a href="#" class="btn btn-primary"><i class="ri-plus-circle-fill"></i> Add Lead</a>
+                </div>
+                <div id="scheduleTour" class="mg-b-10 d-none">
+                  <a href="#" class="btn btn-outline-primary"><i class="ri-calendar-line"></i> Schedule Tour</a>
+                </div>
+              </div><!-- media-sidebar -->
+              <div class="media-body sm">
+                <p class="mg-b-0">San Travesia is conveniently located in the heart of South Scottsdale with close access to major freeways (Loop 101, Loop 202 and SR 143), shopping (Scottsdale Fashion Square), and entertainment (Old Town Scottsdale and Tempe Marketplace). Our spacious floor plans are beautiful and completely upgraded with vinyl wood floors throughout the apartment home, granite counter-tops and stainless steel appliances. As a resident, you will have acces to our two 24-hour resort style pools and whirlpool spas, fitness center with complimentary fitness classes, weekend driving service and more! </p>
+
+                <hr class="mg-y-30">
+
+                <div class="collapse-item">
+                  <a href="#collapseLeasing" class="collapse-link" data-toggle="collapse" aria-expanded="true">
+                    <span>Unit Availability</span>
+                  </a>
+                  <div id="collapseLeasing" class="collapse show">
+                    <div class="text-uppercase mg-b-10">Required For Application Process</div>
+                    <ul class="mg-b-20">
+                      <li>Completed application</li>
+                      <li>Approved credit</li>
+                      <li>Pass criminal screening</li>
+                      <li>Proof of income equal to 2.5x the base rent</li>
+                      <li>Government Issued Photo ID(s)</li>
+                    </ul>
+
+                    <div class="mg-b-10">
+                      <span class="text-uppercase">Security Deposit Options:</span> Refundable OR Non-Refundable
+                    </div>
+                    <ul>
+                      <li>Refundable: $900.00 Security Deposit AND 3rd Party Renters Insurance Policy Required</li>
+                      <li>Non-Refundable: $270.00 ePremium AND $179.00/year ePremium RentersPLUS Insurance Policy</li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- collapse-item -->
+                <div class="collapse-item">
+                  <a href="#collapseNeighborhood" class="collapse-link" data-toggle="collapse">
+                    <span>Neighborhood</span>
+                  </a>
+                  <div id="collapseNeighborhood" class="collapse">
+                    <h6 class="tx-15 mg-b-15">Eat</h6>
+                    <ul class="neigh-list">
+                      <li>
+                        <h6>Old Pueblo Cafe</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16239355059</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>102 N Old Litchfield Rd, Litchfield Park, AZ 85340</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.oldpueblocafe.com/" target="_blank">http://www.oldpueblocafe.com</a></div>
+                      </li>
+                      <li>
+                        <h6>Bella Luna Ristorante</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16235354642</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>14175 W Indian School Rd Ste A4, Goodyear, AZ 85395</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.bellalunaaz.com/" target="_blank">http://www.bellalunaaz.com</a></div>
+                      </li>
+                      <li>
+                        <h6>Wildflower</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16239351131</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>15660 Roeser Rd, Goodyear, AZ 85338</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.usabmx.com/" target="_blank">http://www.usabmx.com</a></div>
+                      </li>
+                    </ul>
+
+                    <hr>
+
+                    <h6 class="tx-15 mg-b-15">Play</h6>
+                    <ul class="neigh-list">
+                      <li>
+                        <h6>Goodyear BMX Raceway</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16236706279</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>15660 Roeser Rd, Goodyear, AZ 85338</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.usabmx.com/" target="_blank">http://www.usabmx.com</a></div>
+                      </li>
+                      <li>
+                        <h6>Litchfield Park Recreation Center</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16239359040</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>100 Old Litchfield Rd, Litchfield Park, AZ 85340</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.litchfield-park.org/25/Recreation-Center" target="_blank">http://www.litchfield-park.org/25/Recreation-Center</a></div>
+                      </li>
+                      <li>
+                        <h6>Wigwam Golf Club</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16239359414</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>451 N Old Litchfield Rd, Litchfield Park, AZ 85340</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.wigwamgolf.com/" target="_blank">http://www.wigwamgolf.com</a></div>
+                      </li>
+                    </ul>
+
+                    <hr>
+
+                    <h6 class="tx-15 mg-b-15">Learn</h6>
+                    <ul class="neigh-list">
+                      <li>
+                        <h6>Litchfield Elementary School</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16235356100</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>255 W Wigwam Blvd, Litchfield Park, AZ 85340</span></div>
+                      </li>
+                      <li>
+                        <h6>Western Sky Middle School</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16235356300</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>4095 N 144th Ave, Goodyear, AZ 85395</span></div>
+                      </li>
+                      <li>
+                        <h6>St. Peter's Montessori School</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16239357737</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>400 N Old Litchfield Rd, Litchfield Park, AZ 85340</span></div>
+                      </li>
+                    </ul>
+
+                    <hr>
+
+                    <h6 class="tx-15 mg-b-15">Go</h6>
+                    <ul class="neigh-list">
+                      <li>
+                        <h6>Phoenix-Goodyear Airport</h6>
+                        <div class="neigh-item"><i class="ri-phone-line"></i><span>+16239324550</span></div>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>1658 S Litchfield Rd, Goodyear, AZ 85338</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="https://goodyearairport.com/" target="_blank">https://goodyearairport.com/</a></div>
+                      </li>
+                    </ul>
+
+                    <hr>
+
+                    <h6 class="tx-15 mg-b-15">Work</h6>
+                    <ul class="neigh-list">
+                      <li>
+                        <h6>Amazon</h6>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>580 S Bullard Ave, Goodyear, AZ 85338</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.amazon.com/careers" target="_blank">http://www.amazon.com/careers</a></div>
+                      </li>
+                      <li>
+                        <h6>Chewy</h6>
+                        <div class="neigh-item"><i class="ri-map-pin-line"></i><span>255 S 143rd Ave, Goodyear, AZ 85338</span></div>
+                        <div class="neigh-item"><i class="ri-global-line"></i><a href="http://www.chewy.com/careers" target="_blank">http://www.chewy.com/careers</a></div>
+                      </li>
+                    </ul>
+
+                  </div><!-- collapse -->
+                </div><!-- collapse-item -->
+                <div class="collapse-item">
+                  <a href="#collapsePromotions" class="collapse-link" data-toggle="collapse">
+                    <span>Promotions</span>
+                  </a>
+                  <div id="collapsePromotions" class="collapse">
+                    <h5 class="tx-16">Promotions | Aviva Goodyear Luxury Apartments in Goodyear, AZ</h5>
+                    <hr>
+                    <h6 class="tx-15">Exclusive Offer</h6>
+                    <img src="../assets/img/promotions.avif" class="img-fluid mg-b-20" alt="">
+                    <p class="mg-b-10">Up to 4 weeks free on select pet-friendly apartment homes!</p>
+                    <ul class="promotions-list">
+                      <li>Lease today.</li>
+                      <li>Restrictions apply</li>
+                    </ul>
+                    <p class="mg-b-10">Only for lease terms of 12 or more months</p>
+                    <p class="mg-b-10">Status: <span class="text-success">Active</span></p>
+                    <p class="promotions-tag mg-b-0">Applicable Unit Type:<br><span>Studio</span><span>1 Bed</span><span>2 Beds</span><span>3 Beds</span></p>
+                  </div><!-- collapse -->
+                </div><!-- collapse-item -->
+                <div class="collapse-item">
+                  <a href="#collapseAmenities" class="collapse-link" data-toggle="collapse">
+                    <span>Amenities</span>
+                  </a>
+                  <div id="collapseAmenities" class="collapse">
+                    <h5 class="tx-16 mg-b-15">Community Amenities</h5>
+                    <div class="row d-block">
+                      <div class="col">
+                        <ul class="list">
+                          <li>Take a plunge in either of our two pools featuring plush poolside cabanas</li>
+                          <li>State-of-the-art health and wellness center including smart cardio machines, free weights, and boxing.</li>
+                          <li>Multifunctional TRX Suspension Trainer</li>
+                          <li>3 Story Garden Apartments with Elevators</li>
+                          <li>Spectacular Clubhouse featuring a complete media and game room, lounge, and billiards</li>
+                          <li>Onsite Basketball and Pickelball Courts for your leisure</li>
+                          <li>Outdoor Exercise Area with Jogging Paths</li>
+                          <li>Direct Keyed Access to Falcon Park</li>
+                          <li>Pet Wash and Grooming Station</li>
+                        </ul>
+                      </div><!-- col -->
+                      <div class="col mg-t-20">
+                        <ul class="list">
+                          <li>Tranquil Outdoor Spas</li>
+                          <li>Zen-inspired Yoga Studio</li>
+                          <li>Spinning Studio with Virtual Trainer</li>
+                          <li>Massive Dog Park with an agility course, shade, and water fountains</li>
+                          <li>Connect and Collaborate in our Mobile Work Spaces, with a fully equipped private conference room</li>
+                          <li>Children’s Playground area with slides and fully shaded seating</li>
+                          <li>Covered Parking Spaces</li>
+                          <li>Covered Attached and Detached Garages</li>
+                          <li>Smart Access Gated Community</li>
+                        </ul>
+                      </div><!--  col -->
+                      <div class="col mg-t-20">
+                        <ul class="list">
+                          <li>Electric Vehicle Charging Stations</li>
+                          <li>Elegant Fire Pits with lounge seating for brisk winter nights</li>
+                          <li>Outdoor Premium Kitchen Grills for the ultimate cooking experience</li>
+                          <li>Weekly Social Events for Residents and Guests</li>
+                          <li>Non-smoking community</li>
+                          <li>Secure, Self-Service Package Locker Kiosk</li>
+                          <li>Trash Valet Services</li>
+                          <li>Additional Storage Space Options</li>
+                        </ul>
+                      </div><!-- col -->
+                    </div><!-- row -->
+
+                    <hr>
+
+                    <h5 class="tx-16 mg-b-15">Apartment Features</h5>
+
+                    <div class="row d-block">
+                      <div class="col">
+                        <ul class="list">
+                          <li>Elegant, open, gourmet kitchens with granite and quartz countertops</li>
+                          <li>Conveniently-located, high efficiency washers and dryers in each apartment</li>
+                          <li>Lustrous and stylish cabinetry throughout the apartment</li>
+                          <li>Lush barefoot-friendly carpeting</li>
+                          <li>Sleek wood-like luxury plank flooring</li>
+                          <li>MT+ Package (includes Valet Living, Smart lock and thermostat & Fetch package delivery)</li>
+                        </ul>
+                      </div><!-- col -->
+                      <div class="col mg-t-20">
+                        <ul class="list">
+                          <li>Modern dual-glazed and high-efficiency windows</li>
+                          <li>Oversized walk-in closets and ample storage spaces</li>
+                          <li>Stunning Stainless Steel and Energy Star appliances including large side by side refrigerator with water and ice</li>
+                          <li>Expansive private terraces</li>
+                          <li>High-Speed Internet</li>
+                        </ul>
+                      </div><!-- col -->
+                      <div class="col mg-t-20">
+                        <ul class="list">
+                          <li>Smooth 9-foot ceilings and vaulted third-floor ceilings in select units, all designed to convey an elegant flow and sense of space.</li>
+                          <li>Weather-sealed insulated doors</li>
+                          <li>Eco-friendly shower heads and faucets for maximum water efficiency</li>
+                          <li>Energy smart lighting fixtures</li>
+                          <li>Non-smoking community</li>
+                        </ul>
+                      </div><!-- col -->
+                    </div><!-- row -->
+                  </div><!-- collapse -->
+                </div><!-- collapse-item -->
+                <div class="collapse-item">
+                  <a href="#collapseFloor" class="collapse-link" data-toggle="collapse">
+                    <span>Leasing Requirements</span>
+                  </a>
+                  <div id="collapseFloor" class="collapse">
+                    ...
+                  </div><!-- collapse -->
+                </div><!-- collapse-item -->
+              </div><!-- media-body -->
+              <div class="media-body pd-0-f">
+                <div class="form-group">
+                  <label>To:</label>
+                  <input type="text" class="form-control" placeholder="Testo Cresto (testo@cresto.com)">
+                </div><!-- form-group -->
+                <div class="form-group">
+                  <label>From:</label>
+                  <input type="text" class="form-control" placeholder="San Travesia Team (santravesia@mark-taylor.com)">
+                </div><!-- form-group -->
+                <div class="form-group">
+                  <input type="text" class="form-control" placeholder="Subject">
+                </div><!-- form-group -->
+
+                <div class="form-group flex-1">
+                  <textarea class="form-control" placeholder="Body..."></textarea>
+                </div><!-- form-group -->
+
+                <div class="media-footer p-15">
+                  <select class="custom-select wd-150">
+                    <option value="Insert Template">Insert Template</option>
+                  </select>
+                  <a href="" class="btn btn-outline-secondary btn-icon mg-r-auto"><i class="ri-upload-line lh-0"></i></a>
+                  <a href="" class="btn btn-outline-secondary">Preview Email</a>
+                  <a href="" class="btn btn-outline-primary">Send Email</a>
+                </div><!-- media-footer -->
+              </div><!-- media-body -->
+            </div><!-- media -->
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-property-profile fade" id="modalScheduleTour" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h6 class="modal-title tx-16">Schedule Tour</h6>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div><!-- modal-header -->
+          <div class="modal-body pd-20-f">
+            <div class="schedule-item">
+              <p class="text-secondary">Please provide either an email or phone number.</p>
+              <div class="form-group">
+                <select class="custom-select">
+                  <option value="">Tour Type</option>
+                </select>
+              </div><!-- form-group -->
+              <div class="form-group">
+                <select class="custom-select">
+                  <option value="">Unit Type</option>
+                </select>
+              </div><!-- form-group -->
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="First Name">
+              </div><!-- form-group -->
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Last Name">
+              </div><!-- form-group -->
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Email Address">
+              </div><!-- form-group -->
+              <div class="form-group">
+                <input type="text" class="form-control" placeholder="Phone Number">
+              </div><!-- form-group -->
+              <button class="btn btn-primary btn-next btn-block justify-content-center">Submit</button>
+            </div><!-- schedule-item -->
+            <div class="schedule-item d-none">
+              <p class="text-secondary">Select a date</p>
+              <ul class="schedule-list">
+                <li>Thursday, March 4</li>
+                <li>Friday, March 5</li>
+                <li>Monday, March 8</li>
+                <li>Tuesday, March 9</li>
+                <li>Wednesday, March 10</li>
+                <li>Thursday, March 11</li>
+              </ul>
+              <div class="schedule-footer">
+                <button class="btn btn-icon btn-white btn-back"><i class="ri-arrow-left-s-line"></i></button>
+                <button class="btn btn-primary btn-next disabled">Continue</button>
+              </div>
+            </div><!-- schedule-item -->
+            <div class="schedule-item d-none">
+              <p class="text-secondary mg-b-10">Select your timezone</p>
+              <select class="custom-select mg-b-20">
+                <option value="">Mountain Standard (GMT-7)</option>
+              </select>
+
+              <p class="text-secondary mg-b-10">Select a time</p>
+              <div class="row row-sm mg-b-20">
+                <div class="col-6"><div class="time-item">10:00 AM</div></div>
+                <div class="col-6"><div class="time-item">11:00 AM</div></div>
+                <div class="col-6 mg-t-5"><div class="time-item">12:00 NN</div></div>
+                <div class="col-6 mg-t-5"><div class="time-item">1:00 PM</div></div>
+                <div class="col-6 mg-t-5"><div class="time-item">2:00 PM</div></div>
+                <div class="col-6 mg-t-5"><div class="time-item">3:00 PM</div></div>
+                <div class="col-6 mg-t-5"><div class="time-item">4:00 PM</div></div>
+                <div class="col-6 mg-t-5"><div class="time-item">5:00 PM</div></div>
+              </div><!-- row -->
+              <div class="schedule-footer">
+                <button class="btn btn-icon btn-white btn-back"><i class="ri-arrow-left-s-line"></i></button>
+                <button class="btn btn-primary btn-next disabled">Continue</button>
+              </div>
+            </div><!-- schedule-item -->
+            <div class="schedule-item d-none">
+              <p class="text-dark tx-semibold mg-b-10">Contact Information</p>
+              <h6 class="mg-b-5">Testo Cresto</h6>
+              <p class="contact-item mg-b-0"><i class="ri-mail-line"></i>test@cresto.com</p>
+              <p class="contact-item"><i class="ri-phone-line"></i>1 (510) 200 6545</p>
+              <hr>
+              <p class="text-dark tx-semibold mg-b-10">Tour</p>
+              <h6 class="mg-b-5">Monday, March 8</h6>
+              <p class="contact-item mg-b-0">1:00PM Mountain Standard</p>
+              <p class="contact-item mg-b-0">1 Bedroom</p>
+              <p class="contact-item">In Person</p>
+              <hr>
+              <p class="text-dark tx-semibold mg-b-10">Tour</p>
+              <p class="text-secondary">Emerson Mill Avenue<br>101 W 5th St.<br>Tempe Arizona 852811</p>
+
+              <div class="schedule-footer">
+                <button class="btn btn-icon btn-white btn-back"><i class="ri-arrow-left-s-line"></i></button>
+                <button class="btn btn-primary btn-next">Continue</button>
+              </div>
+            </div><!-- schedule-item -->
+            <div class="schedule-item d-none">
+              <div class="row mg-b-20">
+                <div class="col">
+                  <h6>Monday, March 8</h6>
+                  <p class="text-secondary">1:00 PM Mountain Standard <br> 1 Beedroom <br> In-Person</p>
+                </div><!-- col -->
+                <div class="col">
+                  <h6>Emerson Mill Avenue</h6>
+                  <p class="text-secondary">101 W 5th St <br> Tempe Arizona 852811</p>
+                </div><!-- col -->
+              </div><!-- row -->
+
+              <div class="row row-xs row-schedule mg-b-40">
+                <div class="col-5"><a href="" class="btn btn-white"><i class="ri-google-line"></i> Google Calendar</a></div>
+                <div class="col"><a href="" class="btn btn-white"><i class="ri-apple-line"></i> Apple iCal</a></div>
+                <div class="col"><a href="" class="btn btn-white"><i class="ri-microsoft-line"></i> Outlook</a></div>
+              </div><!-- row -->
+
+              <div class="row row-xs">
+                <div class="col"><a href="" class="btn btn-outline-primary btn-resched justify-content-center">Reschedule Tour</a></div>
+                <div class="col"><a href="" class="btn btn-white btn-cancel justify-content-center btn-next">Cancel Tour</a></div>
+              </div><!-- row -->
+
+            </div><!-- schedule-item -->
+            <div class="schedule-item d-none">
+              <p class="mg-b-40">Are you sure you want to cancel your Emerson Mill Avenue tour?</p>
+              <div class="row row-xs">
+                <div class="col"><a href="" class="btn btn-primary btn-next justify-content-center">Yes, Cancel The Tour</a></div>
+                <div class="col"><a href="" class="btn btn-white btn-back justify-content-center">No, Keep The Tour</a></div>
+              </div><!-- row -->
+            </div><!-- schedule-item -->
+            <div class="schedule-item d-none">
+              <p>Your Monday March 8 tour has been canceled.</p>
+              <p>Alternatively, say hi anytime<br><a href="">emerson@mark-taylor.com</a></p>
+              <div class="row row-xs">
+                <div class="col-3"><a href="" class="btn btn-white justify-content-center" data-dismiss="modal">Close</a></div>
+              </div><!-- row -->
+            </div><!-- schedule-item -->
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('#modalPropertyProfile').modal('show');
+
+        $('#ck0').on('click', function(){
+          if($(this).is(':checked')) {
+            $('#otherPet').removeClass('d-none');
+          } else {
+            $('#otherPet').addClass('d-none');
+          }
+        });
+
+        $('.form-control.required').on('change focusout', function(){
+          if($(this).val() == '') {
+            $(this).addClass('on-error');
+            $(this).removeClass('on-success');
+          } else {
+            $(this).removeClass('on-error');
+            $(this).addClass('on-success');
+          }
+
+          var isEmpty = false;
+
+          $('.form-control.required').each(function(){
+            if($(this).val() == '') {
+              isEmpty = true;
+            }
+          });
+
+          console.log(isEmpty);
+
+          if(!isEmpty) {
+            $('#scheduleTour').removeClass('d-none');
+          } else {
+            $('#scheduleTour').addClass('d-none');
+          }
+        });
+
+        $('.dropdown-properties .dropdown-item').on('click', function(e){
+          e.preventDefault();
+          $(this).toggleClass('selected');
+
+          if($(this).siblings('.selected').length == 0) {
+            $(this).addClass('selected');
+          }
+
+          var selCount = $(this).parent().find('.selected');
+          console.log(selCount);
+          if(selCount.length == 1) {
+            var tx = selCount.text();
+            $(this).closest('.dropdown').find('.dropdown-link').text(tx);
+          } else {
+            $(this).closest('.dropdown').find('.dropdown-link').text(selCount.length + ' Properties');
+          }
+        });
+
+        $('#scheduleTour a').on('click', function(e){
+          e.preventDefault();
+
+          $('#modalScheduleTour').modal('show');
+
+          $('.modal-backdrop').css('z-index', '2000');
+          $('#modalScheduleTour').css('z-index', '2050');
+        });
+
+        $('#modalScheduleTour').on('hidden.bs.modal', function(e){
+          $('.modal-backdrop').removeAttr('style');
+
+          $('.schedule-item').addClass('d-none');
+          $('.schedule-item:first-child').removeClass('d-none');
+
+          $('.modal-backdrop').removeAttr('style');
+          $('body').addClass('modal-open');
+        });
+
+        $('.schedule-list li').on('click', function(e){
+          $(this).addClass('selected');
+          $(this).siblings().removeClass('selected');
+
+          var sf = $(this).closest('ul').siblings('.schedule-footer');
+          sf.find('.btn-primary').removeClass('disabled');
+        });
+
+        $('.btn-next').on('click', function(e){
+          e.preventDefault();
+          if(!$(this).hasClass('disabled')) {
+            var si = $(this).closest('.schedule-item');
+            si.addClass('d-none');
+            si.next().removeClass('d-none');
+          }
+        });
+
+        $('.btn-back').on('click', function(e){
+          e.preventDefault();
+          var si = $(this).closest('.schedule-item');
+          si.addClass('d-none');
+          si.prev().removeClass('d-none');
+        });
+
+        $('.time-item').on('click', function(e){
+          $(this).addClass('selected');
+          $(this).closest('.col-6').siblings().find('.time-item').removeClass('selected');
+
+          var sf = $(this).closest('.schedule-item').find('.schedule-footer');
+          sf.find('.btn-primary').removeClass('disabled');
+        });
+
+        $('.btn-resched').on('click', function(e){
+          e.preventDefault();
+
+          $(this).closest('.schedule-item').addClass('d-none');
+          $(this).closest('.modal-body').find('.schedule-item:nth-child(2)').removeClass('d-none');
+        })
+
+      });
+    </script>
+  </body>
+</html>

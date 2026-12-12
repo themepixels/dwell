@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+    <link href="../lib/quill/quill.core.css" rel="stylesheet">
+    <link href="../lib/quill/quill.snow.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-pipeline-lead page-lead">
+
+    <div class="content content-lead">
+      <div class="lead-toolbar">
+        <div class="lead-toolbar-header">
+          <span class="mg-r-auto">All Residents 1 / <span class="text-secondary">30</span></span>
+          <nav class="nav">
+            <a href=""><i class="ri-arrow-up-s-line"></i></a>
+            <a href=""><i class="ri-arrow-down-s-line"></i></a>
+            <a href=""><i class="ri-close-line"></i></a>
+          </nav>
+        </div><!-- lead-toolbar-header -->
+        <div class="lead-toolbar-body">
+          <div class="avatar bg-dark"><i class="ri-user-location-line tx-18"></i></div>
+          <div class="leadbar-user">
+            <span class="tx-12-f mg-b-2-f text-secondary">Resident</span>
+            <h6 class="mb-0">Clarence McTester</h6>
+          </div><!--leadbar-user -->
+          <div class="d-flex">
+            <div class="leadbar-date d-none d-xl-block">
+              <span>Last Sync Date</span>
+              <h6><i class="ri-checkbox-circle-line text-success"></i> 7 min ago</h6>
+            </div><!-- leadbar-date -->
+            <div class="leadbar-date d-none d-xl-block">
+              <span>Last Followup Date</span>
+              <h6>2 days ago</h6>
+            </div><!-- leadbar-date -->
+            <div class="leadbar-date d-none d-xl-block">
+              <span>Last Activity Date</span>
+              <h6>10 days ago</h6>
+            </div><!-- leadbar-date -->
+          </div>
+          <div class="nav nav-lead-option mg-l-auto">
+            <div id="contactMade" class="dropdown d-none d-lg-block">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link dropdown-link-stage"><span class="square bg-success"></span>  Moved In</a>
+              <div class="dropdown-menu dropdown-resident-stage">
+                <a href="" class="dropdown-item"><span class="square bg-primary"></span> Pending Move In</a>
+                <a href="" class="dropdown-item"><span class="square bg-success"></span> Moved In</a>
+                <a href="" class="dropdown-item"><span class="square bg-warning"></span> Renewal</a>
+                <a href="" class="dropdown-item"><span class="square bg-danger"></span> Notice to Vacate</a>
+                <a href="" class="dropdown-item"><span class="square bg-info"></span> Transfer</a>
+                <a href="" class="dropdown-item"><span class="square bg-pink"></span> Pending Move Out</a>
+                <a href="" class="dropdown-item"><span class="square bg-teal"></span> Pending Renewal</a>
+                <a href="" class="dropdown-item"><span class="square bg-indigo"></span> Move Out</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="leadOwner" class="dropdown dropdown-select d-none d-lg-block">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link dropdown-link-owner"><span>Jennifer Agent</span></a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">Ethan Lacey</a>
+                <a href="" class="dropdown-item">Brandon Davidsonlong</a>
+                <a href="" class="dropdown-item">Liza Soberano</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="leadStat" class="dropdown d-none d-lg-block">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Current</a>
+              <div class="dropdown-menu dropdown-menu-right">
+                <a href="" class="dropdown-item">Pending</a>
+                <a href="" class="dropdown-item">Current</a>
+                <a href="" class="dropdown-item">Former</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+          </div>
+        </div><!-- lead-toolbar-body -->
+      </div><!-- lead-toolbar -->
+
+
+      <div class="content-body contact-body-lead">
+        <div class="lead-sidebar">
+          <div class="card card-widget card-widget-sm card-widget-task">
+            <div class="card-header pd-15-f">
+              <h6 class="card-title">Upcoming Tasks</h6>
+            </div><!-- card-header -->
+            <div class="card-body pd-t-15-f pd-x-15-f pd-b-0-f">
+              <div class="task-item mt-0">
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="task2">
+                  <label class="custom-control-label" for="task2">Send Security Deposit Agreement</label>
+                </div><!-- custom-control -->
+                <div class="task-body">
+                  <p>Assigned to: <a href="">Property Agent</a></p>
+                </div><!-- task-body -->
+                <div class="task-footer">
+                  <span><small class="comm-dot today"></small> <strong>Due:</strong> Sep 09, 2020 (3 days)</span>
+                  <nav class="nav nav-task-item">
+                    <a href="" data-toggle="tooltip" title="" data-original-title="Edit Task"><i class="ri-pencil-line"></i></a>
+                    <a href="" data-toggle="tooltip" title="" data-original-title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                  </nav>
+                </div><!-- task-footer -->
+              </div>
+              <div id="completedTasks" class="mg-t-20 d-none">
+                <div class="task-item completed">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="task11" checked>
+                    <label class="custom-control-label" for="task11">First Follow-up</label>
+                  </div><!-- custom-control -->
+                  <div class="task-body">
+                    <p>Requests chat prospect requesting follow-up from team member</p>
+                    <p>Linked lead: <a href="">Corey Kennethcat</a></p>
+                  </div><!-- task-body -->
+                  <div class="task-footer">
+                    <span class="d-flex text-success"><i class="ri-check-line"></i> Mar 12, 2020</span>
+                    <nav class="nav nav-task-item">
+                      <a href="" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-fill"></i></a>
+                      <a href="" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-fill"></i></a>
+                    </nav>
+                  </div><!-- task-footer -->
+                </div><!-- task-item -->
+                <div class="task-item completed">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="task12" checked>
+                    <label class="custom-control-label" for="task12">Schedule Virtual Tour</label>
+                  </div><!-- custom-control -->
+                  <div class="task-body">
+                    <p>Showing units: 5050 (2A) </p>
+                    <p>Linked lead: <a href="">Chao Yan</a></p>
+                  </div><!-- task-body -->
+                  <div class="task-footer">
+                    <span class="d-flex text-success"><i class="ri-check-line"></i> Mar 11, 2020</span>
+                    <nav class="nav nav-task-item">
+                      <a href="" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-fill"></i></a>
+                      <a href="" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-fill"></i></a>
+                    </nav>
+                  </div><!-- task-footer -->
+                </div><!-- task-item -->
+              </div><!-- #completedTasks -->
+            </div><!-- card-body -->
+            <div class="card-footer pd-x-15-f">
+              <a href="" class="btn btn-outline-primary justify-content-center">Show All Tasks (3)</a>
+              <a href="" class="btn btn-primary justify-content-center mg-t-8">Add New Task</a>
+              <a href="" id="toggleCompletedTasks" class="btn btn-white mg-t-8"><span class="mg-r-3">Show</span> Completed Tasks</a>
+            </div><!-- card-footer -->
+          </div><!-- card -->
+
+          <div class="card card-widget card-lead-tab mg-t-20">
+            <div class="card-header pd-15-f">
+              <h6 class="card-title">Resident Details</h6>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-contacts-line"></i></div>
+                  <div>
+                    <label>Birth Date</label>
+                    <div>September 25, 1991</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-contacts-line"></i></div>
+                  <div>
+                    <label>Household Status</label>
+                    <div>Head of Household</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-bank-card-line"></i></div>
+                  <div>
+                    <label>Social Security Number</label>
+                    <div>•••-••-1234</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-steering-line"></i></div>
+                  <div>
+                    <label>Driver's License Number</label>
+                    <div>AB123456</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-mail-line"></i></div>
+                  <div>
+                    <label>Email</label>
+                    <div>jake.mctesting@test.com</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-phone-line"></i></div>
+                  <div>
+                    <label>Primary Phone</label>
+                    <div>(123) 456-7890</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-chat-1-line"></i></div>
+                  <div>
+                    <label>SMS Opt-In Status</label>
+                    <div>Opted-In</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-contacts-book-line"></i></div>
+                  <div>
+                    <label>Contact Preference</label>
+                    <div>Email</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-time-line"></i></div>
+                  <div>
+                    <label>Best Time to Contact</label>
+                    <div>Mornings</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-contacts-line"></i></div>
+                  <div>
+                    <label>Main Contact for Residency</label>
+                    <div>Yes</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-briefcase-line"></i></div>
+                  <div>
+                    <label>Employment Status</label>
+                    <div>Currently Employed</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Employers</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-suitcase-line"></i></div>
+                  <div>
+                    <div>Tech Corp, Inc</div>
+                    <label>Engineer • Information Technology</label>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-suitcase-line"></i></div>
+                  <div>
+                    <div>Property Corp, LLC</div>
+                    <label>Property Manager • Real Estate</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-details-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Income</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-wallet-3-line"></i></div>
+                  <div>
+                    <label>Monthly Income</label>
+                    <div>$10,000.00 (Salary)</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-wallet-3-line"></i></div>
+                  <div>
+                    <label>Other Income</label>
+                    <div>$1,000.00 (Estate/Trust)</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-details-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Background Check</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-survey-line"></i></div>
+                  <div>
+                    <div>Accept (9.7)</div>
+                    <label>December 25, 2022</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-details-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Renter's Insurance</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-file-shield-2-line"></i></div>
+                  <div>
+                    <div>Progressive</div>
+                    <label>#P12345678 • $100,000 • Jan 1, 2023</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-details-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Emergency Contact</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-user-search-line"></i></div>
+                  <div>
+                    <div>Alice Johnson</div>
+                    <label>Spouse • (123) 454-7890</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-details-group -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-widget card-lead-tab mg-t-20">
+            <div class="card-header pd-15-f">
+              <h6 class="card-title">Lease Details</h6>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-community-line"></i></div>
+                  <div>
+                    <label>Unit</label>
+                    <div>2023</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-community-line"></i></div>
+                  <div>
+                    <label>Floor Plan</label>
+                    <div>2B-1</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-community-line"></i></div>
+                  <div>
+                    <label>Building</label>
+                    <div>1</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-money-dollar-circle-line"></i></div>
+                  <div>
+                    <label>Rent</label>
+                    <div>$2,500.00</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-money-dollar-circle-line"></i></div>
+                  <div>
+                    <label>Security Deposit Held</label>
+                    <div>$950</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-lock-line"></i></div>
+                  <div>
+                    <label>Security Deposit Type</label>
+                    <div>Traditional</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-2-line"></i></div>
+                  <div>
+                    <label>Lease Type</label>
+                    <div>New Lease</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-2-line"></i></div>
+                  <div>
+                    <label>Lease Term</label>
+                    <div>12 months</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-2-line"></i></div>
+                  <div>
+                    <label>Lease Start Date</label>
+                    <div>January 1, 2023</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-2-line"></i></div>
+                  <div>
+                    <label>Lease End Date</label>
+                    <div>December 31, 2023</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-file-list-3-line"></i></div>
+                  <div>
+                    <label>Application Completed Date</label>
+                    <div>December 27, 2022</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-file-list-3-line"></i></div>
+                  <div>
+                    <label>Application Decision</label>
+                    <div>Approved with Conditions</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-line"></i></div>
+                  <div>
+                    <label>Lease Signed Date</label>
+                    <div>December 29, 2022</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-line"></i></div>
+                  <div>
+                    <label>Move In Date</label>
+                    <div>January 1, 2023</div>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-calendar-line"></i></div>
+                  <div>
+                    <label>Move Out Date</label>
+                    <div>December 27, 2023</div>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Occupants</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-user-3-line"></i></div>
+                  <div>
+                    <div><a href="">Jake Testing</a></div>
+                    <label>Roommate</label>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-user-3-line"></i></div>
+                  <div>
+                    <div><a href="">Mary Testing</a></div>
+                    <label>Roommate</label>
+                  </div>
+                </div><!-- form-group -->
+                <div class="form-group mg-t-10">
+                  <div class="form-icon mg-r-15-f"><i class="ri-user-3-line"></i></div>
+                  <div>
+                    <div>Alice Testing</div>
+                    <label>Dependent</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Guarantors</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-user-line"></i></div>
+                  <div>
+                    <div>Michael Moneybags</div>
+                    <label>$10,000.00 • Currently Employed</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Rentable Items</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-home-line"></i></div>
+                  <div>
+                    <div>Garage (G1001)</div>
+                    <label>$100.00 • Jan 1, 2023-Dec 31, 2023</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Pets</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-baidu-line"></i></div>
+                  <div>
+                    <div>Boba</div>
+                    <label>Dog • 15lbs • 2 years old</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+              <hr>
+
+              <div class="d-flex align-items-center justify-content-between mg-b-20">
+                <h6 class="mg-b-0">Vehicles</h6>
+              </div>
+
+              <div class="lead-detail-group resident-detail-group">
+                <div class="form-group">
+                  <div class="form-icon mg-r-15-f"><i class="ri-roadster-line"></i></div>
+                  <div>
+                    <div>Ford Escape S</div>
+                    <label>LP1234 • 2020 • Black</label>
+                  </div>
+                </div><!-- form-group -->
+              </div><!-- lead-detail-group -->
+
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <br>
+
+        </div><!-- lead-sidebar -->
+        <div class="lead-body">
+          <div class="lead-panel">
+            <div id="leadPanelHeader" class="lead-panel-header">
+              <nav class="nav nav-lead-tab skeleton">
+                <a href="#" class="nav-link"><span class="skeleton-text sm wd-60"></span></a>
+                <a href="#" class="nav-link"><span class="skeleton-text sm wd-60"></span></a>
+                <a href="#" class="nav-link"><span class="skeleton-text sm wd-60"></span></a>
+                <a href="#" class="nav-link"><span class="skeleton-text sm wd-60"></span></a>
+              </nav>
+              <nav class="nav nav-lead-tab skeleton-content">
+                <a href="pipeline-lead.html" class="nav-link">Activity</a>
+                <a href="applicants.html" class="nav-link active">Products</a>
+                <a href="documents.html" class="nav-link">Documents</a>
+              </nav>
+              <div class="btn-group">
+                <a id="commCalls" href="" class="btn btn-white"><i class="ri-phone-line"></i> Call</a>
+                <a id="commSms" href="" class="btn btn-white"><i class="ri-message-2-line"></i> SMS</a>
+                <a id="sendMail" href="#modalComposeMail" class="btn btn-white" data-toggle="modal" data-backdrop="static"><i class="ri-mail-line"></i> Email</a>
+                <a id="commChat" href="" class="btn btn-white"><i class="ri-chat-1-line"></i> Chat</a>
+              </div><!-- btn-group -->
+              <div class="btn-group">
+                <a href="" class="btn btn-white"><i class="ri-sticky-note-line"></i> Note</a>
+                <a href="" class="btn btn-white"><i class="ri-mail-line"></i> Task</a>
+                <a href="" class="btn btn-white"><i class="ri-calendar-todo-line"></i> Tour</a>
+              </div><!-- btn-group -->
+            </div><!-- lead-panel-header -->
+            <div class="lead-panel-body">
+              <div class="p-4">
+                <h4 class="tx-18 tx-dark">Products</h4>
+                <p class="mb-4">A suite of product subscriptions to help residents make the most of their time living at your community. Manage product plans below.</p>
+
+                <div class="card card-credit">
+                  <div class="card-header">
+                    <div>
+                      <h6 class="tx-16 text-dark mb-1">Credit Builder</h6>
+                      <p class="mb-0">Build credit by reporting on-time rent payments</p>
+                    </div>
+                    <a href="#modalChangePlan" data-toggle="modal" class="btn btn-outline-primary">Change Plan</a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <ul class="list">
+                      <li class="list-item">
+                        <span>Enrollment Status</span>
+                        <span>Active</span>
+                      </li>
+                      <li class="list-item">
+                        <span>Billing Cycle</span>
+                        <span>Monthly</span>
+                      </li>
+                      <li class="list-item">
+                        <span>Next Billing Date</span>
+                        <span>June 26, 2023</span>
+                      </li>
+                      <li class="list-item">
+                        <span>Product Cost</span>
+                        <span>$9.95 per month</span>
+                      </li>
+                      <li class="list-item">
+                        <span>Rent Payments Reported</span>
+                        <span>6 payments</span>
+                      </li>
+                    </ul>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+              </div>
+            </div><!-- lead-panel-body -->
+          </div><!-- lead-panel -->
+        </div><!-- lead-body -->
+      </div><!-- content-body -->
+    </div><!-- content-lead -->
+
+    <div class="modal modal-change-plan fade" id="modalChangePlan" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-sidebar">
+            <img src="../assets/img/allegro.png" class="wd-100" alt="">
+            <hr class="op-0">
+            <h6 class="tx-16 mb-3">Credit Builder</h6>
+            <p class="tx-16 tx-light">Help residents build credit by reporting their on-time rent payments to major credit bureaus.</p>
+            <span class="d-block tx-12 mt-auto mb-2">Powered by</span>
+            <img src="../assets/img/union1.jpg" class="wd-75" alt="">
+          </div><!-- modal-sidebar -->
+          <div class="modal-body">
+            <div id="panePlan" class="modal-pane">
+              <a href="" class="modal-close"><i class="ri-close-circle-fill"></i></a>
+
+              <div class="current-plan mt-5 mb-3">
+                <h6 class="mb-0">Current Plan</h6>
+                <span class="badge badge-outline-success">Active</span>
+              </div>
+              <p class="mb-4">Clarence Mctester’s Credit Builder Plan is set to <strong>$9.95 per month</strong> and will renew on <strong>June 26, 2023</strong>.</p>
+              <a href="#paneCancel" class="btn btn-white d-inline-flex link-plan">Cancel Plan</a>
+            </div><!-- modal-pane -->
+            <div id="paneCancel" class="modal-pane d-none">
+              <ul class="breadcrumb mb-5">
+                <li class="breadcrumb-item"><a href="#panePlan" class="link-plan">Plan</a></li>
+                <li class="breadcrumb-item active">Cancel</li>
+              </ul>
+              <h4 class="tx-semibold">Cancel Plan</h4>
+              <div class="current-plan mt-4 mb-3">
+                <h6 class="mb-0">Current Plan</h6>
+              </div>
+              <h6 class="tx-semibold">Credit Builder Program</h6>
+              <p class="tx-16 mb-4">$9.95 per month</p>
+              <p class="mb-3">This plan will be canceled, but is still available until the end of billing period on June 26, 2023.</p>
+              <a href="#paneCanceled" class="btn btn-primary mb-2 link-plan">Cancel Plan</a>
+              <a href="#panePlan" class="btn btn-white link-plan">Go Back</a>
+            </div><!-- modal-pane -->
+            <div id="paneCanceled" class="modal-pane d-none">
+              <a href="" class="modal-close"><i class="ri-close-circle-fill"></i></a>
+
+              <div class="current-plan mt-5 mb-3">
+                <h6 class="mb-0">Current Plan</h6>
+                <span class="badge badge-outline-secondary">Canceled</span>
+              </div>
+              <p class="mb-4">Clarence Mctester’s Credit Builder Plan will be canceled on <strong>June 26, 2023</strong>.</p>
+
+              <div class="d-flex justify-content-between">
+                <a href="#paneRenew" class="btn btn-white d-inline-flex link-plan">Renew Plan</a>
+                <a href="#paneRefund" class="btn btn-white d-inline-flex link-plan">Refund</a>
+              </div>
+            </div><!-- modal-pane -->
+            <div id="paneRenew" class="modal-pane d-none">
+              <ul class="breadcrumb mb-5">
+                <li class="breadcrumb-item"><a href="#paneCanceled" class="link-plan">Plan</a></li>
+                <li class="breadcrumb-item active">Renew</li>
+              </ul>
+              <h4 class="tx-semibold">Renew Plan</h4>
+              <div class="current-plan mt-4 mb-3">
+                <h6 class="mb-0">Current Plan</h6>
+              </div>
+              <h6 class="tx-semibold">Credit Builder Program</h6>
+              <p class="tx-16 mb-4">$9.95 per month</p>
+              <p class="mb-3">This plan will no longer be canceled. It will renew on June 26, 2023.</p>
+              <a href="#panePlan" class="btn btn-primary mb-2 link-plan">Renew Plan</a>
+              <a href="#paneCanceled" class="btn btn-white link-plan">Go Back</a>
+            </div><!-- modal-pane -->
+            <div id="panePlan" class="modal-pane d-none">
+              <a href="" class="modal-close"><i class="ri-close-circle-fill"></i></a>
+
+              <div class="current-plan mt-5 mb-3">
+                <h6 class="mb-0">Current Plan</h6>
+                <span class="badge badge-outline-warning">Trialing</span>
+              </div>
+              <p class="mb-4">Clarence Mctester’s Credit Builder Plan is set to <strong>$9.95 per month</strong> and will activate after their trial period ends on <strong>June 26, 2023</strong>.</p>
+              <a href="#paneCancel" class="btn btn-white d-inline-flex link-plan">Cancel Plan</a>
+            </div><!-- modal-pane -->
+            <div id="paneRefund" class="modal-pane d-none">
+              <ul class="breadcrumb mb-5">
+                <li class="breadcrumb-item"><a href="#paneCanceled" class="link-plan">Plan</a></li>
+                <li class="breadcrumb-item active">Refund</li>
+              </ul>
+              <h4 class="tx-semibold">Refund</h4>
+              <div class="current-plan mt-4 mb-3">
+                <h6 class="tx-normal mb-0">Refund Details</h6>
+              </div>
+              <h6 class="tx-semibold">Refund Amount</h6>
+              <p class="tx-16 mb-4">$9.95</p>
+              <p class="mb-3">This action initiates the refund request. Refunds need to be manually applied to the resident's ledger in ResMan</p>
+              <a href="#paneRefunded" class="btn btn-primary mb-2 link-plan">Refund</a>
+              <a href="#paneCanceled" class="btn btn-white link-plan">Go Back</a>
+            </div><!-- modal-pane -->
+            <div id="paneRefunded" class="modal-pane d-none">
+              <a href="" class="modal-close"><i class="ri-close-circle-fill"></i></a>
+
+              <div class="current-plan mt-5 mb-3">
+                <h6 class="mb-0">Current Plan</h6>
+                <span class="badge badge-outline-secondary">Canceled</span>
+              </div>
+              <p class="mb-4">Clarence Mctester’s Credit Builder Plan will be canceled on <strong>June 26, 2023</strong>.</p>
+              <p class="mb-4">A refund request was initiated on <strong>June 22, 2023</strong></p>
+
+              <a href="#paneRenew" class="btn btn-white d-inline-flex link-plan">Renew Plan</a>
+            </div><!-- modal-pane -->
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/quill/quill.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/lead.js"></script>
+    <script src="../assets/js/compose.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.select2').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%'
+        });
+
+        $('.modal-close').on('click', function(e){
+          e.preventDefault();
+
+          $('#modalChangePlan').modal('hide');
+        });
+
+        $('.link-plan').on('click', function(e){
+          e.preventDefault();
+          var tar = $(this).attr('href');
+          $(tar).removeClass('d-none').siblings().addClass('d-none');
+        });
+
+      });
+    </script>
+  </body>
+</html>

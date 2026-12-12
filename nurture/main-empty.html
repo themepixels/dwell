@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-admin">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="../templates/properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="../templates/clients.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="../templates/customers.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="../templates/users.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="../templates/site-contents.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="../nurture/main.html" class="nav-link active" data-toggle="tooltip" data-placement="right" title="Nurture Automations"><i class="ri-send-plane-fill"></i></a>
+          <a href="../templates/hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-rocket-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-admin content-nurture">
+      <div class="container-fluid d-flex align-items-center">
+        <div class="nurture-main-empty">
+          <div class="main-empty-icon mg-b-20"><i class="ri-send-plane-fill"></i></div>
+          <h5 class="main-empty-title mg-b-15">Save agents time with nurture automations</h5>
+          <p class="main-empty-text mg-b-40">Put prospecting on autopilot to keep them from slipping through the cracks and free up more time for your team to close warm leads. With nurture automations, you can automate the process of sending follow-up emails and texts to your new prospects.</p>
+          <a href="#modalAddNurtureAutomationFull" data-toggle="modal" class="btn btn-primary"><i class="ri-add-circle-line tx-16 lh-1 mg-r-5"></i> Add Nurture Automation</a>
+        </div><!-- nurture-main-empty -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-nurture-automation fade" id="modalAddNurtureAutomationFull" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <div class="d-flex align-items-center justify-content-between mg-b-25">
+              <h6 class="modal-title mg-b-0">Add Nurture Automation</h6>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+
+            <div class="nurture-settings">
+              <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" placeholder="Name" />
+              </div><!-- form-group -->
+
+              <div class="form-group">
+                <label class="form-label mg-b-2">Enrollment Criteria</label>
+                <p class="text-secondary">When a new prospect is created from the following lead sources, enroll prospect in this nurture automation.</p>
+                <div class="nurture-select">
+                  <select class="select2-lead-sources" multiple>
+                    <option label="Select Lead Sources"></option>
+                    <option value="Mark-Taylor.com">Mark-Taylor.com</option>
+                    <option value="Standalone Website">Standalone Website</option>
+                  </select>
+                </div><!-- nurture-select -->
+              </div><!-- form-group -->
+
+              <div class="form-group">
+                <label class="form-label mg-b-2">Exit Criteria - Successful</label>
+                <p class="text-secondary">When a prospect engages with property team in the following ways, remove them from the nurture automation.</p>
+
+                <div class="custom-control-group">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc1">
+                    <label class="custom-control-label" for="cc1">Replies back to an email</label>
+                  </div>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc2">
+                    <label class="custom-control-label" for="cc2">Sends a new email</label>
+                  </div>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc3">
+                    <label class="custom-control-label" for="cc3">Replies back to a text</label>
+                  </div>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc4">
+                    <label class="custom-control-label" for="cc4">Sends a new text</label>
+                  </div>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc5">
+                    <label class="custom-control-label" for="cc5">Makes an inbound call (answered)</label>
+                  </div>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc6">
+                    <label class="custom-control-label" for="cc6">Answers outbound call from an agent</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <p class="text-secondary">On successful exit, update lead stage of prospect to:</p>
+                <div class="nurture-select">
+                  <select class="select2-lead-stage">
+                    <option value=""></option>
+                    <option value="Contact Made">Contact Made</option>
+                    <option value="Option 2">Option 2</option>
+                    <option value="Option 3">Option 3</option>
+                    <option value="Option 4">Option 4</option>
+                  </select>
+                </div><!-- nurture-select -->
+              </div>
+
+              <div class="form-group">
+                <label class="form-label mg-b-2">Exit Criteria - No Response</label>
+                <p class="text-secondary mg-b-15">When a prospect finishes nurture automation without replying back.</p>
+
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="cc7" checked>
+                  <label class="custom-control-label" for="cc7">Update Lead Status to Lost</label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <p class="text-secondary">Delay time to mark lead as Lost after last step in automation is sent</p>
+                <div class="nurture-select">
+                  <select class="select2-lead-stage">
+                    <option value=""></option>
+                    <option value="1 day">1 day</option>
+                    <option value="Option 2">Option 2</option>
+                    <option value="Option 3">Option 3</option>
+                    <option value="Option 4">Option 4</option>
+                  </select>
+                </div><!-- nurture-select -->
+              </div>
+
+              <div class="form-group">
+                <p class="text-secondary">Set Lost Reason to:</p>
+                <div class="nurture-select">
+                  <select class="select2-lost-reason">
+                    <option value=""></option>
+                    <option value="Inactive">Inactive</option>
+                    <option value="Option 2">Option 2</option>
+                    <option value="Option 3">Option 3</option>
+                    <option value="Option 4">Option 4</option>
+                  </select>
+                </div><!-- nurture-select -->
+              </div>
+
+              <div class="form-group">
+                <label class="form-label mg-b-5">Send Schedule</label>
+                <p class="text-secondary mg-b-15">Choose a timing window when followup steps are sent to prospects.</p>
+
+                <nav class="nav nav-weekday">
+                  <a href="" class="nav-link">M</a>
+                  <a href="" class="nav-link">T</a>
+                  <a href="" class="nav-link">W</a>
+                  <a href="" class="nav-link">T</a>
+                  <a href="" class="nav-link">F</a>
+                  <a href="" class="nav-link">S</a>
+                  <a href="" class="nav-link">S</a>
+                </nav>
+              </div>
+
+              <div class="form-group form-fromto">
+                <div>
+                  <label class="text-secondary">From:</label>
+                  <input type="text" class="form-control" placeholder="From Time" />
+                </div>
+                <span><i class="ri-arrow-right-fill"></i></span>
+                <div>
+                  <label class="text-secondary">To:</label>
+                  <input type="text" class="form-control" placeholder="To Time" />
+                </div>
+              </div><!-- form-group -->
+
+              <div class="form-group">
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="cc7">
+                  <label class="custom-control-label" for="cc7">Send followup steps any time of day</label>
+                </div>
+              </div><!-- form-group -->
+
+              <div class="form-group">
+                <label class="form-label mg-b-10">Reentry Policy</label>
+
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="cc8" checked>
+                  <label class="custom-control-label" for="cc8">Allow prospects to enter nurture automation more than once</label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <p class="text-secondary">Reenter nurture automation if reactivated after:</p>
+                <div class="nurture-select">
+                  <select class="select2-time-period">
+                    <option value=""></option>
+                    <option value="60 days">60 days</option>
+                    <option value="Option 2">Option 2</option>
+                    <option value="Option 3">Option 3</option>
+                    <option value="Option 4">Option 4</option>
+                  </select>
+                </div><!-- nurture-select -->
+              </div><!-- form-group -->
+
+              <div class="form-group">
+                <label class="form-label mg-b-10">Email Delivery</label>
+
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="cc9">
+                  <label class="custom-control-label" for="cc9">Thread emails as replies <br> <span class="text-secondary">Emails will be delivered in a single thread</span></label>
+                </div>
+              </div>
+            </div><!-- nurture-settings -->
+
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div><!-- modal-footer -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.header').addClass('header-sticky');
+
+        $('.table-nurture tbody tr').on('click', function(e){
+          var targ = $(e.target).closest('.lead-sources');
+          if(!targ.length) {
+            window.location.href = "overview.html";
+          }
+        });
+
+        $('.select2-lead-sources').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%',
+          placeholder: 'Select Lead Sources',
+          allowClear: true
+        });
+
+        $('.select2-lead-stage').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%',
+          placeholder: 'Set Lead Stage',
+          allowClear: true
+        });
+
+        $('.select2-lost-reason').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%',
+          placeholder: 'Set Lost Reason',
+          allowClear: true
+        });
+
+        $('.select2-time-period').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%',
+          placeholder: 'Set reenter time period',
+          allowClear: true
+        });
+
+      });
+    </script>
+  </body>
+</html>

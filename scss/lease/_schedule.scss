@@ -1,0 +1,75 @@
+
+.schedule-form {
+  overflow: hidden;
+  padding: 2px;
+
+  .btn-cals .btn {
+    font-size: 14px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+    border-width: 1.5px;
+
+    i {
+      font-size: 18px;
+      line-height: 1;
+      margin-right: 5px;
+      position: relative;
+      margin-bottom: 3px;
+    }
+  }
+}
+
+.schedule-group {
+  display: flex;
+  flex-wrap: nowrap;
+  @include transition(all 0.25s);
+
+  .btn-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .btn-icon i {
+    font-size: 21px;
+    line-height: 1;
+  }
+
+  hr {
+    border-width: 0;
+    border-bottom-width: 1px;
+    border-color: $border-color;
+    border-style: dashed;
+  }
+}
+
+.schedule-item {
+  flex-shrink: 0;
+
+  + .schedule-item { margin-left: 5px; }
+
+  .btn-select {
+    border: 1.5px solid $border-color;
+    font-size: 15px;
+    color: $secondary;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include hover-focus() {
+      border-color: $color-ui-03;
+      color: $color-ui-03;
+    }
+
+    &.selected {
+      border-color: $color-ui-03;
+      background-color: $color-ui-03;
+      color: #fff;
+    }
+
+    + .btn-select { margin-top: 10px; }
+  }
+}

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="assets/css/core.min.css">
+    <link rel="stylesheet" href="assets/css/main.min.css">
+
+  </head>
+  <body class="p-3">
+    <div class="bg-white p-4 shadow-sharp rounded">
+      <div class="row">
+        <div class="col-4">
+          <h6 class="text-dark border-bottom pb-2 mb-3">Resident</h6>
+          <div class="row row-sm mb-4">
+            <div class="col-6">
+              <label class="d-block text-dark">First Name</label>
+              <input type="text" class="form-control" placeholder="Enter first name">
+            </div><!-- col -->
+            <div class="col-6">
+              <label class="d-block text-dark">Last Name</label>
+              <input type="text" class="form-control" placeholder="Enter last name">
+            </div><!-- col -->
+            <div class="col-6 mt-4">
+              <label class="d-block text-dark">Phone</label>
+              <input type="text" class="form-control" placeholder="Enter phone number">
+            </div><!-- col -->
+            <div class="col-6 mt-4">
+              <label class="d-block text-dark">Email</label>
+              <input type="text" class="form-control" placeholder="Enter email address">
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <h6 class="text-dark border-bottom pb-2 mb-3">Rent</h6>
+          <div class="row row-sm mb-4">
+            <div class="col-6">
+              <label class="d-block text-dark">Day of the month</label>
+              <div class="d-flex align-items-center">
+                <input type="text" class="form-control" placeholder="Choose day" value="3">
+                <button class="btn btn-outline-primary px-3 ml-2">Save</button>
+              </div>
+            </div><!-- col -->
+            <div class="col-6">
+              <label class="d-block text-dark">Rent</label>
+              <input type="text" class="form-control" placeholder="Enter amount" value="$3,000">
+            </div><!-- col -->
+            <div class="col-12 mt-4">
+              <label class="d-block text-dark">Payment</label>
+              <div id="paymentGroup">
+                <div class="d-flex align-items-center py-2 border-bottom border-top">
+                  <div class="tx-sans pr-1">#1</div>
+                  <div class="wd-30p ml-2">
+                    <input type="text" class="form-control" placeholder="Amount" value="$1,000">
+                  </div>
+                  <div class="flex-fill ml-2">
+                    <input type="text" class="form-control" placeholder="Choose date" value="Aug 15, 2025">
+                  </div>
+                  <div class="ml-2">
+                    <button class="btn btn-icon btn-white"><i class="ri-delete-bin-line op-6"></i></button>
+                  </div>
+                </div>
+                <div id="paymentEmpty" class="d-none align-items-center py-2 border-bottom">
+                  <div class="tx-sans pr-1">#2</div>
+                  <div class="wd-30p ml-2"><input type="text" class="form-control" placeholder="Amount" value=""></div>
+                  <div class="flex-fill ml-2"><input type="text" class="form-control" placeholder="Choose date" value=""></div>
+                  <div class="ml-2"><button class="btn btn-icon btn-white"><i class="ri-delete-bin-line op-6"></i></button></div>
+                </div>
+              </div>
+              <div class="py-2">
+                <a id="btnAddPayment" href="" class="link tx-medium d-flex align-items-center px-0"><i class="ri-add-large-line mr-1"></i> Add Payment</a>
+              </div>
+            </div><!-- col -->
+            <div class="col-12 mt-4">
+              <label class="d-block text-dark">Payment Promise</label>
+              <div class="d-flex align-items-center">
+                <div class="wd-35p"><input type="text" class="form-control" placeholder="Amount" value="$1,000"></div>
+                <div class="flex-fill ml-3"><input type="text" class="form-control" placeholder="Choose date" value="Aug 15, 2025"></div>
+              </div>
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+        <div class="col-8">
+          <div class="table-responsive">
+            <table class="table table-bordered table-calendar mb-0">
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">1</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-chat-2-line mr-1"></i>
+                          <span>SMS</span>
+                        </div>
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-success text-white tx-13 mt-1">
+                          <i class="ri-calendar-line mr-1"></i>
+                          <span>Rent Due</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">2</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">3</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-success text-white tx-13">
+                          <i class="ri-calendar-schedule-line mr-1"></i>
+                          <span>Late Fees</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">4</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-mail-line mr-1"></i>
+                          <span>Email</span>
+                        </div>
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13 mt-1">
+                          <i class="ri-phone-line mr-1"></i>
+                          <span>Phone Call</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">5</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">6</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-phone-line mr-1"></i>
+                          <span>Phone Call</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">7</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">8</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">9</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-mail-line mr-1"></i>
+                          <span>Email</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">10</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-danger text-white tx-13">
+                          <i class="ri-information-line mr-1"></i>
+                          <span>Eviction Notice</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">11</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">12</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">13</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">14</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">15</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-danger text-white tx-13">
+                          <i class="ri-quill-pen-line mr-1"></i>
+                          <span>Eviction Filing</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">16</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">17</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-chat-2-line mr-1"></i>
+                          <span>SMS</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">18</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-chat-2-line mr-1"></i>
+                          <span>SMS</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">19</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">20</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">21</span>
+                      <div class="h-100 d-flex flex-column justify-content-end">
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13">
+                          <i class="ri-chat-2-line mr-1"></i>
+                          <span>SMS</span>
+                        </div>
+                        <div class="w-100 d-flex align-items-center py-1 px-2 bg-primary text-white tx-13 mt-1">
+                          <i class="ri-mail-line mr-1"></i>
+                          <span>Email</span>
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">22</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">23</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">24</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">25</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">26</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">27</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">28</span>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">29</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">30</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="h-100 position-relative">
+                      <span class="day">31</span>
+                    </div>
+                  </td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                  <td>&nbsp;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div><!-- row -->
+    </div>
+
+    <script src="lib/jquery/jquery.min.js"></script>
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+      $(function(){
+        'use script'
+
+        $('#btnAddPayment').on('click', function(e){
+          e.preventDefault();
+
+          $('#paymentEmpty').removeClass('d-none').addClass('d-flex');
+        })
+      });
+    </script>
+  </body>
+</html>

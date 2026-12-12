@@ -1,0 +1,749 @@
+.main-menu-show {
+  .dw-nav-wrapper { left: 0; }
+  .dw-backdrop {
+    opacity: 1;
+    visibility: visible;
+    left: 230px;
+  }
+}
+
+.dw-header {
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: $header-height;
+  z-index: 800;
+  border-bottom: 1px solid $color-bg-02;
+  @include shadow-sharp($color-bd-01);
+  @include transition(all 0.25s);
+
+  .dw-admin-menu { display: none; }
+}
+
+.dw-header-body {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+
+  @include media-breakpoint-up(xl) {
+    padding: 0 20px;
+  }
+
+  .dropdown-property {
+    .dw-property-menu span:last-child { display: inline; }
+
+    .dropdown-menu {
+      padding: 5px;
+      min-width: 200px;
+      border-radius: 4px;
+      border-width: 0;
+      @include shadow-sharp($gray-400);
+    }
+
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      padding-top: 8px;
+      padding-right: 75px;
+      padding-bottom: 8px;
+      padding-left: 12px;
+      cursor: pointer;
+      font-size: 13px;
+      border-radius: 3px;
+      position: relative;
+
+      > div {
+        font-weight: 500;
+        font-size: $font-size-base;
+        color: $dark;
+
+        span:last-child { display: none; }
+      }
+
+      @include hover-focus() {
+        .dwp-actions {
+          opacity: 1;
+          visibility: visible;
+        }
+      }
+
+      .dwp-actions {
+        background-color: transparent;
+        left: auto;
+        right: 5px;
+
+        a {
+          height: 25px;
+          border: 1px solid $primary;
+
+          &:first-child {
+            flex: none;
+            padding: 0 6px;
+            font-size: 11px;
+            border-right-width: 0;
+          }
+
+          &:last-child {
+            width: 20px;
+            height: 25px;
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.dw-property {
+  width: 340px;
+  position: fixed;
+  top: 0;
+  left: -340px;
+  bottom: 0;
+  background-color: #fff;
+  z-index: 1100;
+  opacity: 0;
+  visibility: hidden;
+  overflow: hidden;
+  @include transition(all 0.25s);
+
+  &.show {
+    left: 0;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &.show-footer {
+    .dw-property-body {
+      height: calc(100% - #{$header-height + 54px});
+    }
+
+    .dw-property-group:last-of-type .dw-property-item:last-child .media { border-bottom-width: 0; }
+  }
+
+  &.show-customer {
+    .dw-menu-item:first-child {
+      left: 0;
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .dw-menu-item:last-child {
+      left: 100%;
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+}
+
+.dw-menu-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  @include transition(all 0.25s);
+
+  &:first-child {
+    left: -100%;
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.dwp-group {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.dwp-item {
+  position: relative;
+
+  + .dwp-item { margin-left: 5px; }
+
+  @include hover-focus() {
+    .dwp-actions {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    label { display: block; }
+  }
+
+  label {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: $gray-300;
+    border-radius: 3px;
+    z-index: 1000;
+    margin-bottom: 0;
+    line-height: 1.3;
+    white-space: nowrap;
+    padding: 5px 8px;
+    font-size: 13px;
+    display: none;
+  }
+
+  &:first-child .dwp-link {
+    @include media-breakpoint-up(md) {
+      width: auto;
+    }
+  }
+}
+
+.dwp-actions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(lighten($primary, 46%), .8);
+  opacity: 0;
+  visibility: hidden;
+  @include transition(all 0.2s);
+
+  a {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $primary;
+    background-color: #fff;
+    border: 1px solid $primary;
+    @include transition(all 0.25s);
+
+    @include hover-focus() {
+      background-color: lighten($primary, 48%);
+    }
+
+    + a { border-left-width: 0; }
+  }
+
+  a:first-child {
+    flex: 1;
+    padding: 0 8px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    @include border-left-radius(4px);
+  }
+
+  a:last-child {
+    width: 25px;
+    font-size: 20px;
+    padding-bottom: 1.5px;
+    @include border-right-radius(4px);
+  }
+}
+
+.dwp-link {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $gray-700;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  @include transition(all 0.25s);
+
+  @include media-breakpoint-up(md) {
+    justify-content: flex-start;
+    padding: 5px 10px;
+    width: 80px;
+    height: auto;
+    font-size: 14px;
+  }
+
+  @include hover-focus() {
+    color: $dark;
+    @include shadow-sharp($border-color);
+  }
+
+  span:first-child {
+    display: none;
+
+    @include media-breakpoint-up(md) {
+      display: inline-block;
+      width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  span:last-child {
+    text-transform: uppercase;
+    @include media-breakpoint-up(md) { display: none; }
+  }
+
+  &.overflow {
+    @include hover-focus() {
+      span {
+        width: auto;
+        text-overflow: inherit;
+        overflow: inherit;
+        animation: scroll-text 8s ease 0s 2 normal;
+      }
+    }
+
+    @keyframes scroll-text {
+      0% {
+        transform: translateX(0%);
+      }
+      90% {
+        transform: translateX(-100%);
+      }
+      95% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(0%);
+      }
+    }
+  }
+}
+
+.dw-property-body {
+  position: relative;
+  height: calc(100% - #{$header-height});
+  overflow-y: hidden;
+}
+
+.dw-property-menu {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: $body-bg;
+  border: 1px solid $gray-300;
+  border-radius: 4px;
+  color: $body-color;
+  margin-left: 8px;
+  font-size: 13px;
+  @include transition(all 0.25s);
+
+  @include media-breakpoint-up(md) {
+    padding: 5px 10px;
+    width: auto;
+    height: auto;
+    display: block;
+    font-size: $font-size-base;
+  }
+
+  @include hover-focus() {
+    color: $body-color;
+    border-color: darken($gray-300, 5%);
+    @include shadow-sharp($gray-200);
+  }
+
+  i {
+    line-height: 1;
+    font-size: 18px;
+
+    @include media-breakpoint-up(md) { display: none; }
+  }
+
+  span {
+    display: none;
+    @include media-breakpoint-up(md) { display: inline-block; }
+  }
+}
+
+.dw-property-header {
+  height: $header-height;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba($border-color, .6);
+  @include shadow-sharp($color-bg-01);
+
+  h6 {
+    margin-bottom: 0;
+    margin-right: auto;
+    font-weight: 600;
+    font-size: 15px;
+    color: $dark;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    color: $primary;
+    font-size: 13px;
+
+    i {
+      line-height: 1;
+      margin-left: 3px;
+      font-size: 16px;
+    }
+  }
+
+  .dw-back {
+    margin-right: 5px;
+    color: $secondary;
+
+    i {
+      font-size: 32px;
+      line-height: 1;
+      margin-left: 0;
+      text-indent: -10px;
+    }
+  }
+}
+
+.dw-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgba($gray-700, .6);
+  z-index: 900;
+  opacity: 0;
+  visibility: hidden;
+  @include transition(all 0.25s);
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.dw-property-label {
+  display: block;
+  padding: 10px 15px;
+  font-size: 11px;
+  font-weight: 500;
+  font-family: $font-family-sans-serif;
+  text-transform: uppercase;
+  color: $secondary;
+  letter-spacing: .3px;
+  margin-bottom: 0;
+
+  a {
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: 12px;
+    font-weight: 400;
+  }
+}
+
+.dw-property-group {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dw-customer-group {
+  .dw-property-item .media-body h6 span:last-child { display: block; }
+}
+
+.dw-property-item {
+  position: relative;
+
+  &:hover { cursor: pointer; }
+
+  + .dw-property-item { margin-top: -1px; }
+
+  .media {
+    padding: 10px 15px;
+    border-top: 1px solid $color-bg-01;
+    border-bottom: 1px solid $color-bg-01;
+    align-items: center;
+
+    &:hover { background-color: $body-bg; }
+  }
+
+  .form-checkbox { margin-right: 10px; }
+
+  .media-body {
+    h6 {
+      font-size: 14px;
+      font-weight: 500;
+      color: $dark;
+      margin-bottom: 2px;
+
+      span:first-child {
+        display: block;
+        width: 230px;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+      }
+
+      span:last-child { display: none; }
+    }
+
+    p {
+      font-size: 12px;
+      color: $secondary;
+      margin-bottom: 0;
+    }
+  }
+
+  .nav {
+    position: absolute;
+    top: calc(50% - 12px);
+    right: 15px;
+    display: none;
+  }
+
+  .nav-link:first-child {
+    font-size: 10px;
+    font-weight: 500;
+    font-family: $font-family-sans-serif;
+    text-transform: uppercase;
+    padding: 0 5px;
+  }
+
+  .nav-link:last-child {
+    padding: 0;
+    width: 24px;
+    justify-content: center;
+    margin-left: 3px;
+  }
+
+  .nav-link {
+    height: 24px;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid $border-color;
+    border-radius: 3px;
+    color: $secondary;
+
+    @include hover-focus() {
+      color: $primary;
+      border-color: $primary;
+    }
+  }
+
+  &:hover .nav { display: flex; }
+}
+
+.dw-property-logo {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  margin-right: 10px;
+  position: relative;
+
+  i { font-size: 18px; }
+
+  .badge {
+    min-width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: $red;
+    color: #fff;
+    font-weight: 400;
+    font-size: 8px;
+    font-family: $font-family-sans-serif;
+    border-radius: 20px;
+  }
+}
+
+.dw-property-search {
+  border-top: 1px solid $color-bg-02;
+  border-bottom: 1px solid $color-bg-02;
+  padding: 0 15px;
+  background-color: $body-bg;
+  @include transition(all 0.25s);
+
+  .form-control {
+    border-radius: 0;
+    padding-left: 0;
+    background-color: transparent;
+    border-width: 0;
+    height: 40px;
+    font-weight: 500;
+
+    &:focus { box-shadow: none; }
+    &::placeholder { font-weight: 400; }
+  }
+
+  &.onfocus { background-color: #fff; }
+
+  + .dw-property-group .dw-property-item:first-child .media { border-top-width: 0; }
+}
+
+.dw-property-footer {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  background-color: #fff;
+  border-top: 1px solid $color-bg-02;
+
+  .btn {
+    justify-content: center;
+    font-size: 12px;
+    font-family: $font-family-sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+  }
+}
+
+.dw-nav-wrapper {
+  position: fixed;
+  top: 0;
+  left: -230px;
+  bottom: 0;
+  width: 230px;
+  background-color: #fff;
+  padding: 20px;
+  @include transition(all 0.25s);
+
+  @include media-breakpoint-up(lg) {
+    position: static;
+    width: auto;
+    background-color: transparent;
+    padding: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.nav-dw {
+  flex-direction: column;
+
+  @include media-breakpoint-up(lg) {
+    flex-direction: row;
+  }
+
+  .nav-item {
+    position: relative;
+
+    + .nav-item {
+      margin-top: 10px;
+
+      @include media-breakpoint-up(lg) {
+        margin-top: 0;
+        margin-left: 10px;
+      }
+    }
+
+    &.show {
+      .nav-sub {
+        display: flex;
+
+        @include media-breakpoint-up(lg) {
+          opacity: 1;
+          visibility: visible;
+        }
+      }
+    }
+  }
+
+  .nav-link {
+    color: $dark;
+    font-weight: 500;
+    position: relative;
+
+    @include media-breakpoint-down(md) {
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    @include hover-focus() { color: $primary; }
+
+    &.has-sub::before {
+      content: '\EA4E';
+      font-family: 'remixicon';
+      position: absolute;
+      top: 50%;
+      right: 0;
+      line-height: 0.2;
+      opacity: .6;
+    }
+  }
+
+  .nav-sub {
+    flex-direction: column;
+    display: none;
+    @include transition(all 0.25s);
+
+    @include media-breakpoint-up(lg) {
+      display: flex;
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 0;
+      width: 200px;
+      background-color: #fff;
+      padding: 5px;
+      border-radius: 6px;
+      opacity: 0;
+      visibility: hidden;
+      @include shadow-dropdown();
+    }
+  }
+
+  .nav-sub-link {
+    padding: 8px 0;
+    color: $secondary;
+    border-radius: 4px;
+
+    @include media-breakpoint-up(lg) {
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+
+    @include hover-focus() {
+      background-color: $gray-100;
+      color: $primary;
+    }
+  }
+}
+
+.link-hobbes {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  grid-gap: 6px;
+  padding: 0 12px;
+  border: 1.5px solid $color-bg-03;
+  border-radius: 30px;
+  color: $secondary;
+
+  @include hover-focus() {
+    color: $secondary;
+    border-color: darken($color-bg-03, 5%);
+    @include shadow-sharp($color-bg-02);
+  }
+
+  i {
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  &.active {
+    border-color: $primary;
+    background-color: #fff;
+    color: $primary;
+  }
+}

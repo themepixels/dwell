@@ -1,0 +1,143 @@
+.font-inter { font-family: 'Inter', sans-serif !important; }
+
+.text-sm { font-size: $font-size-sm !important; }
+.text-xs { font-size: $font-size-xs !important; }
+
+.tx-uppercase { text-transform: uppercase !important; }
+
+.lh-0 { line-height: 0 !important; }
+.lh--1 { line-height: .1 !important; }
+.lh--2 { line-height: .2 !important; }
+.lh--3 { line-height: .3 !important; }
+.lh--4 { line-height: .4 !important; }
+.lh--5 { line-height: .5 !important; }
+.lh--6 { line-height: .6 !important; }
+.lh--7 { line-height: .7 !important; }
+.lh--8 { line-height: .8 !important; }
+.lh--9 { line-height: .9 !important; }
+.lh--1 { line-height: 1 !important; }
+.lh-1 { line-height: 1.1 !important; }
+.lh-2 { line-height: 1.2 !important; }
+.lh-3 { line-height: 1.3 !important; }
+.lh-4 { line-height: 1.4 !important; }
+.lh-5 { line-height: 1.5 !important; }
+.lh-6 { line-height: 1.6 !important; }
+.lh-7 { line-height: 1.7 !important; }
+.lh-8 { line-height: 1.8 !important; }
+.lh-9 { line-height: 1.9 !important; }
+.lh-10 { line-height: 2.0 !important; }
+
+// Letter spacing and wrapping
+.ls-normal { letter-spacing: normal; }
+.ls--0-5 { letter-spacing: -0.5px; }
+.ls--1 { letter-spacing: -1px; }
+
+.ls-0-5 { letter-spacing: 0.5px; }
+.ls-1 { letter-spacing: 1px; }
+.ls-1-5 { letter-spacing: 1.5px; }
+.ls-2 { letter-spacing: 2px; }
+
+.tx-nowrap { white-space: nowrap; }
+
+// Font weight
+.tx-light { font-weight: 300 !important; }
+.tx-smedium { font-weight: 450 !important; }
+.tx-medium { font-weight: 500 !important; }
+.tx-semibold { font-weight: 600 !important; }
+.tx-bold { font-weight: 700 !important; }
+.tx-normal { font-weight: 400 !important; }
+
+// Font colors
+.text-blue { color: #0d6efd !important; }
+.text-navy { color: darken(#0d6efd, 20%) !important; }
+.text-pink { color: #db2777; }
+.text-amber { color: #d97706; }
+.text-violet { color: #7c3aed; }
+.text-teal { color: #0d9488; }
+.text-red { color: #dc2626; }
+.text-lime { color: #65a30d; }
+.text-green { color: #16a34a; }
+.text-orange { color: darken($orange, 20%); }
+
+.text-color-01 { color: $color-tx-01; }
+.text-color-02 { color: $color-tx-02; }
+.text-color-03 { color: $color-tx-03; }
+.text-color-04 { color: $color-tx-04; }
+
+.text-indent--1 { text-indent: -1px; }
+.text-indent--2 { text-indent: -2px; }
+.text-indent--5 { text-indent: -5px; }
+
+// Font sizes
+.tx-base { font-size: $font-size-base; }
+.tx-12 { font-size: 12px; }
+.tx-6 { font-size: 6px; }
+
+// Font family
+.tx-sans { font-family: $font-family-sans-serif !important; }
+.tx-numeric { font-family: $font-family-numeric; }
+.tx-numeric-f { font-family: $font-family-numeric !important; }
+
+// Font smoothing
+.tx-smoothing {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Letter spacing
+.tx-spacing--2 { letter-spacing: -.2px; }
+.tx-spacing--5 { letter-spacing: -.5px; }
+
+// Vertical Align
+.valign-baseline { vertical-align: baseline; }
+
+@mixin font-size($num, $viewport:"") {
+  @if $viewport == "" {
+    $viewport: "-";
+  } @else {
+    $viewport: "-" + $viewport + "-";
+  }
+
+  .tx#{$viewport}#{$num} { font-size: #{$num}px; }
+  .tx#{$viewport}#{$num}-f { font-size: #{$num}px !important; }
+}
+
+$num: 8;
+@while $num <= 16 {
+  @include font-size($num);
+  $num: $num + 1;
+}
+
+$num: 18;
+@while $num <= 140 {
+  @include font-size($num);
+  $num: $num + 2;
+}
+
+.tx-lg-14 {
+  @include media-breakpoint-up(lg) { font-size: 14px !important; }
+}
+
+.text-divider {
+  display: flex;
+  align-items: center;
+  margin: 1.5rem 0;
+
+  &::before,
+  &::after {
+    content: '';
+    display: inline-block;
+    flex: 1;
+    height: 1px;
+    background-color: $border-color;
+  }
+
+  span {
+    display: block;
+    margin: 0 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 500;
+    color: $secondary;
+  }
+}

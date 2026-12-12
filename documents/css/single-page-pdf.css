@@ -1,0 +1,30 @@
+.page-body.to-pdf {
+  line-height: 1.25;
+}
+.page-body.to-pdf .ordered-list > li + li {
+  margin-top: 8px;
+}
+.page-body.to-pdf .page-footer {
+  bottom: -24px;
+  opacity: 0.75;
+}
+
+.card-table {
+  border: 1px solid #000;
+}
+.card-table span[contenteditable=true] {
+  font-weight: 700;
+  outline: none;
+}
+.card-table .input-field {
+  border-bottom: 0;
+}
+.card-table .card-body .row > div {
+  padding: 8px 10px;
+}
+.card-table .card-body .row > div + div {
+  border-left: 1px solid #000;
+}
+.card-table .card-body .row + .row {
+  border-top: 1px solid #000;
+}

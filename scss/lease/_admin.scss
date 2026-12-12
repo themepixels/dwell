@@ -1,0 +1,134 @@
+.page-admin {
+  .navbar {
+    justify-content: flex-start;
+
+    .nav {
+      display: flex;
+      margin-left: 20px;
+      margin-right: auto;
+    }
+  }
+}
+
+.admin-content {
+  position: relative;
+  display: flex;
+  min-height: calc(100vh - 328px);
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-sidebar {
+  width: 260px;
+  border-right: 1px solid $color-bd-02;
+  padding: 30px 20px;
+  flex-shrink: 0;
+
+  .nav { flex-direction: column; }
+
+  .nav-link {
+    padding: 10px 15px;
+    color: $secondary;
+
+    &.active {
+      background-color: rgba($primary, .16);
+      color: $primary;
+      font-weight: 500;
+    }
+
+    @include hover-focus() {
+      background-color: rgba($primary, .05);
+    }
+
+    + .nav-link { margin-top: 1px; }
+  }
+}
+
+.admin-body {
+  width: calc(100vw - 260px);
+  padding: 30px 20px;
+
+  .db-subheader-title {
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: -.2px;
+  }
+}
+
+.table-autopay,
+.table-bill-payments {
+  font-family: inherit;
+
+  thead th {
+    font-weight: 500;
+    font-size: 14px;
+    padding-top: 0;
+    border-top-width: 0;
+
+    span {
+      position: relative;
+      padding-right: 15px;
+
+      &::after {
+        content: '\EBA8';
+        font-family: 'remixicon';
+        font-size: 11px;
+        font-weight: 700;
+        transform: rotate(90deg);
+        position: absolute;
+        line-height: 0;
+        top: 50%;
+        right: 0;
+        color: $secondary;
+      }
+    }
+  }
+
+  tbody td {
+    color: $secondary;
+    border-color: $color-bd-02;
+  }
+}
+
+.table-autopay {
+  tbody td {
+    vertical-align: middle;
+
+    &:nth-child(2) {
+      font-weight: 500;
+      color: $dark;
+    }
+  }
+}
+
+.table-bill-payments {
+  thead th,
+  tbody td {
+    white-space: nowrap;
+    padding-right: 0;
+    vertical-align: middle;
+
+    &:first-child {
+      padding-left: 0;
+      width: 20px;
+    }
+
+    &:nth-child(2) {
+      padding-left: 0;
+      padding-right: 0;
+      width: 30px;
+    }
+  }
+
+  tbody td {
+    font-size: 15px;
+    @media (min-width: 1440px) { font-size: 16px; }
+  }
+
+  .badge {
+    font-weight: 400;
+    font-size: 13px;
+    display: block;
+    text-align: center;
+    padding: 7px 5px;
+  }
+}

@@ -1,0 +1,210 @@
+.multipage-body {
+  color: #353f58;
+}
+.multipage-body .input-field {
+  border-bottom-width: 0;
+  line-height: inherit;
+}
+.multipage-body .page.mb-50 {
+  margin-bottom: 0;
+}
+.multipage-body.to-pdf {
+  color: #000;
+  width: 435pt;
+  font-size: 8pt;
+  line-height: 1.25;
+  padding-left: 10pt;
+  word-spacing: -1pt;
+}
+.multipage-body.to-pdf .page {
+  padding: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  height: 750px;
+}
+.multipage-body.to-pdf .page:first-child {
+  padding-top: 10px;
+  margin-bottom: 50px;
+}
+.multipage-body.to-pdf .page::after {
+  font-size: 7.2pt;
+  color: #50596e;
+}
+.multipage-body.to-pdf .page:first-child::after {
+  top: calc(100% - 10px);
+}
+.multipage-body.to-pdf .page:nth-child(2)::after {
+  top: calc(100% - 15px);
+}
+.multipage-body.to-pdf .page:nth-child(2) .page-header {
+  margin-bottom: 30px;
+}
+.multipage-body.to-pdf .page.mb-50 {
+  margin-bottom: 50px;
+}
+.multipage-body.to-pdf .page:nth-child(3)::after {
+  top: calc(100% - 20px);
+}
+.multipage-body.to-pdf .page:nth-child(3) .page-header {
+  margin-bottom: 30px;
+}
+.multipage-body.to-pdf .page-header {
+  margin-bottom: 15px;
+}
+.multipage-body.to-pdf .page-header .input-field {
+  border-bottom-width: 0;
+  font-size: inherit;
+}
+.multipage-body.to-pdf .page-header img {
+  width: 80px !important;
+}
+.multipage-body.to-pdf .page-footer {
+  display: none;
+}
+.multipage-body.to-pdf .content-title .input-field,
+.multipage-body.to-pdf .content-text .input-field {
+  border-bottom: 0;
+}
+.multipage-body.to-pdf .content-subtitle {
+  margin-bottom: 5px;
+}
+.multipage-body.to-pdf .card-appform {
+  border-width: 0.5px;
+}
+.multipage-body.to-pdf .card-appform .card-header {
+  font-size: 7.2pt;
+  font-weight: 700;
+  padding: 6px;
+  border-bottom-width: 0.5px;
+}
+.multipage-body.to-pdf .card-appform .card-header.light {
+  background-color: #f5f6f9;
+}
+.multipage-body.to-pdf .card-appform .row {
+  border-bottom-width: 0.5px;
+}
+.multipage-body.to-pdf .card-appform .row > .col {
+  padding: 5px 6px;
+}
+.multipage-body.to-pdf .card-appform .row > .col + .col {
+  border-left-width: 0.5px;
+}
+.multipage-body.to-pdf .card-appform .row > .col strong {
+  font-size: 5.5pt;
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1;
+}
+.multipage-body.to-pdf .card-appform .row > .col span {
+  font-size: 7pt;
+  font-weight: 400;
+  color: #353f58;
+}
+.multipage-body.to-pdf .card-appform + .card-appform {
+  margin-top: -1px;
+}
+.multipage-body.to-pdf .card-body-disclaimer {
+  font-size: 7.2pt;
+  line-height: 1.4;
+  color: #353f58;
+}
+.multipage-body.to-pdf .card-body-disclaimer h6 {
+  font-weight: 700;
+  color: #000;
+}
+.multipage-body.to-pdf .card-body-disclaimer img {
+  width: 14px;
+  margin-top: 2px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+.page-header .input-field {
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.card-appform {
+  border: 1px solid #b4bcd2;
+  position: relative;
+}
+.card-appform + .card-appform {
+  margin-top: -1px;
+}
+.card-appform .card-header {
+  padding: 10px;
+  background-color: #d0d6e3;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid #b4bcd2;
+}
+.card-appform .card-header.light {
+  background-color: rgba(152, 164, 193, 0.1);
+}
+.card-appform .row {
+  border-bottom: 1px solid #b4bcd2;
+}
+.card-appform .row:last-child {
+  border-bottom: 0;
+}
+.card-appform .row > .col {
+  padding: 12px 10px 10px;
+}
+.card-appform .row > .col + .col {
+  border-left: 1px solid #b4bcd2;
+}
+.card-appform .row > .col strong {
+  display: block;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.card-appform .row > .col span {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+}
+
+.card-body-disclaimer {
+  padding: 20px;
+  font-size: 14px;
+}
+.card-body-disclaimer h6 {
+  font-size: inherit;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.card-body-disclaimer p {
+  margin-bottom: 15px;
+}
+.card-body-disclaimer .submit {
+  display: flex;
+  align-items: center;
+}
+.card-body-disclaimer .submit strong {
+  padding: 0 3px;
+}
+.card-body-disclaimer .check {
+  margin-right: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #19bc9b;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #19bc9b;
+  border-radius: 100%;
+  padding-right: 1px;
+}

@@ -1,0 +1,451 @@
+.page-report-overview {
+  .card-report {
+    border-radius: 6px;
+    box-shadow: rgba(33, 48, 80, 0.1) 0px 10px 10px -10px;
+  }
+}
+
+.chart-lead-to-lease {
+  position: relative;
+  overflow: hidden;
+
+  .chart-wrapper {
+    margin-left: -18px;
+    width: calc(100% + 23px);
+  }
+}
+
+.chart-engagement-report {
+  position: relative;
+  overflow: hidden;
+  height: 100px;
+
+  .chart-wrapper {
+    margin-top: -16px;
+    margin-left: -18px;
+    width: calc(100% + 23px);
+  }
+
+  .apexcharts-yaxis-label {
+    font-size: 8px;
+    transform: translateX(5px);
+  }
+
+  .apexcharts-xaxis-label { font-size: 9px; }
+
+  .apexcharts-xaxis {
+    transform: translateY(-10px);
+    opacity: .75;
+  }
+}
+
+// Overview 2
+
+.dl-hours::after {
+  top: -1px !important;
+  font-size: 13px;
+  margin-left: 1px;
+}
+
+.chart-lead-response {
+  //.apexcharts-canvas { width: 100%; }
+  //.apexcharts-legend { display: none; }
+}
+
+.progress-engagement-report {
+  border-radius: 3px;
+  grid-gap: 2px;
+  height: 20px;
+}
+
+.chart-inbound-calls {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  width: 200px;
+  height: 185px;
+
+  > div,
+  .chart-inbound-total { width: 180px; }
+}
+
+.chart-inbound-total {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  span {
+    font-size: 11px;
+    font-weight: 500;
+    display: block;
+
+    &:first-child {
+      margin-bottom: 2px;
+    }
+  }
+
+  h2 {
+    font-size: 32px;
+    letter-spacing: -.2px;
+    font-family: $font-family-numeric;
+    font-weight: 400;
+    margin-bottom: 0;
+  }
+}
+
+.table-dash {
+  border-bottom: 1px solid $border-color;
+
+  thead th {
+    padding: 0 0 5px;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    font-weight: 500;
+    font-size: 10px;
+    font-family: $font-family-sans-serif;
+    color: rgba($color-tx-02, .8);
+    letter-spacing: -.2px;
+    text-transform: uppercase;
+
+    &:not(:first-child) {
+      text-align: right;
+    }
+
+    &:first-child {
+      width: 20%;
+    }
+  }
+
+  tbody td {
+    font-size: 14px;
+    padding: 10px 0;
+
+    &:first-child {
+      font-weight: 500;
+      color: $dark;
+    }
+
+    &:not(:first-child) {
+      font-family: $font-family-sans-serif;
+      letter-spacing: -.5px;
+      text-align: right;
+    }
+  }
+
+  //tbody tr:last-child td { padding-bottom: 0; }
+}
+
+.chart-ai-calls {
+  position: relative;
+  overflow: hidden;
+
+  .chart-wrapper {
+    min-height: 170px;
+    margin-left: -18px;
+    width: calc(100% + 23px);
+  }
+
+  .apexcharts-text {
+    color: $color-tx-03 !important;
+  }
+}
+
+.apexcharts-tooltip {
+  border-color: rgba($color-tx-02, .2) !important;
+  border-radius: 4px !important;
+  box-shadow: rgba(17, 24, 39, 0.2) 0px 12px 28px 0px,
+              rgba(17, 24, 39, 0.1) 0px 2px 4px 0px,
+              rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset !important;
+
+  .apexcharts-tooltip-title {
+    background-color: #fff !important;
+    padding: 5px 8px 4px !important;
+    margin-bottom: 0;
+    line-height: 1.2;
+    font-size: 12px !important;
+  }
+
+  .apexcharts-tooltip-series-group {
+    display: flex;
+    align-items: center;
+  }
+
+  .apexcharts-tooltip-marker {
+    border-radius: 0;
+  }
+
+  .apexcharts-tooltip-text {
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+  }
+}
+
+.chart-half-donut {
+  min-height: 230px;
+  //overflow: hidden;
+}
+
+.chart-call-topics {
+  position: relative;
+
+  .chart-wrapper {
+    margin-top: -20px;
+    margin-left: -18px;
+    width: calc(100% + 23px);
+
+    .apexcharts-yaxis-label { color: $color-tx-02 !important; }
+  }
+}
+
+.table-avg-call-time-topic {
+  &.table-striped tbody tr:nth-of-type(2n+1) {
+    background-color: rgba($body-bg, .6);
+  }
+
+
+  thead tr:first-child th:not(:first-child) {
+    //padding-top: 4px;
+    //padding-bottom: 4px;
+    border-bottom-width: 0;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .5px;
+  }
+
+  thead tr:first-child th:first-child,
+  thead tr:last-child th {
+    font-weight: 500;
+    font-size: 13px;
+    //padding-top: 4px;
+    //padding-bottom: 4px;
+    border-bottom-width: 0;
+  }
+
+  thead tr:first-child th:first-child { vertical-align: middle; }
+  thead tr:last-child th { text-align: right; }
+
+  tbody td {
+    //font-size: 13px;
+    //padding-top: 6px;
+    //padding-bottom: 6px;
+  }
+
+  tbody td:not(:first-child) {
+    font-family: $font-family-sans-serif;
+    text-align: right;
+  }
+}
+
+
+
+
+//// Workforce Report /////
+.page-workforce {
+  .link-info {
+    color: $color-tx-03;
+    position: relative;
+  }
+
+  .chart-wrapper {
+    position: relative;
+    margin-top: -16px;
+    margin-left: -18px;
+    width: calc(100% + 23px);
+
+    .chart-label {
+      position: absolute;
+      top: 35px;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    &.min-h-200 { min-height: 200px; }
+    &.min-h-100 { min-height: 100px; }
+  }
+
+  .chart-half-donut {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    min-height: 0;
+  }
+
+  .table-dash {
+    border-color: $color-bg-02;
+
+    thead th {
+      border-top-width: 1px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      font-size: 13px;
+      font-weight: 400;
+      font-family: inherit;
+      text-transform: capitalize;
+      vertical-align: middle;
+      letter-spacing: -.2px;
+      line-height: 1.35;
+      color: rgba($color-tx-02, .8);
+    }
+
+    thead th,
+    tbody td {
+      padding-left: 10px;
+      padding-right: 10px;
+      border-color: $color-bg-02;
+
+      &:not(:first-child) { text-align: inherit; }
+    }
+
+    tbody td { font-family: inherit; }
+
+    &.table-hover tbody tr:hover td {
+      background-color: darken($body-bg, 2%);
+    }
+
+    &.table-striped tbody tr:nth-of-type(2n+1) {
+      background-color: $body-bg;
+    }
+  }
+
+  .pagination { grid-gap: 5px; }
+
+  .page-link {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+    font-family: $font-family-sans-serif;
+    font-size: 13px;
+    color: $color-tx-02;
+
+    &:last-child { border-radius: 3px; }
+  }
+
+  .page-item.active {
+    .page-link {
+      background-color: $gray-500;
+      border-color: transparent;
+    }
+  }
+
+  .btn-xs {
+    height: 30px;
+    min-height: 0;
+    border-radius: 4px;
+    padding-left: .875rem;
+    padding-right: .875rem;
+
+    i {
+      line-height: 1;
+      font-size: 14px;
+      margin-right: 8px;
+    }
+
+    span {
+      //text-transform: uppercase;
+      font-weight: 500;
+      font-size: 13px;
+      //letter-spacing: .2px;
+    }
+  }
+
+  .badge-eng-level {
+    display: inline-block;
+    text-align: center;
+    font-weight: 400;
+    color: #fff;
+    font-size: 10px;
+    font-family: $font-family-sans-serif;
+    border-radius: 3px;
+    line-height: 1.2;
+    padding-bottom: 3px;
+    width: 90px;
+  }
+
+  .dropdown-link-response-time {
+    display: flex;
+    align-items: center;
+    position: relative;
+    text-decoration: underline;
+    padding-right: 14px;
+    color: $color-tx-01;
+
+    @include hover-focus() {
+      color: $primary;
+    }
+
+    &::after {
+      content: '\ea4d';
+      font-family: 'remixicon';
+      font-size: 14px;
+      line-height: 0;
+      position: absolute;
+      top: 50%;
+      right: 0;
+      margin-top: 1.5px;
+    }
+  }
+
+  .dropdown-menu-response {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 100;
+    background-color: #fff;
+    border-radius: 4px;
+    @include shadow-dropdown();
+    padding: 8px;
+    margin-top: 5px;
+    visibility: hidden;
+    opacity: 0;
+
+    &.show {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .dropdown-item {
+      padding: 5px 10px;
+      font-size: 13px;
+      color: $color-tx-02;
+      border-radius: 3px;
+
+      @include hover-focus() {
+        background-color: $color-bg-01;
+      }
+    }
+  }
+}
+
+
+/// Holding Account Page ///
+.card-holding {
+  position: relative;
+  height: 152px;
+
+  .card-body {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    padding: 1rem 1.25rem;
+  }
+
+  .achart {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+  }
+}

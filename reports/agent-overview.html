@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="card mb-4">
+          <div class="d-flex p-3">
+            <div id="reportDropdownSelect" class="dropdown-select">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-bar-chart-fill"></i> <span>Agent &amp; Office Reports</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="overview.html" class="dropdown-item">Overview Reports</a>
+                <a href="marketing.html" class="dropdown-item">Marketing Reports</a>
+                <a href="agent-overview.html" class="dropdown-item disabled">Agent &amp; Office Reports</a>
+                <div class="dropdown-divider"></div>
+                <a href="new.html" data-value="untitled" class="dropdown-item">Untitled Dashboard</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="reportTitleGroup">
+              <div class="ht-40 d-flex align-items-center">
+                <h5 id="reportTitle" class="text-dark tx-semibold mb-0 ml-3">Agent &amp; Office Reports</h5>
+              </div>
+            </div>
+            <div id="reportEditTitle" class="report-title-form ml-2 mr-4 d-none">
+              <input type="text" class="form-control" value="">
+            </div>
+
+            <div class="d-flex align-items-center ml-auto">
+              <div class="report-info">
+                <label>Time Period:</label>
+                <div>Aug 02 - Sep 13, 2023</div>
+              </div>
+              <div class="report-info">
+                <label>Last Updated:</label>
+                <div class="d-flex align-items-center">
+                  <span id="syncSuccess" class="sync sync-success">25 minutes ago</span>
+                  <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                  <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- card-body -->
+        </div><!-- card -->
+
+        <div class="content-body">
+          <div class="card card-report">
+            <div class="card-header d-flex align-items-center">
+              <h6 class="card-title mb-0 mg-r-auto">Agent Overview Report</h6>
+              <a href="" class="btn btn-icon btn-sm btn-white" data-toggle="tooltip" title="Download Report"><i class="ri-download-line"></i></a>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-overview mb-0">
+                  <colgroup>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th rowspan="3" class="mn-wd-250">Agent Name</th>
+                      <th rowspan="3" class="mn-wd-200">Office</th>
+                      <th colspan="2" class="text-center">Conversion Rate</th>
+                      <th colspan="4" class="text-center">Total #</th>
+                      <th colspan="11" class="text-center">Total # Inbound Calls</th>
+                      <th colspan="6" class="text-center">Total # Inbound Calls Answered</th>
+                      <th colspan="2" class="text-center">Transferred to Onsite Team</th>
+                      <th colspan="2" class="text-center">Avg. Call Score</th>
+                      <th colspan="3" class="mn-wd-130 text-center">Total # Outbound Calls Made</th>
+                      <th rowspan="3" class="mn-wd-120 text-center"># Emails Sent</th>
+                      <th rowspan="3" class="mn-wd-110 text-center"># Texts Sent</th>
+                    </tr>
+                    <tr>
+                      <th rowspan="2" class="mn-wd-110 text-center">Lead:Tour</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Lead:Lease</th>
+                      <th rowspan="2" class="mn-wd-120 text-center">Worked Leads</th>
+                      <th rowspan="2" class="mn-wd-140 text-center">Scheduled Tours</th>
+                      <th rowspan="2" class="mn-wd-140 text-center">Completed Tours</th>
+                      <th rowspan="2" class="mn-wd-120 text-center">Leases Signed</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">All</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Answered</th>
+                      <th rowspan="2" class="mn-wd-160 text-center">Missed (Voicemail)</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Declined</th>
+                      <th rowspan="2" class="mn-wd-160 text-center">Abandoned By Caller</th>
+                      <th colspan="2" class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th colspan="2" class="mn-wd-110 text-center">Resident</th>
+                      <th colspan="2" class="mn-wd-110 text-center">Prospect</th>
+                      <th rowspan="2" class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Resident</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Prospect</th>
+                      <th colspan="3" class="mn-wd-110 text-center">Call Answer Rate</th>
+                      <th rowspan="2" class="mn-wd-110 text-center"># Calls</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">% Calls</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Inbound</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Outbound</th>
+                      <th rowspan="2" class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Resident</th>
+                      <th rowspan="2" class="mn-wd-110 text-center">Prospect</th>
+                    </tr>
+                    <tr>
+                      <th class="mn-wd-110 text-center">IVR #1</th>
+                      <th class="mn-wd-110 text-center">IVR #3</th>
+                      <th class="mn-wd-110 text-center">IVR #1</th>
+                      <th class="mn-wd-110 text-center">IVR #3</th>
+                      <th class="mn-wd-110 text-center">IVR #1</th>
+                      <th class="mn-wd-110 text-center">IVR #3</th>
+                      <th class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th class="mn-wd-110 text-center">Resident</th>
+                      <th class="mn-wd-110 text-center">Prospect</th>
+                    </tr>
+                    <tr>
+                      <th colspan="2">TOTAL:</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Data Disciples</td>
+                      <td class="text-left">Central</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>Angel Santos</td>
+                      <td class="text-left">
+                        <select class="custom-select">
+                          <option value="1">On-Site</option>
+                          <optgroup label="POD 1:">
+                            <option value="1">San Milan</option>
+                            <option value="2">San Travesia</option>
+                            <option value="3">Bellagio</option>
+                          </optgroup>
+                          <option value="4">Stone Oaks</option>
+                          <option value="5">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>Tara Garcia</td>
+                      <td class="text-left">
+                        <select class="custom-select">
+                          <option value="1">On-Site</option>
+                          <optgroup label="POD 1:">
+                            <option value="1">San Milan</option>
+                            <option value="2">San Travesia</option>
+                            <option value="3">Bellagio</option>
+                          </optgroup>
+                          <option value="4">Stone Oaks</option>
+                          <option value="5">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>Angelica Torres</td>
+                      <td class="text-left">
+                        <select class="custom-select">
+                          <option value="1">On-Site</option>
+                          <optgroup label="POD 1:">
+                            <option value="1">San Milan</option>
+                            <option value="2">San Travesia</option>
+                            <option value="3">Bellagio</option>
+                          </optgroup>
+                          <option value="4">Stone Oaks</option>
+                          <option value="5">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>Automation User</td>
+                      <td class="text-left">Central</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>Voicemail</td>
+                      <td class="text-left">Central</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+              </div><!-- table-responsive -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-report mg-t-20">
+            <div class="card-header d-flex align-items-center">
+              <h6 class="card-title mb-0 mg-r-auto">Office Overview Report</h6>
+              <a href="" class="btn btn-icon btn-sm btn-white" data-toggle="tooltip" title="Download Report"><i class="ri-download-line"></i></a>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-overview mb-0">
+                  <colgroup>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th rowspan="2" class="mn-wd-200">Office</th>
+                      <th rowspan="2" class="mn-wd-110">All Leads</th>
+                      <th colspan="2" class="text-center">Conversion Rate</th>
+                      <th colspan="8" class="text-center">Total #</th>
+                      <th colspan="2" class="text-center"># IVR Prompt - #1 Calls</th>
+                      <th colspan="2" class="text-center"># IVR Prompt - #3 Calls</th>
+                      <th colspan="3" class="text-center">Total # Inbound Calls</th>
+                      <th colspan="3" class="text-center">Total # Inbound Calls Answered</th>
+                      <th colspan="3" class="text-center">Call Answer Rate</th>
+                      <th colspan="2" class="text-center">Transferred to Onsite Team</th>
+                      <th colspan="2" class="text-center">Avg. Call Score</th>
+                      <th rowspan="2" class="mn-wd-130 text-center">Total # Outbound Calls Made</th>
+                      <th rowspan="2" class="mn-wd-120 text-center"># Emails Sent</th>
+                      <th rowspan="2" class="mn-wd-110 text-center"># Texts Sent</th>
+                    </tr>
+                    <tr>
+                      <th class="mn-wd-110 text-center">Lead:Tour</th>
+                      <th class="mn-wd-110 text-center">Lead:Lease</th>
+                      <th class="mn-wd-120 text-center">Worked Leads</th>
+                      <th class="mn-wd-140 text-center">Unique Worked Leads</th>
+                      <th class="mn-wd-150 text-center">Leases Resulting from an Central Lead</th>
+                      <th class="mn-wd-200 text-center">Tours that Central Touched at Some Point in the Lead Management Process</th>
+                      <th class="mn-wd-200 text-center">Leases that Central Touched at Some Point in the Lead Management Process</th>
+                      <th class="mn-wd-140 text-center">Scheduled Tours</th>
+                      <th class="mn-wd-140 text-center">Completed Tours</th>
+                      <th class="mn-wd-120 text-center">Leases Signed</th>
+                      <th class="mn-wd-110 text-center">Resident</th>
+                      <th class="mn-wd-110 text-center">Prospect</th>
+                      <th class="mn-wd-110 text-center">Resident</th>
+                      <th class="mn-wd-110 text-center">Prospect</th>
+                      <th class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th class="mn-wd-110 text-center">Resident</th>
+                      <th class="mn-wd-110 text-center">Prospect</th>
+                      <th class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th class="mn-wd-110 text-center">Resident</th>
+                      <th class="mn-wd-110 text-center">Prospect</th>
+                      <th class="mn-wd-160 text-center">Resident &plus; Prospect</th>
+                      <th class="mn-wd-110 text-center">Resident</th>
+                      <th class="mn-wd-110 text-center">Prospect</th>
+                      <th class="mn-wd-110 text-center"># Calls</th>
+                      <th class="mn-wd-110 text-center">% Calls</th>
+                      <th class="mn-wd-110 text-center">Inbound</th>
+                      <th class="mn-wd-110 text-center">Outbound</th>
+                    </tr>
+                    <tr>
+                      <th colspan="2">TOTAL:</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                      <th class="text-center">0</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Central</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <select class="custom-select">
+                          <option value="1">On-Site</option>
+                          <optgroup label="POD 1:">
+                            <option value="1">San Milan</option>
+                            <option value="2">San Travesia</option>
+                            <option value="3">Bellagio</option>
+                          </optgroup>
+                          <option value="4">Stone Oaks</option>
+                          <option value="5">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <select class="custom-select">
+                          <option value="1">On-Site</option>
+                          <optgroup label="POD 1:">
+                            <option value="1">San Milan</option>
+                            <option value="2">San Travesia</option>
+                            <option value="3">Bellagio</option>
+                          </optgroup>
+                          <option value="4">Stone Oaks</option>
+                          <option value="5">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <select class="custom-select">
+                          <option value="1">On-Site</option>
+                          <optgroup label="POD 1:">
+                            <option value="1">San Milan</option>
+                            <option value="2">San Travesia</option>
+                            <option value="3">Bellagio</option>
+                          </optgroup>
+                          <option value="4">Stone Oaks</option>
+                          <option value="5">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                    <tr>
+                      <td class="text-left">Central</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                      <td class="text-center">0</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+              </div><!-- table-responsive -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/chart.js/Chart.bundle.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.nav-item-reports .nav-link').addClass('active');
+
+        $('.show-more').on('click', function(e){
+          e.preventDefault();
+          $(this).closest('.table-responsive').find('.more').toggleClass('d-none');
+
+          if($(this).find('span').text() == 'Show more') {
+            $(this).find('span').text('Show less');
+          } else {
+            $(this).find('span').text('Show more');
+          }
+        });
+
+        $('.table-overview tbody td').on('click', function(e) {
+          $(this).closest('tr').toggleClass('selected');
+          $(this).closest('tr').siblings().removeClass('selected');
+        });
+
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="mt-pitch" data-step="1">
+
+    <div>
+      <div id="slideLiveAgent" data-role="content" class="">
+        <div class="body-presentation">
+          <div class="card-intro">
+            <div class="text-center pd-12 tx-13 tx-medium text-primary">Union Walkthrough</div>
+            <div class="flex-fill d-flex flex-column justify-content-center p-5">
+              <h5 class="text-dark mb-3">3. Escalate to Live Agent</h5>
+              <div class="border p-3 rounded-4 d-flex align-items-center">
+                <img src="../assets/img/jessica.png" class="wd-80 ht-auto rounded-4">
+                <p class="flex-fill tx-16 pl-3 mb-0">Jessica wishes to chat with a live agent</p>
+              </div>
+              <div class="border p-3 rounded-4 d-flex align-items-center mt-3">
+                <img src="../assets/img/travis.png" class="wd-80 ht-auto rounded-4">
+                <p class="flex-fill tx-16 pl-3 mb-0">Travis, leasing agent, joins Jessica in chat.</p>
+              </div>
+            </div>
+          </div><!-- card-intro -->
+          <div class="d-flex mt-5">
+            <ul class="list-sections">
+              <li class="checked"><a href="one.html">1. Introduction</a></li>
+              <li class="checked"><a href="two.html">2. AI Chat</a></li>
+              <li>3. Escalate to Live Agent</li>
+              <li>4. Call With Hobbes</li>
+              <li>5. Transfer to Agent</li>
+            </ul>
+            <ul class="list-sections">
+              <li>6. Make leasing agents more effective via AI</li>
+              <li>7. Enable Centralization</li>
+              <li>8. Opinionated Centralization</li>
+              <li>9. Automated Support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div id="slideLiveAgentChat" data-role="content" class="d-none">
+        <div id="prospectChat" class="presentation-prospect">
+          <div class="unioncommons faded"><img src="../assets/img/unioncommons.jpg" alt=""></div>
+          <a id="pcMenu" href="#" class="proschat-menu">
+            <i class="ri-question-answer-fill"></i>
+            <span class="unread-count">3</span>
+          </a>
+
+          <nav class="nav nav-proschat">
+            <a href="" class="close"><i class="ri-close-fill"></i></a>
+            <a href="" class="nav-link">Schedule a Tour</a>
+            <a href="" class="nav-link">View Photos</a>
+            <a href="" class="nav-link">Prices/Availability</a>
+          </nav>
+
+          <div id="pcPanel" class="proschat-panel">
+            <div id="headerHobbes" class="proschat-header">
+              <div class="avatar online"><i class="ri-rocket-2-fill"></i></div>
+              <div class="proschat-agent">
+                <h6>Hobbes</h6>
+                <div class="agent-type"><span>Bot</span></div>
+              </div><!-- proschat-agent -->
+              <a id="pcLiveAgent" href="" class="btn btn-live-agent mg-l-auto mg-r-15"><i class="ri-customer-service-2-fill"></i> Live Agent</a>
+              <a href="" id="pcClose" class="proschat-close"><i class="ri-close-fill"></i></a>
+            </div><!-- proschat-header -->
+            <div id="headerAgent" class="proschat-header d-none">
+              <a href="" class="proschat-close mr-2"><i class="ri-arrow-left-s-line text-primary mg-r-2"></i></a>
+              <div class="avatar online"><img src="../assets/img/travis.png" alt=""></div>
+              <div class="proschat-agent">
+                <h6>Travis</h6>
+                <div class="agent-type"><span>Agent</span></div>
+              </div><!-- proschat-agent -->
+              <a href="" id="pcClose" class="proschat-close ml-auto"><i class="ri-close-fill"></i></a>
+            </div><!-- proschat-header -->
+            <div id="prosChatBody" class="proschat-body">
+              <ul id="responseGroup" class="response-group">
+                <li class="response-item response-item-welcome show">
+                  <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+                  <div class="card card-response-welcome">
+                    <h5>Welcome to</h5>
+                    <h3>Union Commons</h3>
+                    <p>What can I help you with today?</p>
+                  </div><!-- card -->
+                </li>
+                <li class="response-item show">
+                  <div class="response-chat">I have a question</div>
+                </li>
+                <li class="response-item response-item-question show">
+                  <div class="avatar">
+                    <i class="ri-rocket-2-fill"></i>
+                  </div>
+                  <div class="card-response">
+                    <p class="mb-0">Of course! I'm here to help. I can assist you with finding available apartments, scheduling tours and answering other leasing questions. What is your question?</p>
+                  </div>
+                </li>
+                <li class="response-item show">
+                  <div class="response-chat">what is your cheapest 1 bedroom apartment?</div>
+                </li>
+                <li id="responseTyping" class="response-item">
+                  <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+                  <div class="response-typing">
+                    <div class="spinner">
+                      <div class="bounce1"></div>
+                      <div class="bounce2"></div>
+                      <div class="bounce3"></div>
+                    </div><!-- spinner -->
+                  </div><!-- response-typing -->
+                </li>
+                <li id="responseOptions" class="response-options">
+                  <label class="option-label mg-t-15">Choose one of options below</label>
+                  <div class="row row-xs">
+                    <div class="col-4">
+                      <div id="pcScheduleTour" class="card card-response-option">
+                        <i class="ri-map-pin-line"></i>
+                        <label>Schedule a Tour</label>
+                      </div><!-- card -->
+                    </div><!-- col -->
+                    <div class="col-4">
+                      <div id="pcViewPhotos" class="card card-response-option">
+                        <i class="ri-image-line"></i>
+                        <label>View Photos</label>
+                      </div><!-- card -->
+                    </div><!-- col -->
+                    <div class="col-4">
+                      <div id="pcPricesAvailability" class="card card-response-option">
+                        <i class="ri-price-tag-line"></i>
+                        <label>Prices / Availability</label>
+                      </div><!-- card -->
+                    </div><!-- col -->
+                    <div class="col-4 mg-t-10">
+                      <div id="pcResidentAccess" class="card card-response-option">
+                        <i class="ri-lock-2-line"></i>
+                        <label>Resident Access</label>
+                      </div><!-- card -->
+                    </div><!-- col -->
+                    <div class="col-4 mg-t-10">
+                      <div id="pcAskQuestion" class="card card-response-option">
+                        <i class="ri-question-line"></i>
+                        <label>I have a Question</label>
+                      </div><!-- card -->
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </li>
+                <li id="responseBedroom" class="response-item show">
+                  <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+                  <div class="card card-response">
+                    <p class="mb-0">Our cheapest 1 bedroom apartment is available for $1,750. Two units are available now.</p>
+                  </div><!-- card -->
+                </li>
+                <li id="responseProperty" class="response-item show">
+                  <div class="proschat-item-wrapper">
+                    <div class="proschat-dot">
+                      <a id="prevProsItem" href="" class="mg-r-2"><i class="ri-arrow-left-s-fill"></i></a>
+                      <span class="active"></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <a id="nextProsItem" href="" class="mg-l-2"><i class="ri-arrow-right-s-fill"></i></a>
+                    </div><!-- proschat-dot -->
+                    <div id="proschatItems" class="items">
+                      <div class="proschat-item">
+                        <div class="proschat-item-body">
+                          <div class="proschat-unit mg-b-5">
+                            <h6 class="mg-b-0">Model 1D</h6>
+                            <span>From <span class="text-primary">$2,150</span></span>
+                          </div>
+                          <div class="card-img" data-toggle="modal" data-target="#modalProschatUnit"><img src="../assets/img/floorplan1.jpg" alt="" class="img-fluid"></div>
+                          <small class="text-secondary text-center mg-b-2-f">1 Bed | 1 Bath | 620 Sq/Ft</small>
+                          <span class="tx-11 text-center d-block op-5 mg-b-8">Available Jan 25th</span>
+                          <button class="btn btn-white btn-block mg-t-5-f">Apply Now</button>
+                        </div><!-- proschat-item-body -->
+                      </div><!-- proschat-item -->
+                      <div class="proschat-item">
+                        <div class="proschat-item-body">
+                          <div class="proschat-unit mg-b-5">
+                            <h6 class="mg-b-0">Model 1E</h6>
+                            <span>From <span class="text-primary">$2,450</span></span>
+                          </div>
+                          <div class="card-img" data-toggle="modal" data-target="#modalProschatUnit"><img src="../assets/img/floorplan2.jpg" alt="" class="img-fluid"></div>
+                          <small class="text-secondary text-center mg-b-2-f">1 Bed | 1 Bath | 580 Sq/Ft</small>
+                          <span class="tx-11 text-center d-block op-5 mg-b-8">Available Jan 25th</span>
+                          <button class="btn btn-white btn-block mg-t-5-f">Apply Now</button>
+                        </div><!-- proschat-item-body -->
+                      </div><!-- proschat-item -->
+                      <div class="proschat-item">
+                        <div class="proschat-item-body">
+                          <div class="proschat-unit mg-b-5">
+                            <h6 class="mg-b-0">Model 2D</h6>
+                            <span>From <span class="text-primary">$3,050</span></span>
+                          </div>
+                          <div class="card-img" data-toggle="modal" data-target="#modalProschatUnit"><img src="../assets/img/floorplan1.jpg" alt="" class="img-fluid"></div>
+                          <small class="text-secondary text-center mg-b-2-f">1 Bed | 1 Bath | 240 Sq/Ft</small>
+                          <span class="tx-11 text-center d-block op-5 mg-b-8">Available Jan 28th</span>
+                          <button class="btn btn-white btn-block mg-t-5-f">Apply Now</button>
+                        </div><!-- proschat-item-body -->
+                      </div><!-- proschat-item -->
+                      <div class="proschat-item">
+                        <div class="proschat-item-body">
+                          <div class="proschat-unit mg-b-5">
+                            <h6 class="mg-b-0">Model 2E</h6>
+                            <span>From <span class="text-primary">$2,150</span></span>
+                          </div>
+                          <div class="card-img" data-toggle="modal" data-target="#modalProschatUnit"><img src="../assets/img/floorplan1.jpg" alt="" class="img-fluid"></div>
+                          <small class="text-secondary text-center mg-b-2-f">1 Bed | 1 Bath | 620 Sq/Ft</small>
+                          <span class="tx-11 text-center d-block op-5 mg-b-8">Available Jan 25th</span>
+                          <button class="btn btn-white btn-block mg-t-5-f">Apply Now</button>
+                        </div><!-- proschat-item-body -->
+                      </div><!-- proschat-item -->
+                      <div class="proschat-item">
+                        <div class="proschat-item-body">
+                          <div class="proschat-unit mg-b-5">
+                            <h6 class="mg-b-0">Model 1E</h6>
+                            <span>From <span class="text-primary">$2,450</span></span>
+                          </div>
+                          <div class="card-img" data-toggle="modal" data-target="#modalProschatUnit"><img src="../assets/img/floorplan2.jpg" alt="" class="img-fluid"></div>
+                          <small class="text-secondary text-center mg-b-2-f">1 Bed | 1 Bath | 580 Sq/Ft</small>
+                          <span class="tx-11 text-center d-block op-5 mg-b-8">Available Jan 25th</span>
+                          <button class="btn btn-white btn-block mg-t-5-f">Apply Now</button>
+                        </div><!-- proschat-item-body -->
+                      </div><!-- proschat-item -->
+                      <div class="proschat-item">
+                        <div class="proschat-item-body">
+                          <div class="proschat-unit mg-b-5">
+                            <h6 class="mg-b-0">Model 2D</h6>
+                            <span>From <span class="text-primary">$3,050</span></span>
+                          </div>
+                          <div class="card-img" data-toggle="modal" data-target="#modalProschatUnit"><img src="../assets/img/floorplan1.jpg" alt="" class="img-fluid"></div>
+                          <small class="text-secondary text-center mg-b-2-f">1 Bed | 1 Bath | 240 Sq/Ft</small>
+                          <span class="tx-11 text-center d-block op-5 mg-b-8">Available Jan 28th</span>
+                          <button class="btn btn-white btn-block mg-t-5-f">Apply Now</button>
+                        </div><!-- proschat-item-body -->
+                      </div><!-- proschat-item -->
+                    </div>
+                  </div>
+                </li>
+                <li id="responseTransferLiveAgent" class="response-item">
+                  <div class="response-chat">Transfer to Live Agent</div>
+                </li>
+                <li id="responseSureThing" class="response-item">
+                  <div class="avatar"><i class="ri-rocket-2-fill"></i></div>
+                  <div class="card card-response">
+                    <p class="mb-0">Sure thing, requesting a live agent to join chat. This may take a moment.</p>
+                  </div><!-- card -->
+                </li>
+                <li id="agentFirstChat" class="response-item">
+                  <div class="avatar"><img src="../assets/img/travis.png" alt=""></div>
+                  <div class="card card-response">
+                    <p class="mb-0">hi, how can I help you today?</p>
+                  </div><!-- card -->
+                </li>
+                <li id="agentSecondChat" class="response-item">
+                  <div class="avatar"><img src="../assets/img/travis.png" alt=""></div>
+                  <div class="card card-response">
+                    <p class="mb-0">Income of at least 2.5x the monthly rent is required, so you must earn at least $4,375 to qualify for the cheapest 1 bedroom.</p>
+                  </div><!-- card -->
+                </li>
+                <li id="prospectFirstChat" class="response-item response-item-prospect">
+                  <div class="response-chat">how much income do I need to qualify for the cheapest one bedroom?</div>
+                  <small class="d-block text-right">Sending message</small>
+                </li>
+              </ul><!-- response-group -->
+              <div id="agentEntered" class="p-2 text-center op-6 mb-2 d-none">Travis has entered the chat</div>
+            </div><!-- proschat-body -->
+            <div class="proschat-chatbox">
+              <input id="inputQuestion" type="text" class="form-control" placeholder="Write your question">
+              <button id="btnSubmitQuestion" class="btn btn-primary btn-icon"><i class="ri-send-plane-fill"></i></button>
+            </div><!-- proschat-chatbox -->
+            <div class="proschat-footer">Powered by: <a href="">Union</a></div>
+          </div><!-- proschat-panel -->
+
+          <div class="presentation-label jessica"><img src="../assets/img/jessica.png" alt=""> Jessica - Prospect #1</div>
+        </div>
+        <div class="presentation-agent">
+          <div class="presentation-label"><img src="../assets/img/travis.png" alt=""> Travis - Leasing Agent</div>
+          <div class="loginwrapper d-none">
+            <div class="loginbox">
+              <a href="" class="login-logo"><span></span></a>
+              <hr class="op-0">
+              <h4 class="login-title">Signin</h4>
+              <h6 class="login-text">Welcome back! Please signin to continue</h6>
+
+              <hr class="op-0 mg-y-10">
+
+              <div class="form-group form-group-login">
+                <label class="form-label">Enter email address</label>
+                <div>
+                  <input id="username" type="text" class="form-control form-control-login" value="" autocomplete="off">
+                  <i class="ri-account-circle-line"></i>
+                </div>
+              </div><!-- form-group -->
+              <div class="form-group form-group-login">
+                <label class="form-label">Enter password</label>
+                <div>
+                  <input id="password" type="password" class="form-control form-control-login" autocomplete="off">
+                  <i class="ri-door-lock-line"></i>
+                </div>
+              </div><!-- form-group -->
+
+              <div class="text-right"><a href="" class="link-forgot">Forgot password?</a></div>
+
+              <hr class="op-0">
+
+              <div id="pageCursor" class="presentation-cursor pc-login d-none"><span></span></div>
+
+              <button class="btn btn-primary btn-block btn-login">Login</button>
+            </div><!-- loginbox -->
+          </div>
+          <div class="crmwrapper d-none">
+            <div class="dw-header">
+              <div class="dw-header-body">
+                <a id="dwAdminMenu" href="" class="dw-property-menu dw-admin-menu mg-r-5"><i class="ri-menu-5-line"></i></a>
+                <ul id="dwPropertyLogo" class="dwp-group">
+                  <li class="dwp-item">
+                    <div class="dwp-link">
+                      <span>Union Commons</span>
+                      <span>sp</span>
+                    </div>
+                    <label>Union Commons</label>
+                  </li>
+                </ul>
+                <a id="dwPropertyMenu" href="" class="dw-property-menu"><i class="ri-menu-unfold-fill"></i><span>All Properties</span></a>
+                <a id="dwMainMenu" href="" class="dw-property-menu mr-auto d-lg-none"><i class="ri-menu-line"></i></a>
+
+                <div class="dw-nav-wrapper">
+                  <ul class="nav nav-dw">
+                    <li class="nav-item">
+                      <a href="" class="nav-link has-sub">Pipeline</a>
+                      <nav class="nav nav-sub">
+                        <a href="../templates/pipeline-mytours.html" class="nav-sub-link">Leads</a>
+                        <a href="../templates/manage-documents.html" class="nav-sub-link">Documents</a>
+                      </nav>
+                    </li>
+                    <li class="nav-item">
+                      <a href="" class="nav-link has-sub">Communication</a>
+                      <nav class="nav nav-sub">
+                        <a href="../templates/email-followups.html" class="nav-sub-link">Followups</a>
+                        <a href="../templates/email-bulk.html" class="nav-sub-link">Bulk Email</a>
+                        <a href="../templates/calls.html" class="nav-sub-link">Calls</a>
+                      </nav>
+                    </li>
+                    <li class="nav-item"><a href="../reports/overview.html" class="nav-link">Reports</a></li>
+                  </ul>
+                </div><!-- dw-nav-wrapper -->
+
+                  <a id="menuPropertyProfile" href="" class="link-new-lead"><span data-toggle="tooltip" data-placement="bottom" data-title="Add New Lead"><i class="ri-layout-left-line"></i></span></a>
+                <a href="#modalNewLead" data-toggle="modal" class="link-new-lead menu-new-lead menu-pp"><span data-toggle="tooltip" data-placement="bottom" data-title="Add New Lead"><i class="ri-user-add-line"></i></span></a>
+
+                <div id="notificationDefault" class="dropdown dropdown-notification">
+                  <a href="" class="header-link link-new" data-toggle="dropdown" data-display="static"><i class="ri-notification-3-line"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <div id="ddNotification" class="dropdown-menu-inner">
+                      <div class="dropdown-header">
+                        <h6>Notifications <span>9</span></h6>
+                        <a href="">Mark All Read</a>
+                      </div><!-- dropdown-header -->
+                      <div class="list-group">
+                        <div class="list-group-item new">
+                          <div class="avatar"><i class="ri-notification-3-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Notification Title</h6>
+                            <p>Notification body containing a small snippet of information.</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>20m</span>
+                            <span>Apr 21, 2021 3:30pm</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-chat-1-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Chat Message Title</h6>
+                            <p>Chat message containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>1 day ago</span>
+                            <span>Apr 20, 2021 12:15am</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-calendar-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Tour Created Title</h6>
+                            <p>Tour body containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>2 days ago</span>
+                            <span>Apr 19, 2021 10:20am</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-list-check-2"></i></div>
+                          <div class="list-group-body">
+                            <h6>Task Title</h6>
+                            <p>Task body containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>3 days ago</span>
+                            <span>Apr 18, 2021 02:11pm</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-mail-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Email Title</h6>
+                            <p>Email body containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>1 week ago</span>
+                            <span>Apr 11, 2021 04:00pm</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-bar-chart-2-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Compete Threshold Alert Title</h6>
+                            <p>Compete threshold containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>1 month ago</span>
+                            <span>Mar 15, 2021 11:11pm</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-chat-1-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Chat Message Title</h6>
+                            <p>Chat message containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>1 day ago</span>
+                            <span>Apr 20, 2021 12:15am</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-calendar-line"></i></div>
+                          <div class="list-group-body">
+                            <h6>Tour Created Title</h6>
+                            <p>Tour body containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>2 days ago</span>
+                            <span>Apr 19, 2021 10:20am</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                        <div class="list-group-item">
+                          <div class="avatar"><i class="ri-list-check-2"></i></div>
+                          <div class="list-group-body">
+                            <h6>Task Title</h6>
+                            <p>Task body containing a small snippet of information</p>
+                          </div><!-- list-group-body -->
+                          <div class="list-group-date">
+                            <span>3 days ago</span>
+                            <span>Apr 18, 2021 02:11pm</span>
+                          </div>
+                          <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+                        </div><!-- list-group-item -->
+                      </div><!-- list-group -->
+                    </div><!-- dropdown-menu-inner -->
+                    <a id="ddMore" href="" class="dd-more"><i class="ri-arrow-down-line"></i> 3 more</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+
+                <div class="dropdown dropdown-profile">
+                  <a href="" data-toggle="dropdown" class="dropdown-link"><span class="profile-initial">TE</span></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <div class="dropdown-menu-header">
+                      <div class="dropdown-profile-initial">TE</div>
+                      <h6>Travis Espitia</h6>
+                      <small>travis@gounion.com</small>
+                      <small>Agent ID: 1234</small>
+                      <a id="switchAccount" href="#modalSwitchAccount" data-toggle="modal">Switch Account</a>
+                    </div><!-- dropdown-menu-header -->
+                    <div class="dropdown-switch">
+                      <i class="ri-moon-clear-line"></i>
+                      <div>
+                        <p>Do not disturb</p>
+                        <small class="inactive-text">Accepting call requests</small>
+                        <div class="dropdown active-text">
+                          <a id="dropdownLinkDND" href="" class="dropdown-link"><small>Paused until 11:55am</small></a>
+                          <div id="dropdownMenuDND" class="dropdown-menu">
+                            <a href="" class="dropdown-item">15 minutes</a>
+                            <a href="" class="dropdown-item">30 minutes</a>
+                            <a href="" class="dropdown-item">1 hour</a>
+                            <a href="" class="dropdown-item">2 hours</a>
+                            <a href="" class="dropdown-item">4 hours</a>
+                            <a href="" class="dropdown-item">Until further notice</a>
+                          </div>
+                        </div><!-- dropdown -->
+                      </div>
+                      <div class="form-onoff"><span></span></div>
+                    </div><!-- dropdown-switch -->
+                    <div class="dropdown-switch">
+                      <i class="ri-chat-1-line"></i>
+                      <div>
+                        <p>Available to chat</p>
+                        <small class="inactive-text">Not accepting chat requests</small>
+                        <small class="active-text">Accepting chat requests</small>
+                      </div>
+                      <div class="form-onoff"><span></span></div>
+                    </div><!-- dropdown-switch -->
+                    <div class="dropdown-divider"></div>
+                    <a id="myProfileLink" href="#modalMyProfile" data-toggle="modal" class="dropdown-item"><i class="ri-user-settings-line"></i> My Profile</a>
+                    <a href="../templates/settings.html" class="dropdown-item"><i class="ri-settings-4-line"></i> Settings</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="../templates/compete-home.html" class="dropdown-item"><i class="ri-bar-chart-2-line"></i> Compete</a>
+                    <div class="dropdown-divider"></div>
+                    <a id="hsMenu" href="../templates/hobbes-support.html" class="dropdown-item"><i class="ri-question-line"></i> Help &amp; Support</a>
+                    <a href="../templates/login.html" class="dropdown-item"><i class="ri-logout-box-r-line"></i> Logout</a>
+                  </div><!-- dropdown-menu-->
+                </div><!-- dropdown -->
+
+              </div><!-- dw-header-body -->
+            </div><!-- dw-header -->
+            <div class="content content-pipeline">
+              <div class="container-fluid">
+                <div class="content-navbar content-navbar-pipeline">
+                  <nav class="nav nav-group mg-r-5 mg-lg-r-10">
+                    <a href="#" class="nav-link wd-80"></a>
+                  </nav>
+                  <nav id="navGroupProperties" class="nav nav-group mg-md-r-auto">
+                    <a href="#" class="nav-link wd-80"></a>
+                    <a href="#" class="nav-link wd-80 mg-l-10"></a>
+                  </nav>
+
+                  <div id="navRightOne" class="navbar-right">
+                    <div class="form-search">
+                      <i data-feather="search" class="op-1"></i>
+                      <input type="text" class="form-control disbled">
+                    </div><!-- form-search -->
+                    <a href="#modalNewLead" class="btn btn-secondary mg-l-5 mg-lg-l-10 wd-100"></a>
+                  </div>
+                </div><!-- content-navbar -->
+
+                <div class="table-responsive">
+                  <table class="table table-alpha table-lead table-qc-skeleton">
+                    <thead>
+                      <tr>
+                        <th><div class="skeleton-checkbox"></div></th>
+                        <th></th>
+                        <th><div class="skeleton-text wd-50"></div></th>
+                        <th><div class="skeleton-text wd-50"></div></th>
+                        <th><div class="skeleton-text wd-50"></div></th>
+                        <th><div class="skeleton-text wd-100"></div></th>
+                        <th class="text-right"><div class="skeleton-text wd-100"></div></th>
+                        <th><div class="skeleton-text wd-100"></div></th>
+                        <th><div class="skeleton-text wd-100"></div></th>
+                        <th class="text-right">
+                          &nbsp;
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-70"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-150"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-80"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-70"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-150"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-80"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-150"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-80"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-70"></div></td>
+                        <td><div class="skeleton-text wd-90"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-150"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-80"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-checkbox"></div></td>
+                        <td><div class="skeleton-avatar"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td><div class="skeleton-text wd-150"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td class="text-right"><div class="skeleton-text wd-30"></div></td>
+                        <td><div class="skeleton-text wd-80"></div></td>
+                        <td><div class="skeleton-text wd-100"></div></td>
+                        <td></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div><!-- table-responsive -->
+
+                <div class="content-navbar flex-column flex-sm-row align-items-center ht-50">
+
+                </div><!-- content-navbar -->
+              </div><!-- container-fluid -->
+            </div><!-- content -->
+
+            <div id="chatNotify" class="call-notify">
+              <div class="call-notify-header">
+                <i class="ri-question-answer-line tx-18 lh-1 mg-t-2"></i>
+                <h6 class="tx-semibold text-dark">Agent Transfer Request</h6>
+                <small class="op-6">8 seconds ago</small>
+                <a href="" class="close call-close"><i class="ri-close-line"></i></a>
+              </div><!-- call-notify-header -->
+              <div class="call-notify-body d-flex align-items-center">
+                <img src="../assets/img/jessica.png" class="wd-20 ht-20 rounded-circle" alt="">
+                <p class="ml-2 mg-b-0">Jessica - Prospect #1</p>
+              </div><!-- call-notify-body -->
+              <div class="call-notify-footer">
+                <a id="btnJoinChat" href="" class="btn btn-primary">Join Chat</a>
+                <a href="" class="btn btn-white call-close">Decline</a>
+                <a id="btnChatConnecting" href="" class="btn btn-primary mg-l-0-f btn-connecting d-none"><i class="ri-refresh-line lh-1"></i>Connecting you to chatter...</a>
+              </div><!-- call-notify-footer -->
+            </div><!-- call-notify -->
+
+            <div id="smsNotify" class="call-notify d-none">
+              <div class="call-notify-header">
+                <i class="ri-question-answer-line tx-18 lh-1 mg-t-2"></i>
+                <h6 class="tx-semibold text-dark">SMS Message Request</h6>
+                <small class="op-6">1 minute ago</small>
+                <a href="" class="close call-close"><i class="ri-close-line"></i></a>
+              </div><!-- call-notify-header -->
+              <div class="call-notify-body d-flex align-items-center">
+                <img src="../assets/img/emily.png" class="wd-20 ht-20 rounded-circle" alt="">
+                <p class="ml-2 mg-b-0">Emily - Prospect #2</p>
+              </div><!-- call-notify-body -->
+              <div class="call-notify-footer">
+                <a id="btnJoinSMS" href="" class="btn btn-primary">Join SMS Message</a>
+                <a href="" class="btn btn-white call-close" style="flex:none">Decline</a>
+                <a id="btnSMSConnecting" href="" class="btn btn-primary mg-l-0-f btn-connecting d-none"><i class="ri-refresh-line lh-1"></i>Connecting you to SMS...</a>
+              </div><!-- call-notify-footer -->
+            </div><!-- call-notify -->
+
+            <div id="qcMinGroup" class="qc-min-group">
+              <a id="qcLink" href="" class="qc-link">
+                <i class="ri-question-answer-fill"></i>
+                <span class="unread-count">1</span>
+              </a>
+            </div><!-- qc-min-group -->
+
+            <div class="qc-group">
+              <div class="d-flex align-items-end flex-row-reverse">
+                <div id="qcItem" class="qc-item mr-0">
+                  <div class="qc-item-header">
+                    <div class="media">
+                      <div class="avatar online"><img src="../assets/img/jessica.png" alt=""></div>
+                      <div class="media-body">
+                        <h6 class="mg-b-0">Jessica</h6>
+                        <span>Prospect #1</span>
+                      </div><!-- media-body -->
+                      <div class="dropdown">
+                        <a href="" class="qc-header-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-user-2-fill"></i> Link to new Lead</a>
+                          <a href="" class="dropdown-item"><i class="ri-user-2-fill"></i> Link to existing Lead</a>
+                          <a href="" class="dropdown-item"><i class="ri-chat-download-fill"></i> Archive Chat</a>
+                          <a href="" class="dropdown-item"><i class="ri-notification-off-fill"></i> Mute Chat</a>
+                        </div><!-- dropdown-menu -->
+                      </div><!-- dropdown -->
+                      <a href="" class="qc-header-link qc-link-close"><i class="ri-close-fill"></i></a>
+                    </div><!-- media -->
+                  </div><!-- qc-item-header -->
+                  <div id="qcItemBody" class="qc-item-body scroll">
+                    <div id="chatSpinner" class="chat-spinner d-none">
+                      <span class="loader"></span>
+                    </div><!-- chat-spinner -->
+
+                    <ul id="chatItem">
+                      <li>
+                        <div class="avatar"></div>
+                        <div class="qc-item-msg">
+                          <p></p>
+                          <small></small>
+                        </div>
+                      </li>
+                      <li id="firstChat" class="you d-none">
+                        <div class="qc-item-msg">
+                          <p>hi, how can I help you today?</p>
+                          <small>Sending message</small>
+                        </div>
+                      </li>
+                      <li id="secondChat" class="d-none">
+                        <div class="avatar"><img src="../assets/img/jessica.png" alt=""></div>
+                        <div class="qc-item-msg">
+                          <p>how much <a href="" class="highlighted">income do I need to qualify for the cheapest one bedroom?</a></p>
+                        </div>
+                      </li>
+                      <li id="thirdChat" class="you d-none">
+                        <div class="qc-item-msg">
+                          <p>Income of at least 2.5x the monthly rent is required, so you must earn at least $4,375 to qualify for the cheapest 1 bedroom.</p>
+                          <small>Sending message</small>
+                        </div>
+                      </li>
+                      <li id="responseTyping2" class="align-items-center d-none">
+                        <div class="avatar"><img src="../assets/img/jessica.png" alt=""></div>
+                        <div class="response-typing">
+                          <div class="spinner">
+                            <div class="bounce1"></div>
+                            <div class="bounce2"></div>
+                            <div class="bounce3"></div>
+                          </div><!-- spinner -->
+                        </div>
+                      </li>
+                    </ul>
+
+                    <div id="qcAnswer1" class="qc-answer d-none">
+                      <div class="qc-answer-header">
+                        <div class="avatar"><i class="ri-rocket-fill"></i></div>
+                        <span>Hobbes</span>
+                        <a href="" class="qc-close"><i class="ri-close-line"></i></a>
+                      </div><!-- qc-answer-header -->
+                      <div id="qcAnswerSpinner" class="qc-answer-body pt-2 pb-3 d-flex align-items-center justify-content-center">
+                        <div class="spinner">
+                          <div class="bounce1"></div>
+                          <div class="bounce2"></div>
+                          <div class="bounce3"></div>
+                        </div><!-- spinner -->
+                        <span class="d-inline-block ml-2">Analyzing text</span>
+                      </div>
+                      <div class="qc-answer-body d-none">
+                        <div class="mb-0">Income of at least 2.5x the monthly rent is required, so you must earn at least $4,375 to qualify for the cheapest 1 bedroom.</div>
+                      </div><!-- qc-answer-body -->
+                      <div id="qcAnswerFooter1" class="qc-answer-footer d-none">
+                        <a href="" class="btn btn-sm btn-white"><i class="ri-file-copy-fill"></i> Copy</a>
+                        <a href="" class="btn btn-sm btn-white"><i class="ri-send-plane-fill"></i> Submit</a>
+                      </div><!-- qc-answer-footer -->
+                    </div><!-- qc-answer -->
+                  </div><!-- qc-item-body -->
+                  <div class="qc-analyzing d-none">
+                    <div class="spinner">
+                      <div class="bounce1"></div>
+                      <div class="bounce2"></div>
+                      <div class="bounce3"></div>
+                    </div><!-- spinner -->
+                    <span>Analyzing text</span>
+                    <div class="spinner">
+                      <div class="bounce1"></div>
+                      <div class="bounce2"></div>
+                      <div class="bounce3"></div>
+                    </div><!-- spinner -->
+                  </div><!-- qc-analyzing -->
+                  <div class="qc-item-footer">
+                    <div class="msg-input">
+                      <input id="inputAgent" type="text" class="form-control" placeholder="Write a chat message">
+                      <a href="" class="msg-send"><i class="ri-send-plane-fill"></i></a>
+                    </div><!-- msg-input -->
+                  </div><!-- qc-item-footer -->
+                </div><!-- qc-item -->
+                <div id="qcItemSMS" class="qc-item sms d-none">
+                  <div class="qc-item-header">
+                    <div class="media">
+                      <div class="avatar online"><img src="../assets/img/emily.png" alt=""></div>
+                      <div class="media-body">
+                        <h6 class="mg-b-0">Emily Swisher</h6>
+                        <span>Prospect #2</span>
+                      </div><!-- media-body -->
+                      <div class="dropdown">
+                        <a href="" class="qc-header-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-user-2-fill"></i> Link to new Lead</a>
+                          <a href="" class="dropdown-item"><i class="ri-user-2-fill"></i> Link to existing Lead</a>
+                          <a href="" class="dropdown-item"><i class="ri-chat-download-fill"></i> Archive Chat</a>
+                          <a href="" class="dropdown-item"><i class="ri-notification-off-fill"></i> Mute Chat</a>
+                        </div><!-- dropdown-menu -->
+                      </div><!-- dropdown -->
+                      <a href="" class="qc-header-link qc-link-close"><i class="ri-close-fill"></i></a>
+                    </div><!-- media -->
+                  </div><!-- qc-item-header -->
+                  <div class="qc-item-body scroll">
+                    <ul id="smsItem">
+                      <li>
+                        <div class="avatar"></div>
+                        <div class="qc-item-msg">
+                          <p></p>
+                          <small></small>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="avatar online"><img src="../assets/img/emily.png" alt=""></div>
+                        <div class="qc-item-msg">
+                          <p>Hi, <a href="#" class="highlighted">do you have a promotion on your 1 bed apartments?</a></p>
+                        </div>
+                      </li>
+                      <li id="smsItemResponse" class="you d-none">
+                        <div class="qc-item-msg">
+                          <p>Union Commons is offering up to two weeks free on applicable one bedroom apartments.</p>
+                          <small>Sending message</small>
+                        </div>
+                      </li>
+                    </ul>
+                    <div id="qcAnswer2" class="qc-answer d-none">
+                      <div class="qc-answer-header">
+                        <div class="avatar"><i class="ri-rocket-fill"></i></div>
+                        <span>Hobbes</span>
+                        <a href="" class="qc-close"><i class="ri-close-line"></i></a>
+                      </div><!-- qc-answer-header -->
+                      <div class="qc-answer-body">
+                        Union Commons is offering up to two weeks free on applicable one bedroom apartments.
+                      </div><!-- qc-answer-body -->
+                      <div id="qcAnswerFooter2" class="qc-answer-footer">
+                        <a href="" class="btn btn-sm btn-white"><i class="ri-file-copy-fill"></i> Copy</a>
+                        <a id="hobbesAnswerSubmit" href="" class="btn btn-sm btn-white"><i class="ri-send-plane-fill"></i> Submit</a>
+                      </div><!-- qc-answer-footer -->
+                    </div><!-- qc-answer -->
+                  </div><!-- qc-item-body -->
+                  <div class="qc-item-footer">
+                    <div class="msg-input">
+                      <input type="text" class="form-control" placeholder="Write an SMS message">
+                      <a href="" class="msg-send"><i class="ri-send-plane-fill"></i></a>
+                    </div><!-- msg-input -->
+                  </div><!-- qc-item-footer -->
+                </div><!-- qc-item -->
+              </div>
+            </div><!-- qc-group -->
+          </div><!-- crmwrapper -->
+        </div><!-- presentation-agent -->
+      </div>
+    </div>
+
+    <div class="mt-navigator">
+      <div id="indNext" class="mt-btn"><i class="ri-arrow-right-line"></i></div>
+      <div id="indClick" class="mt-btn d-none"><i class="ri-cursor-line"></i><span></span></div>
+      <div id="indWait" class="mt-btn d-none"><i class="ri-loader-4-line rotating"></i></div>
+    </div><!-- mt-navigator -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+
+    <script>
+      'use strict';
+
+      function response_typing() {
+        setTimeout(function(){
+          $('#responseTyping').addClass('show');
+          $('#responseTyping').insertAfter($('.response-item:last-child'));
+          $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+          setTimeout(function(){
+            $('#responseTyping').removeClass('show');
+          }, 1000);
+        }, 500);
+      }
+
+      // live agent
+      $('body').on('click', '#pcLiveAgent', function(e) {
+        e.preventDefault();
+
+        $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+        $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+        if($(this).closest('#slideLiveAgentChat').length) {
+          $('#responseTransferLiveAgent').insertAfter($('.response-item:last-child'));
+          $('#responseTransferLiveAgent').addClass('show');
+          $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+          setTimeout(function(){
+            $('#responseTyping').insertAfter($('.response-item:last-child'));
+            $('#responseTyping').addClass('show');
+            $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+            setTimeout(function(){
+              $('#responseTyping').removeClass('show');
+
+              setTimeout(function(){
+                $('#responseSureThing').insertAfter($('.response-item:last-child'));
+                $('#responseSureThing').addClass('show');
+                $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+                setTimeout(function(){
+                  $('.loginwrapper').removeClass('d-none');
+                }, 1000);
+              }, 1000);
+            }, 1500);
+          }, 1000);
+
+          setTimeout(function(){
+            $('#username').closest('.form-group-login').addClass('focused');
+            $('#username').trigger('focus');
+
+            setTimeout(function(){
+              var text = 'travis@gounion.com';
+              var index = 0;
+              var speed = 30; // typing speed in milliseconds
+
+              function typeUsername() {
+                if (index < text.length) {
+                  $('#username').val($('#username').val() + text.charAt(index));
+                  index++;
+                  setTimeout(typeUsername, speed);
+                }
+              }
+              typeUsername();
+            }, 500);
+
+            setTimeout(function(){
+              $('#password').closest('.form-group-login').addClass('focused');
+              $('#password').trigger('focus');
+
+              setTimeout(function(){
+                var text = 'mypassword';
+                var index = 0;
+                var speed = 30; // typing speed in milliseconds
+
+                function typePword() {
+                  if (index < text.length) {
+                    $('#password').val($('#password').val() + text.charAt(index));
+                    index++;
+                    setTimeout(typePword, speed);
+                  } else {
+                    //$('#pageCursor').appendTo($('.loginwrapper'));
+                    $('#pageCursor').removeClass('d-none');
+
+                    setTimeout(function(){
+                      $('#pageCursor').addClass('pc-login-submit');
+
+                      setTimeout(function(){
+                        $('#pageCursor').addClass('click');
+
+                        setTimeout(function(){
+                          $('#pageCursor').removeClass('pc-login pc-login-submit click');
+                          $('#pageCursor').addClass('d-none');
+                          $('#pageCursor').appendTo('body');
+                        }, 800);
+                      }, 800);
+                    }, 800);
+                  }
+                }
+                typePword();
+              }, 500);
+            }, 1500);
+
+            setTimeout(function(){
+              $('.loginwrapper').addClass('d-none');
+              $('.crmwrapper').removeClass('d-none');
+
+              $('body').attr('data-step', 3); // step indicator
+
+              $('#indClick').removeClass('d-none').siblings().addClass('d-none');
+              $('#indClick span').text('Click Join Chat');
+            }, 5000);
+          }, 5000);
+        }
+      });
+
+      $('#btnSubmitQuestion').on('click', function(e){
+        e.preventDefault();
+
+        var q = $('#inputQuestion').val();
+        if(q === '') {
+          $('#inputQuestion').addClass('invalid');
+        } else {
+          $('<li class="response-item show"><div class="response-chat">'+q+'</div></li>').appendTo('#responseGroup');
+          $(this).closest('.response-item').removeClass('show');
+          $('#prosChatBody').scrollTop = $('#prosChatBody').scrollHeight;
+        }
+      });
+
+      $('html').keydown(function(e){
+        var dataStep = parseInt($('body').attr('data-step'));
+
+        // left arrow key
+        if(e.which == 37) {
+          switch(dataStep) {
+            case 1:
+              window.location.href = 'two.html';
+              break;
+          }
+        }
+
+        // right arrow key
+        if(e.which == 39) {
+          switch(dataStep) {
+            case 1:
+              $('#slideLiveAgent').addClass('d-none');
+              $('#slideLiveAgentChat').removeClass('d-none');
+
+              $('body').attr('data-step', 2);
+              $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+              $('#indClick').removeClass('d-none').siblings().addClass('d-none');
+              $('#indClick span').text('Click Live Agent');
+            break;
+            case 4:
+              if(!$('body').hasClass('animating')) {
+                $('body').addClass('animating');
+
+                $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+                $('#firstChat').addClass('d-none');
+
+                var text = 'hi, how can I help you today?';
+                var index = 0;
+                var speed = 50; // typing speed in milliseconds
+
+                function type() {
+                  if (index < text.length) {
+                    $('#inputAgent').val($('#inputAgent').val() + text.charAt(index));
+                    index++;
+                    setTimeout(type, speed);
+                  } else {
+                    setTimeout(function(){
+                      $('#pageCursor').appendTo('#qcItem');
+                      $('#pageCursor').toggleClass('d-none pc-qc-item-submit');
+
+                      setTimeout(function() {
+                        $('#pageCursor').addClass('click');
+                        $('#inputAgent').val('');
+
+                        setTimeout(function(){
+                          $('#pageCursor').toggleClass('pc-qc-item-submit click d-none');
+
+                          setTimeout(function(){
+                            $('#firstChat').removeClass('d-none');
+
+                            setTimeout(function(){
+                              $('#firstChat small').text('Sent');
+
+                              $('#responseTyping').removeClass('show');
+                              $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+                              setTimeout(function(){
+                                $('#agentFirstChat').insertAfter($('.response-item:last-child'));
+                                $('#agentFirstChat').addClass('show');
+                                $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+                                // Prospect first message
+                                setTimeout(function(){
+                                  var text = 'how much income do I need to qualify for the cheapest one bedroom?';
+                                  var index = 0;
+                                  var speed = 50; // typing speed in milliseconds
+
+                                  function typeProspect1() {
+                                    if (index < text.length) {
+                                      $('#inputQuestion').val($('#inputQuestion').val() + text.charAt(index));
+                                      index++;
+                                      setTimeout(typeProspect1, speed);
+                                    } else {
+                                      // submit prospect first message
+                                      $('#pageCursor').appendTo('#pcPanel').toggleClass('d-none pc-prospect-submit');
+
+                                      setTimeout(function(){
+                                        $('#pageCursor').addClass('click');
+                                        $('#inputQuestion').val('');
+
+                                        setTimeout(function(){
+                                          $('#pageCursor').toggleClass('pc-prospect-submit click d-none');
+
+                                          setTimeout(function(){
+                                            $('#prospectFirstChat').insertAfter($('.response-item:last-child'));
+                                            $('#prospectFirstChat').addClass('show');
+                                            $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+
+                                            setTimeout(function(){
+                                              $('#prospectFirstChat small').text('Sent');
+                                              $('#responseTyping2').addClass('d-none');
+
+                                              setTimeout(function(){
+                                                $('#secondChat').removeClass('d-none');
+
+                                                $('body').attr('data-step', 5); // update step indicator;
+                                                $('body').removeClass('animating'); // ready to go next
+
+                                                $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+
+                                              }, 1000);
+                                            }, 1000);
+                                          }, 1000);
+                                        }, 800);
+                                      },800);
+                                    }
+                                  }
+                                  typeProspect1();
+
+                                  $('#responseTyping2').removeClass('d-none');
+                                }, 1000);
+
+                              }, 1000);
+                            }, 800);
+                          }, 1000);
+                        }, 800);
+                      }, 800);
+                    }, 800);
+                  }
+                }
+                type();
+
+                $('#agentEntered').addClass('d-none');
+
+                // show typing in prospect...
+                $('#responseTyping').insertAfter($('.response-item:last-child'));
+                $('#responseTyping').addClass('show');
+                $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+              }
+
+            break;
+            case 5:
+              if(!$('body').hasClass('animating')) {
+                $('body').addClass('animating');
+
+                $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+                $('#secondChat .highlighted').addClass('clicked');
+                $('#qcAnswer1').removeClass('d-none');
+
+                $('#responseTyping').insertAfter($('.response-item:last-child'));
+                $('#responseTyping').addClass('show');
+                $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+                setTimeout(function(){
+                  $('#qcAnswerSpinner').toggleClass('d-flex d-none');
+                  $('#qcAnswerSpinner').siblings().removeClass('d-none');
+
+                  $('#qcItemBody').scrollTop($('#qcItemBody')[0].scrollHeight);
+
+                  $('#pageCursor').appendTo('#qcAnswerFooter1');
+
+                  $('body').attr('data-step', 6);  // update step indicator
+                  $('body').removeClass('animating'); // ready for next step
+
+                  $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+                }, 1500);
+              }
+
+            break;
+            case 6:
+              if(!$('body').hasClass('animating')) {
+                $('body').addClass('animating');
+
+                $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+                $('#pageCursor').toggleClass('d-none pc-submit-hobbes');
+
+                setTimeout(function(){
+                  $('#pageCursor').addClass('click');
+
+                  setTimeout(function(){
+                    $('#pageCursor').toggleClass('click pc-submit-hobbes d-none');
+
+                    $('#qcAnswer1').addClass('hidden');
+                    $('#thirdChat').removeClass('d-none');
+
+                    setTimeout(function(){
+                      $('#thirdChat small').text('Sent');
+
+                      $('#responseTyping').removeClass('show');
+                      $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+                      setTimeout(function(){
+                        $('#agentSecondChat').insertAfter($('.response-item:last-child'));
+                        $('#agentSecondChat').addClass('show');
+                        $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+                        $('body').attr('data-step', 7); // update step indicator
+                        $('body').removeClass('animating'); // ready for next step
+
+                        $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+                      }, 1000);
+                    }, 1000);
+                  },800);
+                }, 800);
+              }
+
+            break;
+            case 7:
+              $('#smsNotify').removeClass('d-none');
+              $('#indClick').removeClass('d-none').siblings().addClass('d-none');
+              $('#indClick span').text('Click Join SMS Message');
+            break;
+            case 8:
+              $('#qcAnswer2').removeClass('d-none');
+              $('#smsItem .highlighted').addClass('clicked');
+
+              $('body').attr('data-step', 9); // update step indicator
+              $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+            break;
+            case 9:
+              if(!$('body').hasClass('animating')) {
+                $('body').addClass('animating');
+
+                $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+                $('#pageCursor').appendTo('#qcAnswerFooter2');
+                $('#pageCursor').toggleClass('d-none pc-sms-submit');
+
+                setTimeout(function(){
+                  $('#pageCursor').addClass('click');
+
+                  setTimeout(function(){
+                    $('#pageCursor').toggleClass('pc-sms-submit click d-none');
+
+                    $('#smsItemResponse').removeClass('d-none');
+                    $('#qcAnswer2').addClass('hidden');
+
+                    setTimeout(function(){
+                      $('#smsItemResponse small').text('Sent');
+
+                      $('body').attr('data-step', 10); // update step indicator
+                      $('body').removeClass('animating'); // ready for next step
+
+                      $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+                    }, 800);
+                  }, 800);
+                }, 800);
+              }
+
+            break;
+            case 10:
+              window.location.href = 'four.html';
+            break;
+          }
+        }
+      });
+
+      $('#btnJoinChat').on('click', function(e){
+        e.preventDefault();
+
+        $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+        $('#btnChatConnecting').removeClass('d-none');
+        $('#btnChatConnecting').siblings().addClass('d-none');
+
+        setTimeout(function(){
+          $('#chatNotify').addClass('d-none');
+          $('#qcLink .unread-count').addClass('d-none');
+
+          $('#qcItem').addClass('d-block');
+
+          $('#agentEntered').removeClass('d-none');
+          $('#prosChatBody').scrollTop($('#prosChatBody')[0].scrollHeight);
+
+          $('#headerHobbes').addClass('d-none');
+          $('#headerAgent').removeClass('d-none');
+          $('.response-group > li').removeClass('show');
+
+          $('#inputQuestion').attr('placeholder', 'Type your message here');
+
+          $('#responseTyping .avatar').html('<img src="../assets/img/travis.png" alt="">');
+
+          $('body').attr('data-step', 4); // update step indicator
+
+          $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+        }, 2000);
+      });
+
+      $('#btnJoinSMS').on('click', function(e){
+        e.preventDefault();
+
+        $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+        $('#btnSMSConnecting').removeClass('d-none');
+        $('#btnSMSConnecting').siblings().addClass('d-none');
+
+        setTimeout(function(){
+          $('#smsNotify').addClass('d-none');
+          $('#qcItemSMS').removeClass('d-none');
+
+          $('body').attr('data-step', 8); // update step indicator
+
+          $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+        }, 1000);
+      });
+
+      $('.presentation-cursor').on('click', function(e) {
+        e.preventDefault();
+        var btn = $(this);
+        btn.addClass('click');
+
+        setTimeout(function(){
+          btn.removeClass('click');
+        }, 1000);
+      });
+
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site page-hobbes-question">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="clients.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="customers.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="users.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="site-contents.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="hobbes-policies.html" class="nav-link active" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-site">
+      <div class="content-body content-body-site">
+        <div class="settings-sidebar">
+          <label class="content-label">Hobbes Settings</label>
+          <nav class="nav">
+            <a href="../templates/hobbes-policies.html" class="nav-link"><i class="ri-home-4-line"></i> Company Policies</a>
+            <a href="../hobbes/insider-questions.html" class="nav-link active"><i class="ri-survey-line"></i> Insider Questions</a>
+          </nav>
+        </div><!-- settings-sidebar -->
+        <div class="site-body site-body-hobbes">
+          <div class="card card-basic">
+            <div class="card-body">
+              <h5 class="content-title-sm mg-b-10">Insider Questions</h5>
+              <p class="content-text mg-b-20 w-75">Add a list of questions that Hobbes AI will know about this property. Your agents will be able to answer these questions for each property. You can see predefined questions, or add new ones.</p>
+
+              <nav class="nav nav-lines mg-y-30">
+                <a href="#tabShareKnowledge" data-toggle="tab" class="nav-link active">Share Knowledge</a>
+                <a href="#tabConfirmKnowledge" data-toggle="tab" class="nav-link">Confirm Knowledge</a>
+                <a href="#tabQuestionsIndex" data-toggle="tab" class="nav-link">Questions Index</a>
+              </nav>
+
+              <div class="tab-content">
+                <div id="tabShareKnowledge" class="tab-pane active show">
+                  <span class="alert alert-outline-primary d-block rounded-4 py-2 px-3 ht-base mb-0">
+                    Currently 78% questions or knowledge are answered. Click <a href="../settings/insider-info.html" class="tx-medium">here</a> to answer the rest.
+                  </span>
+
+                  <hr class="mt-2 op-0">
+                  <div class="d-flex align-items-center mg-b-25">
+                    <div class="form-search wd-200 mr-2 ml-auto">
+                      <i data-feather="search"></i>
+                      <input type="text" class="form-control" placeholder="Search questions">
+                    </div><!-- form-search -->
+
+                    <div class="dropdown dropdown-select">
+                      <a href="" class="dropdown-link wd-200" data-toggle="dropdown"><span>Filter by Category</span></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item">Property Info</a>
+                        <a href="" class="dropdown-item">Units</a>
+                        <a href="" class="dropdown-item">Community</a>
+                        <a href="" class="dropdown-item">Neighborhood</a>
+                        <a href="" class="dropdown-item">Leasing &amp; Rental Criteria</a>
+                        <a href="" class="dropdown-item">Amenities</a>
+                        <a href="" class="dropdown-item">Policies</a>
+                        <a href="" class="dropdown-item">Other</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                  </div>
+
+                  <table class="table table-schedule mb-0">
+                    <thead>
+                      <tr>
+                        <th class="wd-2p">ID</th>
+                        <th class="wd-45p pd-l-4-f">Question</th>
+                        <th class="wd-20p">Category</th>
+                        <th class="wd-15p">Applies to</th>
+                        <th class="wd-10p text-center">Answered</th>
+                        <th class="wd-8p">&nbsp;</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="tx-sans">1</td>
+                        <td>
+                          <p class="tx-medium mb-0">Is your community hybrid?</p>
+                          <span class="d-block op-7 tx-13">Quis autem vel eum iure reprehenderit qui...</span>
+                        </td>
+                        <td>Community</td>
+                        <td>All Properties</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">2</td>
+                        <td>
+                          <p class="tx-medium mb-0">What year was the community built?</p>
+                          <span class="d-block op-7 tx-13">Nemo enim ipsam volup tatem quia voluptas...</span>
+                        </td>
+                        <td>Policies</td>
+                        <td>All Properties</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">3</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is the style of your community?</p>
+                        </td>
+                        <td>Units</td>
+                        <td>Emerson Mills</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">4</td>
+                        <td>
+                          <p class="tx-medium mb-0">Has your community been renovated? If so, what year was the last renovation?</p>
+                        </td>
+                        <td>Neighborhood</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">5</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your city's sales tax rate?</p>
+                          <span class="d-block op-7 tx-13">Quis autem vel eum iure reprehenderit qui...</span>
+                        </td>
+                        <td>Policies</td>
+                        <td>Union Commons</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">6</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your community's rental criteria?</p>
+                        </td>
+                        <td>Community</td>
+                        <td>Emerson Mills</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">7</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your community application fee?</p>
+                          <span class="d-block op-7 tx-13">Quis autem vel eum iure reprehenderit qui...</span>
+                        </td>
+                        <td>Community</td>
+                        <td>All Properties</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">8</td>
+                        <td>
+                          <p class="tx-medium mb-0">What are your community non-refundable admin fees?</p>
+                        </td>
+                        <td>Units</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">9</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your non-refundable pet deposit fee?</p>
+                        </td>
+                        <td>Neighborhood</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">10</td>
+                        <td>
+                          <p class="tx-medium mb-0">What vendor does your community use for renter's insurance?</p>
+                        </td>
+                        <td>Units</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalAnswerQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Answer Question"><i class="ri-questionnaire-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+
+                  <hr>
+
+                  <div class="d-flex justify-content-end">
+                    <nav aria-label="Page navigation example">
+                      <ul class="pagination pagination-lead">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">4</a></li>
+                        <li class="page-item"><a class="page-link" href="#">5</a></li>
+                        <li class="page-item">
+                          <a class="page-link" href="#" aria-label="Next">
+                            <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                          </a>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+                </div><!-- tab-pane -->
+                <div id="tabConfirmKnowledge" class="tab-pane">
+                  <span class="alert alert-outline-primary d-block rounded-4 py-2 px-3 ht-base mb-0">
+                    Currently 62% questions or knowledge are confirmed.
+                  </span>
+
+                  <hr class="mt-2 op-0">
+                  <div class="d-flex align-items-center mg-b-25">
+                    <div class="form-search wd-200 mr-2 ml-auto">
+                      <i data-feather="search"></i>
+                      <input type="text" class="form-control" placeholder="Search questions">
+                    </div><!-- form-search -->
+
+                    <div class="dropdown dropdown-select">
+                      <a href="" class="dropdown-link wd-200" data-toggle="dropdown"><span>Filter by Category</span></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item">Property Info</a>
+                        <a href="" class="dropdown-item">Units</a>
+                        <a href="" class="dropdown-item">Community</a>
+                        <a href="" class="dropdown-item">Neighborhood</a>
+                        <a href="" class="dropdown-item">Leasing &amp; Rental Criteria</a>
+                        <a href="" class="dropdown-item">Amenities</a>
+                        <a href="" class="dropdown-item">Policies</a>
+                        <a href="" class="dropdown-item">Other</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                  </div>
+
+                  <table class="table table-schedule mb-0">
+                    <thead>
+                      <tr>
+                        <th class="wd-2p">ID</th>
+                        <th class="wd-45p pd-l-4-f">Question</th>
+                        <th class="wd-20p">Category</th>
+                        <th class="wd-15p">Applies to</th>
+                        <th class="wd-10p text-center">Confirmed</th>
+                        <th class="wd-8p">&nbsp;</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="tx-sans">1</td>
+                        <td>
+                          <p class="tx-medium mb-0">Has your community been renovated? If so, what year was the last renovation?</p>
+                        </td>
+                        <td>Neighborhood</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">2</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your community application fee?</p>
+                          <span class="d-block op-7 tx-13">Quis autem vel eum iure reprehenderit qui...</span>
+                        </td>
+                        <td>Community</td>
+                        <td>All Properties</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">3</td>
+                        <td>
+                          <p class="tx-medium mb-0">What are your community non-refundable admin fees?</p>
+                        </td>
+                        <td>Units</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">4</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your non-refundable pet deposit fee?</p>
+                        </td>
+                        <td>Neighborhood</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">5</td>
+                        <td>
+                          <p class="tx-medium mb-0">What vendor does your community use for renter's insurance?</p>
+                        </td>
+                        <td>Units</td>
+                        <td>All Properties</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">6</td>
+                        <td>
+                          <p class="tx-medium mb-0">Is your community hybrid?</p>
+                          <span class="d-block op-7 tx-13">Quis autem vel eum iure reprehenderit qui...</span>
+                        </td>
+                        <td>Community</td>
+                        <td>All Properties</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">7</td>
+                        <td>
+                          <p class="tx-medium mb-0">What year was the community built?</p>
+                          <span class="d-block op-7 tx-13">Nemo enim ipsam volup tatem quia voluptas...</span>
+                        </td>
+                        <td>Policies</td>
+                        <td>All Properties</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">8</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is the style of your community?</p>
+                        </td>
+                        <td>Units</td>
+                        <td>Emerson Mills</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">9</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your city's sales tax rate?</p>
+                          <span class="d-block op-7 tx-13">Quis autem vel eum iure reprehenderit qui...</span>
+                        </td>
+                        <td>Policies</td>
+                        <td>Union Commons</td>
+                        <td class="text-success text-center tx-18"><i class="ri-checkbox-circle-fill"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">10</td>
+                        <td>
+                          <p class="tx-medium mb-0">What is your community's rental criteria?</p>
+                        </td>
+                        <td>Community</td>
+                        <td>Emerson Mills</td>
+                        <td class="text-center tx-18 op-4"><i class="ri-circle-line"></i></td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalConfirmQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Confirm Question"><i class="ri-chat-check-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+
+                  <hr>
+
+                  <div class="d-flex justify-content-end">
+                    <nav aria-label="Page navigation example">
+                      <ul class="pagination pagination-lead">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">4</a></li>
+                        <li class="page-item"><a class="page-link" href="#">5</a></li>
+                        <li class="page-item">
+                          <a class="page-link" href="#" aria-label="Next">
+                            <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                          </a>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+                </div>
+                <div id="tabQuestionsIndex" class="tab-pane">
+                  <div class="d-flex align-items-center mg-b-25">
+                    <a href="#modalAddQuestion" data-toggle="modal" class="btn btn-outline-primary px-3 mr-auto">
+                      <i class="ri-add-large-line mr-1"></i> Add Question
+                    </a>
+                    <div class="form-search wd-200 mr-2">
+                      <i data-feather="search"></i>
+                      <input type="text" class="form-control" placeholder="Search questions">
+                    </div><!-- form-search -->
+
+                    <div class="dropdown dropdown-select">
+                      <a href="" class="dropdown-link wd-200" data-toggle="dropdown"><span>Filter by Category</span></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item">Property Info</a>
+                        <a href="" class="dropdown-item">Units</a>
+                        <a href="" class="dropdown-item">Community</a>
+                        <a href="" class="dropdown-item">Neighborhood</a>
+                        <a href="" class="dropdown-item">Leasing &amp; Rental Criteria</a>
+                        <a href="" class="dropdown-item">Amenities</a>
+                        <a href="" class="dropdown-item">Policies</a>
+                        <a href="" class="dropdown-item">Other</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                  </div>
+
+                  <table class="table table-schedule mb-0">
+                    <thead>
+                      <tr>
+                        <th class="wd-2p">ID</th>
+                        <th class="wd-50p">Question</th>
+                        <th class="wd-15p">Category</th>
+                        <th class="wd-10p text-center">All Properties</th>
+                        <th class="wd-15p text-center">Applies to</th>
+                        <th class="wd-8p">&nbsp;</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="tx-sans">1</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">Is your community hybrid?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Community</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs1" class="form-switcher form-switcher-main"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">2</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What year was the community built?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Policies</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs2" class="form-switcher form-switcher-main"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">3</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What is the style of your community?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Units</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs3" class="form-switcher form-switcher-main"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">Emerson Mills</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">4</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">Has your community been renovated? If so, what year was the last renovation?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Neighborhood</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs4" class="form-switcher form-switcher-main inactive"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">5</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What is your city's sales tax rate?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Policies</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs5" class="form-switcher form-switcher-main inactive"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">Union Commons</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">6</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What is your community's rental criteria?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Community</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs6" class="form-switcher form-switcher-main"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">Emerson Mills</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">7</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What is your community application fee?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Community</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs7" class="form-switcher form-switcher-main"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">8</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What are your community non-refundable admin fees?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Units</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs8" class="form-switcher form-switcher-main inactive"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">9</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What is your non-refundable pet deposit fee?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Neighborhood</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs9" class="form-switcher form-switcher-main inactive"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="tx-sans">10</td>
+                        <td>
+                          <div class="d-inline-flex align-items-center">
+                            <span class="question-wrapper" contenteditable="true">What vendor does your community use for renter's insurance?</span>
+                            <nav class="nav nav-edit">
+                              <a href="" class="icon"><i class="ri-check-line"></i></a>
+                              <a href="" class="icon"><i class="ri-close-line"></i></a>
+                            </nav>
+                          </div>
+                        </td>
+                        <td>Units</td>
+                        <td class="text-center">
+                          <div class="ht-26 d-inline-flex align-items-center">
+                            <div id="fs10" class="form-switcher form-switcher-main inactive"></div>
+                          </div>
+                        </td>
+                        <td class="text-center">All Properties</td>
+                        <td>
+                          <nav class="nav nav-icon">
+                            <a href="#modalEditQuestion" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit"><i class="ri-pencil-line"></i></span></a>
+                            <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                          </nav>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+
+                  <hr>
+
+                  <div class="d-flex justify-content-end">
+                    <nav aria-label="Page navigation example">
+                      <ul class="pagination pagination-lead">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">4</a></li>
+                        <li class="page-item"><a class="page-link" href="#">5</a></li>
+                        <li class="page-item">
+                          <a class="page-link" href="#" aria-label="Next">
+                            <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                          </a>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+                </div>
+              </div><!-- tab-content -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- site-body -->
+      </div><!-- content-body -->
+    </div><!-- content -->
+
+    <div class="modal modal-site fade" id="modalAddQuestion" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-competitor modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header d-flex align-items-center pd-l-20-f pd-r-15-f pd-t-15-f pd-b-0-f">
+            <h5 class="modal-title mb-0">Add Question</h5>
+            <button type="button" class="close m-0 p-0" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body pd-20-f">
+            <div class="mb-3">
+              <textarea class="form-control noresize" rows="3" placeholder="Write question" required></textarea>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control noresize" rows="3" placeholder="Write answer (optional)" required></textarea>
+            </div>
+            <div class="row row-sm mb-3">
+              <div class="col-6">
+                <label class="tx-13 d-block mg-b-7 text-secondary">This applies to:</label>
+                <select id="questionCategory" class="custom-select">
+                  <option value="">Choose category</option>
+                  <option value="property">Property Info</option>
+                  <option value="units">Units</option>
+                  <option value="community">Community</option>
+                  <option value="neighborhood">Neighborhood</option>
+                  <option value="leasing">Leasing &amp; Rental Criteria</option>
+                  <option value="amenities">Amenities</option>
+                  <option value="policies">Policies</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div id="subProperty" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Office Hours">Office Hours</option>
+                  <option value="Contact">Contact</option>
+                  <option value="Location">Location</option>
+                  <option value="About">About</option>
+                  <option value="Other Property Info">Other Property Info</option>
+                </select>
+              </div>
+              <div id="subAmenities" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Community Features">Community Features</option>
+                  <option value="Apartment Features">Apartment Features</option>
+                  <option value="Amenity Hours">Amenity Hours</option>
+                  <option value="Parking">Parking</option>
+                  <option value="Utilities">Utilities</option>
+                </select>
+              </div>
+              <div id="subLeasing" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Rental Criteria">Rental Criteria</option>
+                  <option value="Deposit Options">Deposit Options</option>
+                  <option value="Application Fees">Application Fees</option>
+                  <option value="Pet Fees">Pet Fees</option>
+                  <option value="Other Rent Items">Other Rent Items</option>
+                </select>
+              </div>
+              <div id="subNeighborhood" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Places to Eat">Places to Eat</option>
+                  <option value="Places to Shop">Places to Shop</option>
+                  <option value="Places to Explore">Places to Explore</option>
+                  <option value="Schools">Schools</option>
+                  <option value="Places to Go">Places to Go</option>
+                </select>
+              </div>
+            </div>
+            <div id="formUnit" class="form-unit d-none">
+              <div id="paneUnitTypes" class="position-relative">
+                <label class="tx-13 d-block mg-b-7 text-secondary">Applicable unit types:</label>
+                <select id="selectUnitTypes" multiple>
+                  <option></option>
+                  <option value="s" selected>Studio</option>
+                  <option value="1" selected>1 Bed</option>
+                  <option value="2" selected>2 Beds</option>
+                  <option value="3" selected>3 Beds</option>
+                </select>
+              </div>
+              <div id="paneFloorPlan" class="position-relative mt-3">
+                <label class="tx-13 d-block mg-b-7 text-secondary">Applicable floor plans:</label>
+                <select id="selectFloorPlans" multiple>
+                  <option></option>
+                  <option value="all" selected>All floor plans</option>
+                  <option value="b1">B1</option>
+                  <option value="b2">B2</option>
+                  <option value="b3">B3</option>
+                  <option value="b4">B4</option>
+                  <option value="b5">B5</option>
+                </select>
+              </div>
+              <div id="paneUnits" class="position-relative mt-3">
+                <label class="tx-13 d-block mg-b-7 text-secondary">Applicable units:</label>
+                <select id="selectUnits" multiple>
+                  <option></option>
+                  <option value="all" selected>All units</option>
+                  <option value="1321">1321</option>
+                  <option value="1322">1322</option>
+                  <option value="1323">1323</option>
+                  <option value="1324">1324</option>
+                  <option value="1325">1325</option>
+                </select>
+              </div>
+            </div>
+            <div class="d-flex align-items-center mt-2">
+              <div id="switcher1" data-alert="#alert1" class="form-switcher inactive"></div>
+              <span class="pl-2">Use this question for all properties</span>
+            </div>
+            <div id="alert1" data-switcher="#switcher1" class="alert alert-primary mt-2 d-none">
+              <span class="mr-auto">Are you sure you want to use this question on every property?</span> [ <a href="" class="link link-yes">Yes</a> ][ <a href="" class="link link-no">No</a> ]</div>
+          </div><!-- modal-body -->
+          <div class="modal-footer pd-x-20-f pd-b-20-f">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Add Question</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-site fade" id="modalEditQuestion" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-competitor modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header d-flex align-items-center pd-l-20-f pd-r-15-f pd-t-15-f pd-b-0-f">
+            <h5 class="modal-title mb-0">Edit Question</h5>
+            <button type="button" class="close m-0 p-0" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body pd-20-f">
+            <div class="mb-3">
+              <textarea class="form-control noresize" rows="3" placeholder="Write question" required>Do your apartments have pool view?</textarea>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control noresize" rows="3" placeholder="Write answer (optional)" required></textarea>
+            </div>
+            <div class="row mb-3">
+              <div class="col-6">
+                <label class="tx-13 d-block mg-b-7 text-secondary">This applies to:</label>
+                <select id="questionCategoryEdit" class="custom-select">
+                  <option value="">Choose category</option>
+                  <option value="property">Property Info</option>
+                  <option value="units" selected>Units</option>
+                  <option value="community">Community</option>
+                  <option value="neighborhood">Neighborhood</option>
+                  <option value="leasing">Leasing &amp; Rental Criteria</option>
+                  <option value="amenities">Amenities</option>
+                  <option value="policies">Policies</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div id="subPropertyEdit" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Office Hours">Office Hours</option>
+                  <option value="Contact">Contact</option>
+                  <option value="Location">Location</option>
+                  <option value="About">About</option>
+                  <option value="Other Property Info">Other Property Info</option>
+                </select>
+              </div>
+              <div id="subAmenitiesEdit" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Community Features">Community Features</option>
+                  <option value="Apartment Features">Apartment Features</option>
+                  <option value="Amenity Hours">Amenity Hours</option>
+                  <option value="Parking">Parking</option>
+                  <option value="Utilities">Utilities</option>
+                </select>
+              </div>
+              <div id="subLeasingEdit" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Rental Criteria">Rental Criteria</option>
+                  <option value="Deposit Options">Deposit Options</option>
+                  <option value="Application Fees">Application Fees</option>
+                  <option value="Pet Fees">Pet Fees</option>
+                  <option value="Other Rent Items">Other Rent Items</option>
+                </select>
+              </div>
+              <div id="subNeighborhoodEdit" class="col-6 col-sub d-none">
+                <label class="tx-13 d-block mg-b-7 text-secondary">&nbsp;</label>
+                <select class="custom-select">
+                  <option value="">Choose sub-category</option>
+                  <option value="Places to Eat">Places to Eat</option>
+                  <option value="Places to Shop">Places to Shop</option>
+                  <option value="Places to Explore">Places to Explore</option>
+                  <option value="Schools">Schools</option>
+                  <option value="Places to Go">Places to Go</option>
+                </select>
+              </div>
+            </div>
+            <div id="formUnitEdit" class="form-unit">
+              <div id="paneUnitTypesEdit" class="position-relative">
+                <label class="tx-13 d-block mg-b-7 text-secondary">Applicable unit types:</label>
+                <select id="selectUnitTypesEdit" multiple>
+                  <option></option>
+                  <option value="s" selected>Studio</option>
+                  <option value="1" selected>1 Bed</option>
+                  <option value="2">2 Beds</option>
+                  <option value="3">3 Beds</option>
+                </select>
+              </div>
+              <div id="paneFloorPlanEdit" class="position-relative mt-3">
+                <label class="tx-13 d-block mg-b-7 text-secondary">Applicable floor plans:</label>
+                <select id="selectFloorPlansEdit" multiple>
+                  <option></option>
+                  <option value="all" selected>All floor plans</option>
+                  <option value="b1">B1</option>
+                  <option value="b2">B2</option>
+                  <option value="b3">B3</option>
+                  <option value="b4">B4</option>
+                  <option value="b5">B5</option>
+                </select>
+              </div>
+              <div id="paneUnitsEdit" class="position-relative mt-3">
+                <label class="tx-13 d-block mg-b-7 text-secondary">Applicable units:</label>
+                <select id="selectUnitsEdit" multiple>
+                  <option></option>
+                  <option value="all">All units</option>
+                  <option value="1321" selected>1321</option>
+                  <option value="1322" selected>1322</option>
+                  <option value="1323">1323</option>
+                  <option value="1324">1324</option>
+                  <option value="1325">1325</option>
+                </select>
+              </div>
+            </div>
+            <div class="d-flex align-items-center mt-2">
+              <div id="switcher1Edit" data-alert="#alert1Edit" class="form-switcher"></div>
+              <span class="pl-2">Use this question for all properties</span>
+            </div>
+            <div id="alert1Edit" data-switcher="#switcher1Edit" class="alert alert-primary mt-2 d-none">
+              <span class="mr-auto">Are you sure you want to use this question on every property?</span> [ <a href="" class="link link-yes">Yes</a> ][ <a href="" class="link link-no">No</a> ]</div>
+          </div><!-- modal-body -->
+          <div class="modal-footer pd-x-20-f pd-b-20-f pd-t-0-f">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Save changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-delete" id="modalConfirmDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body pd-20-f">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+            <h6 class="modal-title tx-16-f mb-2">Confirm Delete</h6>
+            <p class="modal-text tx-14-f mb-0">Are you sure you want to remove this question?</p>
+          </div>
+          <div class="modal-footer pd-x-20-f pd-b-20-f pd-t-0-f border-0">
+            <button type="button" class="btn btn-sm btn-white px-3 m-0" data-dismiss="modal">No</button>
+            <button type="button" class="btn btn-sm btn-danger px-3 m-0 ml-2" data-dismiss="modal">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-delete" id="modalAllPropertyOn" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body pd-20-f">
+            <p class="modal-text tx-14-f mb-0">Are you sure you want to use this question on every property?</p>
+          </div>
+          <div class="modal-footer pd-x-20-f pd-b-20-f pd-t-0-f border-0">
+            <button type="button" class="btn btn-sm btn-white btn-no px-3 m-0">No</button>
+            <button type="button" class="btn btn-sm btn-danger px-3 m-0 ml-2" data-dismiss="modal">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-delete" id="modalAllPropertyOff" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body pd-20-f">
+            <p class="modal-text tx-14-f mb-0">If you turn this off, this question will be removed from all other properties. Are you sure you want to do that?</p>
+          </div>
+          <div class="modal-footer pd-x-20-f pd-b-20-f pd-t-0-f border-0">
+            <button type="button" class="btn btn-sm btn-white btn-no px-3 m-0">No</button>
+            <button type="button" class="btn btn-sm btn-danger px-3 m-0 ml-2" data-dismiss="modal">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/site.js"></script>
+    <script>
+      $(function() {
+        'use strict'
+
+        // Add
+        $('#questionCategory').on('change', function(e){
+          var val = $(this).val();
+          if(val == 'units') $('#formUnit').removeClass('d-none');
+          else $('#formUnit').addClass('d-none');
+
+          if(val == 'property') {
+             $('#subProperty').removeClass('d-none');
+             $('#subProperty').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'neighborhood') {
+             $('#subNeighborhood').removeClass('d-none');
+             $('#subNeighborhood').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'amenities') {
+             $('#subAmenities').removeClass('d-none');
+             $('#subAmenities').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'leasing') {
+             $('#subLeasing').removeClass('d-none');
+             $('#subLeasing').siblings('.col-sub').addClass('d-none');
+          } else {
+            $('.col-sub').addClass('d-none');
+          }
+        });
+
+        $('#selectUnitTypes').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select unit types',
+          width: '100%',
+          dropdownParent: $('#paneUnitTypes')
+        });
+
+        $('#selectFloorPlans').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select floor plans',
+          width: '100%',
+          dropdownParent: $('#paneFloorPlan')
+        });
+
+        $('#selectUnits').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select units',
+          width: '100%',
+          dropdownParent: $('#paneUnits')
+        });
+
+        $('#selectFloorPlans').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+        $('#selectUnits').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+
+        // Edit
+        $('#questionCategoryEdit').on('change', function(e){
+          var val = $(this).val();
+          if(val == 'units') $('#formUnitEdit').removeClass('d-none');
+          else $('#formUnitEdit').addClass('d-none');
+
+          if(val == 'property') {
+             $('#subPropertyEdit').removeClass('d-none');
+             $('#subPropertyEdit').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'neighborhood') {
+             $('#subNeighborhoodEdit').removeClass('d-none');
+             $('#subNeighborhoodEdit').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'amenities') {
+             $('#subAmenitiesEdit').removeClass('d-none');
+             $('#subAmenitiesEdit').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'leasing') {
+             $('#subLeasingEdit').removeClass('d-none');
+             $('#subLeasingEdit').siblings('.col-sub').addClass('d-none');
+          } else {
+            $('.col-sub').addClass('d-none');
+          }
+        });
+
+        $('#selectUnitTypesEdit').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select unit types',
+          width: '100%',
+          dropdownParent: $('#paneUnitTypesEdit')
+        });
+
+        $('#selectFloorPlansEdit').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select floor plans',
+          width: '100%',
+          dropdownParent: $('#paneFloorPlanEdit')
+        });
+
+        $('#selectUnitsEdit').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select units',
+          width: '100%',
+          dropdownParent: $('#paneUnitsEdit')
+        });
+
+        $('#selectFloorPlansEdit').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+        $('#selectUnitsEdit').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+        //------------------------------------------------
+
+        $('.form-switcher').bind('click', function(e) {
+          var alert = $(this).attr('data-alert');
+          var id = $(this).attr('id');
+
+          if(id == 'switcher1') {
+            if($(this).hasClass('inactive')) $(alert).removeClass('d-none');
+            else $(alert).addClass('d-none');
+          }
+
+          if(id == 'switcher1Edit') {
+            if(!$(this).hasClass('inactive')) $(alert).removeClass('d-none');
+            else $(alert).addClass('d-none');
+          }
+        });
+
+        //----------------------------------------------
+
+        $('.link-yes').on('click', function(e){
+          e.preventDefault();
+          $(this).closest('.alert').addClass('d-none');
+        });
+
+        $('.link-no').on('click', function(e){
+          e.preventDefault();
+
+          var switcher = $(this).closest('.alert').attr('data-switcher');
+          console.log(switcher);
+          $(this).closest('.alert').addClass('d-none');
+
+          if(switcher == '#switcher1') $(switcher).addClass('inactive');
+          else $(switcher).removeClass('inactive');
+
+          if(switcher == '#switcher1Edit') $(switcher).removeClass('inactive');
+          else $(switcher).addClass('inactive');
+        });
+
+        $('.question-wrapper').on('click', function(e){
+          $(this).parent().addClass('editing');
+
+          $(this).closest('tr').siblings().find('.editing').removeClass('editing');
+        });
+
+        $('.nav-edit .icon').on('click', function(e){
+          e.preventDefault();
+
+          $(this).closest('.editing').removeClass('editing');
+        });
+
+        $('.form-switcher-main').bind('click', function(e) {
+          var id = $(this).attr('id');
+
+          if($(this).hasClass('inactive')) {
+            $('#modalAllPropertyOn').modal('show');
+            $('#modalAllPropertyOn .btn-no').attr('data-switcher', id);
+
+          } else {
+            $('#modalAllPropertyOff').modal('show');
+            $('#modalAllPropertyOff .btn-no').attr('data-switcher', id);
+
+          }
+        });
+
+        $('.btn-no').on('click', function(e){
+          e.preventDefault();
+
+          var id = $(this).attr('data-switcher');
+          $('#'+id).toggleClass('inactive');
+
+          $(this).closest('.modal').modal('hide');
+        });
+
+      });
+    </script>
+  </body>
+</html>

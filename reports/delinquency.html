@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-workforce">
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="mg-b-8"><h3 class="content-title mg-b-0">Delinquency AI</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-25">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>May 5, 2025 - May 9, 2025</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">4 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>Today</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Today</a>
+                  <a href="" class="dropdown-item">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="content-body">
+
+          <div class="card card-dashboard h-100">
+            <div class="card-body">
+              <h5 class="tx-16 text-dark tx-semibold mg-b-8 lh-1">Community Metrics</h5>
+              <p class="tx-14 lh-4 op-8 mg-b-40">Measures used to assess the health, engagement, growth, and overall performance of a community.</p>
+
+              <div class="row no-gutters mb-3">
+                <div class="col-3 d-flex flex-column position-relative pd-r-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Total Outstanding Balance</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Measures total delinquent rent dollars, highlighting revenue at risk portfolio‑wide.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">$9,300</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">2.8%</span>
+                    </div>
+                  </div>
+                  <div class="d-none align-items-center">
+                    <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                    <span class="tx-sans tx-12 text-success">0.1%</span>
+                    <span class="tx-12 op-6 ml-1">vs last week</span>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Average Delinquent Balance</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Calculates the mean overdue amount per resident to forecast recovery potential and payment‑plan needs.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">$1,860</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">1.2%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Total Residents Delinquent</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Shows the number of residents with overdue balances, signaling overall community health and trend.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">5</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-l-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Percentage of Residents Delinquent</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Shows what share of residents are overdue, benchmarking portfolio risk and revealing early‑warning shifts.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">1.8%</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">2.1%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-100 mb-5"></div>
+                <div class="col-3 d-flex flex-column position-relative pd-r-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">30-Day Cure Rate</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Reports the percent of balances cleared within thirty days to indicate intervention effectiveness.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">70%</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">2.5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Outstanding Promised Amount</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Totals dollars residents have promised to pay, showing cash likely to arrive soon.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">$4,200</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.3%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Forecasted Month-End Delinquency</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Predicts outstanding balances at month end to enable proactive cash planning and resource allocation.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">$6,725</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.1%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-l-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Late Rent Charges</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Measures dollars billed as late fees, quantifying penalty revenue and resident friction.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">$300</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.8%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-dashboard mt-3">
+            <div class="card-body">
+              <h5 class="tx-16 text-dark tx-semibold mg-b-8 lh-1">Resident Metrics</h5>
+              <p class="tx-14 lh-4 op-8 mg-b-40">Data points used to evaluate the behaviors, needs, satisfaction, and engagement levels of individuals living within a specific residential community.</p>
+
+              <div class="row no-gutters mb-3">
+                <div class="col-3 d-flex flex-column position-relative pd-r-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Delinquent Residents</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Counts units with past‑due balances, revealing the breadth of delinquency across the portfolio.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">5</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">35%</span>
+                    </div>
+                  </div>
+                  <div class="d-none align-items-center">
+                    <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                    <span class="tx-sans tx-12 text-success">0.1%</span>
+                    <span class="tx-12 op-6 ml-1">vs last week</span>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">On-Time Residents</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Counts units paying rent on schedule, highlighting the proportion of compliant residents.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">295</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">1.5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Residents Needing Agent Attention</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Identifies residents needing manual follow‑up, focusing agents on the highest‑priority cases.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">2</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Unresponsive Residents</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Counts residents ignoring outreach attempts, flagging accounts that may need escalated tactics.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">2</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-100 mb-5"></div>
+                <div class="col-3 d-flex flex-column position-relative pd-r-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Residents Invalid Contact Info</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Counts residents with unreachable contact details to ensure data quality for successful collections.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">1</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.1%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-l-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Residents Promise To Pay</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Counts residents who agreed to payment promises, forecasting near‑term cash inflows.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">3</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">3.2%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-dashboard mt-3">
+            <div class="card-body">
+              <h5 class="tx-16 text-dark tx-semibold mg-b-8 lh-1">AI Metrics</h5>
+              <p class="tx-14 lh-4 op-8 mg-b-40">AI metrics provide quantifiable measurements for assessing performance, risks and impact.</p>
+
+              <div class="row no-gutters mb-3">
+                <div class="col d-flex flex-column position-relative pd-r-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Hand-Off Rate</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Measures the percentage of conversations escalated from AI to agents to optimize automation scope and staffing.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">12%</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">1.5%</span>
+                    </div>
+                  </div>
+                  <div class="d-none align-items-center">
+                    <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                    <span class="tx-sans tx-12 text-success">0.1%</span>
+                    <span class="tx-12 op-6 ml-1">vs last week</span>
+                  </div>
+                </div>
+                <div class="col d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Rent Collected</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Totals dollars recovered through AI‑driven payments, proving AI effectiveness and ROI.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">$7,210</p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.3%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-4 d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Automated Communications (Email, SMS, Calls)</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Counts Union AI outreach events across email, SMS, and calls to gauge workload volume and refine channel mix">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">80 <span class="tx-16-f">emails</span> <span class="tx-light op-4">/</span> 38 <span class="tx-16-f">sms</span> <span class="tx-light op-4">/</span> 15 <span class="tx-16-f">calls</span></p>
+                    <div class="d-flex align-items-center text-success tx-semibold tx-sans ls--0-5 ml-1">
+                      <i class="ri-arrow-right-up-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col d-flex flex-column position-relative border-left pd-x-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Time Savings (Delinquency Related)</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Aggregates agent hours avoided thanks to AI handling delinquency tasks, quantifying operational efficiency.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">129 <span class="tx-16-f">hours</span></p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-1">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.5%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="w-100 mb-5"></div>
+                <div class="col-4 d-flex flex-column position-relative pd-r-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Conversations Automated (Delinquency Related)</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Shows the percentage of delinquency conversations fully handled by AI, highlighting automation coverage and remaining manual workload.">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">92%</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">0.1%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-3 d-flex flex-column position-relative border-left pd-l-25-f">
+                  <span class="d-flex tx-14 op-8 mb-2">
+                    <span class="d-block pd-b-2">Delinquency Rate Improvement</span>
+                    <span class="d-block ml-2 op-5 relative" data-toggle="tooltip" data-title="Tracks the change in overall delinquency rate versus baseline to measure long‑term program effectiveness and financial benefit">
+                      <i class="ri-information-2-fill tx-16 lh-1"></i>
+                    </span>
+                  </span>
+                  <div class="d-flex align-items-end mb-1">
+                    <p class="tx-28 tx-numeric text-dark lh-1 ls--1 mb-0">2.5%</p>
+                    <div class="d-flex align-items-center text-danger tx-semibold tx-sans ls--0-5 ml-1 pd-b-2">
+                      <i class="ri-arrow-right-down-line tx-16 lh-1"></i>
+                      <span class="tx-12">1.2%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <br><br><br>
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(function(){
+        'use strict';
+
+
+        ////// Agent Availability //////
+        var optionAgentAvailability = {
+          series: [{
+            name: 'Chat (%)',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Calls (%)',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1', '#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '35%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 100,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartAgentAvailability = new ApexCharts(document.querySelector('#chartAgentAvailability'), optionAgentAvailability);
+        chartAgentAvailability.render();
+
+        ////// Engagement Rate //////
+        var optionEngagementRate = {
+          series: [{
+            name: 'Response Rate',
+            data: [27, 33, 52, 35, 48, 56, 49]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#0168fa', '#38bdf8', '#ef4444'],
+          plotOptions: {
+            bar: {
+              columnWidth: '30%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 100,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartEngagementRate = new ApexCharts(document.querySelector('#chartEngagementRate'), optionEngagementRate);
+        chartEngagementRate.render();
+
+        ///// Transfer Rate /////
+        var optionTransferRate = {
+          series: [{
+            name: 'Transferred Calls',
+            data: [5, 8, 6, 9, 7, 3, 12]
+          }],
+          chart: {
+            type: 'bar',
+            height: 100,
+            parentHeightOffset: 0,
+            toolbar: { show: false },
+            sparkline: { enabled: true }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#3b82f6'],
+          plotOptions: {
+            bar: {
+              columnWidth: '65%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            show: false,
+            max: 20,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartTransferRate = new ApexCharts(document.querySelector('#chartTransferRate'), optionTransferRate);
+        chartTransferRate.render();
+
+        ///// Answer Rate /////
+        var optionAnswerRate = {
+          series: [{
+            name: 'Answered Calls',
+            data: [14, 9, 7, 3, 12, 5, 8]
+          }],
+          chart: {
+            type: 'bar',
+            height: 100,
+            parentHeightOffset: 0,
+            toolbar: { show: false },
+            sparkline: { enabled: true }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#22c55e'],
+          plotOptions: {
+            bar: {
+              columnWidth: '65%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            show: false,
+            max: 20,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartAnswerRate = new ApexCharts(document.querySelector('#chartAnswerRate'), optionAnswerRate);
+        chartAnswerRate.render();
+
+
+        ////// Worked Leads //////
+        var optionWorkedLeads = {
+          series: [{
+            name: 'Worked Leads',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Unworked Leads',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1', '#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '40%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartWorkedLeads = new ApexCharts(document.querySelector('#chartWorkedLeads'), optionWorkedLeads);
+        chartWorkedLeads.render();
+
+        ////// Unworked Leads //////
+        var optionUnworkedLeads = {
+          series: [{
+            name: 'Unworked Leads',
+            data: [7, 3, 12, 5, 8, 6, 9]
+          }],
+          chart: {
+            type: 'bar',
+            height: 140,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#ec4899'],
+          plotOptions: {
+            bar: {
+              columnWidth: '45%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 30,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartUnworkedLeads = new ApexCharts(document.querySelector('#chartUnworkedLeads'), optionUnworkedLeads);
+        chartUnworkedLeads.render();
+
+        ////// Volume Trends //////
+        var optionVolumeTrends = {
+          series: [{
+            name: 'Volume Trends',
+            data: [7, 3, 12, 5, 8, 6, 9]
+          }],
+          chart: {
+            type: 'bar',
+            height: 100,
+            parentHeightOffset: 0,
+            toolbar: { show: false },
+            sparkline: { enabled: true }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#8b5cf6'],
+          plotOptions: {
+            bar: {
+              columnWidth: '65%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            show: false,
+            max: 20,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartVolumeTrends = new ApexCharts(document.querySelector('#chartVolumeTrends'), optionVolumeTrends);
+        chartVolumeTrends.render();
+
+        ////// SMS Conversations //////
+        var optionSMSConvo = {
+          series: [{
+            name: 'Prospects',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Residents',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1', '#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '35%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartSMSConvo = new ApexCharts(document.querySelector('#chartSMSConvo'), optionSMSConvo);
+        chartSMSConvo.render();
+
+
+        ////// SMS Response //////
+        var optionSMSResponse = {
+          series: [{
+            name: 'Received',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Respond',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#22c55e', '#0ea5e9'],
+          plotOptions: {
+            bar: {
+              columnWidth: '35%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartSMSResponse = new ApexCharts(document.querySelector('#chartSMSResponse'), optionSMSResponse);
+        chartSMSResponse.render();
+
+
+        ////// Active Leads //////
+        var optionActiveLeads = {
+          series: [{
+            name: 'Active Leads',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#2563eb'],
+          plotOptions: {
+            bar: {
+              columnWidth: '25%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartActiveLeads = new ApexCharts(document.querySelector('#chartActiveLeads'), optionActiveLeads);
+        chartActiveLeads.render();
+
+
+        ////// Live Chat //////
+        var optionLiveChat = {
+          series: [{
+            name: 'Active Leads',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#7c3aed'],
+          plotOptions: {
+            bar: {
+              columnWidth: '28%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartLiveChat = new ApexCharts(document.querySelector('#chartLiveChat'), optionLiveChat);
+        chartLiveChat.render();
+
+
+        ////// Scheduled Tours //////
+        var optionScheduled = {
+          series: [{
+            name: 'Scheduled',
+            data: [27, 33, 52, 35, 48, 56, 49]
+          },{
+            name: 'Completed',
+            data: [10, 23, 32, 34, 27, 20, 18]
+          },{
+            name: 'Leases Signed',
+            data: [20, 30, 35, 15, 25, 50, 40]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#f472b6','#818cf8','#38bdf8'],
+          plotOptions: {
+            bar: {
+              columnWidth: '60%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartScheduled = new ApexCharts(document.querySelector('#chartScheduled'), optionScheduled);
+        chartScheduled.render();
+
+
+
+        /////////////////
+
+        $('#linkRespondedTime').on('click', function(e){
+          e.preventDefault();
+
+          $('#dropdownMenuResponse').toggleClass('show');
+        });
+
+
+        // Responded time dropdown
+        $('#dropdownMenuResponse .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          var dropdownItemText = $(this).text();
+          var dropdownTarget = $(this).attr('href');
+
+          $('#linkRespondedTime').text(dropdownItemText); // updating value
+          $('#dropdownMenuResponse').removeClass('show'); // closing dropdown
+
+          $(dropdownTarget).removeClass('d-none').siblings().addClass('d-none');
+        });
+
+      });
+    </script>
+  </body>
+</html>

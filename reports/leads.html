@@ -1,0 +1,2213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative">
+        <div class="mg-b-15"><h3 class="content-title mg-b-0">Leads</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-35">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Apr 01 - Apr 22, 2023</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">25 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This week</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item disabled">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-4 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Compare to</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-pie-chart-line"></i> <span>Overall</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Overall</a>
+                  <a href="" class="dropdown-item">Performance</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-bar-chart-fill"></i> <span>Overview Reports</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" data-value="overview" class="dropdown-item disabled">Overview Reports</a>
+                  <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                  <a href="" data-value="operations" class="dropdown-item d-none">Operations Reports</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="row row-sm mb-5">
+          <div class="col-9">
+            <div id="cardTotalLeads" class="card card-reports cursor-pointer">
+              <div class="card-body">
+                <div class="inbound-group">
+                  <div class="inbound-item">
+                    <h4 class="card-value mb-2">200<small class="tx-14 text-muted tx-normal ml-1">40%</small></h4>
+                    <label><span class="square bg-primary"></span> Active Leads</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h4 class="card-value mb-2">100<small class="tx-14 text-muted tx-normal ml-1">20%</small></h4>
+                    <label><span class="square bg-teal"></span> Inactive Leads</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h4 class="card-value mb-2">500</h4>
+                    <label>Total Leads</label>
+                  </div>
+                </div><!-- inbound-group -->
+                <div class="progress progress-inbound ht-20 mt-4">
+                  <div class="progress-bar" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">40%</div>
+                  <div class="progress-bar bg-teal" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">20%</div>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-3">
+            <div class="card card-reports h-100">
+              <div class="card-body d-flex flex-column align-items-center">
+                <h2 class="card-value mb-2">73 min</h2>
+                <label class="d-block mb-1 tx-medium tx-15">Avg. Agent Response Time to Lead</label>
+                <span class="tx-13 text-secondary">See how long it takes agents to respond to leads.</span>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div id="colActiveLeads" class="col-12 mg-t-20 d-none">
+            <div class="card card-reports">
+              <div class="card-header d-flex align-items-center justify-content-between">
+                <h6 class="tx-15 mb-0">Active Leads</h6>
+                <a href="" class="d-flex"><i class="ri-download-2-line mr-1"></i> Download</a>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-reports mb-0">
+                  <thead>
+                    <tr>
+                      <th><span class="sort">Name</span></th>
+                      <th><span class="sort">Email</span></th>
+                      <th><span class="sort">Property</span></th>
+                      <th><span class="sort">Source</span></th>
+                      <th><span class="sort">Created</span></th>
+                      <th><span class="sort">Acquisition Date</span></th>
+                      <th><span class="sort">Engagement Date</span></th>
+                      <th><span class="sort">Property Team Owner</span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><a href="" class="tx-medium">Madison Walton</a></td>
+                      <td>madisonwalton@gmail.com</td>
+                      <td>San Cervantes</td>
+                      <td>Drive-by/Walk-in</td>
+                      <td>Feb 25, 2023 5:04 PM</td>
+                      <td>Feb 25, 2023 5:04 PM</td>
+                      <td>Feb 27, 2023 12:22 PM</td>
+                      <td>Brandon Davidson</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Marrisa Pullen</a></td>
+                      <td>evelyfae@icloud.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 25, 2023 10:14 PM</td>
+                      <td>Feb 25, 2023 10:14 PM</td>
+                      <td>Feb 27, 2023 8:51 AM</td>
+                      <td>Brandon Davidson</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Deanna McCann</a></td>
+                      <td>dcmj71@yahoo.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 25, 2023 11:57 PM</td>
+                      <td>Feb 27, 2023 9:52 PM</td>
+                      <td>Feb 27, 2023 11:51 AM</td>
+                      <td>Brandon Davidson</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Ashley Cook</a></td>
+                      <td>ashlylynncook15@gmail.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 26, 2023 12:50 PM</td>
+                      <td>Feb 26, 2023 1:08 PM</td>
+                      <td>Feb 27, 2023 12:50 PM</td>
+                      <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Alexander Ochoa</a></td>
+                      <td>alexscottava182@gmail.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 26, 2023 1:04 PM</td>
+                      <td>Feb 26, 2023 1:05 PM</td>
+                      <td>Feb 27, 2023 8:53 AM</td>
+                      <td>Brandon Davidson</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Augustine Ayze</a></td>
+                      <td>augustayze@gmail.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 26, 2023 4:40 PM</td>
+                      <td>Feb 26, 2023 4:40 PM</td>
+                      <td>Feb 27, 2023 8:54 AM</td>
+                      <td>Brandon Davidson</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Sharay Williams</a></td>
+                      <td>raynicole09@gmail.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 26, 2023 6:49 PM</td>
+                      <td>Feb 26, 2023 6:49 PM</td>
+                      <td>Mar 1, 2023 10:57 AM</td>
+                      <td>Crystal Davis</td>
+                    </tr>
+                    <tr>
+                      <td><a href="" class="tx-medium">Deeksha Krishna Prasad Shetty</a></td>
+                      <td>deekshashetty275@gmail.com</td>
+                      <td>San Cervantes</td>
+                      <td>Mark-Taylor.com</td>
+                      <td>Feb 27, 2023 7:20 AM</td>
+                      <td>Feb 28, 2023 9:43 PM</td>
+                      <td>Mar 1, 2023 9:57 AM</td>
+                      <td>Brandon Davidson</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-body">
+                <h2 class="card-value mb-2">5 days</h2>
+                <label class="tx-15 d-block mb-1 tx-medium">Avg. Prospect Response Time to Agent Follow-Up</label>
+                <p class="tx-13 text-secondary mb-4">See how long it takes prospects to respond back to agents.</p>
+
+                <div class="inbound-group inbound-group-compact">
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">2 days</h5>
+                    <label class="text-secondary">Text</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">5 days</h5>
+                    <label class="text-secondary">Email</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">8 days</h5>
+                    <label class="text-secondary">Call</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">6 days</h5>
+                    <label class="text-secondary">1st Follow-Up</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">4 days</h5>
+                    <label class="text-secondary">2nd Follow-Up</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">5 days</h5>
+                    <label class="text-secondary">3rd Follow-Up</label>
+                  </div>
+                </div><!-- inbound-group -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-body d-flex flex-column">
+                <h2 class="card-value mb-2">15 min</h2>
+                <label class="tx-15 d-block mb-4 tx-medium">Avg. Time Spent on Worked Lead</label>
+
+                <div class="inbound-group inbound-group-compact mt-auto">
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">20 min</h5>
+                    <label class="text-secondary">Text</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">15 min</h5>
+                    <label class="text-secondary">Email</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">10 min</h5>
+                    <label class="text-secondary">Call</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">25 min</h5>
+                    <label class="text-secondary">1st Follow-Up</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">10 min</h5>
+                    <label class="text-secondary">2nd Follow-Up</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h5 class="card-value mb-1">5 min</h5>
+                    <label class="text-secondary">3rd Follow-Up</label>
+                  </div>
+                </div><!-- inbound-group -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-12 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-body">
+                <div class="inbound-group mb-5">
+                  <div class="inbound-item">
+                    <h4 class="card-value mb-1">150</h4>
+                    <label>Active Leads Worked</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h4 class="card-value mb-1">325</h4>
+                    <label>Follow-Ups</label>
+                  </div>
+                  <div class="inbound-item">
+                    <h4 class="card-value mb-1">2.2</h4>
+                    <label>Avg. Follow-Ups/Active Lead Worked</label>
+                  </div>
+                </div><!-- inbound-group -->
+
+                <div class="row">
+                  <div class="col-6">
+                    <div class="d-flex justify-content-between bd-b pb-3">
+                      <h6 class="tx-15 mb-0">Follow-Ups To Active Leads Worked By Channel - Total: 325</h6>
+                    </div>
+
+                    <div id="chart13" class="chart-one mb-2"></div>
+
+                    <h6 class="mb-3">Response Rate:</h6>
+                    <div class="inbound-group">
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">80%</h5>
+                        <label class="text-secondary">Text</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">50%</h5>
+                        <label class="text-secondary">Email</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">10%</h5>
+                        <label class="text-secondary">Call</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">30%</h5>
+                        <label class="text-secondary">Overall</label>
+                      </div>
+                    </div><!-- inbound-group -->
+                  </div><!-- col -->
+                  <div class="col-6">
+                    <div class="d-flex justify-content-between bd-b pb-3">
+                      <h6 class="tx-15 mb-0">Follow-Ups To Active Leads Worked By Follow-Up - Total: 325</h6>
+                    </div>
+
+                    <div id="chart14" class="chart-one mb-2"></div>
+
+                    <h6 class="mb-3">Response Rate:</h6>
+                    <div class="inbound-group">
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">70%</h5>
+                        <label class="text-secondary">1st Follow-Up</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">40%</h5>
+                        <label class="text-secondary">2nd Follow-Up</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">5%</h5>
+                        <label class="text-secondary">3rd Follow-Up</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">30%</h5>
+                        <label class="text-secondary">Overall</label>
+                      </div>
+                    </div><!-- inbound-group -->
+                  </div><!-- col -->
+                </div><!-- row -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between">
+                <h6 class="mb-0 tx-15">Follow-Ups to Active Leads Worked - Total: 325</h6>
+              </div><!-- card-header -->
+              <div class="card-body">
+                <nav class="nav nav-reports">
+                  <a href="#tabOverall1" data-toggle="tab" class="nav-link active">Overall</a>
+                  <a href="#tabChannel1" data-toggle="tab" class="nav-link">By Channel</a>
+                  <a href="#tabFollowup1" data-toggle="tab" class="nav-link">By Follow-Up #</a>
+                </nav>
+
+                <div class="tab-content">
+                  <div id="tabOverall1" class="tab-pane active show">
+                    <div id="chartOne" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                  <div id="tabChannel1" class="tab-pane">
+                    <div id="chartThree" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                  <div id="tabFollowup1" class="tab-pane">
+                    <div id="chartFour" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                </div><!-- tab-content -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between">
+                <h6 class="mb-0 tx-15">Time Spent on Active Leads Worked - Total: 2,250 min</h6>
+              </div><!-- card-header -->
+              <div class="card-body">
+                <nav class="nav nav-reports">
+                  <a href="#tabOverall2" data-toggle="tab" class="nav-link active">Overall</a>
+                  <a href="#tabChannel2" data-toggle="tab" class="nav-link">By Channel</a>
+                  <a href="#tabFollowup2" data-toggle="tab" class="nav-link">By Follow-Up #</a>
+                </nav>
+
+                <div class="tab-content">
+                  <div id="tabOverall2" class="tab-pane active show">
+                    <div id="chartTwo" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                  <div id="tabChannel2" class="tab-pane">
+                    <div id="chartFive" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                  <div id="tabFollowup2" class="tab-pane">
+                    <div id="chartSix" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                </div><!-- tab-content -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between">
+                <h6 class="mb-0 tx-15"># of Active Leads Worked - Total: 150</h6>
+              </div><!-- card-header -->
+              <div class="card-body pt-0">
+                <div id="chartSeven" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header">
+                <h6 class="mb-0 tx-15"># Active Leads, # of Follow-Ups to Active Leads and Ratio of Follow-Ups to Active Leads</h6>
+              </div><!-- card-header -->
+              <div class="card-body pt-0">
+                <div id="chartEight" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-header d-flex justify-content-between">
+                <h6 class="mb-0 tx-15">Lead Sources - Total Leads: 500</h6>
+              </div><!-- card-header -->
+              <div class="card-body">
+                <div class="row row-sm align-items-center">
+                  <div class="col-5">
+                    <ul class="list-group list-group-lead">
+                      <li class="list-group-item"><span class="square bg-primary"></span><span>Email</span><span>100</span><span>20%</span></li>
+                      <li class="list-group-item"><span class="square bg-success"></span><span>Call</span><span>200</span><span>40%</span></li>
+                      <li class="list-group-item"><span class="square bg-info"></span><span>Hobbes</span><span>25</span><span>5%</span></li>
+                      <li class="list-group-item"><span class="square bg-pink"></span><span>Chat</span><span>25</span><span>5%</span></li>
+                      <li class="list-group-item"><span class="square bg-indigo"></span><span>Text</span><span>150</span><span>30%</span></li>
+                    </ul>
+                  </div>
+                  <div class="col-7">
+                    <div class="d-flex justify-content-center">
+                      <div id="chartNine" class="chart-one"></div>
+                    </div>
+                  </div><!-- col -->
+                </div><!-- row -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-header d-flex justify-content-between">
+                <h6 class="mb-0 tx-15">Avg. Agent Response Time to Lead - Overall: 73 min</h6>
+              </div><!-- card-header -->
+              <div class="card-body pt-0">
+                <div id="chartTen" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between">
+                <h6 class="mb-0 tx-15">Avg. Prospect Response Time to Agent Follow-Up - Overall: 5 days</h6>
+              </div><!-- card-header -->
+              <div class="card-body">
+                <nav class="nav nav-reports">
+                  <a href="#tabChannel" data-toggle="tab" class="nav-link active">By Channel</a>
+                  <a href="#tabFollowUp" data-toggle="tab" class="nav-link">By Follow-Up #</a>
+                </nav>
+
+                <div class="tab-content">
+                  <div id="tabChannel" class="tab-pane active show">
+                    <div id="chartEleven" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                  <div id="tabFollowUp" class="tab-pane">
+                    <div id="chartTwelve" class="chart-one"></div>
+                  </div><!-- tab-pane -->
+                </div><!-- tab-content -->
+
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+        </div><!-- row -->
+
+        <h5 class="tx-16 text-dark tx-semibold mg-b-25 bd-b pd-b-10">Agent Productivity</h5>
+        <div class="row row-sm">
+          <div class="col-6">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 tx-15">Active Leads Worked, Follow-Ups to Active Leads Worked and Ratio</h6>
+                <div class="dropdown dropdown-reports">
+                  <a href="" class="dropdown-link tx-15" data-toggle="dropdown"><span>All Agents</span></a>
+                  <div class="dropdown-menu">
+                    <a href="#allAgents" class="dropdown-item active">All Agents</a>
+                    <a href="#userShendi" class="dropdown-item">Shendi</a>
+                    <a href="#userCass" class="dropdown-item">Cass</a>
+                    <a href="#userSmo" class="dropdown-item">S'mo</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-header -->
+              <div class="card-body">
+                <div id="allAgents">
+                  <nav class="nav nav-reports">
+                    <a href="#tabOverall3" data-toggle="tab" class="nav-link active">Overall</a>
+                    <a href="#tabActiveLeads" data-toggle="tab" class="nav-link">Active Leads Worked</a>
+                    <a href="#tabFollowup3" data-toggle="tab" class="nav-link">Follow-Ups To Active Leads Worked</a>
+                  </nav>
+
+                  <div class="tab-content">
+                    <div id="tabOverall3" class="tab-pane active show">
+                      <div id="chart15" class="chart-one"></div>
+                    </div><!-- tab-pane -->
+                    <div id="tabActiveLeads" class="tab-pane">
+                      <div id="chart16" class="chart-one"></div>
+                    </div><!-- tab-pane -->
+                    <div id="tabFollowup3" class="tab-pane">
+                      <div id="chart17" class="chart-one"></div>
+                    </div><!-- tab-pane -->
+                  </div><!-- tab-content -->
+                </div><!-- tab-pane -->
+                <div id="userShendi" class="d-none">
+                  <div id="chart18" class="chart-one"></div>
+                </div><!-- tab-pane -->
+                <div id="userCass" class="d-none">
+                  <div id="chart19" class="chart-one"></div>
+                </div>
+                <div id="userSmo" class="d-none">
+                  <div id="chart20" class="chart-one"></div>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6">
+            <div class="card card-reports h-100">
+              <div class="card-header d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 tx-15">Time Spent Working Active Leads</h6>
+                <div class="dropdown dropdown-reports">
+                  <a href="" class="dropdown-link tx-15" data-toggle="dropdown"><span>All Agents</span></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="#allAgents2" class="dropdown-item active">All Agents</a>
+                    <a href="#userShendi2" class="dropdown-item">Shendi</a>
+                    <a href="#userCass2" class="dropdown-item">Cass</a>
+                    <a href="#userSmo2" class="dropdown-item">S'mo</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-header -->
+              <div class="card-body">
+                <div id="allAgents2">
+                  <div id="chart21" class="chart-one"></div>
+                </div>
+                <div id="userShendi2" class="d-none">
+                  <div id="chart22" class="chart-one"></div>
+                </div>
+                <div id="userCass2" class="d-none">
+                  <div id="chart23" class="chart-one"></div>
+                </div>
+                <div id="userSmo2" class="d-none">
+                  <div id="chart24" class="chart-one"></div>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-header d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 tx-15">Avg. Time Spent/Active Lead Worked</h6>
+                <div class="dropdown dropdown-reports">
+                  <a href="" class="dropdown-link tx-15" data-toggle="dropdown"><span>Shendi</span></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="#userShendi3" class="dropdown-item">Shendi</a>
+                    <a href="#userCass3" class="dropdown-item">Cass</a>
+                    <a href="#userSmo3" class="dropdown-item">S'mo</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-header -->
+              <div class="card-body">
+                <div id="userShendi3">
+                  <div id="chart25" class="chart-one"></div>
+                </div>
+                <div id="userCass3" class="d-none">
+                  <div id="chart26" class="chart-one"></div>
+                </div>
+                <div id="userSmo3" class="d-none">
+                  <div id="chart27" class="chart-one"></div>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+        </div><!-- row -->
+
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use strict'
+
+      $('#cardTotalLeads').on('click', function(){
+        $('#colActiveLeads').toggleClass('d-none');
+      });
+
+      $('.dropdown-reports .dropdown-item').on('click', function(e){
+        e.preventDefault();
+        var text = $(this).text();
+        var target = $(this).attr('href');
+
+        $(this).closest('.dropdown-reports').find('.dropdown-link span').text(text);
+        $(this).addClass('active').siblings().removeClass('active');
+
+        $(target).removeClass('d-none').siblings().addClass('d-none');
+      });
+
+      var optionOne = {
+        series: [{
+          data: [50, 40, 45, 55, 50, 35, 50]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 60,
+          tickAmount: 3
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartOne = new ApexCharts(document.querySelector('#chartOne'), optionOne);
+      chartOne.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionTwo = {
+        series: [{
+          data: [400, 350, 375, 400, 300, 200, 225]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 600,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartTwo = new ApexCharts(document.querySelector('#chartTwo'), optionTwo);
+      chartTwo.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionThree = {
+        series: [{
+          name: 'Text',
+          data: [30, 25, 10, 30, 10, 25, 20]
+        }, {
+          name: 'Email',
+          data: [20, 15, 10, 5, 10, 15, 25]
+        }, {
+          name: 'Call',
+          data: [15, 10, 5, 5, 10, 10, 20]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 80,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartThree = new ApexCharts(document.querySelector('#chartThree'), optionThree);
+      chartThree.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionFour = {
+        series: [{
+          name: '1st Follow-Up',
+          data: [30, 25, 20, 10, 25, 30, 10]
+        }, {
+          name: '2nd Follow-Up',
+          data: [10, 15, 25, 20, 10, 20, 25]
+        }, {
+          name: '3rd Follow-Up',
+          data: [10, 7, 3, 8, 2, 10, 10]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 80,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartFour = new ApexCharts(document.querySelector('#chartFour'), optionFour);
+      chartFour.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionFive = {
+        series: [{
+          name: 'Text',
+          data: [200, 150, 175, 250, 100, 75, 90]
+        }, {
+          name: 'Email',
+          data: [100, 75, 90, 50, 100, 25, 60]
+        }, {
+          name: 'Call',
+          data: [100, 125, 110, 100, 100, 100, 75]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 500,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartFive = new ApexCharts(document.querySelector('#chartFive'), optionFive);
+      chartFive.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionSix = {
+        series: [{
+          name: '1st Follow-Up',
+          data: [250, 100, 125, 200, 150, 100, 80]
+        }, {
+          name: '2nd Follow-Up',
+          data: [90, 150, 150, 150, 75, 50, 95]
+        }, {
+          name: '3rd Follow-Up',
+          data: [60, 100, 100, 50, 75, 50, 50]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 500,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartSix = new ApexCharts(document.querySelector('#chartSix'), optionSix);
+      chartSix.render();
+
+      /////////////////////////////////////////////////////////
+
+      var optionSeven = {
+        series: [{
+          data: [30, 25, 20, 15, 20, 20, 20]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 30,
+          tickAmount: 3
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartSeven = new ApexCharts(document.querySelector('#chartSeven'), optionSeven);
+      chartSeven.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionEight = {
+        series: [{
+          name: '# Active Leads Worked',
+          type: 'column',
+          data: [30, 25, 20, 15, 20, 20, 20]
+        }, {
+          name: '# of Follow-Ups to Active Leads',
+          type: 'column',
+          data: [50, 40, 45, 55, 50, 35, 50]
+        }, {
+          name: 'Ratio',
+          type: 'line',
+          data: [1.7, 1.6, 2.3, 3.7, 2.5, 1.8, 2.5]
+        }],
+        chart: {
+          type: 'line',
+          height: 305,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#e83e8c'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 2,
+          colors: ['transparent', 'transparent', '#e83e8c']
+        },
+        markers: {
+          size: 5,
+          strokeWidth: 1.5
+        },
+        yaxis: {
+          min: 0,
+          max: 60,
+          tickAmount: 3,
+          decimalsInFloat: false
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartEight = new ApexCharts(document.querySelector('#chartEight'), optionEight);
+      chartEight.render();
+
+      //////////////////////////////////////////
+
+      var optionNine = {
+        series: [20, 40, 5, 5, 30],
+        labels: ['Email', 'Call', 'Hobbes','Chat','Text'],
+        chart: {
+          type: 'donut',
+          height: 300
+        },
+        colors: ['#0168fa','#24ba7b', '#0dcaf0', '#e83e8c', '#6c4cd6'],
+        plotOptions: {
+          pie: {
+            donut: {
+              size: '50%',
+              labels: {
+                total: {
+                  showAlways: true
+                }
+              }
+            }
+          }
+        },
+        dataLabels: {
+          formatter: function(val) {
+            return Math.round((val/100) * 500);
+          }
+        },
+        legend: { show: false }
+      };
+
+      var chartNine = new ApexCharts(document.querySelector('#chartNine'), optionNine);
+      chartNine.render();
+
+      /////////////////////////////////////////////////
+
+      var optionTen = {
+        series: [{
+          name: 'Minutes',
+          data: [60, 65, 70, 90, 75, 70, 80]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          area: {
+
+          }
+        },
+        markers: {
+          size: 5
+        },
+        stroke: {
+          width: 2
+        },
+        yaxis: {
+          min: 0,
+          max: 150,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartTen = new ApexCharts(document.querySelector('#chartTen'), optionTen);
+      chartTen.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionEleven = {
+        series: [{
+          name: 'Text',
+          data: [1, 2, 2, 3, 2, 1, 2]
+        }, {
+          name: 'Email',
+          data: [3, 4, 5, 5, 6, 7, 3]
+        }, {
+          name: 'Call',
+          data: [8, 9, 7, 10, 9, 6, 8]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: false,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '80%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 3,
+          colors: ['transparent','transparent','transparent']
+        },
+        yaxis: {
+          max: 10,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartEleven = new ApexCharts(document.querySelector('#chartEleven'), optionEleven);
+      chartEleven.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionTwelve = {
+        series: [{
+          name: '1st Follow-Up',
+          data: [5, 5, 6, 5, 6, 6, 5]
+        }, {
+          name: '2nd Follow-Up',
+          data: [3, 5, 4, 6, 3, 4, 5]
+        }, {
+          name: '3rd Follow-Up',
+          data: [3, 4, 5, 7, 6, 6, 5]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: false,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '80%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 3,
+          colors: ['transparent','transparent','transparent']
+        },
+        yaxis: {
+          max: 8,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartTwelve = new ApexCharts(document.querySelector('#chartTwelve'), optionTwelve);
+      chartTwelve.render();
+
+      //////////////////////////////////////////////////////////////
+
+      var option13 = {
+        series: [{
+          data: [150, 100, 75]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '30%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 150,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Text', 'Email', 'Call']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart13 = new ApexCharts(document.querySelector('#chart13'), option13);
+      chart13.render();
+
+
+      var option14 = {
+        series: [{
+          data: [150, 125, 50]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '30%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 150,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['1st Follow-Up', '2nd Follow-Up', '3rd Follow-Up']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart14 = new ApexCharts(document.querySelector('#chart14'), option14);
+      chart14.render();
+
+      ////////////////////////////////////////////////////////////
+
+      var option15 = {
+        series: [{
+          name: 'Active Leads Worked',
+          type: 'column',
+          data: [70, 30, 50]
+        }, {
+          name: 'Follow-Ups to Active Leads Worked',
+          type: 'column',
+          data: [150, 75, 100]
+        }, {
+          name: 'Ratio',
+          type: 'line',
+          data: [2.1, 2.5, 2.0]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#e83e8c'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 2,
+          colors: ['transparent', 'transparent', '#e83e8c']
+        },
+        markers: {
+          size: 5,
+          strokeWidth: 1.5
+        },
+        yaxis: {
+          min: 0,
+          max: 150,
+          tickAmount: 3,
+          decimalsInFloat: false
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Shendi', 'Cass', 'S\'mo']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart15 = new ApexCharts(document.querySelector('#chart15'), option15);
+      chart15.render();
+
+      //////////////////////////////////////////////////
+
+      var option16 = {
+        series: [{
+          name: 'Shendi',
+          data: [10, 10, 10, 10, 10, 10, 10]
+        }, {
+          name: 'Cass',
+          data: [5, 3, 2, 7, 3, 5, 5]
+        }, {
+          name: 'S\'mo',
+          data: [8, 6, 6, 5, 10, 5, 10]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 25,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 }
+      };
+
+      var chart16 = new ApexCharts(document.querySelector('#chart16'), option16);
+      chart16.render();
+
+      ////////////////////////////////////////////////////////
+
+      var option17 = {
+        series: [{
+          name: 'Shendi',
+          data: [25, 20, 15, 30, 35, 15, 10]
+        }, {
+          name: 'Cass',
+          data: [7, 3, 10, 15, 12, 13, 15]
+        }, {
+          name: 'S\'mo',
+          data: [15, 20, 15, 12, 13, 15, 10]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 60,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 }
+      };
+
+      var chart17 = new ApexCharts(document.querySelector('#chart17'), option17);
+      chart17.render();
+
+      ////////////////////////////////////////////////////
+
+      var option18 = {
+        series: [{
+          name: '# Active Leads Worked',
+          type: 'column',
+          data: [10, 10, 10, 10, 10, 10, 10]
+        }, {
+          name: '# of Follow-Ups to Active Leads',
+          type: 'column',
+          data: [25, 20, 15, 30, 35, 15, 10]
+        }, {
+          name: 'Ratio',
+          type: 'line',
+          data: [2.5, 2.0, 1.5, 3.0, 3.5, 1.5, 1.0]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#e83e8c'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 2,
+          colors: ['transparent', 'transparent', '#e83e8c']
+        },
+        markers: {
+          size: 5,
+          strokeWidth: 1.5
+        },
+        yaxis: {
+          min: 0,
+          max: 40,
+          tickAmount: 4,
+          decimalsInFloat: false
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart18 = new ApexCharts(document.querySelector('#chart18'), option18);
+      chart18.render();
+
+      //////////////////////////////////////////////
+
+      var option19 = {
+        series: [{
+          name: '# Active Leads Worked',
+          type: 'column',
+          data: [5, 3, 2, 7, 3, 5, 5]
+        }, {
+          name: '# of Follow-Ups to Active Leads',
+          type: 'column',
+          data: [7, 3, 10, 15, 12, 13, 15]
+        }, {
+          name: 'Ratio',
+          type: 'line',
+          data: [1.4, 1.0, 5.0, 2.1, 4.0, 2.6, 3.0]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#e83e8c'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 2,
+          colors: ['transparent', 'transparent', '#e83e8c']
+        },
+        markers: {
+          size: 5,
+          strokeWidth: 1.5
+        },
+        yaxis: {
+          min: 0,
+          max: 40,
+          tickAmount: 4,
+          decimalsInFloat: false
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart19 = new ApexCharts(document.querySelector('#chart19'), option19);
+      chart19.render();
+
+      ///////////////////////////////////////////////
+
+      var option20 = {
+        series: [{
+          name: '# Active Leads Worked',
+          type: 'column',
+          data: [8, 6, 6, 5, 10, 5, 10]
+        }, {
+          name: '# of Follow-Ups to Active Leads',
+          type: 'column',
+          data: [15, 20, 15, 12, 13, 15, 10]
+        }, {
+          name: 'Ratio',
+          type: 'line',
+          data: [1.9, 3.3, 2.5, 2.4, 1.3, 3.0, 1.0]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#e83e8c'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: true,
+                style: {
+                  fontSize: '12px',
+                  fontWeight: 600
+                }
+              }
+            }
+          },
+        },
+        stroke: {
+          show: true,
+          width: 2,
+          colors: ['transparent', 'transparent', '#e83e8c']
+        },
+        markers: {
+          size: 5,
+          strokeWidth: 1.5
+        },
+        yaxis: {
+          min: 0,
+          max: 40,
+          tickAmount: 4,
+          decimalsInFloat: false
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart20 = new ApexCharts(document.querySelector('#chart20'), option20);
+      chart20.render();
+
+      //////////////////////////////////////////////
+
+      var option21 = {
+        series: [{
+          name: 'Shendi',
+          data: [150, 125, 100, 175, 100, 75, 75]
+        }, {
+          name: 'Cass',
+          data: [150, 100, 150, 125, 100, 50, 100]
+        }, {
+          name: 'S\'mo',
+          data: [100, 125, 125, 100, 100, 75, 50]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 400,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 }
+      };
+
+      var chart21 = new ApexCharts(document.querySelector('#chart21'), option21);
+      chart21.render();
+
+      //////////////////////////////////////////////
+
+      var option22 = {
+        series: [{
+          name: 'Shendi',
+          data: [150, 125, 100, 175, 100, 75, 75]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 400,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 }
+      };
+
+      var chart22 = new ApexCharts(document.querySelector('#chart22'), option22);
+      chart22.render();
+
+      //////////////////////////////////////////////
+
+      var option23 = {
+        series: [{
+          name: 'Cass',
+          data: [150, 100, 150, 125, 100, 50, 100]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#6c4cd6'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 400,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 }
+      };
+
+      var chart23 = new ApexCharts(document.querySelector('#chart23'), option23);
+      chart23.render();
+
+      //////////////////////////////////////////////
+
+      var option24 = {
+        series: [{
+          name: 'S\'mo',
+          data: [100, 125, 125, 100, 100, 75, 50]
+        }],
+        chart: {
+          type: 'bar',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 400,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 }
+      };
+
+      var chart24 = new ApexCharts(document.querySelector('#chart24'), option24);
+      chart24.render();
+
+      //////////////////////////////////////////////
+
+      var option25 = {
+        series: [{
+          name: 'Shendi',
+          data: [15, 13, 10, 18, 10, 8, 8]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        markers: { size: 5 },
+        stroke: { width: 2 },
+        yaxis: {
+          min: 0,
+          max: 100,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart25 = new ApexCharts(document.querySelector('#chart25'), option25);
+      chart25.render();
+
+      //////////////////////////////////////////////
+
+      var option26 = {
+        series: [{
+          name: 'Cass',
+          data: [30, 33, 75, 18, 33, 10, 20]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#6c4cd6'],
+        markers: { size: 5 },
+        stroke: { width: 2 },
+        yaxis: {
+          min: 0,
+          max: 100,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart26 = new ApexCharts(document.querySelector('#chart26'), option26);
+      chart26.render();
+
+      //////////////////////////////////////////////
+
+      var option27 = {
+        series: [{
+          name: 'S\'mo',
+          data: [13, 21, 21, 20, 10, 15, 5]
+        }],
+        chart: {
+          type: 'line',
+          height: 300,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0dcaf0'],
+        markers: { size: 5 },
+        stroke: { width: 2 },
+        yaxis: {
+          min: 0,
+          max: 100,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chart27 = new ApexCharts(document.querySelector('#chart27'), option27);
+      chart27.render();
+
+    </script>
+  </body>
+</html>

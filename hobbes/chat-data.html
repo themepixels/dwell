@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-pp pp-ai pp-show">
+
+    <div id="chatPanel1" class="pp-panel">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">San Sonoma averaged about <strong>125 calls</strong> per day over the last 30 days. There's a lot of day-to-day variability though. Do you want me to generate a report showing daily call volume?</div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">Yes, please.</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">No problem. You can get more detailed information at the report below, or I can try to help answer any follow-up questions. Note that the report will expire in 24 hours if you don't save it to your dashboard.</div>
+                </div><!-- card -->
+                <div class="d-flex align-items-center bg-gray-200 rounded pd-10 mg-t-10">
+                  <span class="tx-medium mr-auto pl-1">Report ready</span>
+                  <a href="" class="btn btn-primary btn-xs">View Report</a>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="chatPanel2" class="pp-panel d-none">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item pp-chat-typing">
+                <div class="response-typing ml-0">
+                  <div class="spinner">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce3"></div>
+                  </div><!-- spinner -->
+                </div><!-- response-typing -->
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="chatPanel3" class="pp-panel d-none">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">
+                    <p class="mb-2">I can get you that information, but i'll need to gather a significant amount of data to answer your question. It may take a little bit of time.</p>
+                    <p class="mb-2">You can close your chat window or navigate to other pages while we generate your report. We'll notify you when the report is ready.</p>
+                    <p class="mb-0">Note that the report will expire in 24 hours if you don't save it to your dashboard.</p>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+                <div class="d-flex align-items-center bg-gray-200 rounded pd-10 mg-t-10">
+                  <div class="lh-3 mr-auto pl-1"><span class="tx-medium">Working on your request</span><br>Step 1 of 5</div>
+                  <a href="" class="btn btn-secondary btn-xs">Cancel</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="chatPanel4" class="pp-panel d-none">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">
+                    <p class="mb-2">I can get you that information, but i'll need to gather a significant amount of data to answer your question. It may take a little bit of time.</p>
+                    <p class="mb-2">You can close your chat window or navigate to other pages while we generate your report. We'll notify you when the report is ready.</p>
+                    <p class="mb-0">Note that the report will expire in 24 hours if you don't save it to your dashboard.</p>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+                <div class="d-flex align-items-center bg-gray-200 rounded pd-10 mg-t-10">
+                  <div class="lh-3 mr-auto pl-1"><span class="tx-medium">Working on your request</span><br>Step 1 of 5</div>
+                  <a href="" class="btn btn-secondary btn-xs">Cancel</a>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">Also give me the number of calls from last year and the year before.</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">I'm still working on your previous request. I'll get to work on this one as soon as possible. You can also cancel your other report requests, and I'll start this one automatically.</div>
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="chatPanel5" class="pp-panel d-none">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">Sorry. I don't have access to the data I'd need to be able to answer your question. If you're interested in calls, emails, or text messages, I can pull that for you if you'd like.</div>
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="chatPanel6" class="pp-panel d-none">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">
+                    <p class="mb-2">I can get you that information, but i'll need to gather a significant amount of data to answer your question. It may take a little bit of time.</p>
+                    <p class="mb-2">You can close your chat window or navigate to other pages while we generate your report. We'll notify you when the report is ready.</p>
+                    <p class="mb-0">Note that the report will expire in 24 hours if you don't save it to your dashboard.</p>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+                <div class="d-flex align-items-center bg-gray-200 rounded pd-10 mg-t-10">
+                  <div class="lh-3 mr-auto pl-1"><span class="tx-medium">Working on your request</span><br>Step 2 of 5</div>
+                  <a href="" class="btn btn-secondary btn-xs">Cancel</a>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">
+                    <p class="mb-2">This is taking a little longe than expected. Sorry about that. I'm still working on it though.</p>
+                    <p class="mb-0">Feel free to work on other tasks while you wait. I'll notify you when your report is ready.</p>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div id="chatPanel7" class="pp-panel d-none">
+      <div class="pp-header">
+        <span class="tx-16 tx-sans">Hobbes (AI Assistant)</span>
+        <a href="" class="pp-close"><i class="ri-close-fill"></i></a>
+      </div><!-- pp-header -->
+      <div class="pp-body">
+
+        <div class="pp-content show">
+          <div class="pp-chat-wrapper ai-assistant">
+            <ul class="pp-chat-group">
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body">
+                    <h6 class="">Good Morning, Patrick</h6>
+                    <span class="op-8">What can I help you with today?</span>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">About how many calls does the San Sonoma property get each day?</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">San Sonoma averaged about <strong>125 calls</strong> per day over the last 30 days. There's a lot of day-to-day variability though. Do you want me to generate a report showing daily call volume?</div><!-- card-body -->
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">Yes, please.</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">No problem. You can get more detailed information at the report below, or I can try to help answer any follow-up questions. Note that the report will expire in 24 hours if you don't save it to your dashboard.</div>
+                </div><!-- card -->
+                <div class="d-flex align-items-center bg-gray-200 rounded pd-10 mg-t-10">
+                  <span class="tx-medium mr-auto pl-1">Report ready</span>
+                  <a href="" class="btn btn-primary btn-xs">View Report</a>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item response flex-column align-items-end mt-3">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">Not quite right. I actually want to see just a single line graph with the daily volume. No average.</div>
+                </div>
+                <div class="pp-chat-author mt-1">
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">Got it. Let me update the report for you. It should refresh automatically when ready, but it doesn't, you can use the button above to reload the page and see the latest version of your report for up to 24 hours.</div>
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+              <li class="pp-chat-item">
+                <div class="card card-chat">
+                  <div class="card-body lh-4">All set! Any other changes?</div>
+                </div><!-- card -->
+                <div class="pp-chat-author mt-1">
+                  <span class="tx-medium tx-11-f">Hobbes</span>
+                  <span class="mg-l-5 op-7 tx-11-f">June 23, 05:30pm</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pp-chat-footer">
+            <input id="askInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- pp-chat-footer -->
+        </div><!-- pp-content -->
+
+      </div><!-- pp-body -->
+    </div><!-- pp-panel -->
+
+    <div class="content">
+      <div style="width:90vw;margin:40px auto;">
+        <div style="background-color:#e8e9ec;height:50px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:100px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:50px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:200px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:500px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:300px;margin-bottom:20px;"></div>
+        <div style="background-color:#e8e9ec;height:1000px;margin-bottom:20px;"></div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        // const pps = new PerfectScrollbar('#ppBody', {
+        //   suppressScrollX: true
+        // });
+
+        // const ppc = new PerfectScrollbar('#ppChatWrapper', {
+        //   suppressScrollX: true
+        // });
+
+        const pps = document.querySelectorAll('.pp-body');
+        pps.forEach(container => {
+          new PerfectScrollbar(container);
+        });
+
+        const ppc = document.querySelectorAll('.pp-chat-wrapper');
+        ppc.forEach(container => {
+          new PerfectScrollbar(container);
+        });
+
+        $('body').on('click', '#menuPropertyProfile', function(e){
+          e.preventDefault();
+          $('body').toggleClass('pp-show');
+        });
+
+        // Property Profile close
+        $('.pp-close').on('click', function(e){
+          e.preventDefault();
+          $('body').removeClass('pp-show');
+        });
+
+        ////////////////////
+
+        $('#askInput').on('keydown', function(e){
+          if(e.key === 'Enter') {
+            var keyword = $(this).val();
+            if(keyword != '') addNewChat(keyword);
+          }
+        });
+
+        function addNewChat(keyword) {
+          var chatItem = $('#chatNew').clone();
+
+          chatItem.removeAttr('id');
+          chatItem.appendTo('.pp-chat-group');
+          chatItem.removeClass('d-none');
+          chatItem.find('.card-body').text(keyword);
+        }
+
+
+        // For displaying modal directly from url
+        // For demo use only
+        $.urlParam = function(name){
+          var results = new RegExp('[\?&]' + name + '=([^&#]*)').exec(window.location.href);
+          return results[1] || 0;
+        }
+
+        if($.urlParam('panel')) {
+          if($.urlParam('panel') == '') {
+            $('#chatPanel1').removeClass('d-none').siblings('.pp-panel').addClass('d-none');
+          } else {
+            $('#chatPanel'+$.urlParam('panel')).removeClass('d-none').siblings('.pp-panel').addClass('d-none');
+          }
+        }
+
+      });
+    </script>
+  </body>
+</html>

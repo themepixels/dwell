@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div id="callNotify" class="call-notify">
+      <div class="call-notify-header">
+        <h6>Compiling report...</h6>
+        <a href="" class="close call-close"><i class="ri-close-line"></i></a>
+      </div><!-- call-notify-header -->
+      <div class="call-notify-body">
+        <p class="mg-b-5">You can leave this page - Union is currently compiling your report and will notify you when the report is ready to view.</p>
+      </div><!-- call-notify-body -->
+    </div><!-- call-notify -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/chart.js/Chart.bundle.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.nav-item-reports .nav-link').addClass('active');
+
+        ///------ CHARTS ------ ////
+
+        var ctx1 = document.getElementById('chartBar1').getContext('2d');
+        new Chart(ctx1, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [150,110,90,115,125,160,160],
+              backgroundColor: 'rgba(0,87,146, .9)'
+            },{
+              data: [180,140,120,135,155,170,180],
+              backgroundColor: 'rgba(0,187,240, .9)'
+            },{
+              data: [120,100,110,100,90,100,130],
+              backgroundColor: 'rgba(17,203,215, .9)'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              xAxes: [{
+                display: false,
+                barPercentage: .95
+              }],
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  fontColor: '#8392a5',
+                  fontSize: 10,
+                  min: 80,
+                  max: 200
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx2 = document.getElementById('chartLine1').getContext('2d');
+        var gradient1 = ctx2.createLinearGradient(0, 0, 0, 150);
+        gradient1.addColorStop(0, 'rgba(76,148,251,.3)');
+        gradient1.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx2, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [20, 60, 50, 45, 50, 60, 70],
+              borderColor: '#2e75f9',
+              pointBackgroundColor: '#2e75f9',
+              borderWidth: 1,
+              backgroundColor: gradient1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11,
+                  fontColor: '#6b7280'
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx3 = document.getElementById('chartLine2').getContext('2d');
+        var gradient2 = ctx3.createLinearGradient(0, 0, 0, 150);
+        gradient2.addColorStop(0, 'rgba(86,204,138,.3)');
+        gradient2.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx3, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [10, 40, 30, 40, 60, 55, 45],
+              borderColor: '#36b96a',
+              pointBackgroundColor: '#36b96a',
+              backgroundColor: gradient2,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx4 = document.getElementById('chartLine3').getContext('2d');
+        var gradient3 = ctx4.createLinearGradient(0, 0, 0, 150);
+        gradient3.addColorStop(0, 'rgba(253,126,20,.3)');
+        gradient3.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx4, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [60, 55, 45, 10, 40, 30, 40],
+              borderColor: '#fc5e07',
+              pointBackgroundColor: '#fc5e07',
+              backgroundColor: gradient3,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx5 = document.getElementById('chartDonut');
+        var myDonutChart = new Chart(ctx5, {
+          type: 'doughnut',
+          data: {
+            labels: ['2', '24', '48', '48+'],
+            datasets: [{
+              data: [45,25,10,20],
+              backgroundColor: ['#0053cc', '#0cb67a','#fc5e07','#df236d']
+            }]
+          },
+          options: {
+            cutoutPercentage: 60,
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+            },
+            animation: {
+              animateScale: true,
+              animateRotate: true
+            }
+          }
+        });
+
+
+        var ctx6 = document.getElementById('chartBar2').getContext('2d');
+        new Chart(ctx6, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['Emails', 'Phone calls', 'Tasks', 'Notes'],
+            datasets: [{
+              data: [50, 25, 10, 15],
+              backgroundColor: '#2e75f9'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.6,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx7 = document.getElementById('chartBar3').getContext('2d');
+        new Chart(ctx7, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [20, 60, 50, 45, 50, 60, 70],
+              backgroundColor: '#0cb67a'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e7ebf3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                barPercentage: 0.3,
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 10
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx8 = document.getElementById('chartBar4').getContext('2d');
+        new Chart(ctx8, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [45, 50, 60, 70, 20, 60, 50],
+              backgroundColor: '#5838f1'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e7ebf3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                barPercentage: 0.3,
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 10
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx9 = document.getElementById('chartBar5').getContext('2d');
+        new Chart(ctx9, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['In-Person', 'Virtual Tour', 'Guided Virtual Tour', 'Facetime'],
+            datasets: [{
+              data: [50, 25, 10, 15],
+              backgroundColor: '#ff596a'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.4,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx10 = document.getElementById('chartBar6').getContext('2d');
+        new Chart(ctx10, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['In-Person', 'Virtual Tour', 'Guided Virtual Tour', 'Facetime'],
+            datasets: [{
+              data: [10, 15, 50, 25],
+              backgroundColor: '#00a4ea'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.4,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx11 = document.getElementById('chartBar7').getContext('2d');
+        new Chart(ctx11, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [125,160,160,150,110,90,115],
+              backgroundColor: '#0ec1e8'
+            },{
+              data: [155,170,180,180,140,120,135],
+              backgroundColor: '#213aec'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              xAxes: [{
+                gridLines: { display: false },
+                barPercentage: 0.3
+              }],
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  stepSize: 30
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx12 = document.getElementById('chartDonut2');
+        var myDonutChart = new Chart(ctx12, {
+          type: 'doughnut',
+          data: {
+            labels: ['2', '24', '48'],
+            datasets: [{
+              data: [25,20,25],
+              backgroundColor: ['#f3c623', '#00b7c2','#e8505b']
+            }]
+          },
+          options: {
+            cutoutPercentage: 60,
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+            },
+            animation: {
+              animateScale: true,
+              animateRotate: true
+            }
+          }
+        });
+
+        var ctx13 = document.getElementById('chartDonut3');
+        var myDonutChart = new Chart(ctx13, {
+          type: 'doughnut',
+          data: {
+            labels: ['2', '24', '48', '48+'],
+            datasets: [{
+              data: [45,55],
+              backgroundColor: ['#303960', '#ea9a96']
+            }]
+          },
+          options: {
+            cutoutPercentage: 60,
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+            },
+            animation: {
+              animateScale: true,
+              animateRotate: true
+            }
+          }
+        });
+
+
+        var ctx14 = document.getElementById('chartBar8').getContext('2d');
+        new Chart(ctx14, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['Test', 'Duplicate', 'Inactive (Lack of Response)', 'Spam', 'Availability', 'Cancelled', 'Not moving', 'Denied', 'Rented at MRT Community', 'Price', 'Parking', 'Rented Elsewhere'],
+            datasets: [{
+              data: [50, 30, 10, 20, 40, 25, 10, 35, 45, 60, 20, 30],
+              backgroundColor: '#2e75f9'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.6,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx15 = document.getElementById('chartLine4').getContext('2d');
+        var gradient4 = ctx15.createLinearGradient(0, 0, 0, 150);
+        gradient4.addColorStop(0, 'rgba(223,35,109,.3)');
+        gradient4.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx15, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [60, 55, 45, 10, 40, 30, 40],
+              borderColor: '#df236d',
+              pointBackgroundColor: '#df236d',
+              backgroundColor: gradient4,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+        var ctx16 = document.getElementById('chartLine4a').getContext('2d');
+        var gradient5 = ctx16.createLinearGradient(0, 0, 0, 150);
+        gradient5.addColorStop(0, 'rgba(12,182,122,.3)');
+        gradient5.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx16, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [60, 55, 45, 10, 40, 30, 40],
+              borderColor: '#0cb67a',
+              pointBackgroundColor: '#0cb67a',
+              backgroundColor: gradient5,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+        $('.link-score').on('click', function(e){
+          e.preventDefault();
+          $(this).toggleClass('toggle');
+          $(this).closest('tr').toggleClass('selected');
+          $(this).closest('tr').siblings('tr:not(.row-score)').removeClass('selected');
+        })
+
+        // Link Refresh Report
+        $('#linkRefreshReport').on('click', function(e){
+          e.preventDefault();
+
+          if(!$(this).hasClass('disabled')) {
+            $('.content-body:not(.skeleton)').addClass('skeleton-content');
+            $('.content-body.skeleton').removeClass('d-none');
+
+            $(this).addClass('disabled');
+            $('#msgLoading').removeClass('d-none');
+            $('.tooltip').remove();
+
+            dataPercent();
+          }
+        });
+
+        function dataPercent() {
+          var interval = setInterval(frame, 100);
+          var percent = 0;
+          function frame() {
+            if (percent < 100) {
+              percent++;
+              $('#msgLoading span').text(percent + '%');
+            } else {
+              clearInterval(interval);
+              percent = 0;
+
+              $('#linkRefreshReport').removeClass('disabled');
+              $('.content-body:not(.skeleton)').removeClass('skeleton-content');
+              $('.content-body.skeleton').addClass('d-none');
+              $('#msgLoading').addClass('d-none');
+            }
+          }
+        }
+
+
+        // For displaying modal directly from url
+        // For demo use only
+        $.urlParam = function(name){
+        	var results = new RegExp('[\?&]' + name + '=([^&#]*)').exec(window.location.href);
+        	return (results!=null)? results[1] || 0 : 0;
+        }
+
+        if($.urlParam('settings') && $.urlParam('settings') === 'advanced') {
+          $('body').addClass('page-advanced-report');
+        }
+
+        if($.urlParam('update') && $.urlParam('update') === 'failed') {
+          $('#syncFailed').removeClass('d-none');
+          $('#syncSuccess').addClass('d-none');
+        }
+
+
+
+      });
+    </script>
+  </body>
+</html>

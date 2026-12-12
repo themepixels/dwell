@@ -1,0 +1,31 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@200;300;400;500;600;700&family=Oleo+Script:wght@400;700&display=swap');
+
+// Variables & Mixins
+@import "variables";
+@import "mixins";
+
+// Bootstrap Framework
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// Components
+//@import "components/accordion";
+
+// Panels
+@import "panels/aos";
+@import "panels/header";
+@import "panels/footer";
+@import "panels/content";
+
+// Pages
+@import "pages/home";
+@import "pages/demo";
+@import "pages/solutions";
+@import "pages/about";
+@import "pages/career";
+
+// Plugins
+@import "plugins/jqueryui";
+
+// Utilities
+@import "utils";

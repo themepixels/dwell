@@ -1,0 +1,108 @@
+
+$body-color:                      #344563;
+$body-bg:                         #f7f8fc;
+
+$red:                             #dc3545;
+$info:                            #0dcaf0;
+
+// Border
+$border-color:                    #d5dcf4;
+$border-radius:                   6px;
+$border-radius-sm:                5px;
+$border-radius-md:                8px;
+$border-radius-lg:                10px;
+
+// Colors
+$gray-900:                        #0f172a;
+$gray-800:                        #1e293b;
+$gray-700:                        #334155;
+$gray-600:                        #475569;
+$gray-500:                        #64748b;
+$gray-400:                        #94a3b8;
+$gray-300:                        #cbd5e1;
+$gray-200:                        #e2e8f0;
+$gray-100:                        #f1f5f9;
+$gray-50:                         #f8fafc;
+
+$color-ui-01:                     #0168fa;
+$color-ui-02:                     #243782;
+$color-ui-03:                     #09a8fa; //#00d7d2;
+
+$color-light-01:                  #ebf2fe;
+
+$color-tx-01:                     #0b2151;
+$color-tx-02:                     #4b5361;
+$color-tx-03:                     #5a687d; //#929eb9;
+$color-tx-04:                     #b8c3d3;
+
+$color-bg-01:                     #f0f2f9;
+$color-bg-02:                     #e1e6f7;
+$color-bg-03:                     #c1c8de;
+
+$color-bd-01:                     #eef1f9;
+$color-bd-02:                     #e2e7f4;
+
+$blue:                            $color-ui-01;
+$blue2:                           #5999f0;
+$blue-dark:                       #1d4ed8; //#1e40af;
+$green:                           #0a8849;
+$indigo:                          #5e2fc6;
+$purple:                          #6c4cd6;
+$red:                             #f3505c;
+$teal:                            #14b8a6;
+
+// Fonts
+$font-family-primary:             'IBM Plex Sans', sans-serif;
+$font-family-prime:               'Open Sans', sans-serif;
+$font-family-secondary:           'Helvetica Neue', Arial, sans-serif;
+$font-family-numeric:             'Rubik', sans-serif;
+
+$font-family-base:                $font-family-primary;
+
+$font-weight-medium:              500;
+$font-weight-semibold:            600;
+$font-weight-bold:                700;
+
+$font-size-base:                  .875rem;
+$font-size-sm:                    13px;
+$font-size-xs:                    12px;
+$font-size-md:                    15px;
+
+$font-color:                      darken($color-ui-02, 15%);
+
+// Input
+$input-border-color:              desaturate($border-color, 15%);
+
+// Links
+$link-hover-decoration:           none;
+
+// Modal
+$modal-transition:                transform .15s ease-out !default;
+//$modal-fade-transform:            scale(.8);
+
+// Shadow
+$shadow-base:                     0 3px 10px rgba($color-ui-02, .06);
+$shadow-01:                       1px 2px 8px rgba($color-ui-02, 0.06);
+$shadow-02:                       1px 2px 25px rgba($color-ui-02, 0.04);
+$shadow-03:                       2px 5px 45px rgba($color-ui-02, .12);
+$shadow-04:                       4px 5px 10px rgba($color-ui-02, .07);
+$shadow-xs:                       0 1px 2px 0 rgba($gray-900, 0.05);
+
+// Template Variables
+$gutter-width:                    30px;
+
+$height-base:                     38px;
+$height-sm:                       35px;
+$height-xs:                       32px;
+$height-md:                       40px;
+$height-lg:                       42px;
+
+$header-height:                   64px;
+$header-height-sm:                60px;
+$leftbar-width:                   64px;
+$sidebar-width:                   260px;
+$offsetmenu-width:                280px;
+
+
+// Skeleton loader
+$skeleton-bg:                     $color-bg-01;

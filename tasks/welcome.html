@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-login-planner">
+
+    <div class="login-wrapper">
+      <form class="loginbox" action="welcome.html">
+        <a href="" class="login-logo"><span></span></a>
+        <hr class="op-0">
+        <h6 class="login-text tx-16">Welcome <strong>Ethan Lacey</strong></h6>
+
+        <hr class="op-0 mg-y-10">
+
+        <br>
+
+        <p class="mb-3">Today you have:</p>
+        <ul class="mx-0 mt-0 py-0 pb-0 pl-3">
+          <li class="mb-1">2 Appointments at San Sonoma</li>
+          <li class="mb-1">1 Tour at San Capella</li>
+          <li>1 Task for San Sonoma</li>
+        </ul>
+
+        <p class="mb-4">Get started planning your day</p>
+
+        <br><br>
+
+        <a href="create-plan.html" class="btn btn-primary btn-block justify-content-center mt-auto">
+          <span class="tx-medium mr-3">Create Today's Plan</span>
+          <i class="ri-arrow-right-line"></i>
+        </a>
+
+      </form><!-- loginbox -->
+    </div><!-- login-wrapper -->
+
+
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.form-control-login').on('focusin focusout', function(e){
+          var onfocus = (e.type === 'focusin')? true : false;
+
+          $(this).closest('.form-group').toggleClass('onfocus', onfocus);
+
+          if(!onfocus) {
+            if($(this).val() === '') {
+              $(this).closest('.form-group').removeClass('focused');
+            } else {
+              $(this).closest('.form-group').addClass('focused');
+            }
+          }
+        });
+
+      });
+    </script>
+  </body>
+</html>

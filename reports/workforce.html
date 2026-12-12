@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-workforce">
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="mg-b-8"><h3 class="content-title mg-b-0">Workforce Reports</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Sep 1, 2024 - Sep 7, 2024</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">4 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This week</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item disabled">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-bar-chart-fill"></i> <span>Workforce Reports</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" data-value="overview" class="dropdown-item">Overview Reports</a>
+                  <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                  <a href="" data-value="agentoffice" class="dropdown-item">Agent &amp; Office Reports</a>
+                  <a href="" data-value="lease" class="dropdown-item disabled">Workforce Reports</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="content-body">
+
+          <div class="row row-sm">
+            <div class="col-6">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mb-2">Agent Availability</h5>
+                  <p class="lh-4 op-7 mb-4">The percentage of the business day an agent has chat and call availability toggled on.</p>
+
+                  <div class="d-flex mb-3">
+                    <div class="position-relative pd-r-20">
+                      <span class="d-block tx-13 op-8 mg-b-5">Availability Rate</span>
+                      <div class="d-flex align-items-end mg-b-5">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">90.1%</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <span class="d-block tx-13 op-8 mg-b-5">Avg. Available Time</span>
+                      <div class="d-flex align-items-end mg-b-5">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">06:55:30</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <span class="d-block tx-13 op-8 mg-b-5">Sessions Handled</span>
+                      <div class="d-flex align-items-end mg-b-5">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">85.3%</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                        <span class="tx-sans tx-12 text-danger">0.2%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-20">
+                      <span class="d-block tx-13 op-8 mg-b-5">Avg. Handling Time</span>
+                      <div class="d-flex align-items-end mg-b-5">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">05:55:30</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                        <span class="tx-sans tx-12 text-danger">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-3">
+                    <div id="chartAgentAvailability" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#6366f1"></span>
+                        <span class="op-8 pl-1">On Chat</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#2dd4bf"></span>
+                        <span class="op-8 pl-1">On Call</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative pd-x-5">
+                    <table class="table table-hover table-striped table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-30p-f">Agent Name</th>
+                          <th class="text-right">Available Time</th>
+                          <th class="text-right">Availability Rate (%)</th>
+                          <th class="text-right">Sessions Handled</th>
+                          <th class="text-right">Handling Time</th>
+                          <th class="text-right">Idle Time</th>
+                          <th class="text-right">Break Time</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Darlees Adams</td>
+                          <td class="text-right">06:58:40</td>
+                          <td class="text-right">87.5%</td>
+                          <td class="text-right">136</td>
+                          <td class="text-right">00:50:50</td>
+                          <td class="text-right">00:30:00</td>
+                          <td class="text-right">05:30:00</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="text-right">06:30:10</td>
+                          <td class="text-right">88.2%</td>
+                          <td class="text-right">152</td>
+                          <td class="text-right">00:30:50</td>
+                          <td class="text-right">00:40:00</td>
+                          <td class="text-right">05:20:00</td>
+
+                        </tr>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="text-right">05:40:20</td>
+                          <td class="text-right">90.1%</td>
+                          <td class="text-right">91</td>
+                          <td class="text-right">00:40:20</td>
+                          <td class="text-right">00:20:00</td>
+                          <td class="text-right">05:40:00</td>
+
+                        </tr>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="text-right">05:10:10</td>
+                          <td class="text-right">82.3%</td>
+                          <td class="text-right">88</td>
+                          <td class="text-right">00:55:20</td>
+                          <td class="text-right">00:30:00</td>
+                          <td class="text-right">05:00:00</td>
+
+                        </tr>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="text-right">04:45:10</td>
+                          <td class="text-right">86.5%</td>
+                          <td class="text-right">110</td>
+                          <td class="text-right">00:30:10</td>
+                          <td class="text-right">00:30:00</td>
+                          <td class="text-right">04:55:00</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-6">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mb-2 lh-1">Response Rate By Agent</h5>
+                  <p class="lh-4 op-7 mb-4">The engagement rate for individual agents.</p>
+
+                  <div class="d-flex mb-3">
+                    <div class="position-relative pd-r-20">
+                      <span class="d-block tx-13 op-8 mg-b-5">Response Rate</span>
+                      <div class="d-flex align-items-end mg-b-5">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">64.8%</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.2%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <span class="d-block tx-13 op-8 mg-b-5">Avg. Response Time</span>
+                      <div class="d-flex align-items-end mg-b-5">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">00:03:25</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-20">
+                      <div class="position-relative mg-b-5">
+                        <div class="d-flex align-items-center tx-13 op-8">Responded Times: <a id="linkRespondedTime" href="" class="dropdown-link-response-time ml-1">Instantly</a></div>
+                        <div id="dropdownMenuResponse" class="dropdown-menu-response">
+                          <a href="#respondedInstantly" class="dropdown-item">Instantly</a>
+                          <a href="#respondedLess5" class="dropdown-item">Less than 5 minutes</a>
+                          <a href="#respondedWithin1" class="dropdown-item">Within 1 hour</a>
+                          <a href="#respondedWithin24" class="dropdown-item">Within 24 hours</a>
+                          <a href="#respondedMore24" class="dropdown-item">More than 24 hours</a>
+                        </div><!-- dropdown-menu-response -->
+                      </div>
+                      <div class="responded-time-content">
+                        <div id="respondedInstantly">
+                          <div class="d-flex align-items-end mg-b-5">
+                            <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">26 <small class="tx-18 op-6 tx-light valign-baseline">42.3%</small></p>
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                            <span class="tx-sans tx-12 text-danger">0.1%</span>
+                            <span class="tx-12 op-6 ml-1">vs last week</span>
+                          </div>
+                        </div>
+                        <div id="respondedLess5" class="d-none">
+                          <div class="d-flex align-items-end mg-b-5">
+                            <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">34 <small class="tx-18 op-6 tx-light valign-baseline">59.6%</small></p>
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <i class="ri-arrow-down-line tx-12 lh-1 text-success"></i>
+                            <span class="tx-sans tx-12 text-success">0.1%</span>
+                            <span class="tx-12 op-6 ml-1">vs last week</span>
+                          </div>
+                        </div>
+                        <div id="respondedWithin1" class="d-none">
+                          <div class="d-flex align-items-end mg-b-5">
+                            <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">48 <small class="tx-18 op-6 tx-light valign-baseline">66.1%</small></p>
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                            <span class="tx-sans tx-12 text-danger">0.1%</span>
+                            <span class="tx-12 op-6 ml-1">vs last week</span>
+                          </div>
+                        </div>
+                        <div id="respondedWithin24" class="d-none">
+                          <div class="d-flex align-items-end mg-b-5">
+                            <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">97 <small class="tx-18 op-6 tx-light valign-baseline">78.5%</small></p>
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <i class="ri-arrow-down-line tx-12 lh-1 text-success"></i>
+                            <span class="tx-sans tx-12 text-success">0.1%</span>
+                            <span class="tx-12 op-6 ml-1">vs last week</span>
+                          </div>
+                        </div>
+                        <div id="respondedMore24" class="d-none">
+                          <div class="d-flex align-items-end mg-b-5">
+                            <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">5 <small class="tx-18 op-6 tx-light valign-baseline">3.1%</small></p>
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                            <span class="tx-sans tx-12 text-danger">0.1%</span>
+                            <span class="tx-12 op-6 ml-1">vs last week</span>
+                          </div>
+                        </div>
+                      </div><!-- responded-time-content -->
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-3">
+                    <div id="chartEngagementRate" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#0168fa"></span>
+                        <span class="op-8 pl-1">Response Rate</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative pd-x-5">
+                    <table class="table table-hover table-striped table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-30p-f">Agent Name</th>
+                          <th class="text-right">No. of Interactions</th>
+                          <th class="text-right">First Response Time</th>
+                          <th class="text-right">Avg. Response Time</th>
+                          <th class="text-right">Response Rate (%)</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Lauren Anderson</td>
+                          <td class="text-right">120</td>
+                          <td class="text-right">00:00:38</td>
+                          <td class="text-right">00:01:45</td>
+                          <td class="text-right">65.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="text-right">80</td>
+                          <td class="text-right">00:00:32</td>
+                          <td class="text-right">00:05:20</td>
+                          <td class="text-right">32.4%</td>
+                        </tr>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="text-right">132</td>
+                          <td class="text-right">00:00:36</td>
+                          <td class="text-right">00:12:00</td>
+                          <td class="text-right">67.8%</td>
+                        </tr>
+                        <tr>
+                          <td>Adrianna Austin</td>
+                          <td class="text-right">90</td>
+                          <td class="text-right">00:01:30</td>
+                          <td class="text-right">00:12:18</td>
+                          <td class="text-right">5.5%</td>
+                        </tr>
+                        <tr>
+                          <td>Eileen Baker</td>
+                          <td class="text-right">50</td>
+                          <td class="text-right">00:00:03</td>
+                          <td class="text-right">00:16:32</td>
+                          <td class="text-right">25.2%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-4 mg-t-20">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Live Chat Engagement By Agent</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">Live chat transfers joined by an agent sending at least one message.</p>
+
+                  <div class="d-flex pb-2">
+                    <div class="position-relative pd-r-30">
+                      <span class="d-block tx-13 op-8 mg-b-2">Live Chat Transfers</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">56 <small class="tx-18 op-6 tx-light valign-baseline">31.4%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-4">
+                    <div id="chartLiveChat" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#7c3aed"></span>
+                        <span class="op-8 pl-1">Live Chat</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative">
+                    <table class="table table-hover table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-50p-f">Agent Name</th>
+                          <th class="text-right">Live Chat</th>
+                          <th class="text-right">% Of Total</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="tx-sans text-right">8</td>
+                          <td class="tx-sans text-right">11.5%</td>
+                        </tr>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="tx-sans text-right">13</td>
+                          <td class="tx-sans text-right">10.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Darlees Adams</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">11.5%</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="tx-sans text-right">12</td>
+                          <td class="tx-sans text-right">10.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="tx-sans text-right">18</td>
+                          <td class="tx-sans text-right">18.7%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-5 mg-t-20">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Worked/Unworked Leads By Agent</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">Leads that have actively engaged or performed actions by an agent.</p>
+
+                  <div class="d-flex pb-2">
+                    <div class="position-relative pd-r-30">
+                      <span class="d-block tx-13 op-8 mg-b-2">Total Worked Leads</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">85 <small class="tx-18 op-6 tx-light valign-baseline">32.6%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                        <span class="tx-sans tx-12 text-danger">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-30">
+                      <span class="d-block tx-13 op-8 mg-b-2">Total Unworked Leads</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">63 <small class="tx-18 op-6 tx-light valign-baseline">32.6%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                        <span class="tx-sans tx-12 text-danger">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-4">
+                    <div id="chartWorkedLeads" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#6366f1"></span>
+                        <span class="op-8 pl-1">Worked Leads</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#2dd4bf"></span>
+                        <span class="op-8 pl-1">Unworked Leads</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative">
+                    <table class="table table-hover table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-35p-f">Agent Name</th>
+                          <th class="text-right">Worked Leads</th>
+                          <th class="text-right">Unworked Leads</th>
+                          <th class="text-right">% Of Total</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Darlees Adams</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">5</td>
+                          <td class="tx-sans text-right">11.5%</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="tx-sans text-right">12</td>
+                          <td class="tx-sans text-right">15</td>
+                          <td class="tx-sans text-right">15.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="tx-sans text-right">18</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">12.7%</td>
+                        </tr>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="tx-sans text-right">8</td>
+                          <td class="tx-sans text-right">6</td>
+                          <td class="tx-sans text-right">8.5%</td>
+                        </tr>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="tx-sans text-right">13</td>
+                          <td class="tx-sans text-right">15</td>
+                          <td class="tx-sans text-right">11.1%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-3 mg-t-20">
+              <div class="card card-dashboard">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Transfer Rate</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">Inbound calls that are transferred to another agent after being initially answered.</p>
+
+                  <div class="d-flex align-items-end">
+                    <div class="d-flex flex-shrink-0">
+                      <div class="position-relative pd-r-20">
+                        <span class="d-block tx-13 op-8 mg-b-3">Transferred Calls</span>
+                        <div class="d-flex align-items-end mg-b-2">
+                          <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">86 <small class="tx-18 op-6 tx-light valign-baseline">32.6%</small></p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                          <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                          <span class="tx-sans tx-12 text-success">0.1%</span>
+                          <span class="tx-12 op-6 ml-1">vs last week</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chart-wrapper min-h-100 pd-l-20 pd-b-4 flex-fill">
+                      <div id="chartTransferRate" class="chart"></div>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+              <div class="card card-dashboard mg-t-20">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Outbound Answer Rate</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">Outbound calls made by agents that are answered by prospects/residents.</p>
+
+                  <div class="d-flex align-items-end">
+                    <div class="d-flex flex-shrink-0">
+                      <div class="position-relative pd-r-20">
+                        <span class="d-block tx-13 op-8 mg-b-3">Answered Calls</span>
+                        <div class="d-flex align-items-end mg-b-2">
+                          <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">126 <small class="tx-18 op-6 tx-light valign-baseline">62.9%</small></p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                          <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                          <span class="tx-sans tx-12 text-danger">0.2%</span>
+                          <span class="tx-12 op-6 ml-1">vs last week</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chart-wrapper min-h-100 pd-l-20 pd-b-4 flex-fill">
+                      <div id="chartAnswerRate" class="chart"></div>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+              <div class="card card-dashboard mg-t-20">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Call Volume Trends</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">Number of calls received or made over specific time periods.</p>
+
+                  <div class="d-flex align-items-end">
+                    <div class="d-flex flex-shrink-0">
+                      <div class="position-relative pd-r-20">
+                        <span class="d-block tx-13 op-8 mg-b-3">Total Calls</span>
+                        <div class="d-flex align-items-end mg-b-2">
+                          <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">310 <small class="tx-18 op-6 tx-light valign-baseline">43.5%</small></p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                          <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                          <span class="tx-sans tx-12 text-success">0.1%</span>
+                          <span class="tx-12 op-6 ml-1">vs last week</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chart-wrapper min-h-100 pd-l-20 pd-b-4 flex-fill">
+                      <div id="chartVolumeTrends" class="chart"></div>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-7 mg-t-20">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">SMS Conversations By Agent</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">The number of SMS conversations an agent manages with prospects or residents.</p>
+
+                  <div class="d-flex mb-3">
+                    <div class="position-relative pd-r-30">
+                      <span class="d-block tx-13 op-8 mg-b-2">Total SMS</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">125</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-30">
+                      <span class="d-block tx-13 op-8 mg-b-2">From Prospects</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">75 <small class="tx-18 op-6 tx-light valign-baseline">54.8%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-30">
+                      <span class="d-block tx-13 op-8 mg-b-2">From Residents</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">50 <small class="tx-18 op-6 tx-light valign-baseline">46.2%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-4">
+                    <div id="chartSMSConvo" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#6366f1"></span>
+                        <span class="op-8 pl-1">Prospects</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#2dd4bf"></span>
+                        <span class="op-8 pl-1">Residents</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative">
+                    <table class="table table-hover table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-35p-f">Agent Name</th>
+                          <th class="text-right">From Prospects</th>
+                          <th class="text-right">From Residents</th>
+                          <th class="text-right">Total SMS</th>
+                          <th class="text-right">% of Total</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="tx-sans text-right">9</td>
+                          <td class="tx-sans text-right">15</td>
+                          <td class="tx-sans text-right">24</td>
+                          <td class="tx-sans text-right">15.2%</td>
+                        </tr>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="tx-sans text-right">12</td>
+                          <td class="tx-sans text-right">20</td>
+                          <td class="tx-sans text-right">32</td>
+                          <td class="tx-sans text-right">29.2%</td>
+                        </tr>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="tx-sans text-right">20</td>
+                          <td class="tx-sans text-right">30</td>
+                          <td class="tx-sans text-right">50</td>
+                          <td class="tx-sans text-right">40.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Darlees Adams</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">4</td>
+                          <td class="tx-sans text-right">14</td>
+                          <td class="tx-sans text-right">17.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="tx-sans text-right">8</td>
+                          <td class="tx-sans text-right">4</td>
+                          <td class="tx-sans text-right">12</td>
+                          <td class="tx-sans text-right">10.5%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-5 mg-t-20">
+              <div class="card card-dashboard">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Scheduled Tours By Agent</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">The number of property tours scheduled by each agent.</p>
+
+                  <div class="d-flex mb-3">
+                    <div class="position-relative pd-r-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">Tours Scheduled</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">87</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                        <span class="tx-sans tx-12 text-danger">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">Tours Completed</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">68 <small class="tx-18 op-6 tx-light valign-baseline">78.2%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.2%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">Leases Signed</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">50 <small class="tx-18 op-6 tx-light valign-baseline">50.4%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.5%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-4">
+                    <div id="chartScheduled" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#f472b6"></span>
+                        <span class="op-8 pl-1">Scheduled</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#818cf8"></span>
+                        <span class="op-8 pl-1">Completed</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#38bdf8"></span>
+                        <span class="op-8 pl-1">Leases Signed</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative">
+                    <table class="table table-hover table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-40p-f">Agent Name</th>
+                          <th class="text-right">Scheduled</th>
+                          <th class="text-right">Completed</th>
+                          <th class="text-right">Leases Signed</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Lauren Anderson</td>
+                          <td class="tx-sans text-right">5</td>
+                          <td class="tx-sans text-right">4</td>
+                          <td class="tx-sans text-right">3</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="tx-sans text-right">11</td>
+                          <td class="tx-sans text-right">8</td>
+                          <td class="tx-sans text-right">4</td>
+                        </tr>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">5</td>
+                          <td class="tx-sans text-right">0</td>
+                        </tr>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="tx-sans text-right">11</td>
+                          <td class="tx-sans text-right">8</td>
+                          <td class="tx-sans text-right">4</td>
+                        </tr>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">5</td>
+                          <td class="tx-sans text-right">0</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-7 mg-t-20">
+              <div class="card card-dashboard">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">SMS Response Rate By Agent</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">The time between a new SMS is received and the agent responds with an SMS.</p>
+
+                  <div class="d-flex mb-3">
+                    <div class="position-relative pd-r-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">SMS Received</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">345</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                        <span class="tx-sans tx-12 text-danger">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">SMS Responses</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">332 <small class="tx-18 op-6 tx-light valign-baseline">96.2%</small></p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">Avg. Response Time</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">00:01:20</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 lh-1 text-danger"></i>
+                        <span class="tx-sans tx-12 text-danger">0.2%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-4">
+                    <div id="chartSMSResponse" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#22c55e"></span>
+                        <span class="op-8 pl-1">Received</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#0ea5e9"></span>
+                        <span class="op-8 pl-1">Respond</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative">
+                    <table class="table table-hover table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-30p-f">Agent Name</th>
+                          <th class="text-right">Received</th>
+                          <th class="text-right">Responses</th>
+                          <th class="text-right">Response Time</th>
+                          <th class="text-right">Response Rate (%)</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="tx-sans text-right">20</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">00:28:32</td>
+                          <td class="tx-sans text-right">50.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="tx-sans text-right">15</td>
+                          <td class="tx-sans text-right">15</td>
+                          <td class="tx-sans text-right">00:55:08</td>
+                          <td class="tx-sans text-right">100%</td>
+                        </tr>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="tx-sans text-right">9</td>
+                          <td class="tx-sans text-right">3</td>
+                          <td class="tx-sans text-right">00:32:30</td>
+                          <td class="tx-sans text-right">25.5%</td>
+                        </tr>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="tx-sans text-right">12</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">00:19:10</td>
+                          <td class="tx-sans text-right">69.9%</td>
+                        </tr>
+                        <tr>
+                          <td>Darlees Adams</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">9</td>
+                          <td class="tx-sans text-right">01:10:05</td>
+                          <td class="tx-sans text-right">87.1%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-5 mg-t-20">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f lh-1">Active Leads By Concierge</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">The total number of leads that have status 'Active' assigned to each agent</p>
+
+                  <div class="d-flex mb-3">
+                    <div class="position-relative pd-r-25">
+                      <span class="d-block tx-13 op-8 mg-b-2">Active Leads</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">158</p>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 lh-1 text-success"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-wrapper min-h-200 mb-4">
+                    <div id="chartActiveLeads" class="chart"></div>
+
+                    <div class="chart-label tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#2563eb"></span>
+                        <span class="op-8 pl-1">Active Leads</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="position-relative">
+                    <table class="table table-hover table-hover table-dash mb-0">
+                      <thead>
+                        <tr>
+                          <th class="wd-40p-f">Agent Name</th>
+                          <th class="text-right">Assigned Leads</th>
+                          <th class="text-right">Active Leads</th>
+                          <th class="text-right">Active %</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Pedro Alvarez</td>
+                          <td class="tx-sans text-right">20</td>
+                          <td class="tx-sans text-right">12</td>
+                          <td class="tx-sans text-right">20.9%</td>
+                        </tr>
+                        <tr>
+                          <td>Samantha Aragon</td>
+                          <td class="tx-sans text-right">11</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">22.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Darlees Adams</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">9</td>
+                          <td class="tx-sans text-right">18.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Sophia Aguirre</td>
+                          <td class="tx-sans text-right">15</td>
+                          <td class="tx-sans text-right">10</td>
+                          <td class="tx-sans text-right">16.1%</td>
+                        </tr>
+                        <tr>
+                          <td>Ryan Anthony</td>
+                          <td class="tx-sans text-right">16</td>
+                          <td class="tx-sans text-right">16</td>
+                          <td class="tx-sans text-right">12.8%</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                      <ul class="pagination mb-0">
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                      </ul>
+                      <a href="" class="btn btn-xs btn-outline"><i class="ri-upload-2-line"></i><span>Export</span></a>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <br><br><br>
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(function(){
+        'use strict';
+
+
+        ////// Agent Availability //////
+        var optionAgentAvailability = {
+          series: [{
+            name: 'Chat (%)',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Calls (%)',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1', '#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '35%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 100,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartAgentAvailability = new ApexCharts(document.querySelector('#chartAgentAvailability'), optionAgentAvailability);
+        chartAgentAvailability.render();
+
+        ////// Engagement Rate //////
+        var optionEngagementRate = {
+          series: [{
+            name: 'Response Rate',
+            data: [27, 33, 52, 35, 48, 56, 49]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#0168fa', '#38bdf8', '#ef4444'],
+          plotOptions: {
+            bar: {
+              columnWidth: '30%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 100,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartEngagementRate = new ApexCharts(document.querySelector('#chartEngagementRate'), optionEngagementRate);
+        chartEngagementRate.render();
+
+        ///// Transfer Rate /////
+        var optionTransferRate = {
+          series: [{
+            name: 'Transferred Calls',
+            data: [5, 8, 6, 9, 7, 3, 12]
+          }],
+          chart: {
+            type: 'bar',
+            height: 100,
+            parentHeightOffset: 0,
+            toolbar: { show: false },
+            sparkline: { enabled: true }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#3b82f6'],
+          plotOptions: {
+            bar: {
+              columnWidth: '65%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            show: false,
+            max: 20,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartTransferRate = new ApexCharts(document.querySelector('#chartTransferRate'), optionTransferRate);
+        chartTransferRate.render();
+
+        ///// Answer Rate /////
+        var optionAnswerRate = {
+          series: [{
+            name: 'Answered Calls',
+            data: [14, 9, 7, 3, 12, 5, 8]
+          }],
+          chart: {
+            type: 'bar',
+            height: 100,
+            parentHeightOffset: 0,
+            toolbar: { show: false },
+            sparkline: { enabled: true }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#22c55e'],
+          plotOptions: {
+            bar: {
+              columnWidth: '65%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            show: false,
+            max: 20,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartAnswerRate = new ApexCharts(document.querySelector('#chartAnswerRate'), optionAnswerRate);
+        chartAnswerRate.render();
+
+
+        ////// Worked Leads //////
+        var optionWorkedLeads = {
+          series: [{
+            name: 'Worked Leads',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Unworked Leads',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1', '#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '40%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartWorkedLeads = new ApexCharts(document.querySelector('#chartWorkedLeads'), optionWorkedLeads);
+        chartWorkedLeads.render();
+
+        ////// Unworked Leads //////
+        var optionUnworkedLeads = {
+          series: [{
+            name: 'Unworked Leads',
+            data: [7, 3, 12, 5, 8, 6, 9]
+          }],
+          chart: {
+            type: 'bar',
+            height: 140,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#ec4899'],
+          plotOptions: {
+            bar: {
+              columnWidth: '45%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 30,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartUnworkedLeads = new ApexCharts(document.querySelector('#chartUnworkedLeads'), optionUnworkedLeads);
+        chartUnworkedLeads.render();
+
+        ////// Volume Trends //////
+        var optionVolumeTrends = {
+          series: [{
+            name: 'Volume Trends',
+            data: [7, 3, 12, 5, 8, 6, 9]
+          }],
+          chart: {
+            type: 'bar',
+            height: 100,
+            parentHeightOffset: 0,
+            toolbar: { show: false },
+            sparkline: { enabled: true }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#8b5cf6'],
+          plotOptions: {
+            bar: {
+              columnWidth: '65%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            show: false,
+            max: 20,
+            tickAmount: 3,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartVolumeTrends = new ApexCharts(document.querySelector('#chartVolumeTrends'), optionVolumeTrends);
+        chartVolumeTrends.render();
+
+        ////// SMS Conversations //////
+        var optionSMSConvo = {
+          series: [{
+            name: 'Prospects',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Residents',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1', '#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '35%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartSMSConvo = new ApexCharts(document.querySelector('#chartSMSConvo'), optionSMSConvo);
+        chartSMSConvo.render();
+
+
+        ////// SMS Response //////
+        var optionSMSResponse = {
+          series: [{
+            name: 'Received',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          },{
+            name: 'Respond',
+            data: [5, 8, 10, 15, 52, 52, 52]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#22c55e', '#0ea5e9'],
+          plotOptions: {
+            bar: {
+              columnWidth: '35%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartSMSResponse = new ApexCharts(document.querySelector('#chartSMSResponse'), optionSMSResponse);
+        chartSMSResponse.render();
+
+
+        ////// Active Leads //////
+        var optionActiveLeads = {
+          series: [{
+            name: 'Active Leads',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#2563eb'],
+          plotOptions: {
+            bar: {
+              columnWidth: '25%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartActiveLeads = new ApexCharts(document.querySelector('#chartActiveLeads'), optionActiveLeads);
+        chartActiveLeads.render();
+
+
+        ////// Live Chat //////
+        var optionLiveChat = {
+          series: [{
+            name: 'Active Leads',
+            data: [17, 23, 42, 35, 48, 36, 39]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#7c3aed'],
+          plotOptions: {
+            bar: {
+              columnWidth: '28%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartLiveChat = new ApexCharts(document.querySelector('#chartLiveChat'), optionLiveChat);
+        chartLiveChat.render();
+
+
+        ////// Scheduled Tours //////
+        var optionScheduled = {
+          series: [{
+            name: 'Scheduled',
+            data: [27, 33, 52, 35, 48, 56, 49]
+          },{
+            name: 'Completed',
+            data: [10, 23, 32, 34, 27, 20, 18]
+          },{
+            name: 'Leases Signed',
+            data: [20, 30, 35, 15, 25, 50, 40]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#f472b6','#818cf8','#38bdf8'],
+          plotOptions: {
+            bar: {
+              columnWidth: '60%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 80,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartScheduled = new ApexCharts(document.querySelector('#chartScheduled'), optionScheduled);
+        chartScheduled.render();
+
+
+
+        /////////////////
+
+        $('#linkRespondedTime').on('click', function(e){
+          e.preventDefault();
+
+          $('#dropdownMenuResponse').toggleClass('show');
+        });
+
+
+        // Responded time dropdown
+        $('#dropdownMenuResponse .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          var dropdownItemText = $(this).text();
+          var dropdownTarget = $(this).attr('href');
+
+          $('#linkRespondedTime').text(dropdownItemText); // updating value
+          $('#dropdownMenuResponse').removeClass('show'); // closing dropdown
+
+          $(dropdownTarget).removeClass('d-none').siblings().addClass('d-none');
+        });
+
+      });
+    </script>
+  </body>
+</html>

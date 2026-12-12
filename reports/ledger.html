@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+
+    <div class="content content-calls">
+      <div class="content-header pd-x-20-f mg-b-30">
+        <nav class="nav nav-tab-calls">
+          <a href="#tabTemporary" data-toggle="tab" class="nav-link px-0 active">Temporary Account</a>
+          <a href="#tabHolding" data-toggle="tab" class="nav-link px-0 mg-l-30">Holding Account</a>
+          <a href="#tabChecking" data-toggle="tab" class="nav-link px-0 mg-l-30">Checking Account</a>
+        </nav>
+      </div><!-- content-header -->
+      <div class="container-fluid tab-content p-4">
+        <div id="tabTemporary" class="tab-pane active show">
+          <h3 class="content-title tx-medium mg-b-15">Temporary Account</h3>
+
+          <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+            <div class="d-flex align-items-center">
+              <div class="report-info">
+                <label>Time Period:</label>
+                <div>Sep 1, 2025 - Sep 7, 2025</div>
+              </div>
+              <div class="report-info">
+                <label>Last Updated:</label>
+                <div class="d-flex align-items-center">
+                  <span class="sync sync-success">4 minutes ago</span>
+                  <span class="sync sync-failed d-none">Update failed</span>
+                  <a href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+              <div class="col-5 col-sm-3 col-md">
+                <div class="dropdown-select">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-calendar-line"></i> <span>This month</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" class="dropdown-item">Today</a>
+                    <a href="" class="dropdown-item">This week</a>
+                    <a href="" class="dropdown-item">Last week</a>
+                    <a href="" class="dropdown-item disabled">This month</a>
+                    <a href="" class="dropdown-item">Last month</a>
+                    <a href="" class="dropdown-item">This quarter</a>
+                    <a href="" class="dropdown-item">Last quarter</a>
+                    <a href="" class="dropdown-item">This year</a>
+                    <a href="" class="dropdown-item">Last year</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- col -->
+              <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+                <div class="dropdown-select">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" class="dropdown-item disabled">Previous periods</a>
+                    <a href="" class="dropdown-item">Company wide averages</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- col -->
+
+            </div><!-- row -->
+          </div>
+
+          <div class="row row-sm mg-b-20">
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body">
+                  <p class="lh-1 tx-medium mb-2">Active Units</p>
+                  <h3 class="text-dark tx-sans mb-0">1149</h3>
+                  <div class="tx-11"><span class="d-inline-block text-success">+8%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart1" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body">
+                  <p class="lh-1 tx-medium mb-2">Temporary Balance</p>
+                  <h3 class="text-dark tx-sans mb-0">$83,113.43</h3>
+                  <div class="tx-11"><span class="d-inline-block text-danger">-2%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart2" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body">
+                  <p class="lh-1 tx-medium mb-2">Holding Balance</p>
+                  <h3 class="text-dark tx-sans mb-0">$50,113.43</h3>
+                  <div class="tx-11"><span class="d-inline-block text-success">+8%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart3" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <div class="navbar-two gap-2">
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Type</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Property</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Amount</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="d-flex align-items-center ml-auto">
+              <div class="form-search">
+                <i data-feather="search"></i>
+                <input type="text" class="form-control" placeholder="Search">
+              </div><!-- form-search -->
+            </div>
+          </div>
+        </div><!-- tab-pane -->
+
+        <div id="tabHolding" class="tab-pane">
+          <div class="mg-b-15"><h3 class="content-title tx-medium mg-b-0">Holding Account</h3></div>
+
+          <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+            <div class="d-flex align-items-center">
+              <div class="report-info">
+                <label>Time Period:</label>
+                <div>Sep 1, 2025 - Sep 7, 2025</div>
+              </div>
+              <div class="report-info">
+                <label>Last Updated:</label>
+                <div class="d-flex align-items-center">
+                  <span class="sync sync-success">4 minutes ago</span>
+                  <span class="sync sync-failed d-none">Update failed</span>
+                  <a href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+              <div class="col-5 col-sm-3 col-md">
+                <div class="dropdown-select">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-calendar-line"></i> <span>This month</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" class="dropdown-item">Today</a>
+                    <a href="" class="dropdown-item">This week</a>
+                    <a href="" class="dropdown-item">Last week</a>
+                    <a href="" class="dropdown-item disabled">This month</a>
+                    <a href="" class="dropdown-item">Last month</a>
+                    <a href="" class="dropdown-item">This quarter</a>
+                    <a href="" class="dropdown-item">Last quarter</a>
+                    <a href="" class="dropdown-item">This year</a>
+                    <a href="" class="dropdown-item">Last year</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- col -->
+              <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+                <div class="dropdown-select">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" class="dropdown-item disabled">Previous periods</a>
+                    <a href="" class="dropdown-item">Company wide averages</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- col -->
+
+            </div><!-- row -->
+          </div>
+
+          <div class="row row-sm mg-b-20">
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <div class="navbar-two gap-2">
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Type</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Property</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Amount</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="d-flex align-items-center ml-auto">
+              <div class="form-search">
+                <i data-feather="search"></i>
+                <input type="text" class="form-control" placeholder="Search">
+              </div><!-- form-search -->
+            </div>
+          </div>
+        </div><!-- tab-pane -->
+
+        <div id="tabChecking" class="tab-pane">
+          <div class="mg-b-15"><h3 class="content-title tx-medium mg-b-0">Checking Account</h3></div>
+
+          <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+            <div class="d-flex align-items-center">
+              <div class="report-info">
+                <label>Time Period:</label>
+                <div>Sep 1, 2025 - Sep 7, 2025</div>
+              </div>
+              <div class="report-info">
+                <label>Last Updated:</label>
+                <div class="d-flex align-items-center">
+                  <span class="sync sync-success">4 minutes ago</span>
+                  <span class="sync sync-failed d-none">Update failed</span>
+                  <a href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+              <div class="col-5 col-sm-3 col-md">
+                <div class="dropdown-select">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-calendar-line"></i> <span>This month</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" class="dropdown-item">Today</a>
+                    <a href="" class="dropdown-item">This week</a>
+                    <a href="" class="dropdown-item">Last week</a>
+                    <a href="" class="dropdown-item disabled">This month</a>
+                    <a href="" class="dropdown-item">Last month</a>
+                    <a href="" class="dropdown-item">This quarter</a>
+                    <a href="" class="dropdown-item">Last quarter</a>
+                    <a href="" class="dropdown-item">This year</a>
+                    <a href="" class="dropdown-item">Last year</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- col -->
+              <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+                <div class="dropdown-select">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" class="dropdown-item disabled">Previous periods</a>
+                    <a href="" class="dropdown-item">Company wide averages</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- col -->
+
+            </div><!-- row -->
+          </div>
+          <div class="row row-sm mg-b-20">
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding"></div>
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <div class="navbar-two gap-2">
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Type</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Property</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select wd-180">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Amount</a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">&nbsp;</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="d-flex align-items-center ml-auto">
+              <div class="form-search">
+                <i data-feather="search"></i>
+                <input type="text" class="form-control" placeholder="Search">
+              </div><!-- form-search -->
+            </div>
+          </div>
+
+        </div><!-- tab-pane -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      function buildOption(data, color, name) {
+        return {
+          series: [{
+            name: name,
+            data: data
+          }],
+          chart: {
+            height: '65%',
+            parentHeightOffset: 0,
+            type: 'area',
+            toolbar: { show: false },
+            sparkline: {
+              enabled: true
+            }
+          },
+          colors: [color],
+          grid: {
+            padding: {
+              top: -20,
+              left: -20,
+              right: -20,
+              bottom: 0
+            },
+            yaxis: {
+              lines: { show: false }
+            }
+          },
+          stroke: {
+            curve: 'smooth',
+            width: 1.5
+          },
+          xaxis: {
+            type: 'numeric',
+            tickAmount: 6,
+            min: 1,
+            decimalsInFloat: 0,
+            axisBorder: { show: false },
+            labels: {
+              style: {
+                colors: '#6e7985',
+                fontSize: '9px'
+              }
+            },
+          },
+          yaxis: {
+            min: 0,
+            max: 80,
+            show: false
+          },
+          fill: {
+            type: 'gradient',
+            gradient: {
+              opacityFrom: 0.5,
+              opacityTo: 0,
+            }
+          },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          tooltip: { enabled: false }
+        };
+      }
+
+      // Units Enrolled
+      var data1 = [[1,20],[2,30],[3,25],[4,25],[5,15],[6,35],[7,25],[8,20],[9,30],[10,25],[11,25],[12,15],[13,35],[14,25]];
+      var option1 = buildOption(data1, '#0269fa', 'Enrolled Units');
+      var aChart1 = new ApexCharts(document.querySelector('#aChart1'), option1);
+      aChart1.render();
+
+      // Deposits
+      var data2 = [[1,25],[2,15],[3,35],[4,25],[5,20],[6,30],[7,25],[8,25],[9,15],[10,35],[11,25],[12,20],[13,30],[14,25]];
+      var option2 = buildOption(data2, '#4fd35e', 'Deposits');
+      var aChart2 = new ApexCharts(document.querySelector('#aChart2'), option2);
+      aChart2.render();
+
+      // Refunds
+      var data3 = [[1,20],[2,30],[3,25],[4,25],[5,15],[6,35],[7,25],[8,20],[9,30],[10,25],[11,25],[12,15],[13,35],[14,25]];
+      var option3 = buildOption(data3, '#4fd35e', 'Enrolled Units');
+      var aChart3 = new ApexCharts(document.querySelector('#aChart3'), option3);
+      aChart3.render();
+    </script>
+  </body>
+</html>

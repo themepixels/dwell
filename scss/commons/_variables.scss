@@ -1,0 +1,47 @@
+
+// Colors
+
+$color-ui-01:                     #0168fa;
+$color-ui-02:                     #243782;
+$color-ui-03:                     #626e80;
+$color-ui-04:                     #e8e6e9;
+
+$color-light-01:                  #ebf2fe;
+
+$color-tx-01:                     #0b2151;
+$color-tx-02:                     #333f53;
+$color-tx-03:                     #626e80;
+$color-tx-04:                     #c0ccda;
+
+$color-bg-01:                     #f0f2f9;
+$color-bg-02:                     #e1e6f7;
+$color-bg-03:                     #c1c8de;
+$color-bg-04:                     #9aa0b3;
+
+$color-bd-01:                     #eef1f9;
+$color-bd-02:                     #e2e7f4;
+
+// Border
+$border-color:                    #ced4da;
+
+// Fonts
+$font-family-primary:             'Inter', sans-serif;
+$font-family-secondary:           serif;
+$font-family-numeric:             $font-family-primary;
+$font-family-base:                $font-family-primary;
+
+$font-size-xs:                    13px;
+
+// Heights
+$height-base:                     38px;
+$height-sm:                       36px;
+$height-xs:                       34px;
+$height-md:                       40px;
+$height-lg:                       42px;
+
+// Links
+$link-hover-decoration:           none;
+
+// Shadow
+$shadow-base:                     0 3px 10px rgba($color-ui-02, .06);
+$shadow-03:                       2px 5px 45px rgba(#091534, .12);

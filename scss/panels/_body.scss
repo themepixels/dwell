@@ -1,0 +1,77 @@
+body {
+  //-webkit-font-smoothing: antialiased;
+	//-moz-osx-font-smoothing: grayscale;
+
+  &.settings-menu-show {
+    @include media-breakpoint-down(lg) {
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+    }
+  }
+
+  &.page-admin,
+  &.page-site {
+    .dw-header {
+      @include media-breakpoint-up(sm) { padding-left: 64px; }
+    }
+
+    .dw-header-body {
+      @include media-breakpoint-up(xl) { padding-left: 16px; }
+    }
+
+    .dw-admin-menu {
+      display: flex;
+      @include media-breakpoint-up(sm) { display: none; }
+    }
+  }
+
+  &.page-pp {
+    .menu-pp { display: block; }
+    .menu-new-lead { display: none; }
+  }
+
+  &.page-admin {
+    .announcement-item {
+      max-width: 680px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+}
+
+.switch-property-show {
+  overflow: hidden;
+
+  .property-menu {
+    visibility: visible;
+    -webkit-transform: translate3d(0%, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+
+  .backdrop {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+.backdrop {
+  position: fixed;
+  z-index: 1200;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba($gray-700, .35);
+  visibility: hidden;
+  opacity: 0;
+  @include transition(visibility 0.25s, opacity 0.25s);
+}
+
+.page-advanced-report {
+  .report-drilldown-link { display: block; }
+}
+
+.logged-out .modal-switch-account {
+  .close { display: none; }
+}

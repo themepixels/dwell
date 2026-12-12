@@ -1,0 +1,113 @@
+.page-demo {
+  padding-top: 20px;
+
+  .nav-pills {
+    margin: -10px;
+    height: auto;
+    grid-gap: 2px;
+
+    .nav-link {
+      background-color: darken($gray-100, 2%);
+      height: 30px;
+      padding-left: 10px;
+      padding-right: 10px;
+      margin: 0;
+      font-size: 14px;
+      font-weight: 400;
+      border-radius: 0;
+
+      &.active { background-color: #fff; }
+
+      + .nav-link { margin-left: 0; }
+    }
+  }
+
+  .nav-lines {
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+    align-items: flex-end;
+    border-bottom-width: 2px;
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: $gray-700;
+
+      @include hover-focus() { color: $dark; }
+
+      &::before { bottom: -12px; }
+
+      &.active { color: $blue; }
+
+      + .nav-link { margin-left: 20px; }
+    }
+  }
+}
+
+.template-pages {
+  display: flex;
+  flex-wrap: wrap;
+  grid-gap: 40px;
+}
+
+.demo-label {
+  text-transform: uppercase;
+  color: $blue;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: $font-family-sans-serif;
+  letter-spacing: .2px;
+  margin-bottom: 12px;
+  display: block;
+  padding-bottom: 3px;
+  border-bottom: 1px dashed $border-color;
+}
+
+.demo-list li {
+  padding-left: 15px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  grid-gap: 8px;
+
+  &.old {
+    text-decoration: line-through;
+
+    span {
+      text-decoration: inherit;
+      background-color: $gray-300;
+    }
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: calc(50% - 2px);
+    width: 4px;
+    height: 4px;
+    background-color: $gray-400;
+    border-radius: 1px;
+  }
+
+  + li { margin-top: 3px; }
+
+  .badge {
+    font-weight: 400;
+    font-size: 10px;
+    font-family: $font-family-sans-serif;
+    border-radius: 3px;
+    line-height: 1;
+    padding-top: 1px;
+    padding-bottom: 2px;
+    letter-spacing: -.5px;
+  }
+}
+
+.demo-link {
+  font-weight: 500;
+  color: $gray-700;
+
+  @include hover-focus() { color: $dark; }
+}

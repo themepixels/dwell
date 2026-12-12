@@ -1,0 +1,40 @@
+.multipage-body.to-pdf {
+  width: 435pt;
+  font-size: 8.1pt;
+  line-height: 1.25;
+  padding-left: 16pt;
+  word-spacing: -1pt;
+}
+.multipage-body.to-pdf p {
+  margin-bottom: 12px;
+}
+.multipage-body.to-pdf .page {
+  padding: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  height: 750px;
+}
+.multipage-body.to-pdf .page:first-child {
+  padding-top: 10px;
+  margin-bottom: 50px;
+}
+.multipage-body.to-pdf .page.num-bottom-center::after {
+  top: auto;
+  bottom: 0;
+  font-size: 8pt;
+}
+.multipage-body.to-pdf .page.num-bottom-center:first-child::after {
+  bottom: -2pt;
+}
+.multipage-body.to-pdf .row:not(.no-gutters) {
+  margin-right: -6pt;
+  margin-left: -6pt;
+}
+.multipage-body.to-pdf .row:not(.no-gutters) > div {
+  padding-left: 6pt;
+  padding-right: 6pt;
+}
+.multipage-body.to-pdf .page-footer {
+  bottom: 0;
+}

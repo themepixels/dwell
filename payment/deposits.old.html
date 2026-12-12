@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/lease.min.css">
+  </head>
+  <body class="page-admin">
+
+    <div class="admin-content">
+      <div class="admin-sidebar">
+        <nav class="nav">
+          <a href="autopay.html" class="nav-link">Autopay</a>
+          <a href="payments.html" class="nav-link">Payments</a>
+          <a href="deposits.html" class="nav-link active">Deposits</a>
+          <a href="returns.html" class="nav-link">Returns</a>
+          <a href="chargebacks.html" class="nav-link">Chargebacks</a>
+        </nav>
+      </div><!-- admin-sidebar -->
+      <div class="admin-body">
+        <div class="d-flex align-items-center justify-content-between mg-b-30">
+          <div>
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb db-breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Billing</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Deposits</li>
+              </ol>
+            </nav>
+            <h4 class="db-subheader-title mg-b-0">Deposits</h4>
+          </div>
+          <a href="" class="btn btn-outline-primary d-flex align-items-center tx-15"><i class="ri-file-excel-2-line tx-18 lh-1 mg-r-5"></i> Export to XLS</a>
+        </div>
+
+        <div class="row row-sm mg-b-40">
+          <div class="col-3">
+            <label class="tx-14 d-block tx-medium">Filter</label>
+            <input type="text" class="form-control">
+          </div><!-- col -->
+          <div class="col-3">
+            <label class="tx-14 d-block tx-medium">Type</label>
+            <select class="custom-select">
+              <option value="">- Any -</option>
+            </select>
+          </div><!-- col -->
+          <div class="col-3">
+            <label class="tx-14 d-block tx-medium">From</label>
+            <input type="text" class="form-control" placeholder="mm/dd/yyyy">
+          </div><!-- col -->
+          <div class="col-3">
+            <label class="tx-14 d-block tx-medium">To</label>
+            <input type="text" class="form-control" placeholder="mm/dd/yyyy">
+          </div><!-- col -->
+        </div><!-- row -->
+
+        <div class="table-responsive">
+          <table class="table table-bill-payments">
+            <thead>
+              <tr>
+                <th class="wd-5p">&nbsp;</th>
+                <th class="wd-5p">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc0">
+                    <label class="custom-control-label" for="cc0"></label>
+                  </div>
+                </th>
+                <th><span>Reference #</span></th>
+                <th><span>Community</span></th>
+                <th><span>Payment Date</span></th>
+                <th><span>Amount</span></th>
+                <th><span>Type</span></th>
+                <th><span>Batch</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc1">
+                    <label class="custom-control-label" for="cc1"></label>
+                  </div>
+                </td>
+                <td>REF:5611664-852939754</td>
+                <td>San Artes</td>
+                <td>August 19, 2022</td>
+                <td>$2,077.36</td>
+                <td>Direct Debit</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc2">
+                    <label class="custom-control-label" for="cc2"></label>
+                  </div>
+                </td>
+                <td>REF:5607234-852028654</td>
+                <td>San Artes</td>
+                <td>August 18, 2022</td>
+                <td>$285.00</td>
+                <td>Credit Card</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc3">
+                    <label class="custom-control-label" for="cc3"></label>
+                  </div>
+                </td>
+                <td>REF:5608024-852112824</td>
+                <td>San Artes</td>
+                <td>August 18, 2022</td>
+                <td>$1,650.00</td>
+                <td>Direct Debit</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc4">
+                    <label class="custom-control-label" for="cc4"></label>
+                  </div>
+                </td>
+                <td>REF:5600024-850367814</td>
+                <td>San Artes</td>
+                <td>August 16, 2022</td>
+                <td>$1,602.19</td>
+                <td>Credit Card</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc5">
+                    <label class="custom-control-label" for="cc5"></label>
+                  </div>
+                </td>
+                <td>REF:5596324-849524624</td>
+                <td>San Artes</td>
+                <td>August 15, 2022</td>
+                <td>$376.48</td>
+                <td>Credit Card</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc6">
+                    <label class="custom-control-label" for="cc6"></label>
+                  </div>
+                </td>
+                <td>REF:5611664-852939754</td>
+                <td>San Artes</td>
+                <td>August 19, 2022</td>
+                <td>$2,077.36</td>
+                <td>Direct Debit</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc7">
+                    <label class="custom-control-label" for="cc7"></label>
+                  </div>
+                </td>
+                <td>REF:5607234-852028654</td>
+                <td>San Artes</td>
+                <td>August 18, 2022</td>
+                <td>$285.00</td>
+                <td>Credit Card</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc8">
+                    <label class="custom-control-label" for="cc8"></label>
+                  </div>
+                </td>
+                <td>REF:5608024-852112824</td>
+                <td>San Artes</td>
+                <td>August 18, 2022</td>
+                <td>$1,650.00</td>
+                <td>Direct Debit</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc9">
+                    <label class="custom-control-label" for="cc9"></label>
+                  </div>
+                </td>
+                <td>REF:5600024-850367814</td>
+                <td>San Artes</td>
+                <td>August 16, 2022</td>
+                <td>$1,602.19</td>
+                <td>Credit Card</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+              <tr>
+                <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                <td>
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="cc10">
+                    <label class="custom-control-label" for="cc10"></label>
+                  </div>
+                </td>
+                <td>REF:5596324-849524624</td>
+                <td>San Artes</td>
+                <td>August 15, 2022</td>
+                <td>$376.48</td>
+                <td>Credit Card</td>
+                <td><span class="badge badge-success">Yes</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+      </div><!-- admin-body -->
+    </div><!-- admin-content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        // append header panel
+        $.ajax({
+          url: 'header.html',
+          success: function(result){
+            $('body').prepend(result);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

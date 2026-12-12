@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" class="u-logo"><img src="../assets/img/u-logo.png" alt=""></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="../templates/properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="../templates/clients.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="../templates/customers.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="../templates/users.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="" class="nav-link active" data-toggle="tooltip" data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="../templates/hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div id="sitePanel" class="site-panel">
+      <div class="site-panel-header">
+        <div class="site-dropdown">
+          <div class="site-droplink">
+            <div class="site-icon bg-emerson text-white"><i class="ri-hotel-line"></i></div>
+            <div>
+              <span>Active Property</span>
+              <span class="site-name">Emerson Mill Avenue</span>
+            </div>
+          </div><!-- site-droplink -->
+          <div class="site-dropmenu">
+            <label>Corporate Site</label>
+            <div class="site-item" data-url="edit-site.html">
+              <div class="site-icon bg-dark text-white"><i class="ri-home-7-fill"></i></div>
+              <div>
+                <span>Mark-Taylor</span>
+                <span>Scottsdale, Arizona 85253</span>
+              </div>
+              <a class="site-link" href="https://mt.gounion.com" target="_blank"><i class="ri-external-link-line"></i></a>
+            </div><!-- site-item -->
+            <hr class="op-0 my-2">
+            <label>Corporate Subsite</label>
+            <div class="site-item" data-url="edit-site-derby.html">
+              <div class="site-icon site-icon-derby"><i class="ri-building-fill"></i></div>
+              <div>
+                <span>Derby</span>
+                <span>Phoenix, Arizona 85004</span>
+              </div>
+              <a class="site-link" href="https://mt.gounion.com" target="_blank"><i class="ri-external-link-line"></i></a>
+            </div><!-- site-item -->
+            <hr class="op-0 my-2">
+            <label>Standalone</label>
+            <div class="site-item active" data-url="edit-site-emerson.html">
+              <div class="site-icon bg-emerson text-white"><i class="ri-hotel-line"></i></div>
+              <div>
+                <span>Emerson Mill Avenue</span>
+                <span>Tempe, Arizona 85281</span>
+              </div>
+              <a class="site-link" href="https://mt.gounion.com" target="_blank"><i class="ri-external-link-line"></i></a>
+            </div><!-- site-item -->
+          </div><!-- site-dropmenu -->
+        </div><!-- site-dropdown -->
+
+        <nav class="nav mr-auto">
+          <a href="page-one.html" class="nav-link active"><i class="ri-file-edit-line"></i> Edit Site</a>
+          <a href="settings.html" class="nav-link"><i class="ri-settings-2-line"></i> Site Settings</a>
+          <a href="media-library.html" class="nav-link"><i class="ri-gallery-line"></i> Media Library</a>
+        </nav>
+
+        <a href="" target="_blank" class="btn btn-sm btn-white-primary align-self-center px-3 mr-2">
+          <i class="ri-eye-line tx-16 lh-1 mr-1"></i>Preview
+        </a>
+        <a href="" class="btn btn-sm btn-primary-dark d-flex px-3 align-self-center">
+          <i class="ri-earth-line tx-16 lh-1 mr-2"></i>Publish
+        </a>
+      </div><!-- site-panel-header -->
+
+      <div class="site-panel-toolbar">
+
+        <div id="siteSidebarSwitchTab" class="btn-switch-group mr-auto">
+          <a href="#pagePane" class="btn-sm flex-fill active"><i class="ri-stack-line"></i> Pages</a>
+          <a href="#sectionPane" class="btn-sm flex-fill"><i class="ri-layout-masonry-line"></i> Sections</a>
+        </div>
+
+        <a href="" class="btn btn-icon btn-sm btn-transparent disabled"><i class="ri-arrow-go-back-fill tx-16-f"></i></a>
+        <a href="" class="btn btn-icon btn-sm btn-transparent disabled"><i class="ri-arrow-go-forward-fill tx-16-f"></i></a>
+
+        <div class="btn-group-zoom ml-3">
+          <a id="btnZoomOut" href="" class="btn"><i class="ri-subtract-fill"></i></a>
+          <div id="zoomSize">
+            <span>50%</span>
+            <span class="active">75%</span>
+            <span>100%</span>
+          </div>
+          <a id="btnZoomIn" href="" class="btn"><i class="ri-add-fill"></i></a>
+        </div>
+      </div><!-- site-panel-toolbar -->
+
+      <div class="site-panel-sidebar">
+        <a id="sidebarToggleMenu" href="" class="sidebar-toggle-menu"><i class="ri-arrow-left-line"></i></a>
+        <div id="sitePanelSidebar" class="panel-inner">
+          <div id="pagePane" class="sidebar-pane">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Site Pages</label>
+              <a id="linkAddNewPage" href="" class="site-panel-link"><i class="ri-add-line"></i> Add New</a>
+            </div>
+            <ul id="navSite" class="nav nav-site mg-b-20">
+              <li class="nav-item">
+                <div class="drag-indicator"></div>
+                <a data-id="SP100" href="" class="nav-link active"><span>Home</span></a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item page-settings"><i class="ri-settings-6-line"></i> Page Settings</a>
+                    <a href="" class="dropdown-item page-rename"><i class="ri-edit-2-line"></i> Rename</a>
+                    <a href="" class="dropdown-item page-duplicate"><i class="ri-file-copy-line"></i> Duplicate</a>
+                    <a href="" class="dropdown-item page-delete"><i class="ri-delete-bin-line"></i> Delete</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </li>
+              <li id="itemNewPage" class="nav-item nav-item-new d-none">
+                <div class="drag-indicator"></div>
+                <input type="text" class="form-control" value="New Page">
+                <a href="" class="nav-link-icon"><i class="ri-check-line"></i></a>
+              </li>
+            </ul>
+          </div>
+          <div id="sectionPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Page Sections</label>
+              <a id="linkAddNewSection" href="#newSectionPane" class="site-panel-link pane-link"><i class="ri-add-line"></i> Add New</a>
+            </div>
+
+            <ul id="navSection" class="nav nav-section mg-b-20">
+              <li class="nav-item fixed" data-id="secHEADER" data-section="HEADER">
+                <a href="" class="nav-link"><i class="ri-layout-top-line"></i> <span>Header</span></a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item section-edit"><i class="ri-edit-2-line"></i> Edit</a>
+                  </div>
+                </div><!-- dropdown -->
+              </li>
+
+              <li class="nav-item fixed" data-id="secFOOTER" data-section="FOOTER">
+                <a href="" class="nav-link"><i class="ri-layout-bottom-line"></i> <span>Footer</span></a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item section-edit"><i class="ri-edit-2-line"></i> Edit</a>
+                  </div>
+                </div><!-- dropdown -->
+              </li>
+
+              <li id="navSectionClone" class="nav-item draggable d-none" data-id="" data-page="" data-section="">
+                <a href="" class="nav-link"><i class="ri-image-2-line"></i> <span></span></a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item section-up"><i class="ri-arrow-up-line"></i> Move Section Up</a>
+                    <a href="" class="dropdown-item section-down"><i class="ri-arrow-down-line"></i> Move Section Down</a>
+                    <a href="" class="dropdown-item section-edit"><i class="ri-edit-2-line"></i> Edit</a>
+                    <a href="" class="dropdown-item section-delete"><i class="ri-delete-bin-line"></i> Delete</a>
+                  </div>
+                </div><!-- dropdown -->
+              </li>
+            </ul>
+          </div>
+          <div id="newSectionPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <label class="tx-12 text-secondary op-6 mg-b-10">Step 1: Choose Section Group</label>
+            <nav class="nav nav-list-group nav-list-section mg-b-15">
+              <a href="#articlesPane" class="nav-link pane-link"><i class="ri-article-line"></i> <span>Article Sections</span></a>
+              <a href="#callToActionsPane" class="nav-link pane-link"><i class="ri-news-line"></i> <span>Call To Actions</span></a>
+              <a href="#columnsPane" class="nav-link pane-link"><i class="ri-layout-column-line"></i> <span>Column Sections</span></a>
+              <a href="#componentsPane" class="nav-link pane-link"><i class="ri-stack-line"></i> <span>Component Sections</span></a>
+              <a href="#featuresPane" class="nav-link pane-link"><i class="ri-sparkling-line"></i> <span>Feature Sections</span></a>
+              <a href="#formsPane" class="nav-link pane-link"><i class="ri-list-check-3"></i> <span>Form Sections</span></a>
+              <a href="#propertiesPane" class="nav-link pane-link"><i class="ri-community-line"></i> <span>Property Sections</span></a>
+              <a href="#slidersPane" class="nav-link pane-link"><i class="ri-slideshow-4-line"></i> <span>Slider Sections</span></a>
+              <a href="#statisticsPane" class="nav-link pane-link"><i class="ri-bar-chart-2-line"></i> <span>Statistic Sections</span></a>
+              <a href="#teamsPane" class="nav-link pane-link"><i class="ri-team-line"></i> <span>Team Sections</span></a>
+              <a href="#testimonialsPane" class="nav-link pane-link"><i class="ri-message-2-line"></i> <span>Testimonial Sections</span></a>
+            </nav>
+          </div><!-- sidebar-pane -->
+          <div id="articlesPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="AR1" data-label="Blog Section"><img src="../assets/img/site-blog.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="AR2" data-label="Blog Section 2"><img src="../assets/img/site-blog-2.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="AR3" data-label="Our Story"><img src="../assets/img/site-story.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="AR4" data-label="Mission-Vision"><img src="../assets/img/site-article.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="AR5" data-label="Podcast Section"><img src="../assets/img/site-article-2.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="callToActionsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="CA1" data-label="Call To Action"><img src="../assets/img/site-cta-1.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CA2" data-label="Call To Action 2"><img src="../assets/img/site-cta-2.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="columnsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="CL1" data-label="4 Column Company"><img src="../assets/img/site-column.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CL2" data-label="Community Types"><img src="../assets/img/site-column-2.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CL3" data-label="5 Column Principles"><img src="../assets/img/site-column-3.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CL4" data-label="3 Column Departments"><img src="../assets/img/site-column-4.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CL5" data-label="4 Column Circled"><img src="../assets/img/site-column-5.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CL6" data-label="Client Section"><img src="../assets/img/site-column-6.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CL7" data-label="7 Column Multi Row"><img src="../assets/img/site-column-7.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="componentsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="CM1"><img src="../assets/img/site-component.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CM2"><img src="../assets/img/site-component-2.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="CM3"><img src="../assets/img/site-component-3.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="featuresPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="FT1" data-label="Featured Listing"><img src="../assets/img/site-featured.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FT2" data-label="Featured Accordion"><img src="../assets/img/site-accordion.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FT3" data-label="Featured Communities"><img src="../assets/img/site-featured-2.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FT4" data-label="Featured List Group"><img src="../assets/img/site-featured-3.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FT5" data-label="Consulting Services"><img src="../assets/img/site-featured-4.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="formsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="FR1" data-label="Get In Touch"><img src="../assets/img/site-contact.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FR2" data-label="Content Contact Form"><img src="../assets/img/site-contact-2.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FR3" data-label="Contact Form 3"><img src="../assets/img/site-contact-3.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FR4" data-label="Get In Touch"><img src="../assets/img/site-contact-4.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FR5"><img src="../assets/img/site-slider-4.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="FR6"><img src="../assets/img/site-slider-5.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="propertiesPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="PR1" data-label="Property Search"><img src="../assets/img/site-property-search.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="PR2" data-label="Find Your Home"><img src="../assets/img/site-map.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="PR3" data-label="Our Timeline"><img src="../assets/img/site-timeline.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="slidersPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="SL1" data-label="Page Slider"><img src="../assets/img/site-slider-3.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="SL2" data-label="Home Slider"><img src="../assets/img/site-slider.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="SL3" data-label="Career Slider"><img src="../assets/img/site-slider-2.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="SL4" data-label="Photo Slider"><img src="../assets/img/site-slider-6.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="SL5" data-label="Signin Slider"><img src="../assets/img/site-slider-4.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="SL6" data-label="Signup Slider"><img src="../assets/img/site-slider-5.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="statisticsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="ST1" data-label="Statistics 1"><img src="../assets/img/site-stats.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="ST2" data-label="Statistics 2"><img src="../assets/img/site-stats-3.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="ST3" data-label="Statistics 3"><img src="../assets/img/site-stats-4.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="ST4" data-label="Statistics 4"><img src="../assets/img/site-stats-2.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="teamsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-18 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="TM1" data-label="3 Column Team"><img src="../assets/img/site-team.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="TM2" data-label="4 Column Team"><img src="../assets/img/site-team-2.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+          <div id="testimonialsPane" class="sidebar-pane d-none">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <label class="site-panel-label mb-0">Add New Section</label>
+              <a href="#sectionPane" class="site-panel-link pane-link">Cancel</a>
+            </div>
+
+            <div class="d-flex align-items-center mg-b-10">
+              <a href="#newSectionPane" class="d-flex align-items-center pane-link mr-1">
+                <i class="ri-arrow-left-line tx-16 lh--1 text-indent--2"></i>
+              </a>
+              <label class="tx-12 text-secondary op-6 mb-0">Step 2: Choose Section</label>
+            </div>
+
+            <div>
+              <a href="" class="section-link-item" data-section="TS1" data-label="Testimonials"><img src="../assets/img/site-testimonials.png" class="img-fluid" alt=""></a>
+              <a href="" class="section-link-item" data-section="TS2" data-label="Testimonials 2"><img src="../assets/img/site-testimonials2.png" class="img-fluid" alt=""></a>
+            </div>
+          </div><!-- sidebar-pane -->
+        </div>
+      </div><!-- site-panel-sidebar -->
+
+      <div class="site-panel-body">
+        <div id="sitePageSections" class="site-page" data-label="Home">
+          <div class="site-section fixed" data-id="secHEADER" data-label="Header">
+            <img src="img/section-header2.png" alt="">
+            <nav class="nav-section-menu fixed">
+              <a href="" class="nav-link nav-link-edit"><i class="ri-pencil-line"></i></a>
+            </nav>
+          </div><!-- site-section -->
+
+          <!-- end of section group -->
+
+          <div id="siteSectionEmpty" class="site-section-empty show">
+            <div>No added sections yet. <a href="">Add Section</a></div>
+          </div>
+
+          <div id="siteSectionDrop" class="site-section-empty">
+            <div>Choose section and drop it here</div>
+          </div>
+
+
+          <div class="site-section fixed" data-id="secFOOTER" data-label="Footer">
+            <img src="img/section-footer.png" alt="">
+            <nav class="nav-section-menu fixed">
+              <a href="" class="nav-link nav-link-edit"><i class="ri-pencil-line"></i></a>
+            </nav>
+          </div><!-- site-section -->
+        </div>
+        <div id="siteSectionClone" class="site-section d-none" data-id="" data-label="" data-page="" data-section="">
+          <img src="" alt="">
+          <nav class="nav-section-menu">
+            <a href="" class="nav-link nav-link-up"><i class="ri-arrow-up-line"></i></a>
+            <a href="" class="nav-link nav-link-down"><i class="ri-arrow-down-line"></i></a>
+            <span class="nav-divider"></span>
+            <a href="" class="nav-link nav-link-edit"><i class="ri-pencil-line"></i></a>
+            <a href="" class="nav-link nav-link-delete"><i class="ri-delete-bin-line"></i></a>
+          </nav>
+        </div>
+      </div><!-- site-panel-body -->
+
+      <div class="site-panel-edit">
+        <div class="edit-header">
+          <h6 class="tx-15 mb-0"><span id="editSectionTitle"></span></h6>
+          <nav>
+            <a href=""><i class="ri-more-fill"></i></a>
+            <a id="editSectionClose" href=""><i class="ri-close-line"></i></a>
+          </nav>
+        </div><!-- edit-header -->
+        <div id="editSectionPanelGroup" class="edit-body-group">
+          <div data-id="secHEADER" class="edit-body d-none">
+            <div class="edit-item">
+              <label class="site-panel-label">Logo</label>
+
+              <div class="d-flex align-items-center">
+                <div class="border p-3 w-50 mr-3">
+                  <img src="img/mt-logo.png" class="img-fluid" alt="">
+                </div>
+                <a href="" class="btn btn-xs btn-outline tx-13">Change</a>
+              </div>
+            </div>
+            <div class="edit-item">
+              <label class="site-panel-label">Horizontal Menu</label>
+
+              <ul class="list-group">
+                <li class="list-item">
+                  <span class="list-label">Live With Us</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">Partner With Us</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                  <ul class="list-group">
+                    <li class="list-item">
+                      <span class="list-label">Property Management</span>
+                      <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                    </li>
+                    <li class="list-item">
+                      <span class="list-label">Consulting</span>
+                      <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                    </li>
+                    <li class="list-item">
+                      <span class="list-label">Development</span>
+                      <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">About Us</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                  <ul class="list-group">
+                    <li class="list-item">
+                      <span class="list-label">About Us</span>
+                      <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                    </li>
+                    <li class="list-item">
+                      <span class="list-label">Blog</span>
+                      <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">Careers</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+              </ul>
+            </div>
+            <div class="edit-item">
+              <label class="site-panel-label">Link Icon &amp; Button</label>
+
+              <ul class="list-group">
+                <li class="list-item">
+                  <span class="list-label"><span class="op-7">[ri-heart-line]</span></span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label"><span class="op-7">[ri-user-3-line]</span></span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">Find Your Home <span class="op-7">[button primary]</span></span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+              </ul>
+            </div>
+          </div><!-- edit-body -->
+          <div data-id="sec00001" class="edit-body d-none">
+            <div class="edit-item">
+              <div class="slide-group">
+                <div class="slide-item active">
+                  <div class="slide-label">Slide Item</div>
+                  <div class="slide-body">
+                    <label class="site-panel-label mb-2">Slide Image</label>
+                    <div class="d-flex align-items-center mb-3">
+                      <div class="border p-1 w-50 mr-3">
+                        <img src="img/img49.jpg" class="img-fluid" alt="">
+                      </div>
+                      <a href="" class="btn btn-xs btn-outline tx-13">Change</a>
+                    </div>
+                    <div class="mb-3">
+                      <label class="site-panel-label mb-2">Slide Title</label>
+                      <input type="text" class="form-control" placeholder="Slide Title" value="Welcome to the Derby">
+                    </div>
+                    <div class="mb-0">
+                      <label class="site-panel-label mb-2">Slide Text</label>
+                      <textarea class="form-control" rows="3" placeholder="Slide Text">Luxuriously Efficient High-Rise Living in Roosevelt Row</textarea>
+                    </div>
+                  </div>
+                </div><!-- slide-item -->
+                <div class="slide-item">
+                  <div class="slide-label">Slide Item</div>
+                  <div class="slide-body">
+                    <label class="site-panel-label mb-2">Slide Image</label>
+                    <div class="d-flex align-items-center mb-3">
+                      <div class="border p-1 w-50 mr-3">
+                        <img src="img/home1.jpg" class="img-fluid" alt="">
+                      </div>
+                      <a href="" class="btn btn-xs btn-outline tx-13">Change</a>
+                    </div>
+                    <div class="mb-3">
+                      <label class="site-panel-label mb-2">Slide Title</label>
+                      <input type="text" class="form-control" placeholder="Slide Title" value="Your Future Home Awaits">
+                    </div>
+                    <div class="mb-2">
+                      <label class="site-panel-label mb-2">Slide Text</label>
+                      <textarea class="form-control" placeholder="Slide Text">Luxury Communities Fit For Your Ideal Lifestyle</textarea>
+                    </div>
+                  </div>
+                </div><!-- slide-item -->
+                <div class="slide-item">
+                  <div class="slide-label">Slide Item</div>
+                  <div class="slide-body">
+                    <label class="site-panel-label mb-2">Slide Image</label>
+                    <div class="d-flex align-items-center mb-3">
+                      <div class="border p-1 w-50 mr-3">
+                        <img src="img/home1.jpg" class="img-fluid" alt="">
+                      </div>
+                      <a href="" class="btn btn-xs btn-outline tx-13">Change</a>
+                    </div>
+                    <div class="mb-3">
+                      <label class="site-panel-label mb-2">Slide Title</label>
+                      <input type="text" class="form-control" placeholder="Slide Title" value="Your Future Home Awaits">
+                    </div>
+                    <div class="mb-2">
+                      <label class="site-panel-label mb-2">Slide Text</label>
+                      <textarea class="form-control" placeholder="Slide Text">Luxury Communities Fit For Your Ideal Lifestyle</textarea>
+                    </div>
+                  </div>
+                </div><!-- slide-item -->
+              </div><!-- slide-group -->
+            </div><!-- edit-item -->
+          </div><!-- edit-body -->
+
+          <div id="editBodyClone" data-id="" class="edit-body d-none">
+            <div class="edit-item">
+              ...
+            </div><!-- edit-item -->
+          </div><!-- edit-body -->
+
+          <div data-id="secFOOTER" class="edit-body d-none">
+            <div class="edit-item">
+              <label class="site-panel-label">Logo</label>
+
+              <div class="d-flex align-items-center">
+                <div class="border p-3 w-50 mr-3">
+                  <img src="img/mt-logo.png" class="img-fluid" alt="">
+                </div>
+                <a href="" class="btn btn-xs btn-outline tx-13">Change</a>
+              </div>
+            </div>
+            <div class="edit-item">
+              <div class="mb-3">
+                <label class="site-panel-label mb-2">Label</label>
+                <input type="text" class="form-control" placeholder="Add Label" value="Find Your Home">
+              </div>
+
+              <label class="site-panel-label">Vertical Menu</label>
+              <ul class="list-group">
+                <li class="list-item">
+                  <span class="list-label">Our Properties</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">About Us</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">Careers</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+              </ul>
+            </div><!-- edit-item -->
+            <div class="edit-item">
+              <div class="mb-3">
+                <label class="site-panel-label mb-2">Label</label>
+                <input type="text" class="form-control" placeholder="Add Label" value="Company">
+              </div>
+
+              <label class="site-panel-label">Vertical Menu</label>
+              <ul class="list-group">
+                <li class="list-item">
+                  <span class="list-label">Partner With Us</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">Privacy Policy</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label">Terms &amp; Conditions</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+              </ul>
+            </div><!-- edit-item -->
+            <div class="edit-item">
+              <div class="mb-3">
+                <label class="site-panel-label mb-2">Label</label>
+                <input type="text" class="form-control" placeholder="Add Label" value="Contact Details">
+              </div>
+
+              <label class="site-panel-label">List Group</label>
+              <ul class="list-group">
+                <li class="list-item">
+                  <span class="list-label"><span class="op-7">[ri-map-pin-line]</span> {{company-address}}</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label"><span class="op-7">[ri-phone-line]</span> {{phone-number}}</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label"><span class="op-7">[ri-calendar-line]</span> {{office-hours}}</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+                <li class="list-item">
+                  <span class="list-label"><span class="op-7">[ri-email-line]</span> {{company-email}}</span>
+                  <a href="" class="link-more"><i class="ri-more-fill"></i></a>
+                </li>
+              </ul>
+            </div><!-- edit-item -->
+          </div><!-- edit-body -->
+
+          <div data-page="SP100" class="edit-body d-none">
+            <div class="edit-item">
+              <div class="mb-3">
+                <label class="site-panel-label mb-2">Page Title:</label>
+                <input type="text" class="form-control" placeholder="Enter page title">
+              </div>
+              <div class="mb-3">
+                <label class="site-panel-label mb-2">Page Description:</label>
+                <textarea class="form-control" rows="3" placeholder="Enter page description"></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- site-panel-edit -->
+
+    </div><!-- site-panel -->
+
+    <div class="modal modal-confirmation" id="modalDeletePage" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title">Delete Page</h5>
+            <p class="modal-text">Do you want to delete your page <span id="modalDeletePageName" class="text-dark tx-semibold"></span>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deletePage" type="button" class="btn btn-danger">Continue delete</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation" id="modalDeleteSection" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title">Delete Section</h5>
+            <p class="modal-text">Do you want to delete your section <span id="modalDeleteSectionName" class="text-dark tx-semibold"></span>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deleteSection" type="button" class="btn btn-danger">Continue delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/sortablejs/sortable.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="js/script.js"></script>
+
+  </body>
+</html>

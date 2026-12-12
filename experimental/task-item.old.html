@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+    <link href="../lib/quill/quill.core.css" rel="stylesheet">
+    <link href="../lib/quill/quill.snow.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="experimental">
+
+    <div class="content content-task">
+      <div class="container-fluid">
+        <div class="task-sidebar">
+          <label class="content-label">Tasks</label>
+          <ul class="nav nav-sidebar mg-b-20">
+            <li class="nav-item active"><a href="tasks3.html" class="nav-link"><i class="ri-file-list-2-line"></i> My Tasks</a></li>
+            <li class="nav-item show">
+              <a href="" class="nav-link has-sub"><i class="ri-file-list-2-line"></i> All Agents</a>
+              <nav class="nav nav-sub">
+                <a href="" class="sub-link">John Smith <span>3</span></a>
+                <a href="" class="sub-link">Jane Doe <span>3</span></a>
+                <a href="" class="sub-link">Ethan Lacey <span>2</span></a>
+              </nav>
+            </li>
+          </ul>
+          <a href="" class="btn btn-white btn-block btn-add-filter"><i class="ri-edit-box-line"></i> Add New Task</a>
+
+          <hr class="mg-y-15 op-0">
+
+          <label class="content-label">Filters</label>
+          <ul class="nav nav-sidebar nav-filter mg-b-10">
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i> <span>Active Leads</span><span>62</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>My Active Leads</span><span>16</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Leased</span><span>28</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Lost Leads</span><span>4</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Tour Completed</span><span>68</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>All Leads</span><span>75</span></a></li>
+          </ul>
+
+          <a href="" class="btn btn-white btn-block btn-add-filter"><i class="ri-pencil-line"></i> Add New Filter</a>
+        </div><!-- task-sidebar -->
+        <div class="task-content pd-15">
+          <div class="card card-task-item">
+            <div class="card-header">
+              <div class="task-item-name">
+                <h6>George McGovern</h6>
+                <span>Syned: 7 minutes ago</span>
+              </div><!-- task-item-name -->
+              <nav class="nav nav-pager mg-l-auto">
+                <a href="" class="nav-link"><i class="ri-share-line tx-16-f"></i></a>
+                <a href="" class="nav-link"><i class="ri-mail-send-line tx-16-f"></i></a>
+                <a href="" class="nav-link"><i class="ri-book-open-line tx-16-f"></i></a>
+              </nav>
+              <nav class="nav nav-pager mg-l-25">
+                <a href="" class="nav-link"><i class="ri-arrow-left-s-line"></i></a>
+                <a href="" class="nav-link"><i class="ri-arrow-right-s-line"></i></a>
+              </nav>
+              <a href="" class="btn-close mg-l-10"><i class="ri-close-line"></i></a>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="card-content pd-0-f">
+                <nav class="nav nav-line">
+                  <a href="#tabTasks" data-toggle="tab" class="nav-link active">Tasks</a>
+                  <a href="#tabActivity" data-toggle="tab" class="nav-link">Activity</a>
+                  <a href="#tabApplicants" data-toggle="tab" class="nav-link">Applicants</a>
+                  <a href="#tabLease" data-toggle="tab" class="nav-link">Lease</a>
+                  <a href="#tabDocuments" data-toggle="tab" class="nav-link">Documents</a>
+                </nav>
+
+                <div class="tab-content">
+                  <div id="tabTasks" class="tab-pane active show">
+                    <div class="row row-sm">
+                      <div class="col-6">
+                        <label class="content-label mg-b-0 pd-l-0-f">Upcoming Tasks</label>
+                        <hr class="mg-t-10">
+
+                        <div class="card card-taskitem">
+                          <div class="card-body">
+                            <div class="form-checkbox"><input type="checkbox" name="ck"></div>
+                            <div class="task-body">
+                              <h6>Send Security Deposit Agreem...</h6>
+                              <p>Assigned to: <a href="">Property Agent</a></p>
+                              <span class="warning"><strong>Due:</strong> May 09, 2022 (3 days)</span>
+                            </div><!-- task-body -->
+                            <nav class="nav">
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-line"></i></a>
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                            </nav>
+                          </div><!-- card-body -->
+                        </div><!-- card -->
+
+                        <div class="card card-taskitem">
+                          <div class="card-body">
+                            <div class="form-checkbox"><input type="checkbox" name="ck"></div>
+                            <div class="task-body">
+                              <h6>1st Tour Follow-Up</h6>
+                              <p>Assigned to: <a href="">Property Agent</a></p>
+                              <span class="primary"><strong>Due:</strong> May 21, 2022 (2 weeks)</span>
+                            </div><!-- task-body -->
+                            <nav class="nav">
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-line"></i></a>
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                            </nav>
+                          </div><!-- card-body -->
+                        </div><!-- card -->
+
+                        <div class="card card-taskitem">
+                          <div class="card-body">
+                            <div class="form-checkbox"><input type="checkbox" name="ck"></div>
+                            <div class="task-body">
+                              <h6>2nd Tour Follow-Up</h6>
+                              <p>Assigned to: <a href="">Property Agent</a></p>
+                              <span class="primary"><strong>Due:</strong> May 22, 2022 (2 weeks)</span>
+                            </div><!-- task-body -->
+                            <nav class="nav">
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-line"></i></a>
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                            </nav>
+                          </div><!-- card-body -->
+                        </div><!-- card -->
+                      </div><!-- col -->
+                      <div class="col">
+                        <label class="content-label mg-b-0 pd-l-0-f">Completed Tasks</label>
+                        <hr class="mg-t-10">
+
+                        <div class="card card-taskitem">
+                          <div class="card-body">
+                            <div class="form-checkbox"><input type="checkbox" name="ck"></div>
+                            <div class="task-body">
+                              <h6>2nd Followup</h6>
+                              <p>Assigned to: <a href="">Property Agent</a></p>
+                              <span class="success"><strong>Completed:</strong> Jan 20, 2022 (2 months ago)</span>
+                            </div><!-- task-body -->
+                            <nav class="nav">
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-line"></i></a>
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                            </nav>
+                          </div><!-- card-body -->
+                        </div><!-- card -->
+
+                        <div class="card card-taskitem">
+                          <div class="card-body">
+                            <div class="form-checkbox"><input type="checkbox" name="ck"></div>
+                            <div class="task-body">
+                              <h6>New Price/Availability</h6>
+                              <p>Assigned to: <a href="">Property Agent</a></p>
+                              <span class="success"><strong>Completed:</strong> Feb 18, 2022 (1 month ago)</span>
+                            </div><!-- task-body -->
+                            <nav class="nav">
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-line"></i></a>
+                              <a href="" class="nav-link" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                            </nav>
+                          </div><!-- card-body -->
+                        </div><!-- card -->
+                      </div><!-- col -->
+                    </div><!-- row -->
+                  </div><!-- tab-pane -->
+                  <div id="tabActivity" class="tab-pane">
+                    <nav class="nav nav-pills nav-activity">
+                      <a href="#tabNotes" data-toggle="tab" class="nav-link active">Notes</a>
+                      <a href="#tabCalls" data-toggle="tab" class="nav-link new">Calls</a>
+                      <a href="#tabEmails" data-toggle="tab" class="nav-link">Emails</a>
+                      <a href="#tabSMS" data-toggle="tab" class="nav-link new">SMS</a>
+                    </nav>
+
+                    <div class="tab-content">
+                      <div id="tabNotes" class="tab-pane active show">
+                        <div class="list-group list-group-activity">
+                          <li class="list-group-item">
+                            <div class="list-header">
+                              <div>
+                                <h6><a href="">New Note</a></h6>
+                                <span>Mar 20, 2022</span>
+                                <a href="" class="remove" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                <a href="#activity1" class="toggle" data-toggle="collapse"><span data-toggle="tooltip" title="View Details"><i class="ri-arrow-down-s-line"></i></span></a>
+                              </div>
+                              <span>By: Brittany Williams</span>
+                            </div><!-- list-header -->
+                            <div id="activity1" class="collapse show">
+                              <div class="lead-panel-content lpc-comm">
+                                <div class="lpc-date"><span>Fri, Mar 26</span></div>
+                                <div class="lpc-item lpc-item-note">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header align-items-center">
+                                        <div class="avatar bg-gray-light"><i class="ri-sticky-note-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between">
+                                            <span>Union - Internal Note</span>
+                                            <span class="tx-11">Jan 03, 2021</span>
+                                          </div>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>
+                                          <strong>Qualifications</strong><br>
+                                          No prior evictions, may not meet your income requirement
+                                        </p>
+                                        <p>
+                                          <strong>Comment from lead:</strong><br>
+                                          New Lead from edith | MOVE-IN: 05/04/2021 (39 days away!) | BEDS: 2 | BUDGET: $1,500 | CATEGORY: This renter matched with Belagio by Mark Taylor in the "Rent Specials, Get the best deal" category | PETS: Did not specify | QUALIFICATIONS: No prior evictions, may not meet your income requirement.
+                                        </p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">This note was auto-generated from an ApartmentList.com lead email</div>
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                </div><!-- lpc-item -->
+                                <div class="lpc-item">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header">
+                                        <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                                            <span>George McGovern - Email</span>
+                                            <span>Jan 03, 2021</span>
+                                          </div>
+                                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>Hello,</p>
+                                        <p>These are proof of income for Angela Jacobs. I will send over Christina's info as soon as I get it. <span id="hl1" class="highlighted">When do I need to provide the deposit?</span></p>
+                                        <p><span id="hl2" class="highlighted">Do you need paystubs for everyone?</span></p>
+                                        <p class="text-center mg-b-0"><a href="">View entire message</a></p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">
+                                        <select class="custom-select">
+                                          <option value="">Attachments (2)</option>
+                                        </select>
+                                        <a href="" class="btn btn-white btn-icon mg-l-5"><i class="ri-download-line"></i></a>
+                                        <a href="" class="btn btn-white mg-l-auto "><i class="ri-reply-line"></i> Reply</a>
+                                      </div><!-- card-footer -->
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                  <div class="lpc-hobbes">
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl1" class="avatar">
+                                        <i class="ri-rocket-2-fill"></i>
+                                      </a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-fill"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-fill"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl2" class="avatar"><i class="ri-rocket-2-fill"></i></a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-line"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-line"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                  </div><!-- lpc-hobbes -->
+                                </div><!-- lpc-item -->
+                              </div><!-- lead-panel-content -->
+                            </div><!-- collapse -->
+                          </li>
+                          <li class="list-group-item">
+                            <div class="list-header">
+                              <div>
+                                <h6><a href="">Note 1234</a></h6>
+                                <span>Mar 20, 2022</span>
+                                <a href="" class="remove" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                <a href="#activity2" class="toggle collapsed" data-toggle="collapse"><span data-toggle="tooltip" title="View Details"><i class="ri-arrow-down-s-line"></i></span></a>
+                              </div>
+                              <span>By: Ethan Lacey</span>
+                            </div><!-- list-header -->
+                            <div id="activity2" class="collapse">
+                              <div class="lead-panel-content lpc-comm">
+                                <div class="lpc-date"><span>Fri, Mar 26</span></div>
+                                <div class="lpc-item lpc-item-note">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header align-items-center">
+                                        <div class="avatar bg-gray-light"><i class="ri-sticky-note-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between">
+                                            <span>Union - Internal Note</span>
+                                            <span class="tx-11">Jan 03, 2021</span>
+                                          </div>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>
+                                          <strong>Qualifications</strong><br>
+                                          No prior evictions, may not meet your income requirement
+                                        </p>
+                                        <p>
+                                          <strong>Comment from lead:</strong><br>
+                                          New Lead from edith | MOVE-IN: 05/04/2021 (39 days away!) | BEDS: 2 | BUDGET: $1,500 | CATEGORY: This renter matched with Belagio by Mark Taylor in the "Rent Specials, Get the best deal" category | PETS: Did not specify | QUALIFICATIONS: No prior evictions, may not meet your income requirement.
+                                        </p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">This note was auto-generated from an ApartmentList.com lead email</div>
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                </div><!-- lpc-item -->
+                                <div class="lpc-item">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header">
+                                        <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                                            <span>George McGovern - Email</span>
+                                            <span>Jan 03, 2021</span>
+                                          </div>
+                                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>Hello,</p>
+                                        <p>These are proof of income for Angela Jacobs. I will send over Christina's info as soon as I get it. <span id="hl1" class="highlighted">When do I need to provide the deposit?</span></p>
+                                        <p><span id="hl2" class="highlighted">Do you need paystubs for everyone?</span></p>
+                                        <p class="text-center mg-b-0"><a href="">View entire message</a></p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">
+                                        <select class="custom-select">
+                                          <option value="">Attachments (2)</option>
+                                        </select>
+                                        <a href="" class="btn btn-white btn-icon mg-l-5"><i class="ri-download-line"></i></a>
+                                        <a href="" class="btn btn-white mg-l-auto "><i class="ri-reply-line"></i> Reply</a>
+                                      </div><!-- card-footer -->
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                  <div class="lpc-hobbes">
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl1" class="avatar">
+                                        <i class="ri-rocket-2-fill"></i>
+                                      </a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-fill"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-fill"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl2" class="avatar"><i class="ri-rocket-2-fill"></i></a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-line"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-line"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                  </div><!-- lpc-hobbes -->
+                                </div><!-- lpc-item -->
+                              </div><!-- lead-panel-content -->
+                            </div>
+                          </li>
+                          <li class="list-group-item">
+                            <div class="list-header">
+                              <div>
+                                <h6><a href="">New Note</a></h6>
+                                <span>Mar 19, 2022</span>
+                                <a href="" class="remove" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                <a href="#activity3" class="toggle collapsed" data-toggle="collapse"><span data-toggle="tooltip" title="View Details"><i class="ri-arrow-down-s-line"></i></span></a>
+                              </div>
+                              <span>By: Brittany Williams</span>
+                            </div><!-- list-header -->
+                            <div id="activity3" class="collapse">
+                              <div class="lead-panel-content lpc-comm">
+                                <div class="lpc-date"><span>Fri, Mar 26</span></div>
+                                <div class="lpc-item lpc-item-note">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header align-items-center">
+                                        <div class="avatar bg-gray-light"><i class="ri-sticky-note-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between">
+                                            <span>Union - Internal Note</span>
+                                            <span class="tx-11">Jan 03, 2021</span>
+                                          </div>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>
+                                          <strong>Qualifications</strong><br>
+                                          No prior evictions, may not meet your income requirement
+                                        </p>
+                                        <p>
+                                          <strong>Comment from lead:</strong><br>
+                                          New Lead from edith | MOVE-IN: 05/04/2021 (39 days away!) | BEDS: 2 | BUDGET: $1,500 | CATEGORY: This renter matched with Belagio by Mark Taylor in the "Rent Specials, Get the best deal" category | PETS: Did not specify | QUALIFICATIONS: No prior evictions, may not meet your income requirement.
+                                        </p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">This note was auto-generated from an ApartmentList.com lead email</div>
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                </div><!-- lpc-item -->
+                                <div class="lpc-item">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header">
+                                        <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                                            <span>George McGovern - Email</span>
+                                            <span>Jan 03, 2021</span>
+                                          </div>
+                                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>Hello,</p>
+                                        <p>These are proof of income for Angela Jacobs. I will send over Christina's info as soon as I get it. <span id="hl1" class="highlighted">When do I need to provide the deposit?</span></p>
+                                        <p><span id="hl2" class="highlighted">Do you need paystubs for everyone?</span></p>
+                                        <p class="text-center mg-b-0"><a href="">View entire message</a></p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">
+                                        <select class="custom-select">
+                                          <option value="">Attachments (2)</option>
+                                        </select>
+                                        <a href="" class="btn btn-white btn-icon mg-l-5"><i class="ri-download-line"></i></a>
+                                        <a href="" class="btn btn-white mg-l-auto "><i class="ri-reply-line"></i> Reply</a>
+                                      </div><!-- card-footer -->
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                  <div class="lpc-hobbes">
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl1" class="avatar">
+                                        <i class="ri-rocket-2-fill"></i>
+                                      </a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-fill"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-fill"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl2" class="avatar"><i class="ri-rocket-2-fill"></i></a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-line"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-line"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                  </div><!-- lpc-hobbes -->
+                                </div><!-- lpc-item -->
+                              </div><!-- lead-panel-content -->
+                            </div>
+                          </li>
+                          <li class="list-group-item">
+                            <div class="list-header">
+                              <div>
+                                <h6><a href="">Note 3233</a></h6>
+                                <span>Mar 18, 2022</span>
+                                <a href="" class="remove" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                <a href="#activity4" class="toggle collapsed" data-toggle="collapse"><span data-toggle="tooltip" title="View Details"><i class="ri-arrow-down-s-line"></i></span></a>
+                              </div>
+                              <span>By: Ethan Lacey</span>
+                            </div><!-- list-header -->
+                            <div id="activity4" class="collapse">
+                              <div class="lead-panel-content lpc-comm">
+                                <div class="lpc-date"><span>Fri, Mar 26</span></div>
+                                <div class="lpc-item lpc-item-note">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header align-items-center">
+                                        <div class="avatar bg-gray-light"><i class="ri-sticky-note-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between">
+                                            <span>Union - Internal Note</span>
+                                            <span class="tx-11">Jan 03, 2021</span>
+                                          </div>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>
+                                          <strong>Qualifications</strong><br>
+                                          No prior evictions, may not meet your income requirement
+                                        </p>
+                                        <p>
+                                          <strong>Comment from lead:</strong><br>
+                                          New Lead from edith | MOVE-IN: 05/04/2021 (39 days away!) | BEDS: 2 | BUDGET: $1,500 | CATEGORY: This renter matched with Belagio by Mark Taylor in the "Rent Specials, Get the best deal" category | PETS: Did not specify | QUALIFICATIONS: No prior evictions, may not meet your income requirement.
+                                        </p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">This note was auto-generated from an ApartmentList.com lead email</div>
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                </div><!-- lpc-item -->
+                                <div class="lpc-item">
+                                  <div class="lpc-item-body">
+                                    <div class="card">
+                                      <div class="card-header">
+                                        <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                                        <div class="flex-fill mg-l-10">
+                                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                                            <span>George McGovern - Email</span>
+                                            <span>Jan 03, 2021</span>
+                                          </div>
+                                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                                        </div>
+                                        <nav class="nav nav-comm">
+                                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                                        </nav>
+                                      </div><!-- card-header -->
+                                      <div class="card-body">
+                                        <p>Hello,</p>
+                                        <p>These are proof of income for Angela Jacobs. I will send over Christina's info as soon as I get it. <span id="hl1" class="highlighted">When do I need to provide the deposit?</span></p>
+                                        <p><span id="hl2" class="highlighted">Do you need paystubs for everyone?</span></p>
+                                        <p class="text-center mg-b-0"><a href="">View entire message</a></p>
+                                      </div><!-- card-body -->
+                                      <div class="card-footer">
+                                        <select class="custom-select">
+                                          <option value="">Attachments (2)</option>
+                                        </select>
+                                        <a href="" class="btn btn-white btn-icon mg-l-5"><i class="ri-download-line"></i></a>
+                                        <a href="" class="btn btn-white mg-l-auto "><i class="ri-reply-line"></i> Reply</a>
+                                      </div><!-- card-footer -->
+                                    </div><!-- card -->
+                                  </div><!-- lpc-item-body -->
+                                  <div class="lpc-hobbes">
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl1" class="avatar">
+                                        <i class="ri-rocket-2-fill"></i>
+                                      </a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-fill"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-fill"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                    <div>
+                                      <span class="snippet">Proof of income in the form of...</span>
+                                      <a href="#hl2" class="avatar"><i class="ri-rocket-2-fill"></i></a>
+                                      <div class="card card-hobbes">
+                                        <div class="card-header">
+                                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                                          <h6 class="mg-b-0">Hobbes</h6>
+                                        </div><!-- card-header -->
+                                        <div class="card-body">
+                                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                                        </div><!-- card-body -->
+                                        <div class="card-footer">
+                                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-line"></i></button>
+                                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-line"></i></button>
+                                        </div><!-- card-footer -->
+                                      </div><!-- card -->
+                                    </div>
+                                  </div><!-- lpc-hobbes -->
+                                </div><!-- lpc-item -->
+                              </div><!-- lead-panel-content -->
+                            </div>
+                          </li>
+                        </div><!-- list-group -->
+                      </div><!-- tab-pane -->
+                      <div id="tabCalls"  class="tab-pane">
+                        ...
+                      </div><!-- tab-pane -->
+                    </div><!-- tab-content -->
+
+                  </div><!-- tab-pane -->
+                  <div id="tabApplicants" class="tab-pane">
+                    <div class="d-flex align-items-center justify-content-between">
+                      <nav class="nav nav-pills nav-activity">
+                        <a href="#" data-toggle="tab" class="nav-link active">Testo Cresto</a>
+                        <a href="#" data-toggle="tab" class="nav-link">John Johnson</a>
+                      </nav>
+
+                      <nav class="nav nav-pills nav-activity">
+                        <a href="#" class="nav-link">Add Applicant</a>
+                      </nav>
+                    </div>
+                    <hr>
+
+                    <div class="row">
+                      <div class="col-4">
+                        <nav class="nav nav-applicant">
+                          <a href="#basicInformation" class="nav-link active">Basic Information</a>
+                          <a href="#identity" class="nav-link">Identity <span data-toggle="tooltip" data-title="Not all required information has been provided for this section" data-original-title="" title=""><i class="ri-information-fill"></i></span></a>
+                          <a href="#currentResidence" class="nav-link">Current Residence</a>
+                          <a href="#employmentHistory" class="nav-link">Employment &amp; Income</a>
+                          <a href="#petsVehicles" class="nav-link">Pets &amp; Vehicles</a>
+                          <a href="#rentableItems" class="nav-link">Rentable Items</a>
+                          <a href="#backgroundQuestions" class="nav-link">Background Questions</a>
+                        </nav>
+                      </div>
+                      <div class="col">...</div>
+                    </div><!-- row -->
+                  </div><!-- tab-pane -->
+                </div><!-- tab-content -->
+
+              </div><!-- card-content -->
+              <div class="card-sidebar">
+                <ul class="list-group">
+                  <li class="list-group-item">
+                    <span>Status</span>
+                    <span>Contact Made</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Owner</span>
+                    <span>Unassigned</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Label</span>
+                    <span>Test</span>
+                  </li>
+                  <li class="list-group-divider"></li>
+                  <li class="list-group-item">
+                    <span>Last Followup Date</span>
+                    <span>3 days ago</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Last Activity Date</span>
+                    <span>1 day ago</span>
+                  </li>
+                  <li class="list-group-divider"></li>
+                </ul>
+
+                <br><br>
+
+                <nav class="nav nav-line">
+                  <a href="#tabLease" data-toggle="tab" class="nav-link active">Lease</a>
+                  <a href="#tabProspect" data-toggle="tab" class="nav-link">Prospect</a>
+                </nav>
+              </div><!-- card-sidebar -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- task-content -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use strict'
+
+      $('.list-group-activity .collapse').on('show.bs.collapse', function () {
+        $(this).closest('.list-group-item').siblings().find('.show').removeClass('show');
+        $(this).closest('.list-group-item').siblings().find('.toggle').addClass('collapsed');
+      });
+
+    </script>
+  </body>
+</html>

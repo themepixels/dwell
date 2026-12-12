@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="mg-b-8"><h3 class="content-title mg-b-0">Applications AI Reports</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Jan 1, 2025 - Dec 31, 2025</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">2 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This week</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item disabled">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-bar-chart-fill"></i> <span>Applications AI Reports</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" data-value="overview" class="dropdown-item">Overview Reports</a>
+                  <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                  <a href="" data-value="agentoffice" class="dropdown-item">Agent &amp; Office Reports</a>
+                  <a href="" data-value="lease" class="dropdown-item disabled">Applications AI Reports</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="content-body">
+          <div class="row row-sm">
+            <div class="col-4">
+              <div class="card card-dashboard">
+                <div class="card-body">
+                  <h5 class="tx-18 text-dark tx-semibold mb-4 lh-1">Funnel Chart</h5>
+                  <div class="d-flex">
+                    <div class="position-relative pd-r-20">
+                      <span class="d-block tx-13 op-8 mg-b-2">Inquiry</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">200</p>
+                      </div>
+                      <div class="d-flex align-items-center text-danger">
+                        <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">0.4%</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <span class="d-block tx-13 op-8 mg-b-2">Application</span>
+                      <div class="d-flex align-items-end">
+                        <p class="tx-24 tx-numeric text-dark lh-1 mb-0">330</p>
+                      </div>
+                      <div class="d-flex align-items-center text-success">
+                        <i class="ri-arrow-up-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">1.1%</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <span class="d-block tx-13 op-8 mg-b-2">Approval</span>
+                      <div class="d-flex align-items-end">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">548</p>
+                      </div>
+                      <div class="d-flex align-items-center text-danger">
+                        <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">0.2%</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-20">
+                      <span class="d-block tx-13 op-8 mg-b-2">Lease conversion</span>
+                      <div class="d-flex align-items-end">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">740</p>
+                      </div>
+                      <div class="d-flex align-items-center text-danger">
+                        <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">0.1%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div id="chartFunnel" class="chart-wrapper mb-0"></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-4">
+              <div class="card card-dashboard">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f lh-1">Sentiment Breakdown</h5>
+                  <p class="tx-13 lh-4 op-7 mg-b-20-f">Positive/Neutral/Negative distribution for AI-handled calls</p>
+
+                  <div class="chart-half-donut">
+                    <div id="chartSentiment" class="chart-wrapper"></div>
+                  </div>
+
+                  <div class="d-flex justify-content-center">
+                    <div class="">
+                      <span class="d-block tx-13 op-8 mg-b-2"><span class="badge-dot badge-md rounded-0" style="background-color:#64748b"></span> Positive</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">20</p>
+                      </div>
+                      <div class="d-flex align-items-center text-success">
+                        <i class="ri-arrow-up-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">0.2%</span>
+                      </div>
+                    </div><!-- col -->
+                    <div class="h-full ml-4 pl-4 border-left"></div>
+                    <div class="">
+                      <span class="d-block tx-13 op-8 mg-b-2"><span class="badge-dot badge-md rounded-0" style="background-color:#22c55e"></span> Neutral</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">100</p>
+                      </div>
+                      <div class="d-flex align-items-center text-success">
+                        <i class="ri-arrow-up-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">0.1%</span>
+                      </div>
+                    </div><!-- col -->
+                    <div class="h-full ml-4 pl-4 border-left"></div>
+                    <div class="">
+                      <span class="d-block tx-13 op-8 mg-b-2"><span class="badge-dot badge-md rounded-0" style="background-color:#3b82f6"></span> Negative</span>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">36</p>
+                      </div>
+                      <div class="d-flex align-items-center text-danger">
+                        <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                        <span class="tx-sans tx-12">0.3%</span>
+                      </div>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+            </div><!-- col -->
+            <div class="col-4">
+              <div class="card card-dashboard h-100">
+                <div class="card-body">
+                  <div class="d-flex flex-column mb-3">
+                    <h5 class="tx-18 text-dark tx-semibold mb-2">Call Topic Distribution</h5>
+                    <p class="tx-13 lh-4 op-7 mg-b-20-f">Breakdown of inbound call topics</p>
+
+                    <div class="d-flex align-items-center tx-12 text-secondary">
+                      <div class="d-flex align-items-center">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#0168fa"></span>
+                        <span class="op-8 pl-1">Prospect</span>
+                      </div>
+                      <div class="d-flex align-items-center ml-4">
+                        <span class="badge-dot badge-md rounded-0" style="background-color:#0dcaf0"></span>
+                        <span class="op-8 pl-1">Resident</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="chart-call-topics">
+                    <div id="chartCallTopics" class="chart-wrapper"></div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-5 mg-t-20">
+              <div class="card card-dashboard ht-300">
+                <div class="card-body">
+                  <h5 class="tx-18 text-dark tx-semibold mb-4 lh-1">Automated Communications By Channel</h5>
+                  <div id="chartAutoComm" class="chart-wrapper mb-0"></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-5 mg-t-20">
+              <div class="card card-dashboard ht-300">
+                <div class="card-body">
+                  <h5 class="tx-18 text-dark tx-semibold mb-4 lh-1">AI vs Agent Handle Time</h5>
+                  <div id="chartAiAgent" class="chart-wrapper mb-0"></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <br><br><br>
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.new.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(function() {
+        'use strict'
+
+        lucide.createIcons();
+
+        // Funnel Chart
+        var optionFunnel = {
+          series: [
+            {
+              name: "",
+              data: [200, 330, 548, 740],
+            },
+          ],
+          chart: {
+            type: 'bar',
+            height: 250,
+            parentHeightOffset: 0,
+            dropShadow: {
+              enabled: false,
+            },
+            toolbar: {
+              show: false
+            }
+          },
+          plotOptions: {
+            bar: {
+              borderRadius: 0,
+              horizontal: true,
+              distributed: true,
+              barHeight: '80%',
+              isFunnel: true,
+            },
+          },
+          colors: [
+            '#F44F5E',
+            '#E55A89',
+            '#D863B1',
+            '#CA6CD8'
+          ],
+          dataLabels: {
+            enabled: true,
+            formatter: function (val, opt) {
+              return opt.w.globals.labels[opt.dataPointIndex]
+            },
+            dropShadow: {
+              enabled: true,
+            },
+          },
+          xaxis: {
+            categories: ['Inquiry', 'Application', 'Approval', 'Lease conversion'],
+          },
+          legend: {
+            show: false,
+          }
+        };
+
+        var chartFunnel = new ApexCharts(document.querySelector("#chartFunnel"), optionFunnel);
+        chartFunnel.render();
+
+        // Chart Sentiment
+        var optionSentiment = {
+          series: [80, 40, 50],
+          labels: ['Satisfied', 'Unsatisfied', 'Frustrated'],
+          chart: {
+            type: 'donut',
+            height: '100%'
+          },
+          plotOptions: {
+            pie: {
+              offsetY: 15,
+              customScale: 1.25
+            }
+          },
+          colors: ['#2563eb', '#64748b', '#f43f5e'],
+          dataLabels: {
+            style: {
+              fontSize: '9px',
+              fontWeight: 400
+            },
+            dropShadow: {
+              enabled: false
+            }
+          },
+          grid: {
+            padding: {
+              bottom: 50
+            }
+          },
+          tooltip: { enabled: true },
+          legend: {
+            show: false
+          }
+        };
+
+        var chartSentiment = new ApexCharts(document.querySelector("#chartSentiment"), optionSentiment);
+        chartSentiment.render();
+
+        // Chart Call Topic Distribution
+        var optionCallTopics = {
+          series: [{
+            name: 'Prospect',
+            data: [40, 30, 45, 35, 55, 40, 30]
+          },{
+            name: 'Resident',
+            data: [20, 20, 20, 25, 25, 25, 30]
+          }],
+          chart: {
+            type: 'bar',
+            height: 280,
+            stacked: true,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          plotOptions: {
+            bar: {
+              horizontal: true,
+              barHeight: '75%'
+            }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.1)',
+          },
+          colors: ['#0168fa', '#0dcaf0'],
+          dataLabels: {
+            style: {
+              fontSize: '10px',
+              fontWeight: 400
+            }
+          },
+          fill: { opacity: 1 },
+          stroke: {
+            show: true,
+            width: 1.5,
+            colors: ['#fff']
+          },
+          xaxis: {
+            categories: ['Billing', 'Technical Support', 'Account Setup', 'Feedback', 'General Inquery', 'Cancellation', 'Complaint']
+          },
+          yaxis: {
+            labels: {
+              style: {
+                fontSize: '12px'
+              }
+            }
+          },
+          tooltip: { enabled: true },
+          legend: { show: false }
+        };
+
+        var chartCallTopics = new ApexCharts(document.querySelector('#chartCallTopics'), optionCallTopics);
+        chartCallTopics.render();
+
+        // ////// Calls Chart //////
+        // var optionCalls = {
+        //   series: [{
+        //     name: 'Prospect Calls',
+        //     data: [7, 3, 12, 5, 8, 6, 9]
+        //   }, {
+        //     name: 'Resident Calls',
+        //     data: [15, 22, 8, 19, 14, 11, 17]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 175,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.12)',
+        //   },
+        //   colors: ['#6366f1', '#2dd4bf'],
+        //   plotOptions: {
+        //     bar: {
+        //       columnWidth: '40%'
+        //     },
+        //   },
+        //   stroke: {
+        //     show: true,
+        //     width: 3,
+        //     colors: ['transparent']
+        //   },
+        //   tooltip: { enabled: true },
+        //   dataLabels: { enabled: false },
+        //   legend: { show: false },
+        //   fill: { opacity: 1 },
+        //   xaxis: {
+        //     type: 'categories',
+        //     categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        //   },
+        //   yaxis: {
+        //     max: 30,
+        //     tickAmount: 3,
+        //     labels: {
+        //       style: {
+        //         colors: ['#a2abb5'],
+        //         fontSize: '11px'
+        //       }
+        //     }
+        //   }
+        // };
+        //
+        // var chartAllAICalls = new ApexCharts(document.querySelector('#chartAllAICalls'), optionCalls);
+        // chartAllAICalls.render();
+        //
+        // ////// Prospect Calls Chart //////
+        // var optionProspectCalls = {
+        //   series: [{
+        //     name: 'Prospect Calls',
+        //     data: [7, 3, 12, 5, 8, 6, 9]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 185,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.12)',
+        //   },
+        //   colors: ['#6366f1'],
+        //   plotOptions: {
+        //     bar: {
+        //       columnWidth: '45%'
+        //     },
+        //   },
+        //   stroke: {
+        //     show: true,
+        //     width: 3,
+        //     colors: ['transparent']
+        //   },
+        //   tooltip: { enabled: true },
+        //   dataLabels: { enabled: false },
+        //   legend: { show: false },
+        //   fill: { opacity: 1 },
+        //   xaxis: {
+        //     type: 'categories',
+        //     categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        //   },
+        //   yaxis: {
+        //     max: 30,
+        //     tickAmount: 3,
+        //     labels: {
+        //       style: {
+        //         colors: ['#a2abb5'],
+        //         fontSize: '11px'
+        //       }
+        //     }
+        //   }
+        // };
+        //
+        // var chartProspectCalls = new ApexCharts(document.querySelector('#chartProspectCalls'), optionProspectCalls);
+        // chartProspectCalls.render();
+        //
+        // ////// Resident Calls Chart //////
+        // var optionResidentCalls = {
+        //   series: [{
+        //     name: 'Resident Calls',
+        //     data: [15, 22, 8, 19, 14, 11, 17]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 185,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.12)',
+        //   },
+        //   colors: ['#2dd4bf'],
+        //   plotOptions: {
+        //     bar: {
+        //       columnWidth: '45%'
+        //     },
+        //   },
+        //   stroke: {
+        //     show: true,
+        //     width: 3,
+        //     colors: ['transparent']
+        //   },
+        //   tooltip: { enabled: true },
+        //   dataLabels: { enabled: false },
+        //   legend: { show: false },
+        //   fill: { opacity: 1 },
+        //   xaxis: {
+        //     type: 'categories',
+        //     categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        //   },
+        //   yaxis: {
+        //     max: 30,
+        //     tickAmount: 3,
+        //     labels: {
+        //       style: {
+        //         colors: ['#a2abb5'],
+        //         fontSize: '11px'
+        //       }
+        //     }
+        //   }
+        // };
+        //
+        // var chartResidentCalls = new ApexCharts(document.querySelector('#chartResidentCalls'), optionResidentCalls);
+        // chartResidentCalls.render();
+        //
+        //
+        // ////// Chats //////
+        // var optionChat = {
+        //   series: [{
+        //     name: 'Message Sent',
+        //     data: [120, 180, 75, 60, 130, 50, 198]
+        //   }, {
+        //     name: 'Prompt Clicked',
+        //     data: [100, 150, 80, 60, 120, 90, 90]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 150,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.07)',
+        //   },
+        //   colors: ['#0168fa', '#0dcaf0'],
+        //   plotOptions: {
+        //     bar: {
+        //       columnWidth: '40%'
+        //     },
+        //   },
+        //   stroke: {
+        //     show: true,
+        //     width: 2.5,
+        //     colors: ['transparent']
+        //   },
+        //   tooltip: { enabled: true },
+        //   dataLabels: { enabled: false },
+        //   legend: { show: false },
+        //   fill: { opacity: 1 },
+        //   xaxis: {
+        //     type: 'categories',
+        //     categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        //   },
+        //   yaxis: {
+        //     max: 200,
+        //     tickAmount: 3,
+        //     labels: {
+        //       style: {
+        //         colors: ['#a2abb5'],
+        //         fontSize: '11px'
+        //       }
+        //     }
+        //   }
+        // };
+        //
+        // var chartChat = new ApexCharts(document.querySelector('#chartChat'), optionChat);
+        // chartChat.render();
+        //
+        //
+        // ////// Tours Initiated //////
+        // var optionTours = {
+        //   series: [{
+        //     name: 'Message Sent',
+        //     data: [120, 180, 75, 60, 130, 50, 198]
+        //   }, {
+        //     name: 'Prompt Clicked',
+        //     data: [100, 150, 80, 60, 120, 90, 90]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 150,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.07)',
+        //   },
+        //   colors: ['#ec4899', '#3b82f6'],
+        //   plotOptions: {
+        //     bar: {
+        //       columnWidth: '55%'
+        //     },
+        //   },
+        //   stroke: {
+        //     show: true,
+        //     width: 2.5,
+        //     colors: ['transparent']
+        //   },
+        //   tooltip: { enabled: true },
+        //   dataLabels: { enabled: false },
+        //   legend: { show: false },
+        //   fill: { opacity: 1 },
+        //   xaxis: {
+        //     type: 'categories',
+        //     categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        //   },
+        //   yaxis: {
+        //     max: 200,
+        //     tickAmount: 3,
+        //     labels: {
+        //       style: {
+        //         colors: ['#a2abb5'],
+        //         fontSize: '11px'
+        //       }
+        //     }
+        //   }
+        // };
+        //
+        // var chartTours = new ApexCharts(document.querySelector('#chartTours'), optionTours);
+        // chartTours.render();
+        //
+        // ////// Applications Initiated //////
+        // var optionApps = {
+        //   series: [{
+        //     name: 'Message Sent',
+        //     data: [120, 180, 75, 60, 130, 50, 198]
+        //   }, {
+        //     name: 'Prompt Clicked',
+        //     data: [100, 150, 80, 60, 120, 90, 90]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 150,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.07)',
+        //   },
+        //   colors: ['#22c55e', '#3b82f6'],
+        //   plotOptions: {
+        //     bar: {
+        //       columnWidth: '55%'
+        //     },
+        //   },
+        //   stroke: {
+        //     show: true,
+        //     width: 2.5,
+        //     colors: ['transparent']
+        //   },
+        //   tooltip: { enabled: true },
+        //   dataLabels: { enabled: false },
+        //   legend: { show: false },
+        //   fill: { opacity: 1 },
+        //   xaxis: {
+        //     type: 'categories',
+        //     categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        //   },
+        //   yaxis: {
+        //     max: 200,
+        //     tickAmount: 3,
+        //     labels: {
+        //       style: {
+        //         colors: ['#a2abb5'],
+        //         fontSize: '11px'
+        //       }
+        //     }
+        //   }
+        // };
+        //
+        // var chartApps = new ApexCharts(document.querySelector('#chartApps'), optionApps);
+        // chartApps.render();
+        //
+        //
+        // // Call Abandonment
+        // var optionAbandonment = {
+        //   series: [20, 100, 36],
+        //   labels: ['Abandoned', 'Completed', 'Transferred'],
+        //   chart: {
+        //     type: 'donut',
+        //     height: '100%'
+        //   },
+        //   plotOptions: {
+        //     pie: {
+        //       offsetY: 15,
+        //       customScale: 1.15
+        //     }
+        //   },
+        //   colors: ['#64748b', '#22c55e', '#3b82f6'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     },
+        //     dropShadow: {
+        //       enabled: false
+        //     }
+        //   },
+        //   grid: {
+        //     padding: {
+        //       bottom: -80
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: {
+        //     show: false
+        //   }
+        // };
+        //
+        // var chartAbandonment = new ApexCharts(document.querySelector("#chartAbandonment"), optionAbandonment);
+        // chartAbandonment.render();
+        //
+        //
+        // // Call Sentiment
+        // var optionSentiment = {
+        //   series: [103, 41, 12],
+        //   labels: ['Satisfied', 'Unsatisfied', 'Frustrated'],
+        //   chart: {
+        //     type: 'donut',
+        //     height: '100%'
+        //   },
+        //   plotOptions: {
+        //     pie: {
+        //       offsetY: 15,
+        //       customScale: 1.15
+        //     }
+        //   },
+        //   colors: ['#2563eb', '#64748b', '#f43f5e'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     },
+        //     dropShadow: {
+        //       enabled: false
+        //     }
+        //   },
+        //   grid: {
+        //     padding: {
+        //       bottom: -80
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: {
+        //     show: false
+        //   }
+        // };
+        //
+        // var chartSentiment = new ApexCharts(document.querySelector("#chartSentiment"), optionSentiment);
+        // chartSentiment.render();
+        //
+        // ////// Call Topics //////
+        // var optionCallTopics = {
+        //   series: [{
+        //     name: 'Prospect',
+        //     data: [40, 30, 45, 35, 55, 40, 30, 55, 60, 70, 50, 45]
+        //   },{
+        //     name: 'Resident',
+        //     data: [20, 20, 20, 25, 25, 25, 30, 25, 20, 20, 25, 25]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 315,
+        //     stacked: true,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   plotOptions: {
+        //     bar: {
+        //       horizontal: true,
+        //       barHeight: '75%'
+        //     }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.1)',
+        //   },
+        //   colors: ['#6366f1', '#2dd4bf'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     }
+        //   },
+        //   fill: { opacity: 1 },
+        //   stroke: {
+        //     show: true,
+        //     width: 1.5,
+        //     colors: ['#fff']
+        //   },
+        //   xaxis: {
+        //     categories: ['Billing', 'Technical Support', 'Account Setup', 'Feedback', 'General Inquery', 'Cancellation', 'Complaint', 'Service Upgrade', 'New Features', 'Order Status', 'Payment Issues', 'Promotions']
+        //   },
+        //   yaxis: {
+        //     labels: {
+        //       style: {
+        //         fontSize: '12px'
+        //       }
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: { show: false }
+        // };
+        //
+        // var chartCallTopics = new ApexCharts(document.querySelector('#chartCallTopics'), optionCallTopics);
+        // chartCallTopics.render();
+        //
+        // ////// Abandonment By Call Topics //////
+        // var optionAbandonmentTopics = {
+        //   series: [{
+        //     name: 'Abandoned',
+        //     data: [10, 8, 15, 15, 13, 10, 9, 15, 18, 12, 10, 15]
+        //   },{
+        //     name: 'Completed',
+        //     data: [10, 17, 18, 15, 22, 19, 20, 23, 21, 20, 22, 24]
+        //   },{
+        //     name: 'Transferred',
+        //     data: [7, 10, 8, 13, 12, 15, 18, 10, 9, 7, 12, 15]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 315,
+        //     stacked: true,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   plotOptions: {
+        //     bar: {
+        //       horizontal: true,
+        //       barHeight: '75%'
+        //     }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.1)',
+        //   },
+        //   colors: ['#828fa2', '#4ed07e', '#629af7'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     }
+        //   },
+        //   fill: { opacity: 1 },
+        //   stroke: {
+        //     show: true,
+        //     width: 1.5,
+        //     colors: ['#fff']
+        //   },
+        //   xaxis: {
+        //     categories: ['Billing', 'Technical Support', 'Account Setup', 'Feedback', 'General Inquery', 'Cancellation', 'Complaint', 'Service Upgrade', 'New Features', 'Order Status', 'Payment Issues', 'Promotions']
+        //   },
+        //   yaxis: {
+        //     labels: {
+        //       style: {
+        //         fontSize: '12px'
+        //       }
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: { show: false }
+        // };
+        //
+        // var chartAbandonmentTopics = new ApexCharts(document.querySelector('#chartAbandonmentTopics'), optionAbandonmentTopics);
+        // chartAbandonmentTopics.render();
+        //
+        // ////// Sentiment By Call Topics //////
+        // var optionSentimentTopics = {
+        //   series: [{
+        //     name: 'Satisfied',
+        //     data: [30, 20, 35, 25, 45, 30, 20, 45, 50, 40, 40, 35]
+        //   },{
+        //     name: 'Unsatisfied',
+        //     data: [20, 20, 20, 25, 25, 25, 30, 25, 20, 20, 25, 25]
+        //   },{
+        //     name: 'Frustrated',
+        //     data: [5, 5, 5, 10, 10, 10, 10, 10, 5, 5, 10, 10]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 315,
+        //     stacked: true,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   plotOptions: {
+        //     bar: {
+        //       horizontal: true,
+        //       barHeight: '75%'
+        //     }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.1)',
+        //   },
+        //   colors: ['#2563eb', '#64748b', '#f43f5e'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     }
+        //   },
+        //   fill: { opacity: 1 },
+        //   stroke: {
+        //     show: true,
+        //     width: 1.5,
+        //     colors: ['#fff']
+        //   },
+        //   xaxis: {
+        //     categories: ['Billing', 'Technical Support', 'Account Setup', 'Feedback', 'General Inquery', 'Cancellation', 'Complaint', 'Service Upgrade', 'New Features', 'Order Status', 'Payment Issues', 'Promotions']
+        //   },
+        //   yaxis: {
+        //     labels: {
+        //       style: {
+        //         fontSize: '12px'
+        //       }
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: { show: false }
+        // };
+        //
+        // var chartSentimentTopics = new ApexCharts(document.querySelector('#chartSentimentTopics'), optionSentimentTopics);
+        // chartSentimentTopics.render();
+        //
+        //
+        // ////// Transferred Call Topics //////
+        // var optionTransferredTopics = {
+        //   series: [{
+        //     name: 'Prospect',
+        //     data: [40, 30, 45, 35, 55, 40, 30, 55, 60, 70, 50, 45]
+        //   },{
+        //     name: 'Resident',
+        //     data: [20, 20, 20, 25, 25, 25, 30, 25, 20, 20, 25, 25]
+        //   }],
+        //   chart: {
+        //     type: 'bar',
+        //     height: 315,
+        //     stacked: true,
+        //     parentHeightOffset: 0,
+        //     toolbar: { show: false }
+        //   },
+        //   plotOptions: {
+        //     bar: {
+        //       horizontal: true,
+        //       barHeight: '75%'
+        //     }
+        //   },
+        //   grid: {
+        //     borderColor: 'rgba(72,94,144, 0.1)',
+        //   },
+        //   colors: ['#6366f1', '#2dd4bf'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     }
+        //   },
+        //   fill: { opacity: 1 },
+        //   stroke: {
+        //     show: true,
+        //     width: 1.5,
+        //     colors: ['#fff']
+        //   },
+        //   xaxis: {
+        //     categories: ['Billing', 'Technical Support', 'Account Setup', 'Feedback', 'General Inquery', 'Cancellation', 'Complaint', 'Service Upgrade', 'New Features', 'Order Status', 'Payment Issues', 'Promotions']
+        //   },
+        //   yaxis: {
+        //     labels: {
+        //       style: {
+        //         fontSize: '12px'
+        //       }
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: { show: false }
+        // };
+        //
+        // var chartTransferredTopics = new ApexCharts(document.querySelector('#chartTransferredTopics'), optionTransferredTopics);
+        // chartTransferredTopics.render();
+        //
+        // // Transferred Call Sentiment
+        // var optionSentimentTransferred = {
+        //   series: [103, 41, 12],
+        //   labels: ['Satisfied', 'Unsatisfied', 'Frustrated'],
+        //   chart: {
+        //     type: 'donut',
+        //     height: '100%'
+        //   },
+        //   plotOptions: {
+        //     pie: {
+        //       offsetY: 15,
+        //       customScale: 1.15
+        //     }
+        //   },
+        //   colors: ['#2563eb', '#64748b', '#f43f5e'],
+        //   dataLabels: {
+        //     style: {
+        //       fontSize: '9px',
+        //       fontWeight: 400
+        //     },
+        //     dropShadow: {
+        //       enabled: false
+        //     }
+        //   },
+        //   grid: {
+        //     padding: {
+        //       bottom: -80
+        //     }
+        //   },
+        //   tooltip: { enabled: true },
+        //   legend: {
+        //     show: false
+        //   }
+        // };
+        //
+        // var chartSentimentTransferred = new ApexCharts(document.querySelector("#chartSentimentTransferred"), optionSentimentTransferred);
+        // chartSentimentTransferred.render();
+
+      });
+    </script>
+  </body>
+</html>

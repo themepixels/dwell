@@ -1,0 +1,401 @@
+<div class="header header-property">
+  <div class="header-body">
+    <!-- headerMenu -->
+
+    <div id="prtyLogo" class="prty-logo wd-45 mg-r-15 d-none">
+      <img src="../assets/img/mk.jpg" class="img-fluid" alt="">
+    </div><!-- prty-logo -->
+
+    <ul class="prty-group">
+      <li class="prty-item">
+        <a href="#" class="prty-link"><span></span><span></span></a>
+        <a href="#" class="prty-remove"><i class="ri-close-fill"></i></a>
+      </li>
+      <li class="prty-item prty-item-all"><a id="headerMenu" href="#" class="prty-link">
+        <span>All Properties</span><i class="ri-menu-unfold-fill"></i></a></li>
+    </ul>
+
+    <ul class="nav nav-header">
+      <li class="nav-item"><a href="" id="pipelineDot" class="nav-dot"></a></li>
+      <li class="nav-item nav-item-pipeline">
+        <a href="../templates/pipeline-mytours.html" class="nav-link with-sub">Pipeline</a>
+        <nav class="nav nav-sub">
+          <a href="../templates/pipeline-mytours.html" class="nav-sub-link">Leads</a>
+          <a href="../templates/manage-documents.html" class="nav-sub-link">Documents</a>
+        </nav>
+      </li>
+      <li class="nav-item nav-item-communication">
+        <a href="" class="nav-link with-sub">Communication</a>
+        <nav class="nav nav-sub">
+          <a href="../templates/email-followups.html" class="nav-sub-link">Followups</a>
+          <a href="../templates/email-bulk.html" class="nav-sub-link">Bulk Email</a>
+          <a href="../templates/calls.html" class="nav-sub-link">Calls</a>
+        </nav>
+      </li>
+      <li class="nav-item nav-item-reports"><a href="../templates/reports.html" class="nav-link">Reports</a></li>
+      <li id="taskToday" class="nav-task-today">
+        <label>Tasks For Today</label>
+        <div class="row row-xs">
+          <div class="col">
+            <div class="radial-progress progress-70"><span>70<small>%</small></span></div>
+          </div><!-- col -->
+          <div class="col-8">
+            <div class="progress-item">
+              <label><span>2 Tours</span><span>1 of 3 complete</span></label>
+              <div class="progress">
+                <div class="progress-bar bg-secondary" role="progressbar" style="width: 35%" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- progress-item -->
+            <div class="progress-item">
+              <label><span>3 Tasks</span><span>3 of 5 complete</span></label>
+              <div class="progress">
+                <div class="progress-bar bg-secondary" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- progress-item -->
+            <div class="progress-item">
+              <label><span>3 Calls</span><span>1 of 4 complete</span></label>
+              <div class="progress">
+                <div class="progress-bar bg-secondary" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- progress-item -->
+            <div class="progress-item">
+              <label><span>0 Followups</span><span>3 of 3 complete</span></label>
+              <div class="progress">
+                <div class="progress-bar bg-primary" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div><!-- progress-item -->
+          </div><!-- col -->
+        </div><!-- row -->
+      </li>
+    </ul>
+
+    <a href="#modalNewLead" data-toggle="modal" class="link-new-lead"><span data-toggle="tooltip" data-placement="bottom" data-title="Add New Lead"><i class="ri-user-add-line"></i></span></a>
+    <div class="dropdown dropdown-notification">
+      <a href="" class="header-link link-new" data-toggle="dropdown" data-display="static"><i class="ri-notification-3-line"></i></a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <div id="ddNotification" class="dropdown-menu-inner">
+          <div class="dropdown-header">
+            <h6>Notifications <span>9</span></h6>
+            <a href="">Mark All Read</a>
+          </div><!-- dropdown-header -->
+          <div class="list-group">
+            <div class="list-group-item new">
+              <div class="avatar"><i class="ri-notification-3-line"></i></div>
+              <div class="list-group-body">
+                <h6>Notification Title</h6>
+                <p>Notification body containing a small snippet of information.</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>20m</span>
+                <span>Apr 21, 2021 3:30pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-chat-1-line"></i></div>
+              <div class="list-group-body">
+                <h6>Chat Message Title</h6>
+                <p>Chat message containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 day ago</span>
+                <span>Apr 20, 2021 12:15am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-calendar-line"></i></div>
+              <div class="list-group-body">
+                <h6>Tour Created Title</h6>
+                <p>Tour body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>2 days ago</span>
+                <span>Apr 19, 2021 10:20am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-list-check-2"></i></div>
+              <div class="list-group-body">
+                <h6>Task Title</h6>
+                <p>Task body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>3 days ago</span>
+                <span>Apr 18, 2021 02:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-mail-line"></i></div>
+              <div class="list-group-body">
+                <h6>Email Title</h6>
+                <p>Email body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 week ago</span>
+                <span>Apr 11, 2021 04:00pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-bar-chart-2-line"></i></div>
+              <div class="list-group-body">
+                <h6>Compete Threshold Alert Title</h6>
+                <p>Compete threshold containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 month ago</span>
+                <span>Mar 15, 2021 11:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-chat-1-line"></i></div>
+              <div class="list-group-body">
+                <h6>Chat Message Title</h6>
+                <p>Chat message containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 day ago</span>
+                <span>Apr 20, 2021 12:15am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-calendar-line"></i></div>
+              <div class="list-group-body">
+                <h6>Tour Created Title</h6>
+                <p>Tour body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>2 days ago</span>
+                <span>Apr 19, 2021 10:20am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-list-check-2"></i></div>
+              <div class="list-group-body">
+                <h6>Task Title</h6>
+                <p>Task body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>3 days ago</span>
+                <span>Apr 18, 2021 02:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+          </div><!-- list-group -->
+        </div><!-- dropdown-menu-inner -->
+        <a id="ddMore" href="" class="dd-more"><i class="ri-arrow-down-line"></i> 3 more</a>
+      </div><!-- dropdown-menu -->
+    </div><!-- dropdown -->
+
+    <div class="dropdown dropdown-profile">
+      <a href="" class="dropdown-link" data-toggle="dropdown" data-display="static"><span class="profile-initial">M</span></a>
+      <div id="dropdownMenuProfile" class="dropdown-menu dropdown-menu-right">
+        <div class="dropdown-menu-header">
+          <div class="dropdown-profile-initial">M</div>
+          <h6>Mienard Lumaad</h6>
+          <small>mienard@liftlytics.com</small>
+          <div class="profile-chat-status">Available to chat: <div class="form-switcher"></div></div>
+          <a id="switchAccount" href="#modalSwitchAccount" data-toggle="modal">Switch Account</a>
+        </div><!-- dropdown-menu-header -->
+        <a id="myProfileLink" href="#modalMyProfile" data-toggle="modal" class="dropdown-item"><i class="ri-user-settings-line"></i> My Profile</a>
+        <a href="../templates/settings.html" class="dropdown-item"><i class="ri-settings-4-line"></i> Settings</a>
+        <div class="dropdown-divider"></div>
+        <a href="../templates/reports.html?settings=advanced" class="dropdown-item"><i class="ri-pie-chart-line"></i> Advanced Reports</a>
+        <a href="../templates/compete-home.html" class="dropdown-item"><i class="ri-bar-chart-2-line"></i> Compete</a>
+        <div class="dropdown-divider"></div>
+        <a id="hsMenu" href="../templates/hobbes-support.html" class="dropdown-item"><i class="ri-question-line"></i> Help &amp; Support</a>
+        <a href="../templates/login.html" class="dropdown-item"><i class="ri-logout-box-r-line"></i> Logout</a>
+      </div><!-- dropdown-menu-->
+    </div><!-- dropdown -->
+  </div><!-- header-body -->
+</div><!-- header -->
+
+<div id="propMenu" class="property-menu">
+  <div id="menuSwitchProperty" class="property-menu-group property">
+
+    <div class="pm-customer">
+      <h6 id="activeCustomer" class="mg-b-0">Mark Taylor</h6>
+      <a id="pmSwitchCustomer" href="">Switch Customer <i class="ri-arrow-right-line"></i></a>
+    </div><!-- pm-customer -->
+
+    <div id="selLabel" class="pm-label">
+      <label>Selected Properties <span class="text-secondary">(<span id="pmCount">1</span>)</span></label>
+    </div><!-- pm-label -->
+
+    <div id="propSelected" class="pm-group">
+      <div class="pm-item">
+        <div class="form-checkbox mg-r-10 checked disabled hidden"></div>
+        <div class="pm-logo"><i class="ri-building-line"></i></div>
+        <div class="pm-body">
+          <h6 data-initial="SP"><span>San Piedra</span></h6>
+          <p>Scottsdale, Arizona 85253</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="pm-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- pm-item -->
+    </div><!-- pm-group -->
+
+    <div id="pmLabel" class="pm-label">
+      <label>Properties</label>
+      <a id="propSelectAll" href="">Select All</a>
+    </div><!-- pm-label -->
+
+    <div id="pmSearch" class="property-menu-search mg-b-15">
+      <i data-feather="search"></i>
+      <input type="text" class="form-control form-property-search" placeholder="Search property">
+    </div><!-- property-menu-search -->
+    <div id="propItems" class="property-menu-body">
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo">
+          <i class="ri-home-8-line"></i>
+        </div>
+        <div class="property-item-body">
+          <h6 data-initial="GT" class="overflow"><span>The Reserve at Gilbert Towne Centre</span></h6>
+          <p>Chandler, Arizona</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo">
+          <i class="ri-home-8-line"></i>
+          <span class="badge badge-danger">3</span>
+        </div>
+        <div class="property-item-body">
+          <h6 data-initial="AR"><span>Arlo</span></h6>
+          <p>Phoenix, Arizona 85008</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo"><i class="ri-building-line"></i></div>
+        <div class="property-item-body">
+          <h6 data-initial="TM"><span>Tempe Metro</span></h6>
+          <p>Tempe, Arizona 85281</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo">
+          <i class="ri-building-2-line"></i>
+          <span class="badge badge-danger">4</span>
+        </div>
+        <div class="property-item-body">
+          <h6 data-initial="A25"><span>Avenue 25</span></h6>
+          <p>Phoenix, Arizona 85023</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo">
+          <i class="ri-hotel-line"></i>
+          <span class="badge badge-danger">1</span>
+        </div>
+        <div class="property-item-body">
+          <h6 data-initial="RR"><span>Retreat at the Raven</span></h6>
+          <p>Phoenix, Arizona</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo"><i class="ri-building-4-line"></i></div>
+        <div class="property-item-body">
+          <h6 data-initial="RH"><span>Ravenwood Heights</span></h6>
+          <p>Tempe, Arizona</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="form-checkbox mg-r-10"></div>
+        <div class="property-item-logo"><i class="ri-building-4-line"></i></div>
+        <div class="property-item-body">
+          <h6 data-initial="WO"><span>Waterside at Ocotillo</span></h6>
+          <p>Chandler, Arizona</p>
+        </div>
+        <a href="" class="btn btn-secondary btn-only">Only</a>
+        <a href="" class="property-item-link" data-toggle="tooltip" title="Visit site"><i class="ri-external-link-line"></i></a>
+      </div><!-- property-item -->
+
+      <div class="pm-apply d-none">
+        <a id="selectProp" href="" class="btn btn-primary btn-block"><span>Apply Updates</span></a>
+      </div><!-- pm-apply -->
+    </div><!-- property-menu-body -->
+  </div><!-- property-menu-group -->
+
+  <div id="menuSwitchCustomer" class="property-menu-group customer">
+    <div class="pm-customer">
+      <a href=""><i class="ri-arrow-left-line mg-r-5"></i> Back</a>
+    </div><!-- pm-customer -->
+
+    <div class="pm-label">
+      <label>Customers</label>
+    </div><!-- pm-label -->
+
+    <div class="property-menu-search mg-b-15">
+      <i data-feather="search"></i>
+      <input type="text" class="form-control form-property-search" placeholder="Search customers">
+    </div><!-- property-menu-search -->
+
+    <div id="custItems" class="property-menu-body customers">
+      <div class="property-item">
+        <div class="property-item-body">
+          <h6>Mark Taylor</h6>
+          <p>Scottsdale, Arizona - 16 Properties</p>
+        </div><!-- property-item-body -->
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="property-item-body">
+          <h6>Simon Property</h6>
+          <p>Indianapolis, Indiana - 30 Properties</p>
+        </div><!-- property-item-body -->
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="property-item-body">
+          <h6>AvalonBay Comm</h6>
+          <p>Arlington, Virginia - 24 Properties</p>
+        </div><!-- property-item-body -->
+      </div><!-- property-item -->
+      <div class="property-item">
+        <div class="property-item-body">
+          <h6>American Tower</h6>
+          <p>Boston, Massachusetts - 22 Properties</p>
+        </div><!-- property-item-body -->
+      </div><!-- property-item -->
+    </div><!-- property-menu-body -->
+  </div><!-- property-menu-group -->
+</div><!-- property-menu -->
+
+<div class="modal fade" id="modalProp" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"></h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        ...
+      </div><!-- modal-body -->
+    </div><!-- modal-content -->
+  </div><!-- modal-dialog -->
+</div><!-- modal -->
+
+<script src="../assets/js/header.js"></script>

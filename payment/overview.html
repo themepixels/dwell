@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site page-payportal">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="../templates/properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="../templates/clients.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="../templates/customers.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="../templates/users.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="../templates/site-contents.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="../templates/hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+          <a href="pay-dashboard.html" class="nav-link active" data-toggle="tooltip"  data-placement="right" title="Pay Portal"><i class="ri-wallet-3-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-site">
+      <div class="content-body content-body-site">
+        <div class="settings-sidebar">
+          <nav class="nav">
+            <a href="overview.html" class="nav-link active"><i class="ri-file-list-line"></i> Overview</a>
+            <a href="autopay.html" class="nav-link"><i class="ri-wallet-3-line"></i> Autopay</a>
+            <a href="payments.html" class="nav-link"><i class="ri-secure-payment-line"></i> Payments</a>
+            <a href="deposits.html" class="nav-link"><i class="ri-safe-2-line"></i> Deposits</a>
+            <a href="returns.html" class="nav-link"><i class="ri-refund-line"></i> Returns</a>
+            <a href="chargebacks.html" class="nav-link"><i class="ri-exchange-box-line"></i> Chargebacks</a>
+            <a href="servicefee.html" class="nav-link"><i class="ri-funds-line"></i> Service Fees</a>
+          </nav>
+        </div><!-- settings-sidebar -->
+        <div class="site-body">
+          <div class="d-flex align-items-center justify-content-between mg-b-30">
+            <div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-payportal">
+                  <li class="breadcrumb-item"><a href="#">Pay Portal</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Overview</li>
+                </ol>
+              </nav>
+              <h4 class="mg-b-0">Overview</h4>
+            </div>
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input type="text" class="form-control" placeholder="Search...">
+            </div><!-- form-search -->
+          </div>
+
+          <div class="payportal-toolbar mg-b-30">
+
+            <div class="dropdown-select-group auto-cols">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Autopay:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">On</a>
+                  <a href="" class="dropdown-item">Off</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Online Payment:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">On</a>
+                  <a href="" class="dropdown-item">Off</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Delinquent Flag:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">On</a>
+                  <a href="" class="dropdown-item">Off</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Times Late:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">0</a>
+                  <a href="" class="dropdown-item">&gt;0</a>
+                  <a href="" class="dropdown-item">&gt;1</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div class="date-select mg-r-10">
+                <div class="input-group">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">From:</span>
+                  </div>
+                  <input id="datepickerFrom" type="text" class="form-control" placeholder="mm/dd/yyyy">
+                </div><!-- input-group -->
+              </div>
+              <div class="date-select mg-r-auto">
+                <div class="input-group">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">To:</span>
+                  </div>
+                  <input id="datepickerTo" type="text" class="form-control" placeholder="mm/dd/yyyy">
+                </div><!-- input-group -->
+              </div>
+              <a href="" class="btn btn-outline-primary">Export</a>
+            </div>
+
+            <div class="payportal-marker mg-t-10">
+              <div class="marker-item">
+                <div>Autopay:</div>
+                <div id="switchAutopay" class="form-onoff"><span></span></div>
+              </div><!-- marker-item -->
+              <div class="marker-item">
+                <div>Online Payment:</div>
+                <div id="switchOnlinePayment" class="form-onoff"><span></span></div>
+              </div><!-- marker-item -->
+              <div class="marker-item">
+                <div>Delinquent Flag:</div>
+                <div id="switchDelinquentFlag" class="form-onoff"><span></span></div>
+              </div><!-- marker-item -->
+            </div>
+          </div><!-- payportal-toolbar -->
+
+          <div class="table-responsive">
+            <table class="table table-alpha table-autopay">
+              <thead>
+                <tr>
+                  <th class="wd-5p">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc0">
+                      <label class="custom-control-label" for="cc0"></label>
+                    </div>
+                  </th>
+                  <th><span>Community</span></th>
+                  <th><span>Resident Name</span></th>
+                  <th><span>Unit</span></th>
+                  <th class="text-center"><span>Autopay</span></th>
+                  <th class="text-center"><span>Autopay Date</span></th>
+                  <th class="text-center"><span>Autopay Account Type</span></th>
+                  <th class="text-center"><span>Autopay Amount</span></th>
+                  <th class="text-center"><span>Autopay Last Updated</span></th>
+                  <th class="text-center"><span>Online Payment</span></th>
+                  <th class="text-center"><span>Deliquent Flag</span></th>
+                  <th class="text-right"><span>Times Late</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc1">
+                      <label class="custom-control-label" for="cc1"></label>
+                    </div>
+                  </td>
+                  <td>Bellagio</td>
+                  <td><a href="" class="resident-billing">Lacey, Ethan</a></td>
+                  <td>103</td>
+                  <td class="text-center"><div class="form-onoff foo-autopay"><span></span></div></td>
+                  <td class="text-center">Nov 10, 2022</td>
+                  <td class="text-center">Type</td>
+                  <td class="text-center">$300</td>
+                  <td class="text-center">2 hours ago</td>
+                  <td class="text-center"><div class="form-onoff foo-online-payment active"><span></span></div></td>
+                  <td class="text-center"><div class="form-onoff foo-deliquent active"><span></span></div></td>
+                  <td class="text-right">7</td>
+                </tr>
+                <tr class="row-billing d-none">
+                  <td colspan="11">
+                    <div class="row row-sm mg-b-20 row-balance d-none" data-type="roommate">
+                      <div class="col-4">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount paid by roommate(s): </label>
+                            <h6>$2,000.00</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount paid by me: </label>
+                            <h6>$0.00</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount not paid: </label>
+                            <h6 class="text-danger">$3,150.90</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount due: </label>
+                            <h6>$5,150.90</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                    </div><!-- row -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseAugust" data-toggle="collapse" class="link-collapse"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">August 2022</h6>
+                        <span class="badge badge-danger">Not Yet Paid</span>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseAugust" class="collapse show">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Legal Fees - 5 Day</td>
+                              <td class="text-right">$35.00</td>
+                            </tr>
+                            <tr>
+                              <td>City of Tempe - NSF Fee</td>
+                              <td class="text-right">$0.90</td>
+                            </tr>
+                            <tr>
+                              <td>NSF Fee</td>
+                              <td class="text-right">$50.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,150.90</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span>Not Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 1, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseJuly" data-toggle="collapse" class="link-collapse collapsed"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">July 2022</h6>
+                        <a href="" class="btn btn-success disabled"><i class="ri-check-fill"></i> Paid</a>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseJuly" class="collapse">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,055.00</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span class="text-success">Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 15, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseJune" data-toggle="collapse" class="link-collapse collapsed"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">June 2022</h6>
+                        <a href="" class="btn btn-success disabled"><i class="ri-check-fill"></i> Paid</a>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseJune" class="collapse">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,055.00</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span class="text-success">Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 15, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <p class="tx-13 text-secondary mg-y-15">*A $10 service fee will be collected on every online payment made going forward.</p>
+
+                    <div class="d-flex align-items-center justify-content-end">
+
+                      <nav aria-label="Page navigation example">
+                        <ul class="pagination pagination-sm pagination-lead mg-b-0">
+                          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                          <li class="page-item"><a class="page-link" href="#">2</a></li>
+                          <li class="page-item"><a class="page-link" href="#">3</a></li>
+                          <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next">
+                              <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                            </a>
+                          </li>
+                        </ul>
+                      </nav>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc2">
+                      <label class="custom-control-label" for="cc2"></label>
+                    </div>
+                  </td>
+                  <td>San Travesia</td>
+                  <td><a href="" class="resident-billing">Wang, Shendi</a></td>
+                  <td>523</td>
+                  <td class="text-center"><div class="form-onoff foo-autopay active"><span></span></div></td>
+                  <td class="text-center">Nov 10, 2022</td>
+                  <td class="text-center">Type</td>
+                  <td class="text-center">$300</td>
+                  <td class="text-center">Yesterday</td>
+                  <td class="text-center"><div class="form-onoff foo-online-payment"><span></span></div></td>
+                  <td class="text-center"><div class="form-onoff foo-deliquent"><span></span></div></td>
+                  <td class="text-right">0</td>
+                </tr>
+                <tr class="row-billing d-none">
+                  <td colspan="11">
+                    <div class="row row-sm mg-b-20 row-balance d-none" data-type="roommate">
+                      <div class="col-4">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount paid by roommate(s): </label>
+                            <h6>$2,000.00</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount paid by me: </label>
+                            <h6>$0.00</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount not paid: </label>
+                            <h6 class="text-danger">$3,150.90</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount due: </label>
+                            <h6>$5,150.90</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                    </div><!-- row -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseAugust2" data-toggle="collapse" class="link-collapse"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">August 2022</h6>
+                        <span class="badge badge-warning">Partially Paid</span>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseAugust2" class="collapse show">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Legal Fees - 5 Day</td>
+                              <td class="text-right">$35.00</td>
+                            </tr>
+                            <tr>
+                              <td>City of Tempe - NSF Fee</td>
+                              <td class="text-right">$0.90</td>
+                            </tr>
+                            <tr>
+                              <td>NSF Fee</td>
+                              <td class="text-right">$50.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,150.90</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span>Not Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 1, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseJuly2" data-toggle="collapse" class="link-collapse collapsed"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">July 2022</h6>
+                        <a href="" class="btn btn-success disabled"><i class="ri-check-fill"></i> Paid</a>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseJuly2" class="collapse">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,055.00</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span class="text-success">Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 15, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseJune2" data-toggle="collapse" class="link-collapse collapsed"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">June 2022</h6>
+                        <a href="" class="btn btn-success disabled"><i class="ri-check-fill"></i> Paid</a>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseJune2" class="collapse">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,055.00</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span class="text-success">Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 15, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <p class="tx-13 text-secondary mg-y-15">*A $10 service fee will be collected on every online payment made going forward.</p>
+
+                    <div class="d-flex align-items-center justify-content-end">
+
+                      <nav aria-label="Page navigation example">
+                        <ul class="pagination pagination-sm pagination-lead mg-b-0">
+                          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                          <li class="page-item"><a class="page-link" href="#">2</a></li>
+                          <li class="page-item"><a class="page-link" href="#">3</a></li>
+                          <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next">
+                              <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                            </a>
+                          </li>
+                        </ul>
+                      </nav>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc3">
+                      <label class="custom-control-label" for="cc3"></label>
+                    </div>
+                  </td>
+                  <td>San Milan</td>
+                  <td><a href="" class="resident-billing">Courtney, Osborne</a></td>
+                  <td>523</td>
+                  <td class="text-center"><div class="form-onoff foo-autopay active"><span></span></div></td>
+                  <td class="text-center">Oct 22, 2022</td>
+                  <td class="text-center">Type</td>
+                  <td class="text-center">$250</td>
+                  <td class="text-center">2 days ago</td>
+                  <td class="text-center"><div class="form-onoff foo-online-payment"><span></span></div></td>
+                  <td class="text-center"><div class="form-onoff foo-deliquent"><span></span></div></td>
+                  <td class="text-right">2</td>
+                </tr>
+                <tr class="row-billing d-none">
+                  <td colspan="11">
+                    <div class="row row-sm mg-b-20 row-balance d-none" data-type="roommate">
+                      <div class="col-4">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount paid by roommate(s): </label>
+                            <h6>$2,000.00</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount paid by me: </label>
+                            <h6>$0.00</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount not paid: </label>
+                            <h6 class="text-danger">$3,150.90</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                      <div class="col">
+                        <div class="db-subheader-balance">
+                          <i class="ri-coins-line"></i>
+                          <div>
+                            <label>Amount due: </label>
+                            <h6>$5,150.90</h6>
+                          </div>
+                        </div><!-- db-subheader-balance -->
+                      </div><!-- col-3 -->
+                    </div><!-- row -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseAugust2" data-toggle="collapse" class="link-collapse"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">August 2022</h6>
+                        <span class="badge badge-warning">Partially Paid</span>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseAugust2" class="collapse show">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Legal Fees - 5 Day</td>
+                              <td class="text-right">$35.00</td>
+                            </tr>
+                            <tr>
+                              <td>City of Tempe - NSF Fee</td>
+                              <td class="text-right">$0.90</td>
+                            </tr>
+                            <tr>
+                              <td>NSF Fee</td>
+                              <td class="text-right">$50.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,150.90</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span>Not Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 1, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseJuly2" data-toggle="collapse" class="link-collapse collapsed"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">July 2022</h6>
+                        <a href="" class="btn btn-success disabled"><i class="ri-check-fill"></i> Paid</a>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseJuly2" class="collapse">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,055.00</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span class="text-success">Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 15, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <div class="card card-bill">
+                      <div class="card-header">
+                        <a href="#collapseJune2" data-toggle="collapse" class="link-collapse collapsed"><i class="ri-arrow-down-s-line"></i></a>
+                        <h6 class="card-title">June 2022</h6>
+                        <a href="" class="btn btn-success disabled"><i class="ri-check-fill"></i> Paid</a>
+                        <a href="" class="btn btn-white"><i class="ri-download-2-line"></i> Export to PDF</a>
+                      </div><!-- card-header -->
+                      <div id="collapseJune2" class="collapse">
+                        <table class="table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th class="text-right">Amount Due</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Rent</td>
+                              <td class="text-right">$5,000.00</td>
+                            </tr>
+                            <tr>
+                              <td>Utilities</td>
+                              <td class="text-right">$30.00</td>
+                            </tr>
+                            <tr>
+                              <td>Waste</td>
+                              <td class="text-right">$15.00</td>
+                            </tr>
+                            <tr>
+                              <td>Service Fee*</td>
+                              <td class="text-right">$10.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="card-body">
+                          <ul>
+                            <li>
+                              <span>Total</span>
+                              <span>$5,055.00</span>
+                            </li>
+                            <li>
+                              <span>Payment Status</span>
+                              <span class="text-success">Paid</span>
+                            </li>
+                            <li>
+                              <span>Due Date</span>
+                              <span>August 15, 2022</span>
+                            </li>
+                          </ul>
+                        </div><!-- card-body -->
+                      </div><!-- collapse -->
+                    </div><!-- card -->
+
+                    <p class="tx-13 text-secondary mg-y-15">*A $10 service fee will be collected on every online payment made going forward.</p>
+
+                    <div class="d-flex align-items-center justify-content-end">
+
+                      <nav aria-label="Page navigation example">
+                        <ul class="pagination pagination-sm pagination-lead mg-b-0">
+                          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                          <li class="page-item"><a class="page-link" href="#">2</a></li>
+                          <li class="page-item"><a class="page-link" href="#">3</a></li>
+                          <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Next">
+                              <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                            </a>
+                          </li>
+                        </ul>
+                      </nav>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- table-responsive -->
+        </div><!-- site-body -->
+      </div><!-- content-body -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/site.js"></script>
+    <script>
+      'use strict'
+
+      $('.resident-billing').on('click', function(e){
+        e.preventDefault();
+        $(this).closest('tr').next('.row-billing').toggleClass('d-none');
+      });
+
+      $('.form-onoff').on('click', function(){
+        $(this).toggleClass('active');
+      });
+
+      // Check row
+      $('.custom-control-input').on('click', function(){
+        if($(this).is(':checked')) {
+          $('.payportal-marker').addClass('show');
+        } else {
+          $('#cc0').prop('checked', false);
+
+          var hasCheck = $(this).closest('.table').find('.custom-control-input:checked').length;
+          if(!hasCheck) {
+            $('.payportal-marker').removeClass('show');
+          }
+        }
+      });
+
+      // Check All
+      $('#cc0').bind('click', function(){
+        var cc = $(this).closest('table').find('tbody .custom-control-input');
+        if($(this).is(':checked')) {
+          cc.prop('checked', true);
+        } else {
+          cc.prop('checked', false);
+          $('.payportal-marker').removeClass('show');
+        }
+      });
+
+      $('#switchAutopay').on('click', function(e){
+        var isActive = $(this).hasClass('active');
+        if(isActive) {
+          $('.custom-control-input:checked').closest('tr').find('.foo-autopay').addClass('active');
+          //$('.foo-autopay').addClass('active');
+        } else {
+          $('.custom-control-input:checked').closest('tr').find('.foo-autopay').removeClass('active');
+          //$('.foo-autopay').removeClass('active');
+        }
+      });
+
+      $('#switchOnlinePayment').on('click', function(e){
+        var isActive = $(this).hasClass('active');
+        if(isActive) {
+          $('.custom-control-input:checked').closest('tr').find('.foo-online-payment').addClass('active');
+          //$('.foo-online-payment').addClass('active');
+        } else {
+          $('.custom-control-input:checked').closest('tr').find('.foo-online-payment').removeClass('active');
+          //$('.foo-online-payment').removeClass('active');
+        }
+      });
+
+      $('#switchDelinquentFlag').on('click', function(e){
+        var isActive = $(this).hasClass('active');
+        if(isActive) {
+          $('.custom-control-input:checked').closest('tr').find('.foo-deliquent').addClass('active');
+          //$('.foo-deliquent').addClass('active');
+        } else {
+          $('.custom-control-input:checked').closest('tr').find('.foo-deliquent').removeClass('active');
+          //$('.foo-deliquent').removeClass('active');
+        }
+      });
+
+      var dateFormat = "mm/dd/yy",
+      from = $("#datepickerFrom")
+      .datepicker()
+      .on( "change", function() {
+        to.datepicker( "option", "minDate", getDate( this ) );
+      }),
+      to = $("#datepickerTo").datepicker()
+      .on( "change", function() {
+        from.datepicker( "option", "maxDate", getDate( this ) );
+      });
+
+      function getDate( element ) {
+        var date;
+        try {
+          date = $.datepicker.parseDate( dateFormat, element.value );
+        } catch( error ) {
+          date = null;
+        }
+        return date;
+      }
+
+
+    </script>
+  </body>
+</html>

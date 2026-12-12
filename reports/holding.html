@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-workforce">
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="mg-b-8"><h3 class="content-title mg-b-0">Holding Account</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Sep 1, 2024 - Sep 7, 2024</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">4 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This week</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item disabled">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0 d-none">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <a href="" class="btn btn-white align-items-center"><i class="ri-download-line text-primary"></i> <span class="mg-l-8">Export</span></a>
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="content-body">
+          <div class="row row-sm mb-4">
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body text-right">
+                  <p class="lh-1 tx-medium mb-2">Units Enrolled</p>
+                  <h3 class="text-dark tx-sans mb-0">1149</h3>
+                  <div class="tx-11"><span class="d-inline-block text-success">+8%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart1" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body text-right">
+                  <p class="lh-1 tx-medium mb-2">Deposits</p>
+                  <h3 class="text-dark tx-sans mb-0">$83,113.43</h3>
+                  <div class="tx-11"><span class="d-inline-block text-danger">-2%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart2" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body text-right">
+                  <p class="lh-1 tx-medium mb-2">Refunds</p>
+                  <h3 class="text-dark tx-sans mb-0">$50,113.43</h3>
+                  <div class="tx-11"><span class="d-inline-block text-success">+8%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart3" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-3">
+              <div class="card card-holding">
+                <div class="card-body text-right">
+                  <p class="lh-1 tx-medium mb-2">Deductions</p>
+                  <h3 class="text-dark tx-sans mb-0">$35,000</h3>
+                  <div class="tx-11"><span class="d-inline-block text-success">+8%</span> from last month</div>
+                </div><!-- card-body -->
+                <div id="aChart4" class="achart"></div>
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <div class="content-navbar mb-2">
+            <div class="dropdown dropdown-select">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link"><span>Type</span></a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">Type</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link"><span>Property</span></a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">Property</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link"><span>Amount</span></a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">Amount</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown dropdown-select">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link"><span>More filters</span></a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">More filters</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+
+            <div class="form-search ml-auto">
+              <i data-feather="search"></i>
+              <input type="text" class="form-control" placeholder="Search">
+            </div><!-- form-search -->
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-alpha">
+              <thead>
+                <tr>
+                  <th class=""><span class="sortable">Date</span></th>
+                  <th class=""><span class="sortable">End to end ID</span></th>
+                  <th class=""><span class="sortable">Unit</span></th>
+                  <th class=""><span class="sortable">Resident</span></th>
+                  <th class=""><span class="sortable">Property</span></th>
+                  <th class=""><span class="sortable">Transaction Type</span></th>
+                  <th class="text-right"><span class="sortable">Amount</span></th>
+                  <th class="text-right"><span class="sortable">Unit balance</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>08/29/2024</td>
+                  <td>T9LQ1C0U-1TWB-54</td>
+                  <td>1001</td>
+                  <td>Holden Tunnoch</td>
+                  <td>San Paloma</td>
+                  <td>Deduction</td>
+                  <td class="text-right text-danger">-$300.00</td>
+                  <td class="text-right">$775.00</td>
+                </tr>
+                <tr>
+                  <td>08/29/2024</td>
+                  <td>T9LQ1C0U-1TWB-54</td>
+                  <td>1001</td>
+                  <td>Holden Tunnoch</td>
+                  <td>San Paloma</td>
+                  <td>Refund</td>
+                  <td class="text-right text-danger">-$775.00</td>
+                  <td class="text-right">$0.00</td>
+                </tr>
+                <tr>
+                  <td>03/25/2024</td>
+                  <td>RM95JUNA-2VSX-71</td>
+                  <td>3002</td>
+                  <td>Fredrick Baert</td>
+                  <td>Riverwalk</td>
+                  <td>Deposit</td>
+                  <td class="text-right">$59.45</td>
+                  <td class="text-right">$899.52</td>
+                </tr>
+                <tr>
+                  <td>08/19/2024</td>
+                  <td>JAPP1ZSB-PEWX-23</td>
+                  <td>608</td>
+                  <td>Aryn Gibbe</td>
+                  <td>Pine Terrace</td>
+                  <td>Deposit</td>
+                  <td class="text-right">$50.71</td>
+                  <td class="text-right">$841.70</td>
+                </tr>
+                <tr>
+                  <td>09/08/2024</td>
+                  <td>0I13JSPX-VF9H-99</td>
+                  <td>705</td>
+                  <td>Bearnard Skuse</td>
+                  <td>Pine Terrace</td>
+                  <td>Deposit</td>
+                  <td class="text-right">$53.86</td>
+                  <td class="text-right">$768.81</td>
+                </tr>
+                <tr>
+                  <td>08/29/2024</td>
+                  <td>T9LQ1C0U-1TWB-54</td>
+                  <td>1001</td>
+                  <td>Holden Tunnoch</td>
+                  <td>San Paloma</td>
+                  <td>Deduction</td>
+                  <td class="text-right text-danger">-$300.00</td>
+                  <td class="text-right">$775.00</td>
+                </tr>
+                <tr>
+                  <td>08/29/2024</td>
+                  <td>T9LQ1C0U-1TWB-54</td>
+                  <td>1001</td>
+                  <td>Holden Tunnoch</td>
+                  <td>San Paloma</td>
+                  <td>Refund</td>
+                  <td class="text-right text-danger">-$775.00</td>
+                  <td class="text-right">$0.00</td>
+                </tr>
+                <tr>
+                  <td>03/25/2024</td>
+                  <td>RM95JUNA-2VSX-71</td>
+                  <td>3002</td>
+                  <td>Fredrick Baert</td>
+                  <td>Riverwalk</td>
+                  <td>Deposit</td>
+                  <td class="text-right">$59.45</td>
+                  <td class="text-right">$899.52</td>
+                </tr>
+                <tr>
+                  <td>08/19/2024</td>
+                  <td>JAPP1ZSB-PEWX-23</td>
+                  <td>608</td>
+                  <td>Aryn Gibbe</td>
+                  <td>Pine Terrace</td>
+                  <td>Deposit</td>
+                  <td class="text-right">$50.71</td>
+                  <td class="text-right">$841.70</td>
+                </tr>
+                <tr>
+                  <td>09/08/2024</td>
+                  <td>0I13JSPX-VF9H-99</td>
+                  <td>705</td>
+                  <td>Bearnard Skuse</td>
+                  <td>Pine Terrace</td>
+                  <td>Deposit</td>
+                  <td class="text-right">$53.86</td>
+                  <td class="text-right">$768.81</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- table-responsive -->
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(function(){
+        'use strict';
+
+        function buildOption(data, color, name) {
+          return {
+            series: [{
+              name: name,
+              data: data
+            }],
+            chart: {
+              height: '65%',
+              parentHeightOffset: 0,
+              type: 'area',
+              toolbar: { show: false },
+              sparkline: {
+                enabled: true
+              }
+            },
+            colors: [color],
+            grid: {
+              padding: {
+                top: -20,
+                left: -20,
+                right: -20,
+                bottom: 0
+              },
+              yaxis: {
+                lines: { show: false }
+              }
+            },
+            stroke: {
+              curve: 'smooth',
+              width: 2
+            },
+            xaxis: {
+              type: 'numeric',
+              tickAmount: 6,
+              min: 1,
+              decimalsInFloat: 0,
+              axisBorder: { show: false },
+              labels: {
+                style: {
+                  colors: '#6e7985',
+                  fontSize: '9px'
+                }
+              },
+            },
+            yaxis: {
+              min: 0,
+              max: 80,
+              show: false
+            },
+            fill: {
+              type: 'gradient',
+              gradient: {
+                opacityFrom: 0.5,
+                opacityTo: 0,
+              }
+            },
+            dataLabels: { enabled: false },
+            legend: { show: false },
+            tooltip: { enabled: false }
+          };
+        }
+
+        // Units Enrolled
+        var data1 = [[1,20],[2,30],[3,25],[4,25],[5,15],[6,35],[7,25],[8,20],[9,30],[10,25],[11,25],[12,15],[13,35],[14,25]];
+        var option1 = buildOption(data1, '#0269fa', 'Enrolled Units');
+        var aChart1 = new ApexCharts(document.querySelector('#aChart1'), option1);
+        aChart1.render();
+
+        // Deposits
+        var data2 = [[1,25],[2,15],[3,35],[4,25],[5,20],[6,30],[7,25],[8,25],[9,15],[10,35],[11,25],[12,20],[13,30],[14,25]];
+        var option2 = buildOption(data2, '#4fd35e', 'Deposits');
+        var aChart2 = new ApexCharts(document.querySelector('#aChart2'), option2);
+        aChart2.render();
+
+        // Refunds
+        var data3 = [[1,20],[2,30],[3,25],[4,25],[5,15],[6,35],[7,25],[8,20],[9,30],[10,25],[11,25],[12,15],[13,35],[14,25]];
+        var option3 = buildOption(data3, '#4fd35e', 'Enrolled Units');
+        var aChart3 = new ApexCharts(document.querySelector('#aChart3'), option3);
+        aChart3.render();
+
+        // Deductions
+        var data4 = [[1,25],[2,15],[3,35],[4,25],[5,20],[6,30],[7,25],[8,25],[9,15],[10,35],[11,25],[12,20],[13,30],[14,25]];
+        var option4 = buildOption(data4, '#4fd35e', 'Deposits');
+        var aChart4 = new ApexCharts(document.querySelector('#aChart4'), option4);
+        aChart4.render();
+
+      });
+    </script>
+  </body>
+</html>

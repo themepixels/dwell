@@ -1,0 +1,341 @@
+@import "vars";
+
+.page-group.to-pdf {
+  width: 444pt;
+  font-family: sans-serif;
+  font-size: $fs-pdf-base;
+  line-height: 1.24; //1.3;
+  padding: 0;
+
+  h6 { font-size: 10px; }
+  h5 { font-size: 11px; }
+  h4 { font-size: 12.5px; }
+  h3 { font-size: 13px; }
+  h2 { font-size: 15px; }
+  h1 { font-size: 18px; }
+
+  hr { border-bottom: 0; }
+
+  p {
+    margin-bottom: 12px; //8px;
+  }
+
+  .page {
+    //background-color: #ddd;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    min-height: 579pt;
+    height: 579pt;
+    position: relative;
+
+    + .page { margin-top: 20px; }
+  }
+
+  .page-header { padding: 7px $spacing-pdf 20px; }
+  .page-logo { width: 70px; }
+  .page-center-logo img { width: 120px; }
+
+  .page-body { padding: 0 $spacing-pdf; }
+
+  .page-footer {
+    padding: 0 $spacing-pdf 10px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    font-size: 7.5pt;
+  }
+
+  .content { height: 1170px; }
+  .content-title { font-size: 14px; }
+
+  .header-logo img { width: 140px; }
+
+  .checkbox {
+    border-width: 0.5px;
+    width: 10px;
+    height: 10px;
+    margin-bottom: 1px;
+    vertical-align: middle;
+
+    &.sm {
+      width: 10px;
+      height: 10px;
+      margin-top: 1.5px;
+      margin-right: 2px;
+    }
+  }
+
+  .input-field {
+    border-bottom-width: 0.5px;
+    min-height: 0;
+  }
+
+  .input-initial {
+    border-bottom-width: 0.5px;
+    min-width: 60px;
+  }
+
+  .ordered-list {
+    > li {
+      padding-left: 18px;
+      + li { margin-top: 5px; }
+    }
+
+    &.lh-4 > li + li { margin-top: 4px; }
+
+    label {
+      display: block;
+      margin-bottom: 0;
+    }
+  }
+
+  .unordered-list {
+    padding-left: 6.5px;
+
+    > li {
+      padding-left: 8px;
+      + li { margin-top: 2px; }
+    }
+  }
+
+  .unstyled-list > li + li { margin-top: 2px; }
+
+  .signature-label {
+    margin-top: 6px;
+    font-size: 7pt;
+  }
+
+  .card-addons {
+    font-size: $fs-pdf-sm;
+    border-width: 0.5px;
+
+    .card-header {
+      padding: 4pt 5pt;
+      border-bottom-width: 0.5px;
+      font-size: inherit;
+    }
+
+    .card-body .row {
+      > div { padding: 3pt 4pt; }
+      > div + div { border-left-width: 0.5px; }
+      + .row { border-top-width: 0.5px; }
+    }
+
+    .card-item > span {
+      padding: 2pt;
+      line-height: 1.3;
+
+      &:first-child { padding-left: 3pt; }
+      &:last-child { border-left-width: 0.5px; }
+    }
+
+    .card-item + .card-item { border-top-width: 0.5px; }
+
+    .row:not(.no-gutters) {
+      margin-right: -6pt;
+      margin-left: -6pt;
+
+      > div {
+        padding-left: 6pt;
+        padding-right: 6pt;
+      }
+    }
+
+    + .card-addons { margin-top: 8px; }
+
+    &.ul .input-field { border-bottom: 0.5px solid #000; }
+  }
+
+  .card-compact {
+    .card-body .row > div {
+      padding: 4px 8px;
+      line-height: 1.2;
+    }
+  }
+
+  .list li {
+    align-items: flex-end;
+
+    &::before {
+      border-width: 0.5px;
+      width: 10px;
+      height: 10px;
+      margin-right: 3px;
+      margin-bottom: 2px;
+    }
+
+    + li { margin-left: 12px; }
+  }
+
+  .table-docs {
+    tbody td {
+      padding: 1.575pt 0;
+    }
+  }
+
+  // Border
+  .bd { border-width: 0.5px; }
+  .bd-2 { border-width: 1px; }
+  .bd-b { border-bottom-width: 0.5px !important; }
+  .bd-l { border-left-width: 0.5px !important; }
+
+  // Margin
+  // .mb-1 { margin-bottom: 1px; }
+  // .mb-2 { margin-bottom: 3px; }
+  // .mb-3 { margin-bottom: 5px; }
+  // .mb-4 { margin-bottom: 8px; }
+  // .mb-5 { margin-bottom: 12px; }
+  // .mb-6 { margin-bottom: 16px; }
+
+  .mb-1 { margin-bottom: 3px; }
+  .mb-2 { margin-bottom: 5px; }
+  .mb-3 { margin-bottom: 7px; }
+  .mb-4 { margin-bottom: 11px; }
+  .mb-5 { margin-bottom: 15px; }
+  .mb-6 { margin-bottom: 19px; }
+
+  .ml-1 { margin-left: 3px; }
+  .ml-2 { margin-left: 6px; }
+  .ml-3 { margin-left: 8px; }
+  .ml-4 { margin-left: 12px; }
+  .ml-5 { margin-left: 16px; }
+
+  .ml-10 { margin-left: 8px; }
+
+  .mr-1 { margin-right: 3px; }
+  .mr-2 { margin-right: 6px; }
+  .mr-3 { margin-right: 8px; }
+  .mr-4 { margin-right: 12px; }
+  .mr-5 { margin-right: 16px; }
+
+  .mr-10 { margin-right: 8px; }
+  .mr-80 { margin-right: 50px; }
+
+  // Padding
+  .p-10 { padding: 8px !important; }
+  .p-15 { padding: 12px; }
+
+  // Widths
+  .mw-30  { min-width: 20px; }
+  .mw-40  { min-width: 25px; }
+  .mw-55  { min-width: 35px; }
+  .mw-60  { min-width: 37px;  }
+  .mw-75  { min-width: 46px;  }
+  .mw-80  { min-width: 50px;  }
+  .mw-90  { min-width: 55px;  }
+  .mw-100 { min-width: 62px; }
+  .mw-120 { min-width: 75px; }
+  .mw-130 { min-width: 78px; }
+  .mw-150 { min-width: 90px; }
+  .mw-160 { min-width: 96px; }
+  .mw-170 { min-width: 104px; }
+  .mw-180 { min-width: 110px; }
+  .mw-200 { min-width: 122px; }
+  .mw-250 { min-width: 150px; }
+  .mw-290 { min-width: 175px; }
+  .mw-300 { min-width: 184px; }
+  .mw-320 { min-width: 192px; }
+  .mw-340 { min-width: 204px; }
+  .mw-400 { min-width: 220px; }
+  .mw-420 { min-width: 254px; }
+  .mw-500 { min-width: 305px; }
+  .mw-670 { min-width: 403px; }
+
+  // Texts
+  .lh-4 { line-height: 13px; }
+
+  .fs-xs { font-size: 6.75pt !important; }
+
+  .fs-sm {
+    font-size: $fs-pdf-sm;
+    line-height: 1.3;
+  }
+
+  .text-break-all { word-break: break-all; }
+
+
+
+  &.page-group-exisrescb {
+    p {
+      line-height:  1.2;
+      margin-bottom: 8px;
+      letter-spacing: -.15px;
+    }
+  }
+
+  &.page-group-cbrenewal {
+    p {
+      line-height: 1.25;
+      margin-bottom: 8px;
+      letter-spacing: -.15px;
+    }
+
+    h2 {
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .ordered-list {
+      p {
+        line-height: 1.15;
+        margin-bottom: 4px;
+      }
+
+      p.mb-2 ~ p > strong {
+        display: inline-block;
+        letter-spacing: -.5px;
+      }
+    }
+  }
+
+  &.page-group-cb {
+    p { letter-spacing: -.15px; }
+
+    .mb-14 { margin-bottom: 6px; }
+
+    .ordered-list {
+      p {
+        line-height: 1.25;
+        margin-bottom: 6px;
+      }
+
+      p.mb-2 ~ p > strong {
+        display: inline-block;
+        letter-spacing: -.5px;
+      }
+    }
+  }
+
+  &.page-group-natgas {
+    p {
+      line-height: 1.2;
+      margin-bottom: 8px;
+      letter-spacing: -.15px;
+    }
+
+    .checkbox {
+      margin-top: 2.5px;
+      border-width: 1px;
+      border-color: #020617;
+    }
+  }
+
+  &.page-group-ev {
+    li { line-height: 1.175; }
+  }
+
+  &.page-group-riskrelease {
+    p { line-height: 1.2; }
+  }
+
+  &.page-group-patio {
+    .page-header { margin-bottom: 0; }
+    .page-center-logo { margin-bottom: 0; }
+
+    p,li { line-height: 1.2; }
+    .ordered-list2 > li + li { margin-top: 10px; }
+  }
+}

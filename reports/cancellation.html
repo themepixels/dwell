@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative">
+        <div class="mg-b-15"><h3 class="content-title mg-b-0">Credit Builder Cancellation Report</h3></div>
+
+        <div class="d-xl-flex align-items-center justify-content-between mg-b-30">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Aug 01 - Aug 22, 2020</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">25 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-xl-t-0">
+            <div class="col-5 col-sm-4 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>2023</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">2023</a>
+                  <a href="" class="dropdown-item">January 2023</a>
+                  <a href="" class="dropdown-item">February 2023</a>
+                  <a href="" class="dropdown-item">March 2023</a>
+                  <a href="" class="dropdown-item">April 2023</a>
+                  <a href="" class="dropdown-item">May 2023</a>
+                  <a href="" class="dropdown-item">June 2023</a>
+                  <a href="" class="dropdown-item">July 2023</a>
+                  <a href="" class="dropdown-item">August 2023</a>
+                  <a href="" class="dropdown-item">September 2023</a>
+                  <a href="" class="dropdown-item">October 2023</a>
+                  <a href="" class="dropdown-item">November 2023</a>
+                  <a href="" class="dropdown-item">December 2023</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="d-flex">
+                <div class="dropdown-select mg-r-10">
+                  <a href="#" data-toggle="dropdown" class="dropdown-link">
+                    <i class="ri-bar-chart-fill"></i> <span>Credit Builder Cancellation Report</span>
+                  </a>
+                  <div class="dropdown-menu">
+                    <a href="" data-value="overview" class="dropdown-item">Overview Reports</a>
+                    <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                    <a href="" data-value="marketing" class="dropdown-item">Agent &amp; Office Reports</a>
+                    <a href="" data-value="marketing" class="dropdown-item">Credit Builder Enrollment Report</a>
+                    <a href="" data-value="marketing" class="dropdown-item disabled">Credit Builder Cancellation Report</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+                <a href="" class="btn btn-primary"><i class="ri-file-excel-line tx-18 lh-1 mr-1"></i> Export to Excel</a>
+              </div>
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="table-responsive bg-white">
+          <table class="table table-overview table-cancellation mb-0">
+            <thead>
+              <tr class="valign-bottom">
+                <th class="wd-20p">Property</th>
+                <th>Unit #</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email</th>
+                <th>Enrollment Date</th>
+                <th>Cancellation Date</th>
+                <th>
+                  <div class="dropdown">
+                    <a href="" class="dropdown-link text-dark" data-toggle="dropdown">New Resident?</a>
+                    <div class="dropdown-menu">
+                      <a href="" class="dropdown-item">Yes</a>
+                      <a href="" class="dropdown-item">No</a>
+                    </div>
+                  </div>
+                </th>
+                <th>Existing Resident</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>San Milan</td>
+                <td>225</td>
+                <td>Shendi</td>
+                <td>Wang</td>
+                <td>shendi@gounion.com</td>
+                <td>09/03/2023</td>
+                <td>12/10/2023</td>
+                <td>Y</td>
+                <td>N</td>
+              </tr>
+              <tr>
+                <td>San Milan</td>
+                <td>105</td>
+                <td>Ethan</td>
+                <td>Lacey</td>
+                <td>ethan@gounion.com</td>
+                <td>09/15/2023</td>
+                <td>09/01/2024</td>
+                <td>N</td>
+                <td>Y</td>
+              </tr>
+              <tr>
+                <td>San Milan</td>
+                <td>323</td>
+                <td>Chao</td>
+                <td>Yun</td>
+                <td>chao@gounion.com</td>
+                <td>09/23/2023</td>
+                <td>05/15/2024</td>
+                <td>Y</td>
+                <td>N</td>
+              </tr>
+              <tr>
+                <td>San Milan</td>
+                <td>555</td>
+                <td>Dustin</td>
+                <td>Lacey</td>
+                <td>dustin@gounion.com</td>
+                <td>09/30/2023</td>
+                <td>09/30/2024</td>
+                <td>N</td>
+                <td>Y</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use strict'
+    </script>
+  </body>
+</html>

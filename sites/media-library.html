@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" class="u-logo"><img src="../assets/img/u-logo.png" alt=""></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="../templates/properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="../templates/clients.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="../templates/customers.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="../templates/users.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="" class="nav-link active" data-toggle="tooltip" data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="../templates/hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div id="sitePanel" class="site-panel">
+      <div class="site-panel-header">
+        <div class="site-dropdown">
+          <div class="site-droplink">
+            <div class="site-icon bg-dark text-white"><i class="ri-home-7-fill"></i></div>
+            <div>
+              <span>Active Property</span>
+              <span class="site-name">Mark-Taylor</span>
+            </div>
+          </div><!-- site-droplink -->
+          <div class="site-dropmenu">
+            <label>Corporate Site</label>
+            <div class="site-item active" data-url="edit-site.html">
+              <div class="site-icon bg-dark text-white position-relative">
+                <i class="ri-home-7-fill"></i>
+                <span class="badge-dot active"></span>
+              </div>
+              <div>
+                <span>Mark-Taylor</span>
+                <span>Scottsdale, Arizona 85253</span>
+              </div>
+              <a class="site-link" href="https://mt.gounion.com" target="_blank"><i class="ri-external-link-line"></i></a>
+            </div><!-- site-item -->
+            <hr class="op-0 my-2">
+            <label>Corporate Subsite</label>
+            <div class="site-item" data-url="edit-site-derby.html">
+              <div class="site-icon site-icon-derby">
+                <i class="ri-building-fill"></i>
+                <span class="badge-dot active"></span>
+              </div>
+              <div>
+                <span>Derby</span>
+                <span>Phoenix, Arizona 85004</span>
+              </div>
+              <a class="site-link" href="https://mt.gounion.com" target="_blank"><i class="ri-external-link-line"></i></a>
+            </div><!-- site-item -->
+            <hr class="op-0 my-2">
+            <label>Standalone</label>
+            <div class="site-item" data-url="edit-site-emerson.html">
+              <div class="site-icon bg-emerson text-white">
+                <i class="ri-hotel-line"></i>
+                <span class="badge-dot inactive"></span>
+              </div>
+              <div>
+                <span>Emerson Mill Avenue</span>
+                <span>Tempe, Arizona 85281</span>
+              </div>
+              <a class="site-link" href="https://mt.gounion.com" target="_blank"><i class="ri-external-link-line"></i></a>
+            </div><!-- site-item -->
+          </div><!-- site-dropmenu -->
+        </div><!-- site-dropdown -->
+
+        <nav class="nav mr-auto">
+          <a href="edit-site.html" class="nav-link"><i class="ri-file-edit-line"></i> Edit Site</a>
+          <a href="settings.html" class="nav-link"><i class="ri-settings-2-line"></i> Site Settings</a>
+          <a href="media-library.html" class="nav-link active"><i class="ri-gallery-line"></i> Media Library</a>
+        </nav>
+
+        <a href="" class="btn btn-sm btn-primary-dark d-flex px-3 align-self-center">
+          <i class="ri-upload-2-line tx-16 lh-1 mr-2"></i>Upload Files
+        </a>
+      </div><!-- site-panel-header -->
+
+      <div class="site-panel-toolbar">
+        <div id="siteSidebarSwitchTab" class="btn-switch-group mr-auto">
+          <a href="#allMediaPane" class="btn-sm active"><i class="ri-file-copy-2-line"></i> All Media</a>
+          <a href="#photosPane" class="btn-sm"><i class="ri-image-circle-line"></i> Images</a>
+          <a href="#videosPane" class="btn-sm"><i class="ri-live-line"></i> Video</a>
+          <a href="#audiosPane" class="btn-sm"><i class="ri-disc-line"></i> Audio</a>
+          <a href="#iconsPane" class="btn-sm"><i class="ri-file-text-line"></i> Documents</a>
+        </div>
+
+        <div id="mediaOptions" class="d-none">
+          <a href="" class="btn btn-icon btn-sm btn-transparent" data-toggle="tooltip" title="Label as"><i class="ri-price-tag-line tx-18-f"></i></a>
+          <a href="" class="btn btn-icon btn-sm btn-transparent" data-toggle="tooltip" title="Delete selected"><i class="ri-delete-bin-line tx-18-f"></i></a>
+        </div>
+
+        <div class="btn-switch-group btn-switch-icon ml-4">
+          <a href="#tabMasonry" data-role="tab" class="btn-xs active"><i class="ri-layout-masonry-line"></i></a>
+          <a href="#tabGrid" data-role="tab" class="btn-xs"><i class="ri-function-line"></i></a>
+          <a href="#tabList" data-role="tab" class="btn-xs"><i class="ri-list-check-2"></i></a>
+        </div>
+      </div><!-- site-panel-toolbar -->
+
+      <div class="site-panel-sidebar">
+        <a id="sidebarToggleMenu" href="" class="sidebar-toggle-menu"><i class="ri-arrow-left-line"></i></a>
+        <div id="sitePanelSidebar" class="panel-inner">
+          <div id="photosPane" class="sidebar-pane">
+
+            <label class="site-panel-label mb-3">Browse Media</label>
+            <nav class="nav nav-list-group mg-b-30">
+              <a href="" class="nav-link"><i class="ri-play-list-add-line"></i> <span>Recently Added</span></a>
+              <a href="" class="nav-link"><i class="ri-star-line"></i> <span>Favorites</span></a>
+              <a href="" class="nav-link"><i class="ri-delete-bin-line"></i> <span>Trash</span></a>
+            </nav>
+
+            <label class="site-panel-label">Labels</label>
+            <nav class="nav nav-list-group mb-5">
+              <a href="" class="nav-link"><i class="ri-price-tag-line"></i> <span>Properties</span></a>
+              <a href="" class="nav-link"><i class="ri-price-tag-line"></i> <span>Articles</span></a>
+              <a href="" class="nav-link"><i class="ri-price-tag-line"></i> <span>Utilities</span></a>
+            </nav>
+          </div>
+        </div><!-- panel-inner -->
+      </div><!-- site-panel-sidebar -->
+
+      <div class="site-panel-body d-block pd-25">
+        <div class="tab-content">
+          <label class="site-panel-label lh--1 mg-b-20">Wednesday, Dec 20, 2023</label>
+
+          <div id="tabMasonry" class="tab-pane active show">
+            <div class="masonry-columns">
+              <figure class="media-item">
+                <img src="img/home1.jpg" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img1.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img2.jpg" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img4.jpg" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img5.jpg" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img19.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img12.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img10.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img20.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img25.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/user2.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img28.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img13.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+              <figure class="media-item">
+                <img src="img/img18.png" alt="">
+                <figcaption>
+                  <a href="#" class="link"></a>
+                  <a href="#" class="check"></a>
+                  <nav class="nav">
+                    <a href="" class="info"><i data-lucide="info"></i></a>
+                    <a href="" class="star"><i data-lucide="star"></i></a>
+                  </nav>
+                </figcaption>
+              </figure>
+            </div>
+          </div><!-- tab-pane -->
+          <div id="tabGrid" class="tab-pane">
+            <div class="grid-columns">
+              <div class="row row-xs">
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/home1.jpg" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img1.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img2.jpg" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img4.jpg" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img5.jpg" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="w-100"></div>
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img19.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img12.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img10.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img20.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img25.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="w-100"></div>
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/user2.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img13.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img18.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img19.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+                <div class="col">
+                  <figure class="media-item">
+                    <img src="img/img20.png" alt="">
+                    <figcaption>
+                      <a href="#" class="link"></a>
+                      <a href="#" class="check"></a>
+                      <nav class="nav">
+                        <a href="" class="info"><i data-lucide="info"></i></a>
+                        <a href="" class="star"><i data-lucide="star"></i></a>
+                      </nav>
+                    </figcaption>
+                  </figure>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- grid-columns -->
+          </div><!-- tab-pane -->
+          <div id="tabList" class="tab-pane">
+            <div class="list-columns table-responsive">
+              <table class="table table-alpha table-lead">
+                <thead>
+                  <tr>
+                    <th class="wd-10p">&nbsp;</th>
+                    <th class="wd-40p">File Name</th>
+                    <th class="wd-15p">File Type</th>
+                    <th class="wd-25p">Date Added</th>
+                    <th class="wd-10p">&nbsp;</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/home1.jpg" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>home1.jpg</td>
+                    <td>JPG</td>
+                    <td>Mar 01, 2024 02:30pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img1.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img1.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img2.jpg" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img2.jpg</td>
+                    <td>JPG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img4.jpg" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img4.jpg</td>
+                    <td>JPG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img5.jpg" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img5.jpg</td>
+                    <td>JPG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img19.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img19.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img12.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img12.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img10.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img10.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img20.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img20.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/user2.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>user2.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img13.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img13.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img18.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img18.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img25.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img25.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center">
+                        <div class="form-checkbox mr-4"></div>
+                        <div class="media-img">
+                          <img src="img/img28.png" alt="">
+                        </div>
+                      </div>
+                    </td>
+                    <td>img28.png</td>
+                    <td>PNG</td>
+                    <td>Mar 01, 2024 04:40pm</td>
+                    <td>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item"><i class="ri-information-line"></i> File Details</a>
+                          <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                        </div><!-- dropdown-menu -->
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- table-responsive -->
+          </div><!-- tab-pane -->
+        </div><!-- tab-content -->
+      </div><!-- site-panel-body -->
+
+
+
+    </div><!-- site-panel -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/sortablejs/sortable.min.js"></script>
+    <script src="../lib/lucide/lucide.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="js/script.js"></script>
+    <script type="module">
+      'use strict'
+
+      lucide.createIcons();
+
+      const psSiteSidebar = new PerfectScrollbar('#sitePanelSidebar', {
+        suppressScrollX: true
+      });
+
+      // $('.site-droplink').on('click', function(){
+      //   $(this).parent().toggleClass('show');
+      // });
+
+      // $('.site-item:not(:active)').on('click', function(e) {
+      //   e.preventDefault();
+      //
+      //   $(this).addClass('active').siblings().removeClass('active');
+      //
+      //   var siteName = $(this).find('> div span:first-child').text();
+      //   var siteIcon = $(this).find('.site-icon').clone();
+      //   var drop = $(this).closest('.site-dropdown').find('.site-droplink');
+      //
+      //   drop.find('.site-name').text(siteName);
+      //   drop.find('.site-icon').replaceWith(siteIcon);
+      //
+      //   $(this).closest('.site-dropdown').removeClass('show');
+      // });
+
+      // $(document).on('click touchstart', function(e){
+      //   e.stopPropagation();
+      //
+      //   // close switch site property menu
+      //   var siteMenu = $(e.target).closest('.site-dropmenu').length;
+      //   var siteLink = $(e.target).closest('.site-droplink').length;
+      //
+      //   if(!siteMenu && !siteLink) {
+      //     $('.site-dropdown').removeClass('show');
+      //   }
+      // });
+
+      $('#sidebarToggleMenu').on('click', function(e){
+        e.preventDefault();
+        $('#sitePanel').toggleClass('sidebar-min');
+      });
+
+      // switch tab component
+      $('.btn-switch-group a').on('click', function(e) {
+        e.preventDefault();
+
+        var icon = $(this).find('i').attr('class');
+        $(this).addClass('active').siblings().removeClass('active'); // Set tab as active while siblings inactive
+        //$(this).find('i').attr('class', icon.replace('line', 'fill')); // Switch tab icon to fill
+
+        // Switch tab siblings to line
+        // $(this).siblings().each(function(){
+        //   var icon = $(this).find('i').attr('class');
+        //   $(this).find('i').attr('class', icon.replace('fill', 'line'));
+        // });
+      });
+
+      // Showing tab content based from tab target
+      $('#siteSidebarSwitchTab a').on('click', function(e) {
+        e.preventDefault();
+
+        var target = $(this).attr('href');
+        $(target).removeClass('d-none').siblings('.sidebar-pane').addClass('d-none');
+
+        psSiteSidebar.update();
+      });
+
+
+      // Media item check
+      $('.media-item .check').on('click', function(e){
+        e.preventDefault();
+
+        var mediaItem = $(this).closest('.media-item');
+
+        mediaItem.toggleClass('checked');
+        $(this).toggleClass('checked');
+
+        var checkedLength = $('.media-item.checked').length;
+
+        if(checkedLength) {
+          mediaItem.siblings().addClass('checkable');
+          $('#mediaOptions').removeClass('d-none').addClass('d-flex');
+        } else {
+          mediaItem.siblings().removeClass('checkable');
+          $('#mediaOptions').addClass('d-none').removeClass('d-flex');
+        }
+      });
+
+      // Media item star
+      $('.media-item .star').on('click', function(e){
+        e.preventDefault();
+        $(this).toggleClass('active');
+      });
+
+      // Media item info
+      $('.media-item .info').on('click', function(e){
+        e.preventDefault();
+
+        $('#sitePanel').addClass('media-info-show');
+      });
+
+      $('[data-role="tab"]').on('click', function(e){
+        e.preventDefault();
+
+        var targ = $(this).attr('href');
+
+        $(targ).addClass('active show').siblings('.tab-pane').removeClass('active show');
+      });
+
+    </script>
+  </body>
+</html>

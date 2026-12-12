@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="mg-b-15"><h3 class="content-title mg-b-0">Reports</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Aug 01 - Aug 22, 2020</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">25 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This week</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item disabled">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-4 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Compare to</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-pie-chart-line"></i> <span>Overall</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Overall</a>
+                  <a href="" class="dropdown-item">Performance</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-bar-chart-fill"></i> <span>Office Overview</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" data-value="overview" class="dropdown-item">Overview Reports</a>
+                  <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                  <a href="" data-value="agent" class="dropdown-item disabled">Office Overview</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="content-body">
+          <div class="card card-report">
+            <div class="card-header pd-b-10-f">
+              <h6 class="card-title mb-0">Office Overview Report</h6>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-report">
+                  <thead>
+                    <tr>
+                      <th class="text-center">Office</th>
+                      <th class="text-center">All Leads</th>
+                      <th class="text-center">Worked Leads</th>
+                      <th class="text-center">Tours Scheduled</th>
+                      <th class="text-center">Tours Completed</th>
+                      <th class="text-center">Tour Completed Rate %</th>
+                      <th class="text-center">Leases Signed</th>
+                      <th class="text-center">Lead to Signed Lease Rate %</th>
+                      <th class="text-center">Inbound Calls Answered</th>
+                      <th class="text-center">Outbound Calls Made</th>
+                      <th class="text-center">Avg. Call Score</th>
+                      <th class="text-center">Emails Sent</th>
+                      <th class="text-center">Texts Sent</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="text-center">Virtual</td>
+                      <td class="text-center">
+                        <select class="custom-select">
+                          <optgroup label="POD 1:">
+                            <option value="San Milan">San Milan</option>
+                            <option value="San Milan">San Travesia</option>
+                            <option value="San Milan">Bellagio</option>
+                          </optgroup>
+                          <option value="San Milan">Stone Oaks</option>
+                          <option value="San Milan">Arlo</option>
+                        </select>
+                      </td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                      <td class="text-center">&nbsp;</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div><!-- table-responsive -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/chart.js/Chart.bundle.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.nav-item-reports .nav-link').addClass('active');
+
+      });
+    </script>
+  </body>
+</html>

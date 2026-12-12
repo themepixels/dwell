@@ -1,0 +1,54 @@
+.mobile {
+  .header-body {
+    padding: 0 15px;
+
+    @include media-breakpoint-up(lg) { padding: 0 20px; }
+  }
+
+  .prty-group {
+    margin-right: auto;
+    @include media-breakpoint-up(lg) { margin-right: 0; }
+  }
+
+  .prty-item {
+    + .prty-item {
+      margin-left: 5px;
+      @include media-breakpoint-up(lg) { margin-left: 8px; }
+    }
+  }
+
+  .prty-link {
+    font-size: 13px;
+    padding-left: 8px;
+    padding-right: 8px;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 14px;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+  }
+
+  .nav-header {
+    display: none;
+
+    @include media-breakpoint-up(lg) {
+      display: flex;
+    }
+  }
+
+  .link-new-lead {
+    display: none;
+    @include media-breakpoint-up(lg) { display: block; }
+  }
+
+  .dropdown-notification .dropdown-menu {
+    width: calc(100vw - 30px);
+    margin-right: -50px;
+
+    @include media-breakpoint-up(sm) {
+      width: 420px;
+      margin-right: -10px;
+    }
+  }
+}

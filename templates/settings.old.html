@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-rules">
+
+    <div class="content content-settings">
+      <div class="container-fluid">
+        <div class="content-header align-items-center mg-b-20 mg-lg-b-25 mg-xl-b-30">
+          <div class="mg-r-auto">
+            <h4 class="content-title mg-b-0">Property Settings</h4>
+            <a id="settingsMenu" href="" class="settings-mobile-menu"><i class="ri-arrow-left-s-line"></i> Settings Menu</a>
+          </div>
+        </div><!-- content-header -->
+        <div class="content-body content-body-settings">
+          <div class="settings-sidebar">
+            <label class="content-label">General Settings</label>
+            <nav class="nav">
+              <a href="settings.html" class="nav-link active"><i class="ri-shield-user-line"></i> Assignment Rules</a>
+              <a href="../settings/manage-templates.html" class="nav-link"><i class="ri-layout-2-line"></i> Manage templates</a>
+              <a href="settings-calendar.html" class="nav-link"><i class="ri-calendar-todo-line"></i> Email &amp; Calendar sync</a>
+              <a href="settings-business.html" class="nav-link"><i class="ri-time-line"></i> Business hours</a>
+              <a href="../settings/community-features.html" class="nav-link"><i class="ri-community-line"></i> Community features</a>
+              <a href="../settings/call-routing.html" class="nav-link"><i class="ri-phone-line"></i> Call Routing</a>
+              <a href="../settings/insider-info.html" class="nav-link"><i class="ri-question-answer-line"></i> Insider Info</a>
+            </nav>
+
+            <hr class="mg-y-15 op-0">
+
+            <label class="content-label">Report Settings</label>
+            <nav class="nav">
+              <a href="settings-competitors.html" class="nav-link"><i class="ri-group-line"></i> Competitors</a>
+              <a href="settings-paid-sources.html" class="nav-link"><i class="ri-wallet-3-line"></i> Paid sources</a>
+              <a href="settings-budget.html" class="nav-link"><i class="ri-bank-card-2-line"></i> Paid source budgets</a>
+              <a href="../settings/compset-rankings.html" class="nav-link"><i class="ri-sort-asc"></i> Comp Set Rankings</a>
+            </nav>
+
+            <hr class="mg-y-15 op-0">
+
+            <label class="content-label">Leasing</label>
+            <nav class="nav">
+              <a href="settings-lease.html" class="nav-link"><i class="ri-community-line"></i> Lease Defaults</a>
+              <a href="settings-policies.html" class="nav-link"><i class="ri-article-line"></i> Property Policies</a>
+              <a href="../settings/utility-policies.html" class="nav-link"><i class="ri-pages-line"></i> Utility Policies</a>
+              <a href="../settings/cleaning-charges.html" class="nav-link"><i class="ri-delete-bin-3-line"></i> Cleaning Charges</a>
+              <a href="../settings/other-rent.html" class="nav-link"><i class="ri-box-3-line"></i> Other Rent Items</a>
+              <a href="../settings/other-fee.html" class="nav-link"><i class="ri-wallet-2-line"></i> Other Fee Items</a>
+              <a href="settings-rentable.html" class="nav-link"><i class="ri-handbag-line"></i> Rentable Items</a>
+              <a href="settings-screening.html" class="nav-link"><i class="ri-survey-line"></i> Screening Criteria</a>
+              <a href="settings-addenda.html" class="nav-link"><i class="ri-file-list-3-line"></i> Addenda</a>
+              <a href="../settings/addenda-fields.html" class="nav-link"><i class="ri-list-check-2"></i> Addenda Fields</a>
+              <a href="../settings/pricing-duration.html" class="nav-link"><i class="ri-community-line"></i> Duration Pricing</a>
+              <a href="../settings/late-fee-schedule.html" class="nav-link"><i class="ri-funds-line"></i> Late/Legal Fee Schedule</a>
+            </nav>
+
+            <hr class="mg-y-15 op-0">
+
+            <label class="content-label">Communication</label>
+            <nav class="nav">
+              <a href="../templates/settings-call-block.html" class="nav-link"><i class="ri-lock-line"></i> Call Block List</a>
+              <a href="../settings/target-numbers.html" class="nav-link"><i class="ri-cellphone-line"></i> Target Numbers</a>
+              <a href="../settings/phone-schedule.html" class="nav-link"><i class="ri-phone-line"></i> Phone Call Schedule</a>
+            </nav>
+
+            <hr class="mg-y-15 op-0">
+
+            <label class="content-label">IVR Settings</label>
+            <nav class="nav">
+              <a href="../settings/vendors-list.html" class="nav-link"><i class="ri-contacts-line"></i> Vendors List</a>
+              <a href="../settings/default-assignees.html" class="nav-link"><i class="ri-user-star-line"></i> Default Assignees</a>
+              <a href="../settings/oncall-schedule.html" class="nav-link"><i class="ri-calendar-event-line"></i> On-Call Schedule</a>
+              <a href="../settings/leasing-prompt.html" class="nav-link"><i class="ri-user-voice-line"></i> Leasing Prompt</a>
+            </nav>
+          </div><!-- settings-sidebar -->
+          <div class="settings-body">
+            <h5 class="content-title-sm">Assignment Rules</h5>
+            <p class="content-text">Automatically assign owners to new prospects, tours and all task types.</p>
+
+            <hr class="op-0">
+
+            <div class="rule-wrapper rule-wrapper-a">
+              <div class="media align-items-end">
+                <div class="rule-col">
+                  <span class="rule-label">Assign new prospects by</span>
+                  <div class="select2-a">
+                    <select id="prosBy" class="select2">
+                      <option value="1" selected>equally distributing</option>
+                      <option value="2">day of the week</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col">
+                  <span class="rule-label">to</span>
+                  <div class="select2-b">
+                    <select class="select2 select2-to">
+                      <option value="1" selected>all agents + all property managers</option>
+                      <option value="2">all property agents</option>
+                      <option value="4">individual team members</option>
+                    </select>
+                  </div>
+                </div><!-- col -->
+                <div class="rule-col">
+                  <select class="select2 select2-c select2-user" multiple>
+                    <option value="js" selected>John Smith</option>
+                    <option value="jc" selected>Jane Cordoba</option>
+                    <option value="el" selected>Ethan Lacey</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rule-wrapper -->
+            <ul id="dayPros" class="list-group list-group-ruleday d-none">
+              <li class="list-group-item">
+                <span>Monday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1" selected>Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Tuesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Wednesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3" selected>Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Thursday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4" selected>Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Friday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5" selected>John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Saturday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6" selected>Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Sunday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+            </ul><!-- list-group -->
+
+            <hr class="mg-y-30">
+
+            <div class="rule-wrapper rule-wrapper-b mg-t-20">
+              <div class="media align-items-end">
+                <div class="rule-col">
+                  <span class="rule-label">Assign tasks by</span>
+                  <div class="select2-a">
+                    <select class="select2 select2-by">
+                      <option value="1" selected>equally distributing</option>
+                      <option value="2">day of the week</option>
+                      <option value="3">prospect owner</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col rule-col-to">
+                  <span class="rule-label">to</span>
+                  <div class="select2-b">
+                    <select class="select2 select2-to">
+                      <option value="1" selected>all agents + all property managers</option>
+                      <option value="2">all property agents</option>
+                      <option value="4">individual team members</option>
+                    </select>
+                  </div>
+                </div><!-- col -->
+                <div class="rule-col rule-col-user">
+                  <select class="select2 select2-c select2-user" multiple>
+                    <option value="js" selected>John Smith</option>
+                    <option value="jc" selected>Jane Cordoba</option>
+                    <option value="el" selected>Ethan Lacey</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rule-wrapper -->
+
+            <div class="rule-wrapper rule-wrapper-b mg-t-20">
+              <div class="media align-items-end">
+                <div class="rule-col">
+                  <span class="rule-label">Assign tours by</span>
+                  <div class="select2-a">
+                    <select class="select2 select2-by">
+                      <option value="1" selected>equally distributing</option>
+                      <option value="2">day of the week</option>
+                      <option value="3">prospect owner</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col rule-col-to">
+                  <span class="rule-label">to</span>
+                  <div class="select2-b">
+                    <select class="select2 select2-to">
+                      <option value="1" selected>all agents + all property managers</option>
+                      <option value="2">all property agents</option>
+                      <option value="4">individual team members</option>
+                    </select>
+                  </div>
+                </div><!-- col -->
+                <div class="rule-col rule-col-user">
+                  <select class="select2 select2-c select2-user" multiple>
+                    <option value="js" selected>John Smith</option>
+                    <option value="jc" selected>Jane Cordoba</option>
+                    <option value="el" selected>Ethan Lacey</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rule-wrapper -->
+
+            <ul id="dayOne" class="list-group list-group-ruleday d-none">
+              <li class="list-group-item">
+                <span>Monday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1" selected>Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Tuesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Wednesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3" selected>Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Thursday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4" selected>Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Friday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5" selected>John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Saturday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6" selected>Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Sunday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+            </ul><!-- list-group -->
+
+            <div id="ruleTour" class="rule-wrapper rule-wrapper-b mg-t-20 d-none">
+              <div class="media align-items-end">
+                <div class="rule-col">
+                  <span class="rule-label">Assign</span>
+                  <div class="select2-d">
+                    <select class="select2">
+                      <option value="3" selected>tours</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col">
+                  <span class="rule-label">by</span>
+                  <div class="select2-a">
+                    <select class="select2 select2-by">
+                      <option value="1" selected>equally distributing</option>
+                      <option value="2">day of the week</option>
+                      <option value="3">prospect owner</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col rule-col-to">
+                  <span class="rule-label">to</span>
+                  <div class="select2-b">
+                    <select class="select2 select2-to">
+                      <option value="1" selected>all agents + all property managers</option>
+                      <option value="2">all property agents</option>
+                      <option value="4">individual team members</option>
+                    </select>
+                  </div>
+                </div><!-- col -->
+                <div class="rule-col rule-col-user">
+                  <select class="select2 select2-c select2-user" multiple>
+                    <option value="js" selected>John Smith</option>
+                    <option value="jc" selected>Jane Cordoba</option>
+                    <option value="el" selected>Ethan Lacey</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rule-wrapper -->
+            <ul class="list-group list-group-ruleday d-none">
+              <li class="list-group-item">
+                <span>Monday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1" selected>Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Tuesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Wednesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3" selected>Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Thursday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4" selected>Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Friday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5" selected>John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Saturday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6" selected>Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Sunday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+            </ul><!-- list-group -->
+
+            <div id="ruleEmail" class="rule-wrapper rule-wrapper-b mg-t-20 d-none">
+              <div class="media align-items-end">
+                <div class="rule-col">
+                  <span class="rule-label">Assign</span>
+                  <div class="select2-d">
+                    <select class="select2">
+                      <option value="3" selected>email</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col">
+                  <span class="rule-label">by</span>
+                  <div class="select2-a">
+                    <select class="select2 select2-by">
+                      <option value="1" selected>equally distributing</option>
+                      <option value="2">day of the week</option>
+                      <option value="3">prospect owner</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col rule-col-to">
+                  <span class="rule-label">to</span>
+                  <div class="select2-b">
+                    <select class="select2 select2-to">
+                      <option value="1" selected>all agents + all property managers</option>
+                      <option value="2">all property agents</option>
+                      <option value="4">individual team members</option>
+                    </select>
+                  </div>
+                </div><!-- col -->
+                <div class="rule-col rule-col-user">
+                  <select class="select2 select2-c select2-user" multiple>
+                    <option value="js" selected>John Smith</option>
+                    <option value="jc" selected>Jane Cordoba</option>
+                    <option value="el" selected>Ethan Lacey</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rule-wrapper -->
+            <ul class="list-group list-group-ruleday d-none">
+              <li class="list-group-item">
+                <span>Monday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1" selected>Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Tuesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Wednesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3" selected>Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Thursday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4" selected>Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Friday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5" selected>John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Saturday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6" selected>Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Sunday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+            </ul><!-- list-group -->
+
+            <div id="ruleCalls" class="rule-wrapper rule-wrapper-b mg-t-20 d-none">
+              <div class="media align-items-end">
+                <div class="rule-col">
+                  <span class="rule-label">Assign</span>
+                  <div class="select2-d">
+                    <select class="select2">
+                      <option value="3" selected>calls</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col">
+                  <span class="rule-label">by</span>
+                  <div class="select2-a">
+                    <select class="select2 select2-by">
+                      <option value="1" selected>equally distributing</option>
+                      <option value="2">day of the week</option>
+                      <option value="3">prospect owner</option>
+                    </select>
+                  </div>
+                </div><!-- rule-col -->
+                <div class="rule-col rule-col-to">
+                  <span class="rule-label">to</span>
+                  <div class="select2-b">
+                    <select class="select2 select2-to">
+                      <option value="1" selected>all agents + all property managers</option>
+                      <option value="2">all property agents</option>
+                      <option value="4">individual team members</option>
+                    </select>
+                  </div>
+                </div><!-- col -->
+                <div class="rule-col rule-col-user">
+                  <select class="select2 select2-c select2-user" multiple>
+                    <option value="js" selected>John Smith</option>
+                    <option value="jc" selected>Jane Cordoba</option>
+                    <option value="el" selected>Ethan Lacey</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rule-wrapper -->
+            <ul class="list-group list-group-ruleday d-none">
+              <li class="list-group-item">
+                <span>Monday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1" selected>Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Tuesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Wednesday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3" selected>Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Thursday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4" selected>Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Friday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5" selected>John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Saturday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2">Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6" selected>Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+              <li class="list-group-item">
+                <span>Sunday</span>
+                <div class="select2-e">
+                  <select class="select2">
+                    <option value="1">Samantha Caica</option>
+                    <option value="2" selected>Susan Burke</option>
+                    <option value="3">Rosa Griswold</option>
+                    <option value="4">Carrena Dawe</option>
+                    <option value="5">John Smith</option>
+                    <option value="6">Jane Doe</option>
+                  </select>
+                </div><!-- select2-e -->
+              </li>
+            </ul><!-- list-group -->
+
+            <hr class="op-0">
+
+            <div class="settings-footer">
+              <button type="button" class="btn btn-primary">Save Changes</button>
+            </div><!-- settings-footer -->
+          </div><!-- settings-body -->
+        </div><!-- content-body -->
+      </div><!-- container -->
+    </div><!-- content -->
+
+
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.select2').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%'
+        });
+
+        $('#assignTask').on('change', function(e){
+          var v = $(this).val();
+          if(v != 1) {
+            $('#ruleTour, #ruleEmail, #ruleCalls').removeClass('d-none');
+          } else {
+            $('#ruleTour, #ruleEmail, #ruleCalls').addClass('d-none');
+          }
+        });
+
+        // $('.select2-user').on('change', function(e){
+        //   var s = $(this).val();
+        //   var p = $(this).closest('.rule-col').prev().find('.select2-to');
+        //
+        //   if(s.length == 0) {
+        //     p.val('4').trigger('change');
+        //   }
+        //
+        //   if(s.includes('el') && s.length == 1) {
+        //     p.val('3').trigger('change');
+        //   } else {
+        //     p.val('2').trigger('change');
+        //   }
+        //
+        //   if(s.length == 3) {
+        //     p.val('1').trigger('change');
+        //   }
+        //
+        // });
+
+        $('.select2-by').on('change', function(e){
+          var v = $(this).val();
+          var t = $(e.currentTarget).closest('.rule-col');
+          t.siblings('.rule-col-to').toggleClass('d-none', (v >= 2));
+          t.siblings('.rule-col-user').toggleClass('d-none', (v >= 2));
+
+          $(e.currentTarget).closest('.rule-wrapper').next().toggleClass('d-none', (v != 2));
+        });
+
+        $('#prosBy').on('change', function(){
+          $('#dayPros').toggleClass('d-none', ($(this).val() == '1'));
+          $(this).closest('.rule-col').siblings().toggleClass('d-none', ($(this).val() != '1'));
+        });
+
+        $('.select2-to').on('change', function() {
+          var u = $(this).closest('.rule-col').next().find('.select2-user');
+          if($(this).val() == '1') {
+            u.val(['js','jc','el']).trigger('change');
+          } else if($(this).val() == '2') {
+            u.val(['js','jc']).trigger('change');
+          } else {
+            u.val(null).trigger('change');
+          }
+        });
+
+      });
+    </script>
+  </body>
+</html>

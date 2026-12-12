@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/lease.min.css">
+  </head>
+  <body class="user-logged">
+
+    <div class="db-content pd-x-0-f mg-t-20 mg-lg-t-65">
+      <div class="container container-pp">
+        <div class="media-main">
+          <div class="media-left">
+            <nav class="nav nav-pills nav-payportal">
+              <a href="current.html" class="nav-link"><i class="ri-bill-line"></i> Current Billing</a>
+              <a href="history.html" class="nav-link"><i class="ri-history-line"></i> Billing History</a>
+              <a href="wallet.html" class="nav-link"><i class="ri-wallet-3-line"></i> Wallet</a>
+              <a href="autopay-settings.html" class="nav-link active"><i class="ri-settings-4-line"></i> Autopay Settings</a>
+            </nav>
+          </div><!-- media-left -->
+          <div class="media-body">
+            <div class="d-flex mg-b-30">
+              <a id="ppMenu" href="" class="pp-menu"><i class="ri-arrow-left-s-line"></i></a>
+              <h4 class="db-subheader-title mg-b-0">Autopay Settings</h4>
+            </div>
+
+            <form action="autopay-submit.html" method="get" class="form-autopay">
+              <div class="wd-xl-75p mg-b-30">
+                <div class="d-flex align-items-center mg-b-10">
+                  <span class="tx-14 text-secondary text-uppercase">Off</span>
+                  <div id="formSwitcher" class="form-switcher lg mg-x-10"></div>
+                  <span class="tx-14 text-secondary text-uppercase">On</span>
+                </div>
+
+                <p class="tx-15 text-secondary mg-b-0">You can turn automatic payments on or off at any time.</p>
+              </div>
+
+              <div id="autoPaySettings" class="wd-xl-50p">
+                <div class="form-group mg-b-20">
+                  <label class="form-label tx-medium d-block">Payment Frequency</label>
+                  <select class="custom-select">
+                    <option value="1">Once a Week</option>
+                    <option value="2">Twice a Month</option>
+                    <option value="3" selected>Once a Month</option>
+                  </select>
+                </div><!-- form-group -->
+                <div class="form-group">
+                  <label class="form-label tx-medium d-block">Payment Day</label>
+                  <select class="custom-select wd-75p wd-xl-50p">
+                    <option value="1">Day 1</option>
+                    <option value="2">Day 2</option>
+                    <option value="3">Day 3</option>
+                    <option value="4">Day 4</option>
+                    <option value="5">Day 5</option>
+                    <option value="6">Day 6</option>
+                    <option value="7">Day 7</option>
+                    <option value="8">Day 8</option>
+                    <option value="9">Day 9</option>
+                    <option value="10">Day 10</option>
+                    <option value="11">Day 11</option>
+                    <option value="12">Day 12</option>
+                    <option value="13">Day 13</option>
+                    <option value="14">Day 14</option>
+                    <option value="15">Day 15</option>
+                    <option value="16">Day 16</option>
+                    <option value="17">Day 17</option>
+                    <option value="18">Day 18</option>
+                    <option value="19">Day 19</option>
+                    <option value="20">Day 20</option>
+                    <option value="21">Day 21</option>
+                    <option value="22">Day 22</option>
+                    <option value="23">Day 23</option>
+                    <option value="24">Day 24</option>
+                    <option value="25">Day 25</option>
+                    <option value="26">Day 26</option>
+                    <option value="27">Day 27</option>
+                    <option value="28">Day 28</option>
+                    <option value="29">Day 29</option>
+                    <option value="30">Day 30</option>
+                    <option value="31">Day 31</option>
+                  </select>
+                </div><!-- form-group -->
+                <div class="form-group">
+                  <label class="form-label tx-medium d-block">Start Date</label>
+                  <input id="datepicker1" type="text" class="form-control" placeholder="Choose date">
+                </div><!-- form-group -->
+                <div class="form-group">
+                  <label class="form-label tx-medium d-block"># of Autopay Payments</label>
+                  <input type="text" class="form-control wd-xl-75p" placeholder="Please enter a number between 1-100">
+                </div><!-- form-group -->
+                <div class="form-group">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="noEndDate">
+                    <label class="custom-control-label mg-t-10" for="noEndDate">No end date</label>
+                  </div>
+                </div><!-- form-group -->
+
+                <hr class="mg-y-25 op-3">
+
+                <div class="mg-b-15 tx-15"><a href="#modalTerms" data-toggle="modal">Click to see the Recurring ACH Terms and Conditions</a></div>
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="cc1">
+                  <label class="custom-control-label tx-15 text-secondary" for="cc1">I have read and agree to the Recurring ACH Terms and Conditions at the above link, which governs my use of recurring ACH payments.</label>
+                </div>
+
+                <hr class="mg-y-25 op-3">
+
+                <button type="submit" class="btn btn-primary pd-x-20">Save Settings</button>
+              </div>
+            </form>
+          </div>
+        </div><!-- media-main -->
+      </div><!-- container -->
+    </div><!-- db-content -->
+
+    <div class="modal modal-terms fade" id="modalTerms" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Recurring ACH Terms and Conditions</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><i class="ri-close-fill"></i></span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <p>By checking this box, I authorize [Client Name] hereinafter named COMPANY to initiate the number of automatic payments entered above as an ACH/electronic debit to my account entered above in the amount entered above starting on the date entered above.</p>
+            <p>I understand that this authorization will remain in full force and effect until I notify COMPANY by changing my preferences within Pay Portal that I wish to revoke this authorization. I understand that COMPANY needs to be notified of my cancellation before 8pm CT in order to process my request the same day. I understand if I notify COMPANY of my cancellation after 8pm CT, it will require one business day to process my request.</p>
+            <p>I understand that payments submitted after 8pm CT will be processed the next business day. I understand that payments falling on a Saturday, Sunday, or Federal Bank holiday will be processed the following Monday.</p>
+            <p>I agree that ACH transactions I authorize comply with all applicable law.</p>
+            <p>It is recommended that you print a copy of this authorization and maintain it for your records.</p>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+
+    <script src="../assets/js/lease.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('#datepicker1').datepicker({
+          dateFormat: 'MM d, yy'
+        });
+
+        $('#datepicker2').datepicker({
+          dateFormat: 'MM d, yy'
+        });
+
+        $('#datepicker3').datepicker({
+          dateFormat: 'MM d, yy'
+        });
+
+        $('#noEndDate').on('click', function(){
+          if($(this).is(':checked')) {
+            $('#datepicker3').prop('disabled', true);
+          } else {
+            $('#datepicker3').prop('disabled', false);
+          }
+        });
+
+        $('#formSwitcher').on('click', function(){
+          $(this).toggleClass('inactive');
+
+          if($(this).hasClass('inactive')) {
+            $('#autoPaySettings').addClass('d-none');
+          } else {
+            $('#autoPaySettings').removeClass('d-none');
+          }
+        });
+
+        $('#ppMenu').on('click', function(e){
+          e.preventDefault();
+          $(this).closest('.media-main').toggleClass('show');
+        })
+      });
+    </script>
+  </body>
+</html>

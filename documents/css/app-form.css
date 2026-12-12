@@ -1,0 +1,162 @@
+.page-body {
+  color: #526288;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 15px;
+}
+.page-body .page {
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+.page-body .input-field {
+  border-bottom: 0;
+  line-height: inherit;
+}
+.page-body .num-bottom-center::after {
+  font-size: 14px;
+  top: calc(100% - 55px);
+}
+.page-body.to-pdf {
+  width: 435pt;
+  font-size: 8.1pt;
+  font-family: "sans-serif";
+  line-height: 1.25;
+  padding-left: 16pt;
+  color: #000;
+}
+.page-body.to-pdf .page {
+  padding: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  height: 750px;
+}
+.page-body.to-pdf .page-header .input-field {
+  font-size: inherit;
+}
+.page-body.to-pdf .page-header img {
+  width: 65px;
+}
+.page-body.to-pdf .card-form .form-group label {
+  font-size: 5.5pt;
+  white-space: nowrap;
+}
+.page-body.to-pdf .card-form .form-group span {
+  font-size: 6.8pt;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #485678;
+}
+.page-header .input-field {
+  font-size: 14px;
+  font-weight: 400;
+}
+.page-header img {
+  width: 100px;
+}
+
+.page-headline {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.page-headline h2 {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #353f58;
+}
+.page-headline h6 {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: inherit;
+  margin-bottom: 15px;
+}
+.page-headline p {
+  margin-bottom: 0;
+}
+.page-headline .input-field {
+  font-weight: 500;
+  color: #353f58;
+}
+
+.card-form {
+  border: 1px solid #b4bcd2;
+  position: relative;
+}
+.card-form + .card-form {
+  margin-top: -1px;
+}
+.card-form .card-header {
+  padding: 10px 12px;
+  background-color: rgba(152, 164, 193, 0.45);
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 600;
+  color: #353f58;
+  border-bottom: 1px solid #b4bcd2;
+}
+.card-form .card-header.light {
+  background-color: rgba(152, 164, 193, 0.1);
+}
+.card-form .row {
+  border-bottom: 1px solid #b4bcd2;
+}
+.card-form .row:last-child {
+  border-bottom: 0;
+}
+.card-form .row > .col + .col {
+  border-left: 1px solid #b4bcd2;
+}
+.card-form .form-group {
+  margin-bottom: 0;
+  padding: 12px 12px 10px;
+  font-size: 13px;
+}
+.card-form .form-group label {
+  display: block;
+  margin-bottom: 1px;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  color: #353f58;
+  line-height: 1.2;
+}
+.card-form .form-group span {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  outline: none;
+}
+.card-form .card-body {
+  padding: 15px;
+  font-size: 14px;
+}
+.card-form .card-body h6 {
+  font-size: inherit;
+  font-weight: 500;
+  color: #353f58;
+  margin-bottom: 12px;
+}
+.card-form .card-body p {
+  margin-bottom: 15px;
+}
+.card-form .disclaimer {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+}
+.card-form .disclaimer strong {
+  font-weight: 500;
+  padding: 0 5px;
+  color: #353f58;
+}
+.card-form .disclaimer svg {
+  line-height: 1;
+}
+.card-form .disclaimer .input-field {
+  font-weight: inherit;
+}

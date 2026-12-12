@@ -1,0 +1,739 @@
+.lease-page {
+  font-family: $font-sans;
+
+  .btn {
+    border-radius: $radius-base;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .form-control {
+    border-radius: $radius-base;
+    border-color: $zinc-300;
+  }
+
+  .card {
+    border-radius: $radius-base;
+    border-color: $zinc-300;
+    box-shadow: $shadow-base;
+  }
+
+  &.mt {
+
+    .header-navbar {
+      background-color: #303e48;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+
+      @include media-breakpoint-up(lg) {
+        background-color: transparent;
+      }
+
+      .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+
+        @include media-breakpoint-up(lg) {
+          padding-left: 30px;
+          padding-right: 30px;
+        }
+      }
+
+      .btn-alpha {
+        color: #fff;
+        background-color: transparent;
+        border: 2px solid #fff;
+        color: #fff;
+        font-size: 18px;
+        font-family: 'proxima_nova_altbold', sans-serif;
+      }
+
+      .menu-link {
+        color: #fff;
+        border-color: #fff;
+      }
+
+      .header-logo {
+        height: 35px;
+        @include media-breakpoint-up(lg) { height: 45px; }
+
+        img { margin-left: 0; }
+      }
+
+      &.scroll {
+        position: fixed;
+        background-color: rgba(#303e48, .8);
+        height: 70px;
+
+        .header-logo { height: 28px; }
+
+        .btn-alpha { height: 40px; }
+
+        .header-menu-group {
+          background-color: rgba(#303e48, .8);
+          top: 70px;
+
+          @include media-breakpoint-up(lg) {
+            top: auto;
+            background-color: transparent;
+          }
+        }
+      }
+    }
+
+    .titlebar {
+      padding-top: 72px;
+      height: 180px;
+
+      @include media-breakpoint-up(lg) {
+        padding-top: 100px;
+        height: 280px;
+      }
+    }
+
+    .landing-footer {
+      background-color: #303e48;
+      color: rgba(#fff, .75);
+      height: auto;
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+
+      .container {
+        @include media-breakpoint-up(xl) { max-width: 1232px; }
+      }
+
+      a {
+        color: rgba(#fff, .75);
+        @include hover-focus() { color: #fff !important; }
+      }
+
+      .nav-icon {
+        grid-gap: 10px;
+        width: 100%;
+
+        @include media-breakpoint-up(md) { width: auto; }
+      }
+    }
+
+    .lease-content {
+      a:not(.btn) { color: #00688f; }
+
+      .btn-primary {
+        background-color: #00688f;
+        border-color: #00688f;
+      }
+    }
+
+    .credit-builder-media-group {
+      .media-number { background-color: #303e48; }
+      .media::before { border-left-color: #303e48; }
+      .media::after { color: #303e48; }
+    }
+
+    .header-nav .nav-link {
+      font-size: 18px;
+      font-family: 'proxima_nova_ltsemibold', sans-serif;
+      color: #fff;
+    }
+
+    .header-menu-group {
+      background-color: #303e48;
+
+      @include media-breakpoint-up(lg) {
+        background-color: transparent;
+      }
+    }
+
+    .cb-content-login {
+      margin-top: 72px;
+      min-height: calc(100vh - 72px);
+
+      @include media-breakpoint-up(lg) {
+        margin-top: 0;
+        min-height: calc(100vh - 148px);
+      }
+    }
+
+    .landing-login {
+      a:not(.btn) { color: #00688f; }
+
+      .btn-primary {
+        background-color: #00688f;
+        border-color: #00688f;
+
+        &:hover,
+        &:focus {
+          background-color: darken(#00688f, 3%);
+          border-color: darken(#00688f, 3%);
+        }
+      }
+    }
+  }
+
+
+  // Lease Application - Union Commons
+  &.uc {
+    .header-navbar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+
+      @include media-breakpoint-up(lg) {
+        background-color: transparent;
+      }
+
+      .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+
+        @include media-breakpoint-up(lg) {
+          padding-left: 30px;
+          padding-right: 30px;
+        }
+      }
+    }
+
+    .titlebar {
+      padding-top: 0;
+      height: 100px;
+    }
+  }
+}
+
+.lease-content {
+  min-height: calc(100vh - 328px);
+  padding: 1.5rem 0;
+
+  @include media-breakpoint-up(lg) { padding: 3rem 0; }
+
+  .container {
+    max-width: none;
+
+    @include media-breakpoint-up(lg) {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+
+    @include media-breakpoint-up(xl) {
+      padding-left: 15px;
+      padding-right: 15px;
+      max-width: 1232px;
+    }
+  }
+}
+
+
+// LEASE PORTAL BASED FROM PRODUCTION
+
+.lease-portal {
+  font-family: 'Inter', sans-serif;
+  color: $uc-tx-02;
+
+  a {
+    color: $primary-union;
+    @include hover-focus() { color: darken($primary-union, 5%); }
+  }
+
+  .tx-primary { color: $primary-union; }
+
+  // Components
+  .alert-primary {
+    background-color: lighten($primary-union, 70%);
+    border: 1px solid rgba($primary-union, .6);
+
+    a {
+      color: $primary-union;
+      @include hover-focus() { color: darken($primary-union,15%); }
+    }
+  }
+
+  .btn-primary {
+    background-color: $primary-union;
+    border-color: $primary-union;
+    color: #fff;
+
+    @include hover-focus() {
+      color: #fff;
+      background-color: darken($primary-union, 5%);
+      border-color: darken($primary-union, 5%);
+    }
+
+    &:not(:disabled):not(.disabled):active {
+      color: #fff;
+      background-color: darken($primary-union, 5%);
+      border-color: darken($primary-union, 5%);
+    }
+  }
+
+  .btn-white {
+    border-color: $border-color-union;
+    color: $uc-tx-02;
+
+    @include hover-focus() {
+      color: $uc-tx-02;
+      border-color: darken($border-color-union, 10%);
+    }
+  }
+
+  .card {
+    border-color: $border-color-union;
+  }
+
+  .custom-select {
+    height: 44px;
+    border-color: $border-color-union;
+    font-weight: 500;
+    font-size: 14px;
+    color: $uc-tx-01;
+    padding-left: 12px;
+
+    &:focus {
+      border-color: darken($border-color-union, 10%);
+      box-shadow: none;
+    }
+
+    &:invalid {
+      color: $uc-tx-03;
+      font-weight: 400;
+    }
+  }
+
+  .custom-control-label {
+    line-height: 24px;
+
+    &::before {
+      border-color: $border-color-union;
+      box-shadow: none;
+    }
+  }
+
+  .custom-control-input:checked ~ .custom-control-label::before {
+  	color: #fff;
+  	border-color: $primary-union;
+  	background-color: $primary-union;
+  }
+
+  .custom-checkbox {
+    .custom-control-label::before { border-radius: 0; }
+  }
+
+  .form-control {
+    height: 44px;
+    border-color: $border-color-union;
+    font-size: 14px;
+    font-weight: 500;
+    color: $uc-tx-01;
+    transition: none;
+
+    &:focus {
+      border-color: darken($border-color-union, 10%);
+      box-shadow: 0 0 0 .5px darken($border-color-union, 10%);
+    }
+
+    &::placeholder {
+      color: $uc-tx-03;
+      font-weight: 400;
+    }
+  }
+
+  .modal-header .close {
+    padding: 0;
+    margin: 0;
+    font-weight: 300;
+  }
+
+  .modal-content {
+    .nav-tab .nav-link::before { bottom: -11.5px; }
+  }
+
+  .nav-tab {
+    grid-gap: 1rem;
+    border-bottom: 1.5px solid $border-color-union;
+    padding: 10px;
+
+    .nav-link {
+      position: relative;
+      padding: 0;
+      font-size: 14px;
+      font-weight: 500;
+      color: $color-tx-03;
+
+      @include hover-focus() { color: $color-tx-02; }
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -9.5px;
+        border-bottom: 1.5px solid darken($primary-union, 5%);
+        display: none;
+      }
+
+      &.active {
+        color: $color-tx-01;
+        &::before { display: block; }
+      }
+
+      &.nav-link-uppercase {
+        font-size: 13px;
+        font-weight: 500;
+        text-transform: uppercase;
+
+        &.active { font-weight: 600; }
+      }
+    }
+  }
+
+  .header {
+    background-color: #2f2c31;
+
+    .container img {
+      height: 16px;
+    }
+  }
+
+  .navbar {
+    background-color: #fff;
+
+    .btn {
+      background-color: $primary-union;
+      font-weight: 500;
+      height: 46px;
+
+      @include hover-focus() {
+        color: #fff;
+        background-color: darken($primary-union, 5%);
+      }
+
+      span { letter-spacing: .5px; }
+    }
+  }
+
+  .navbar-logo {
+    height: 24px;
+
+    img { margin-left: 0; }
+  }
+
+  .titlebar {
+    .container { position: relative; }
+
+    h4 {
+      font-family: inherit;
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+  }
+
+  .titlebar-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .9;
+  }
+
+  .ls-body { padding: 72px 0; }
+
+  // Unit
+  .card-floor-plan {
+    border-bottom: 0;
+    background-color: rgba($border-color-union, .15);
+
+    .plan-img {
+      width: 105px;
+      height: 105px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+
+  .table-unit {
+    .btn-select {
+      border-color: $border-color-union;
+      color: $color-tx-02;
+
+      @include hover-focus() {
+        color: $color-tx-01;
+        background-color: rgba($color-bd-01, .5);
+        border-color: darken($border-color-union, 10%);
+      }
+
+      &:active,
+      &:active:focus {
+        color: $color-tx-02;
+        background-color: $color-bd-01;
+      }
+
+      &.active {
+        background-color: $primary-union;
+        border-color: $primary-union;
+        color: #fff;
+
+        @include hover-focus() {
+          background-color: darken($primary-union, 5%);
+          border-color: darken($primary-union, 5%);
+          color: #fff;
+        }
+
+        &::before {
+          font-size: 16px;
+          margin-right: 3px;
+        }
+      }
+    }
+
+    .table-header {
+      background-color: transparent;
+      text-transform: uppercase;
+      color: $color-tx-01;
+      border-bottom: 1px solid $border-color;
+    }
+
+    .table-header,
+    .table-row {
+      p:nth-child(2) {
+        max-width: 120px;
+        flex-basis: 120px;
+      }
+
+      p:nth-child(3) {
+        max-width: none;
+        flex-basis: auto;
+        flex: 1;
+      }
+
+      p:nth-child(4) {
+        max-width: 140px;
+        flex-basis: 140px;
+      }
+
+      p:last-child {
+        max-width: 150px;
+        flex-basis: 150px;
+      }
+    }
+
+    .table-row {
+      border: 0;
+      padding: .25rem 0;
+
+      + .table-row {
+        border-top: 1px solid rgba($border-color-union, .5);
+      }
+
+      &.selected {
+        box-shadow: none;
+      }
+    }
+  }
+
+  .card-plan-selected {
+    .card-placeholder h6 {
+      color: $color-tx-04;
+      margin-bottom: 20px;
+      font-weight: 400;
+    }
+  }
+
+  // Lease Length
+  .card-length {
+    .card-img {
+      background-color: rgba($border-color-union, .6);
+      margin-bottom: 15px;
+      width: 100%;
+      height: 120px;
+      border-radius: 4px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: inherit;
+      }
+    }
+
+    .card-footer .btn-select {
+      letter-spacing: normal;
+    }
+  }
+
+  // Pets & Vehicles
+  .formpanel-pet {
+    .custom-select {
+      font-weight: 500;
+      color: $uc-tx-01;
+
+      &:invalid {
+        font-weight: 400;
+        color: $uc-tx-03;
+      }
+    }
+
+    .form-control { height: 44px; }
+  }
+
+  // Personal
+  .nav-section {
+    .nav-item.active::before { border-left-color: $primary-union; }
+
+    .nav-link {
+      color: $uc-tx-01;
+      font-size: 15px;
+
+      @include hover-focus() { color: $uc-tx-01; }
+    }
+  }
+
+  // People
+  .nav-occupant {
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+
+    .nav-link {
+      font-size: 13px;
+      color: $uc-tx-03;
+
+      &::before { bottom: -11.5px; }
+
+      + .nav-link { margin-left: 1rem; }
+
+      &.active {
+        font-weight: 600;
+      }
+    }
+  }
+
+  // Income
+  .btn-link-bank {
+    font-weight: 500;
+    padding-left: 25px;
+    padding-right: 25px;
+
+    i { font-size: 18px; }
+  }
+
+  .modal-income {
+    .modal-dialog { max-width: 460px; }
+
+    .close {
+      top: 15px;
+      right: 15px;
+      color: $uc-tx-03;
+    }
+
+    h4 { width: 80%; }
+
+    .modal-body {
+      padding: 20px;
+
+      span {
+        //font-size: 14px !important;
+        color: $uc-tx-02;
+      }
+    }
+
+    .modal-footer { padding: 15px 20px 20px; }
+  }
+
+  .media-income .media-icon {
+    width: 50px;
+    height: 50px;
+    background-color: rgba($primary-union, .1);
+    color: $primary-union;
+  }
+
+  .modal-bank {
+    .close { color: $uc-tx-03; }
+
+    .form-search {
+      border-color: $border-color-union;
+      border-width: 1.5px;
+    }
+
+    .form-search i { color: $uc-tx-02; }
+    .form-search .form-control::placeholder { color: $uc-tx-03; }
+
+    .card {
+      border-color: $border-color-union;
+      @include hover-focus() { border-color: $primary-union; }
+    }
+  }
+
+  .media-employer .form-control {
+    border-color: $border-color-union;
+    box-shadow: 0 0 0 .5px $border-color-union;
+
+    &:focus {
+      border-color: darken($border-color-union, 10%);
+      box-shadow: 0 0 0 .5px darken($border-color-union, 10%);
+    }
+  }
+
+  .total-income .pop { top: 0; }
+
+  .section-title-menu {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    &::before {
+      content: '';
+      flex: 1;
+      border-top: 1px solid $border-color-union;
+      display: block;
+      margin: 0 10px;
+      order: 2;
+    }
+
+    h6 { order: 1; }
+    a { order: 3; }
+  }
+
+  .review-sidebar {
+    width: 200px;
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: inherit;
+
+      &.active {
+        color: $primary-union;
+        border-left-color: $primary-union;
+      }
+    }
+  }
+
+  .review-content {
+    min-height: 380px;
+    border-left-color: $border-color-union;
+
+    .list-group-item {
+      font-size: 14px;
+      border-bottom-color: $border-color-union;
+
+      span:first-child { color: inherit; }
+
+      span:last-child {
+        color: $uc-tx-01;
+        font-weight: 500;
+      }
+    }
+  }
+}

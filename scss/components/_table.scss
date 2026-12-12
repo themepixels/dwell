@@ -1,0 +1,164 @@
+
+.table-alpha {
+  border-collapse: separate;
+  border-spacing: 0 4px;
+  letter-spacing: -0.2px;
+
+  thead th {
+    border-top-width: 0;
+    border-bottom-width: 0;
+    font-size: $font-size-sm;
+    font-weight: 400;
+    color: $color-tx-03;
+    vertical-align: middle;
+    padding: 6px 10px;
+  }
+
+  .sortable {
+    position: relative;
+    padding-right: 16px;
+
+    &::before,
+    &::after {
+      font-family: 'remixicon';
+      font-size: 16px;
+      position: absolute;
+      right: 0;
+      line-height: 1;
+      color: $secondary;
+      opacity: .75;
+    }
+
+    &::before {
+      content: '\EA55';
+      top: -1px;
+    }
+
+    &::after {
+      content: '\EA4F';
+      top: 4px;
+    }
+  }
+
+  tbody > tr {
+    box-shadow: 0 1px 2px rgba($color-bg-03, .2);
+    @include border-radius();
+
+    @include hover-focus() {
+      position: relative;
+      box-shadow: $shadow-01, $shadow-02, $shadow-04;
+    }
+
+    &.selected {
+      box-shadow: none;
+
+      .avatar {
+        background-color: lighten($color-ui-01, 40%);
+        color: rgba($color-ui-02, .75);
+
+        span { color: #fff; }
+      }
+
+      td {
+        background-color: lighten($color-ui-01, 48%);
+        color: rgba($color-ui-02, .85);
+        border-color: lighten($color-ui-01, 12%); //$color-ui-01;
+
+        strong { color: $color-ui-02; }
+      }
+
+      @include hover-focus() {
+        box-shadow: none;
+      }
+    }
+  }
+
+  tbody td {
+    border-top-width: 1px;
+    border-top-color: transparent;
+    border-bottom: 1px solid transparent;
+    background-color: #fff;
+    color: $color-tx-02;
+    padding: 9px 10px;
+    vertical-align: middle;
+
+    &:first-child { border-left: 1px solid transparent; }
+    &:last-child { border-right: 1px solid transparent; }
+
+    .nav { justify-content: flex-end; }
+  }
+
+  thead th,
+  tbody td {
+    &:first-child {
+      padding-left: 20px;
+      @include border-left-radius($border-radius);
+    }
+
+    &:last-child {
+      padding-right: 15px;
+      @include border-right-radius($border-radius);
+    }
+  }
+
+  tbody.skeleton-load {
+    tr {
+      @include hover-focus() { box-shadow: 0 1px 2px rgba($color-bg-03, .2); }
+    }
+  }
+}
+
+.table-basic {
+  thead th {
+    padding-top: 8px;
+    padding-bottom: 10px;
+    padding-left: 0;
+    border-color: $color-bg-02;
+    font-weight: 500;
+    font-size: 13px;
+  }
+
+  tbody td {
+    padding-left: 0;
+    vertical-align: middle;
+  }
+}
+
+.table-calendar {
+  table-layout: fixed;
+
+  tbody td {
+    padding: 10px;
+    height: 120px;
+  }
+
+  .day {
+    font-family: $font-family-sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: $gray-500;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+.table-mini {
+  margin-bottom: 0;
+  font-size: 12px;
+  font-family: $font-family-sans-serif;
+  letter-spacing: -.2px;
+
+  thead th {
+    font-size: 10px;
+    font-weight: 500;
+    color: rgba($color-tx-03, .85);
+    text-transform: uppercase;
+    padding: 4px 0;
+    border-top: 0;
+    border-bottom: 0;
+    line-height: 1.2;
+  }
+
+  tbody td { padding: 6px 0; }
+}

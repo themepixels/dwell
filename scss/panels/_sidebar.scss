@@ -1,0 +1,8 @@
+.sidebar {
+  width: 320px;
+  position: fixed;
+  top: $header-height;
+  left: $header-height;
+  bottom: 0;
+  border-right: 1px solid rgba($color-bg-03, .6);
+}

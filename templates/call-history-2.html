@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-admin page-task-new">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="clients.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="customers.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="users.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="site-contents.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-calls">
+      <div class="content-header mg-b-30">
+        <nav class="nav nav-tab-calls mg-r-auto">
+          <a href="" class="nav-link">Calls</a>
+          <a href="" class="nav-link active">Call History</a>
+        </nav>
+      </div>
+      <div class="container-fluid p-4">
+        <h4 class="content-title mb-4">Call History (100)</h4>
+
+        <div class="table-responsive">
+          <table id="tableCalls" class="table table-alpha table-calls-history mg-b-0">
+            <thead>
+              <tr>
+                <th>&nbsp;</th>
+                <th>Direction</th>
+                <th>Call Status</th>
+                <th>Call Handled By</th>
+                <th>Call Duration</th>
+                <th>Call Source</th>
+                <th>Call Topic</th>
+                <th>Phone Number</th>
+                <th>Call Record</th>
+                <th>Date</th>
+                <th>Property</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="pd-l-10-f"><div class="call-icon warning"><i class="ri-arrow-left-right-fill"></i></div></td>
+                <td>Inbound Transfer</td>
+                <td>Answered</td>
+                <td>Jake Mcagent(Virtual), Cory Tester(Office)</td>
+                <td>02:31</td>
+                <td>Mark-Taylor.com</td>
+                <td>Resident Help</td>
+                <td>(732) 342-4242</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>02:31</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow1" class="icon-call"><i class="ri-sticky-note-fill"></i></a>
+                    <a href="#transferRow1" class="icon-call"><i class="ri-arrow-left-right-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 5:27 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow1" class="details-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr id="transferRow1" class="details-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Transfer Events</div>
+                    <div class="card-body">
+                      <div class="call-event-item">
+                        <div class="call-event-icon"><i class="ri-phone-fill"></i></div>
+                        <div class="call-event-body">
+                          <h6 class="text-dark tx-semibold">Call Leg 1</h6>
+                          <div class="call-event-content">
+                            <div>
+                              <small>Agent</small>
+                              <span>Jake Mcagent (Virtual)</span>
+                            </div>
+                            <div>
+                              <small>Call Status</small>
+                              <span>Answered</span>
+                            </div>
+                            <div>
+                              <small>Call Duration</small>
+                              <span>01:30</span>
+                            </div>
+                            <div>
+                              <small>Transfer Reason</small>
+                              <span>Asked to be transferred</span>
+                            </div>
+                          </div><!-- call-event-content -->
+                        </div><!-- call-event-body -->
+                      </div><!-- call-event-item -->
+                      <div class="call-event-item">
+                        <div class="call-event-icon"><i class="ri-phone-fill"></i></div>
+                        <div class="call-event-body">
+                          <h6 class="text-dark tx-semibold">Call Leg 2</h6>
+                          <div class="call-event-content">
+                            <div>
+                              <small>Agent</small>
+                              <span>Cory Tester (Office)</span>
+                            </div>
+                            <div>
+                              <small>Call Status</small>
+                              <span>Answered</span>
+                            </div>
+                            <div>
+                              <small>Call Duration</small>
+                              <span>01:30</span>
+                            </div>
+                          </div><!-- call-event-content -->
+                        </div><!-- call-event-body -->
+                      </div><!-- call-event-item -->
+                    </div><!-- card-body -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <div class="content-navbar align-items-center pd-10 pd-l-20">
+          <div class="d-flex align-items-center mg-r-auto">
+            <span>Showing</span>
+            <select class="custom-select mg-x-8">
+              <option value="10">10</option>
+              <option value="20" selected>20</option>
+              <option value="30">30</option>
+              <option value="50">50</option>
+            </select>
+            <span>items</span>
+          </div>
+          <nav aria-label="Page navigation example">
+            <ul class="pagination pagination-lead mg-b-0">
+              <li class="page-item"><a class="page-link" href="#"><i class="ri-arrow-left-s-line"></i></a></li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#">4</a></li>
+              <li class="page-item"><a class="page-link" href="#"><i class="ri-arrow-right-s-line"></i></a></li>
+              <li class="page-item"><a class="page-link" href="#"><i class="ri-skip-right-line"></i></a></li>
+            </ul>
+          </nav>
+        </div><!-- content-navbar -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('[data-toggle="tooltip"]').tooltip({
+          container: $('.content')
+        });
+
+        $('.nav-task-new .nav-item:nth-child(4) .nav-link').addClass('active');
+
+        $('.icon-call').on('click', function(e){
+          e.preventDefault();
+
+          var target = $(this).attr('href');
+
+          $(target).toggleClass('show');
+          $(target).siblings('.details-row').removeClass('show');
+
+          $(this).closest('tr').addClass('active');
+
+          $(this).toggleClass('active');
+          $(this).siblings('.icon-call').removeClass('active');
+
+          if(!$(this).hasClass('active')) {
+            $(this).closest('tr').removeClass('active');
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

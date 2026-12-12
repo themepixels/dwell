@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/lease.min.css">
+  </head>
+  <body class="user-logged">
+
+    <div class="db-content pd-x-0-f mg-t-20 mg-lg-t-65">
+      <div class="container container-pp">
+        <div class="media-main">
+          <div class="media-left">
+            <nav class="nav nav-pills nav-payportal">
+              <a href="current.html" class="nav-link active"><i class="ri-bill-line"></i> Current Billing</a>
+              <a href="history.html" class="nav-link"><i class="ri-history-line"></i> Billing History</a>
+              <a href="wallet.html" class="nav-link"><i class="ri-wallet-3-line"></i> Wallet</a>
+              <a href="autopay-settings.html" class="nav-link"><i class="ri-settings-4-line"></i> Autopay Settings</a>
+            </nav>
+          </div><!-- media-left -->
+          <div class="media-body">
+            <div class="db-subheader d-block d-sm-flex align-items-start">
+              <div class="d-flex">
+                <a id="ppMenu" href="" class="pp-menu"><i class="ri-arrow-left-s-line"></i></a>
+                <div>
+                  <h4 class="db-subheader-title">Current Billing</h4>
+                  <h6 class="tx-16 tx-normal mg-b-0">Unit 1205</h6>
+                </div>
+              </div>
+              <div class="db-subheader-balance mg-t-20 mg-sm-t-0 mg-sm-l-auto">
+                <i class="ri-wallet-3-line"></i>
+                <div>
+                  <label>Amount due: </label>
+                  <h6>$0.00</h6>
+                </div>
+              </div><!-- db-subheader-balance -->
+            </div><!-- db-subheader -->
+
+            <h5 class="tx-semibold">Thank you for your payment!</h5>
+            <p>The confirmation below verifies that you have authorized COMPANY to initiate a single electronic payment from your bank account.</p>
+
+            <hr class="op-0">
+
+            <table class="table table-bordered wd-xl-75p">
+              <tbody>
+                <tr>
+                  <td class="wd-40p">Payment Reference #:</td>
+                  <td class="wd-60p">0254363</td>
+                </tr>
+                <tr>
+                  <td>Date Authorized:</td>
+                  <td>December 20, 2022</td>
+                </tr>
+                <tr>
+                  <td>Authorized Payment Amount:</td>
+                  <td>$1,000.00</td>
+                </tr>
+                <tr>
+                  <td>Authorized Payment Account:</td>
+                  <td>Credit card - ending 1234</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <hr class="mg-y-30 op-0">
+
+            <h5 class="tx-semibold">Thank you for setting up autopay!</h5>
+            <p>The confirmation below verifies that you have authorized COMPANY to initiate automatic payments per the details below from your bank account.</p>
+
+            <hr class="op-0">
+
+            <table class="table table-bordered wd-xl-75p">
+              <tbody>
+                <tr>
+                  <td class="wd-40p">Payment Reference #:</td>
+                  <td class="wd-60p">0254363</td>
+                </tr>
+                <tr>
+                  <td>Date Authorized:</td>
+                  <td>December 20, 2022</td>
+                </tr>
+                <tr>
+                  <td>Authorized Payment Amount:</td>
+                  <td>$1,000.00</td>
+                </tr>
+                <tr>
+                  <td>Authorized Payment Account:</td>
+                  <td>Credit card - ending 1234</td>
+                </tr>
+                <tr>
+                  <td>Payment Frequency:</td>
+                  <td>Once a Month</td>
+                </tr>
+                <tr>
+                  <td>Payment Day:</td>
+                  <td>Day 1</td>
+                </tr>
+                <tr>
+                  <td>Start Date:</td>
+                  <td>December 10, 2022</td>
+                </tr>
+                <tr>
+                  <td># of Autopay Payments:</td>
+                  <td>25</td>
+                </tr>
+                <tr>
+                  <td>End Date:</td>
+                  <td>No end date</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <hr class="op-0">
+
+            <p>Payments submitted after 8pm CT will be processed the next business day. Payments falling on a Saturday, Sunday, or Federal Bank holiday will be processed the following Monday.</p>
+
+            <p>It is recommended that you print a copy of this confirmation and maintain it for your records.</p>
+          </div><!-- media-body -->
+        </div><!-- media-main -->
+      </div><!-- container -->
+    </div><!-- db-content -->
+
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../assets/js/lease.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('#ppMenu').on('click', function(e){
+          e.preventDefault();
+          $(this).closest('.media-main').toggleClass('show');
+        })
+
+      });
+    </script>
+  </body>
+</html>

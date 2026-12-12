@@ -1,0 +1,110 @@
+.badge {
+  border: 1px solid transparent;
+  font-size: $font-size-sm;
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+  display: inline-block;
+
+  &.badge-lg {
+    width: 12px;
+    height: 12px;
+  }
+
+  &.badge-md {
+    width: 10px;
+    height: 10px;
+  }
+
+  &.badge-sm {
+    width: 6px;
+    height: 6px;
+  }
+
+  &.badge-xs {
+    width: 4px;
+    height: 4px;
+  }
+}
+
+.badge-outline-primary {
+  background-color: lighten($primary, 45%);
+  border-color: $primary;
+  color: darken($primary, 10%);
+}
+
+.badge-outline-secondary {
+  background-color: #E2E7F4;
+  border-color: #4A5E8A;
+  color: $dark;
+}
+
+.badge-outline-pink {
+  background-color: lighten($pink, 40%);
+  border-color: $pink;
+  color: darken($pink, 10%);
+}
+
+.badge-outline-success {
+  background-color: lighten($success, 45%);
+  border-color: $success;
+  color: $dark;
+}
+
+.badge-outline-green {
+  background-color: #E3FAF0;
+  border-color: #0A8849;
+  color: $dark;
+}
+
+.badge-outline-warning {
+  background-color: lighten($warning, 42%);
+  border-color: $warning;
+  color: darken($warning, 25%);
+}
+
+.badge-outline-orange {
+  background-color: lighten($orange, 42%);
+  border-color: $orange;
+  color: darken($orange, 25%);
+}
+
+.badge-outline-danger {
+  background-color: #FFE2E4;
+  border-color: #CE2B37;
+  color: $dark;
+}
+
+.badge-divider {
+  display: flex;
+  align-items: center;
+  margin: 1.5rem 0;
+
+  &::before,
+  &::after {
+    content: '';
+    display: inline-block;
+    flex: 1;
+    height: 1px;
+    background-color: $border-color;
+  }
+
+  span {
+    display: block;
+    margin: 0 10px;
+    font-size: 14px;
+    border: 1px solid transparent;
+    padding: 3px 8px;
+  }
+
+  .badge-outline-success {
+    border-color: $success;
+  }
+
+  .badge-outline-danger {
+    border-color: $danger;
+  }
+}

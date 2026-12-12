@@ -1,0 +1,224 @@
+.ask-hobbes .modal-backdrop { display: none; }
+
+.modal-chat-hobbes {
+  .modal-dialog { max-width: 760px; }
+
+  .modal-content {
+    border: 1px solid rgba($color-bg-03, .65);
+    @include shadow-longer($color-bg-03);
+  }
+
+  .modal-header {
+    padding: 1rem 1rem .75rem;
+    display: flex;
+    align-items: center;
+    border-bottom-width: 0;
+    background-color: $body-bg;
+  }
+
+  .breadcrumb {
+    margin-bottom: 0;
+    padding: 0;
+    border-radius: 0;
+    background-color: transparent;
+
+    .breadcrumb-item + .breadcrumb-item {
+      padding-left: .25rem;
+
+      &::before {
+        content: '\ea6e';
+        font-family: 'remixicon';
+        font-size: 16px;
+        padding-right: .25rem;
+      }
+    }
+  }
+
+  .modal-close {
+    margin-left: auto;
+    display: flex;
+    font-size: 20px;
+    color: rgba($secondary, .65);
+
+    i { line-height: 1; }
+  }
+
+  .modal-subheader {
+    display: flex;
+    align-items: center;
+    padding: 0 1rem 1rem;
+    border-bottom: 1px solid $color-bg-02;
+    background-color:  $body-bg;
+
+    .form-control {
+      font-size: 20px;
+      height: auto;
+      padding: 0;
+      border-radius: 0;
+      border-width: 0;
+      background-color: transparent;
+
+      &:focus { box-shadow: none; }
+    }
+
+    .btn-icon {
+      width: 34px;
+      height: 32px;
+      min-height: 0;
+      border-color: $color-bg-03;
+      color: $secondary;
+
+      @include hover-focus() { border-color: darken($color-bg-03, 8%); }
+
+      i { font-size: 16px; }
+
+      &:focus,
+      &:active {
+        box-shadow: none;
+      }
+
+      &.active {
+        color: $secondary;
+        background-color: darken($body-bg, 4%);
+        border: 1px solid $color-bg-03;
+      }
+    }
+  }
+
+  .modal-body { padding: 1rem; }
+
+  .modal-label {
+    display: flex;
+    align-items: center;
+    grid-gap: 5px;
+    color: $secondary;
+
+    i {
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    small {
+      color: $gray-500;
+      font-family: $font-family-secondary;
+      font-size: 13px;
+    }
+  }
+
+  .modal-link-more {
+    display: flex;
+    align-items: center;
+    color: $secondary;
+
+    i {
+      font-size: 18px;
+      line-height: 1;
+      position: relative;
+      top: 1.5px;
+    }
+  }
+}
+
+.ask-group {
+  display: flex;
+  flex-wrap: wrap;
+  grid-gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &.show-command {
+    .ask-item {
+      position: relative;
+      padding-right: 34px;
+    }
+
+    .ask-link { display: none; }
+    .ask-command { display: flex; }
+  }
+}
+
+.ask-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  grid-gap: 10px;
+  border: 1px solid $color-bg-03;
+  border-radius: 4px;
+  height: 36px;
+  padding: 0 10px;
+
+  &:hover {
+    cursor: pointer;
+    border-color: darken($color-bg-03, 5%);
+    @include shadow-sharp($color-bg-02);
+  }
+
+  &.active {
+    border-color: $primary;
+    color: $primary;
+
+    .ask-command { display: none; }
+    .ask-arrow { display: flex; }
+  }
+}
+
+.ask-link {
+  display: flex;
+  font-size: 18px;
+  line-height: 1;
+  color: $gray-500;
+
+  &:hover { color: $primary; }
+
+  &.ask-add {
+    position: relative;
+
+    &::before {
+      content: '\ea13';
+      font-family: 'remixicon';
+      font-size: 10px;
+      font-weight: 400;
+      position: absolute;
+      top: 7.3px;
+      left: 4px;
+      line-height: 0;
+    }
+  }
+
+  &.saved::before { display: none; }
+}
+
+.ask-command {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 24px;
+  background-color: darken($body-bg, 4%);
+  border-left: 1px solid $color-bg-03;
+  @include border-right-radius(inherit);
+  font-family: $font-family-secondary;
+  font-size: 13px;
+  color: $secondary;
+  text-transform: uppercase;
+}
+
+.ask-arrow {
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  bottom: -1px;
+  width: 26px;
+  background-color: $primary;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  display: none;
+}

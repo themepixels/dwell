@@ -1,0 +1,71 @@
+.multipage-body.to-pdf {
+  width: 430pt;
+  font-size: 8pt;
+  line-height: 1.2;
+  padding-left: 16pt;
+  word-spacing: -1pt;
+}
+.multipage-body.to-pdf p {
+  margin-bottom: 12px;
+}
+.multipage-body.to-pdf .page {
+  padding: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  height: 750px;
+}
+.multipage-body.to-pdf .page:first-child {
+  padding-top: 10px;
+  margin-bottom: 50px;
+}
+.multipage-body.to-pdf .page-title.mb-4 {
+  margin-bottom: 20px !important;
+}
+.multipage-body.to-pdf .row:not(.no-gutters) {
+  margin-right: -6pt;
+  margin-left: -6pt;
+}
+.multipage-body.to-pdf .row:not(.no-gutters) > div {
+  padding-left: 6pt;
+  padding-right: 6pt;
+}
+.multipage-body.to-pdf .ordered-list > li + li {
+  margin-top: 10px;
+}
+.multipage-body.to-pdf .unordered-list li {
+  padding-left: 4px;
+}
+.multipage-body.to-pdf .ordered-sublist > li + li {
+  margin-top: 5px;
+}
+.multipage-body.to-pdf .page-footer {
+  bottom: 0;
+}
+.multipage-body.to-pdf .mw-200 {
+  min-width: 160px;
+}
+.multipage-body.to-pdf .mw-100 {
+  min-width: 80px;
+}
+.multipage-body .ordered-list > li + li {
+  margin-top: 10px;
+}
+.multipage-body .ordered-list > li p {
+  margin-bottom: 10px;
+}
+.multipage-body .ordered-sublist > li + li {
+  margin-top: 5px;
+}
+
+.mw-200 {
+  min-width: 200px;
+}
+
+.mw-100 {
+  min-width: 100px;
+}
+
+.mw-80 {
+  min-width: 80px;
+}

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site page-payportal">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="../templates/properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="../templates/clients.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="../templates/customers.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="../templates/users.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="../templates/site-contents.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="../templates/hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+          <a href="pay-dashboard.html" class="nav-link active" data-toggle="tooltip"  data-placement="right" title="Pay Portal"><i class="ri-wallet-3-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-site">
+      <div class="content-body content-body-site">
+        <div class="settings-sidebar">
+          <nav class="nav">
+            <a href="overview.html" class="nav-link"><i class="ri-file-list-line"></i> Overview</a>
+            <a href="autopay.html" class="nav-link active"><i class="ri-wallet-3-line"></i> Autopay</a>
+            <a href="payments.html" class="nav-link"><i class="ri-secure-payment-line"></i> Payments</a>
+            <a href="deposits.html" class="nav-link"><i class="ri-safe-2-line"></i> Deposits</a>
+            <a href="returns.html" class="nav-link"><i class="ri-refund-line"></i> Returns</a>
+            <a href="chargebacks.html" class="nav-link"><i class="ri-exchange-box-line"></i> Chargebacks</a>
+            <a href="servicefee.html" class="nav-link"><i class="ri-funds-line"></i> Service Fees</a>
+          </nav>
+        </div><!-- settings-sidebar -->
+        <div class="site-body">
+          <div class="d-flex align-items-center justify-content-between mg-b-30">
+            <div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-payportal">
+                  <li class="breadcrumb-item"><a href="#">Pay Portal</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Autopay</li>
+                </ol>
+              </nav>
+              <h4 class="mg-b-0">Autopay</h4>
+            </div>
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input type="text" class="form-control" placeholder="Search...">
+            </div><!-- form-search -->
+          </div>
+
+          <div class="payportal-toolbar mg-b-30">
+
+            <div class="dropdown-select-group auto-cols">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Autopay:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">On</a>
+                  <a href="" class="dropdown-item">Off</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Payment Type:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">ACH</a>
+                  <a href="" class="dropdown-item">Credit</a>
+                  <a href="" class="dropdown-item">Debit</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <div class="mg-r-5">Autopay Amount:</div> <span>All</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">All</a>
+                  <a href="" class="dropdown-item">Full Balance</a>
+                  <a href="" class="dropdown-item">Custom %</a>
+                  <a href="" class="dropdown-item">Custom $</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <a href="" class="btn btn-outline-primary ml-auto">Export</a>
+            </div>
+
+            <div class="payportal-marker mg-t-10">
+              <div class="marker-item">
+                <div>Autopay:</div>
+                <div id="switchAutopay" class="form-onoff"><span></span></div>
+              </div><!-- marker-item -->
+              <div class="marker-item">
+                <div>Online Payment:</div>
+                <div id="switchOnlinePayment" class="form-onoff"><span></span></div>
+              </div><!-- marker-item -->
+              <div class="marker-item">
+                <div>Delinquent Flag:</div>
+                <div id="switchDelinquentFlag" class="form-onoff"><span></span></div>
+              </div><!-- marker-item -->
+            </div>
+          </div><!-- payportal-toolbar -->
+
+          <div class="table-responsive">
+            <table class="table table-alpha table-autopay">
+              <thead>
+                <tr>
+                  <th class="wd-5p">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc0">
+                      <label class="custom-control-label" for="cc0"></label>
+                    </div>
+                  </th>
+                  <th><span>Community</span></th>
+                  <th><span>Resident Name</span></th>
+                  <th><span>Unit</span></th>
+                  <th class="text-center"><span>Autopay</span></th>
+                  <th class="text-center"><span>Debit Date</span></th>
+                  <th class="text-center"><span>Payment Type</span></th>
+                  <th class="text-right"><span>Autopay Amount</span></th>
+                  <th class="text-right"><span>Last Updated</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc1">
+                      <label class="custom-control-label" for="cc1"></label>
+                    </div>
+                  </td>
+                  <td>San Travesia</td>
+                  <td>Lacey, Ethan</td>
+                  <td>1001</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Jul 1, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc2">
+                      <label class="custom-control-label" for="cc2"></label>
+                    </div>
+                  </td>
+                  <td>Arlo</td>
+                  <td>Al Hosni, Tareem</td>
+                  <td>3061</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Jul 30, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc3">
+                      <label class="custom-control-label" for="cc3"></label>
+                    </div>
+                  </td>
+                  <td>Bellagio</td>
+                  <td>Allen, Olivia</td>
+                  <td>3064</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Jun 16, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc4">
+                      <label class="custom-control-label" for="cc4"></label>
+                    </div>
+                  </td>
+                  <td>San Milan</td>
+                  <td>Alvarez, Jennette</td>
+                  <td>2059</td>
+                  <td class="text-center">Off</td>
+                  <td class="text-center">3</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Jul 1, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc5">
+                      <label class="custom-control-label" for="cc5"></label>
+                    </div>
+                  </td>
+                  <td>San Travesia</td>
+                  <td>Andrews, Brennan</td>
+                  <td>2023</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Sep 30, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc6">
+                      <label class="custom-control-label" for="cc6"></label>
+                    </div>
+                  </td>
+                  <td>Bellagio</td>
+                  <td>Armstrong, Angela</td>
+                  <td>2014</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">May 1, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc7">
+                      <label class="custom-control-label" for="cc7"></label>
+                    </div>
+                  </td>
+                  <td>San Milan</td>
+                  <td>Armstrong, Bradford</td>
+                  <td>2015</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">May 1, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc8">
+                      <label class="custom-control-label" for="cc8"></label>
+                    </div>
+                  </td>
+                  <td>Arlo</td>
+                  <td>Arnold, Paul</td>
+                  <td>1202</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Apr 21, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc9">
+                      <label class="custom-control-label" for="cc9"></label>
+                    </div>
+                  </td>
+                  <td>San Milan</td>
+                  <td>Berryman, Carolyn</td>
+                  <td>1007</td>
+                  <td class="text-center">Off</td>
+                  <td class="text-center">&nbsp;</td>
+                  <td class="text-center">&nbsp;</td>
+                  <td class="text-right">&nbsp;</td>
+                  <td class="text-right">Aug 1, 2022</td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc10">
+                      <label class="custom-control-label" for="cc10"></label>
+                    </div>
+                  </td>
+                  <td>Bellagio</td>
+                  <td>Blasco, Nicholas</td>
+                  <td>2207</td>
+                  <td class="text-center">On</td>
+                  <td class="text-center">2</td>
+                  <td class="text-center">ACH</td>
+                  <td class="text-right">Amount Due</td>
+                  <td class="text-right">Apr 3, 2022</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- table-responsive -->
+        </div><!-- site-body -->
+      </div><!-- content-body -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/site.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,2825 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+    <link href="../lib/quill/quill.core.css" rel="stylesheet">
+    <link href="../lib/quill/quill.snow.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-pipeline-lead page-catalog">
+
+    <div class="content content-lead">
+      <div id="leadBar" class="leadbar">
+        <div class="leadbar-body ml-0">
+          <div class="d-flex">
+            <div class="avatar bg-dark"><span><i class="ri-file-list-3-line tx-18"></i></span></div>
+            <div class="leadbar-user">
+              <label class="mb-0 d-block tx-12 text-muted mg-b-2 op-8">Application</label>
+              <h6>B2-359</h6>
+            </div><!--leadbar-user -->
+            <div id="leadBarDate" class="d-flex">
+              <div class="leadbar-date d-none d-xl-block">
+                <span>Last Sync Date</span>
+                <h6><i class="ri-checkbox-circle-line text-success"></i> 5 minutes ago</h6>
+              </div><!-- leadbar-date -->
+              <div class="leadbar-date d-none d-xl-block">
+                <span>Last Followup Date</span>
+                <h6>31 minutes ago</h6>
+              </div><!-- leadbar-date -->
+              <div class="leadbar-date d-none d-xl-block">
+                <span>Last Activity Date</span>
+                <h6>35 minutes ago</h6>
+              </div><!-- leadbar-date -->
+            </div>
+          </div>
+          <div class="nav nav-lead-option mg-l-auto">
+            <div id="contactMade" class="dropdown d-none d-lg-block">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link dropdown-link-stage contactmade">Application Submitted</a>
+              <div class="dropdown-menu dropdown-menu-stage">
+                <a href="" class="dropdown-item">Application Started</a>
+                <a href="" class="dropdown-item">Application Submitted</a>
+                <a href="" class="dropdown-item">Lease Sent</a>
+                <a href="" class="dropdown-item">Lease Signed</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="leadOwner" class="dropdown dropdown-select d-none d-lg-block">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link dropdown-link-owner"><span>Support Admin</span></a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item">Support Admin</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="leadStat" class="dropdown d-none d-lg-block">
+              <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">Active</a>
+              <div class="dropdown-menu dropdown-menu-right dropdown-menu-stat">
+                <a href="" class="dropdown-item selected">
+                  <strong>Active</strong>
+                  <span>Active leads impact reporting metrics, surface on the Pipeline page and all associated tasks are active for completion.</span>
+                </a>
+                <a href="" class="dropdown-item">
+                  <strong>Leased</strong>
+                  <span>Leased leads impact reporting metrics and all associated lease related tasks are marked completed.</span>
+                </a>
+                <a href="" class="dropdown-item">
+                  <strong>Lost</strong>
+                  <span>Lost leads impact reporting metrics, do not surface on the Pipeline page and all associated tasks are deleted.</span>
+                </a>
+                <a href="" class="dropdown-item">
+                  <strong>Test</strong>
+                  <span>Test leads do not impact reporting, do not surface on the Pipeline page and associated tasks are not listed as a part of the Tasks page or daily team tasking.</span>
+                </a>
+                <a href="" class="dropdown-item">
+                  <strong>Deleted</strong>
+                  <span>Deleted leads impact reporting, do not surface on the Pipeline page and associated tasks are not listed as a part of the Tasks page or daily team tasking.</span>
+                </a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown">
+              <a href="#" data-toggle="dropdown" class="nav-icon"><i class="ri-more-2-fill"></i></a>
+              <div class="dropdown-menu dropdown-menu-right dropdown-menu-icontext">
+                <a href="#modalShareLead" data-toggle="modal" class="dropdown-item"><i class="ri-share-line"></i> Share Lead</a>
+                <a href="#modalComposeMail" data-toggle="modal" class="dropdown-item"><i class="ri-mail-send-line"></i> Send Application</a>
+                <a href="applicants.html" class="dropdown-item"><i class="ri-book-open-line"></i> Manual Application</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+          </div>
+        </div><!-- leadbar-body -->
+      </div><!-- leadbar -->
+      <div class="content-body contact-body-lead">
+        <div class="lead-sidebar">
+          <div class="card card-widget card-widget-sm card-widget-task">
+            <div class="card-header pd-15-f">
+              <h6 class="card-title">Upcoming Tasks</h6>
+            </div><!-- card-header -->
+            <div class="card-body pd-t-15-f pd-x-15-f pd-b-0-f">
+              <div class="task-item mt-0">
+                <div class="custom-control custom-checkbox">
+                  <input type="checkbox" class="custom-control-input" id="task2">
+                  <label class="custom-control-label" for="task2">Send Security Deposit Agreement</label>
+                </div><!-- custom-control -->
+                <div class="task-body">
+                  <p>Assigned to: <a href="">Property Agent</a></p>
+                </div><!-- task-body -->
+                <div class="task-footer">
+                  <span><small class="comm-dot today"></small> <strong>Due:</strong> Sep 09, 2020 (3 days)</span>
+                  <nav class="nav nav-task-item">
+                    <a href="" data-toggle="tooltip" title="" data-original-title="Edit Task"><i class="ri-pencil-line"></i></a>
+                    <a href="" data-toggle="tooltip" title="" data-original-title="Delete Task"><i class="ri-delete-bin-5-line"></i></a>
+                  </nav>
+                </div><!-- task-footer -->
+              </div>
+              <div id="completedTasks" class="mg-t-20 d-none">
+                <div class="task-item completed">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="task11" checked>
+                    <label class="custom-control-label" for="task11">First Follow-up</label>
+                  </div><!-- custom-control -->
+                  <div class="task-body">
+                    <p>Requests chat prospect requesting follow-up from team member</p>
+                    <p>Linked lead: <a href="">Corey Kennethcat</a></p>
+                  </div><!-- task-body -->
+                  <div class="task-footer">
+                    <span class="d-flex text-success"><i class="ri-check-line"></i> Mar 12, 2020</span>
+                    <nav class="nav nav-task-item">
+                      <a href="" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-fill"></i></a>
+                      <a href="" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-fill"></i></a>
+                    </nav>
+                  </div><!-- task-footer -->
+                </div><!-- task-item -->
+                <div class="task-item completed">
+                  <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="task12" checked>
+                    <label class="custom-control-label" for="task12">Schedule Virtual Tour</label>
+                  </div><!-- custom-control -->
+                  <div class="task-body">
+                    <p>Showing units: 5050 (2A) </p>
+                    <p>Linked lead: <a href="">Chao Yan</a></p>
+                  </div><!-- task-body -->
+                  <div class="task-footer">
+                    <span class="d-flex text-success"><i class="ri-check-line"></i> Mar 11, 2020</span>
+                    <nav class="nav nav-task-item">
+                      <a href="" data-toggle="tooltip" title="Edit Task"><i class="ri-pencil-fill"></i></a>
+                      <a href="" data-toggle="tooltip" title="Delete Task"><i class="ri-delete-bin-5-fill"></i></a>
+                    </nav>
+                  </div><!-- task-footer -->
+                </div><!-- task-item -->
+              </div><!-- #completedTasks -->
+            </div><!-- card-body -->
+            <div class="card-footer pd-x-15-f">
+              <a href="" class="btn btn-outline-primary justify-content-center">Show All Tasks (3)</a>
+              <a href="" class="btn btn-primary justify-content-center mg-t-8">Add New Task</a>
+              <a href="" id="toggleCompletedTasks" class="btn btn-white mg-t-8"><span class="mg-r-3">Show</span> Completed Tasks</a>
+            </div><!-- card-footer -->
+          </div><!-- card -->
+
+          <div class="card card-widget mg-t-20 d-none">
+            <div class="card-header d-flex align-items-center justify-content-between pd-15-f">
+              <h6 class="card-title">Active Properties</h6>
+              <a href="" class="d-flex align-items-center"><i class="ri-share-line"></i> Share</a>
+            </div><!-- card-header -->
+            <div class="card-body pd-15-f">
+              <div class="active-property-item">
+                <span class="badge badge-success">Active</span>
+                <h6 class="tx-15 mg-b-2"><a href="">Union Residences</a></h6>
+                <div class="tx-13"><span class="text-muted">Stage:</span> Tour Completed</div>
+                <div class="tx-13"><span class="text-muted">Owner:</span> James Taylor</div>
+                <div class="tx-13"><span class="text-muted">Last Activity Date:</span> 3 days ago</div>
+              </div><!-- active-property-item -->
+              <div class="active-property-item">
+                <span class="badge badge-secondary">Lost</span>
+                <h6 class="tx-15 mg-b-2">Union Quarters</h6>
+                <div class="tx-13"><span class="text-muted">Stage:</span> Contact Made</div>
+                <div class="tx-13"><span class="text-muted">Owner:</span> James Taylor</div>
+                <div class="tx-13"><span class="text-muted">Last Activity Date:</span> 5 days ago</div>
+                <div class="tx-13"><span class="text-muted">Lost Reason:</span> Rented elsewhere</div>
+              </div><!-- active-property-item -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-widget card-lead-tab mg-t-20">
+            <div class="card-header pd-15-f">
+              <h6 class="card-title">Lease Details</h6>
+            </div><!-- card-header -->
+            <div class="card-body tab-content">
+              <div id="tabLease">
+                <h6 class="tx-medium mg-b-15">Leasing Progress</h6>
+                <div class="step-active">
+                  <div>
+                    <small>Step 4 of 9</small>
+                    <h6>Send Lease</h6>
+                  </div>
+                  <a href="#collapseStepList" data-toggle="collapse" class="btn btn-white btn-icon btn-link-step collapsed">
+                    <i class="ri-add-line"></i>
+                    <i class="ri-subtract-line"></i>
+                  </a>
+                </div><!-- step-active -->
+                <div id="collapseStepList" class="collapse collapse-steps">
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 1:</span> Submit Application</div>
+                    <div class="step-item-body">
+                      <div><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span>4 days ago</span></div>
+                      <div><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span>4 days ago</span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 2:</span> Pay Application Fees</div>
+                    <div class="step-item-body">
+                      <div><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span>4 days ago</span></div>
+                      <div><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span>3 days ago</span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 3:</span> Make Application Decision</div>
+                    <div class="step-item-body">
+                      <div><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span>2 days ago</span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item active">
+                    <div class="step-item-header"><span>Step 4:</span> Send Lease</div>
+                    <div class="step-item-body">
+                      <div><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span>Today</span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 5:</span> Sign Lease</div>
+                    <div class="step-item-body">
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span></span></div>
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span></span></div>
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Chester McTesters</span><span></span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 6:</span> Countersign Lease</div>
+                    <div class="step-item-body">
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span></span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 7:</span> Send Deposit Agreement</div>
+                    <div class="step-item-body">
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span></span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 8:</span> Sign Deposit Agreement</div>
+                    <div class="step-item-body">
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span></span></div>
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span></span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                  <div class="step-item">
+                    <div class="step-item-header"><span>Step 9:</span> Countersign Deposit Agreement</div>
+                    <div class="step-item-body">
+                      <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span></span></div>
+                    </div><!-- step-item-body -->
+                  </div><!-- step-item -->
+                </div><!-- collapse -->
+
+                <hr class="mg-t-25 mg-b-20">
+
+                <h6 class="tx-medium mg-b-15">Application Decision</h6>
+                <div class="dropdown dropdown-select dropdown-lease-status tx-13">
+                  <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link awaiting"><span>Awaiting Property Decision</span></a>
+                  <div id="ddLeaseStatus" class="dropdown-menu">
+                    <a href="" class="dropdown-item awaiting">Awaiting Property Decision</a>
+                    <a href="" class="dropdown-item approved">Approved</a>
+                    <a href="" class="dropdown-item conapproved">Conditionally Approved</a>
+                    <a href="" class="dropdown-item unable">Denied</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+
+                <hr class="mg-y-20">
+
+                <div id="stateA" class="sb-state">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Awaiting Screening</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">N/A</span>
+                      <a href="#collapseScreening" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <span class="badge badge-pending mg-l-auto">Pending</span>
+                        </div>
+                        <div class="lgi-body">
+                          <!-- <div class="lgi-item">
+                            <span>Credit:</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div> -->
+                          <div class="lgi-alert">
+                            <p><strong>Background Check-in Progress</strong></p>
+                            <p>This person's background history has not been screened yet. We'll share the results here when the background check is completed.</p>
+                          </div><!-- lgi-alert -->
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <span class="badge badge-pending mg-l-auto">Pending</span>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-alert">
+                            <p><strong>Background Check-in Progress</strong></p>
+                            <p>This person's background history has not been screened yet. We'll share the results here when the background check is completed.</p>
+                          </div><!-- lgi-alert -->
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Awaiting Income</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">N/A</span>
+                      <a href="#collapseIncome" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <span class="badge badge-pending mg-l-auto">Pending</span>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-alert">
+                            <p><strong>Awaiting Income</strong></p>
+                            <p>This person's income has not been submitted yet. We'll share the results here when they complete their application.</p>
+                          </div><!-- lgi-alert -->
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <span class="badge badge-pending mg-l-auto">Pending</span>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-alert">
+                            <p><strong>Awaiting Income</strong></p>
+                            <p>This person's income has not been submitted yet. We'll share the results here when they complete their application.</p>
+                          </div><!-- lgi-alert -->
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateA -->
+
+                <div id="stateB" class="sb-state d-none">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Awaiting Screening</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">N/A</span>
+                      <a href="#collapseScreening2" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening2" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <span class="badge badge-pending mg-l-auto">Pending</span>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-alert">
+                            <p><strong>Background Check-in Progress</strong></p>
+                            <p>This person's background history has not been screened yet. We'll share the results here when the background check is completed.</p>
+                          </div><!-- lgi-alert -->
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Awaiting Income</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">N/A</span>
+                      <a href="#collapseIncome2" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome2" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$5,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <span class="badge badge-pending mg-l-auto">Pending</span>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-alert">
+                            <p><strong>Awaiting Income</strong></p>
+                            <p>This person's income has not been submitted yet. We'll share the results here when they complete their application.</p>
+                          </div><!-- lgi-alert -->
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateB -->
+
+                <div id="stateC" class="sb-state d-none">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Awaiting Screening</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">N/A</span>
+                      <a href="#collapseScreening3" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening3" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <span class="badge badge-primary mg-l-auto">Start Screening</span>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-alert primary mg-b-10">
+                            <p><strong>Applicant Manually Added</strong></p>
+                            <p>The application information for this person was manually added. Please start a background check to screen this person's Credit and Criminal history.</p>
+                          </div><!-- lgi-alert -->
+                          <a href="" class="btn btn-outline-primary btn-sm btn-block">Start Background Check</a>
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Awaiting Income</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">N/A</span>
+                      <a href="#collapseIncome3" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome3" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$5,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Edit</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right d-flex align-items-center"><small class="mg-r-5">(Not employed)</small> $1,600/month</span>
+                          </div>
+                          <div class="lgi-item"></div>
+                          <div class="lgi-alert primary">
+                            <p><strong>Verify Income</strong></p>
+                            <p>The income for this person was self-reported during the application process. Please verify and confirm income is accurate.</p>
+                            <p><a href="">Verify Income Amount</a></p>
+                          </div><!-- lgi-alert -->
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateC -->
+
+                <div id="stateD" class="sb-state d-none">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-close-circle-fill text-danger"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Unable to Assess</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">-/-</span>
+                      <a href="#collapseScreening4" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening4" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <span class="badge badge-primary mg-l-auto">Unable to Assess</span>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-alert primary mg-b-10">
+                            <p><strong>Background Check Failed</strong></p>
+                            <p>We were unable to assess this person's Credit and Criminal background history. Please check with SafeRent to determine why background check failed. If needed, after fixiing issues with applicant, rerun background check below.</p>
+                            <p><a href="">Go to SafeRent</a></p>
+                          </div><!-- lgi-alert -->
+                          <a href="" class="btn btn-outline-primary btn-sm btn-block">Rerun Background Check</a>
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill active"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Approved</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">$6,600/month</span>
+                      <a href="#collapseIncome4" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome4" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$5,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Edit</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$1,600/month</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateD -->
+
+                <div id="stateE" class="sb-state d-none">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill active"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Approved</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">9.5/10</span>
+                      <a href="#collapseScreening5" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening5" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-checkbox-circle-fill active"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Approved</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">$6,600/month</span>
+                      <a href="#collapseIncome5" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome5" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$5,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Edit</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right d-flex align-items-center"><small class="mg-r-5">(Not employed)</small>$0/month</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Guarantor"><i class="ri-money-dollar-circle-fill"></i></span>
+                          <h6>Alex Hamilton</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$1,600/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateE -->
+
+                <div id="stateF" class="sb-state d-none">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-information-fill text-danger"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Deny</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">9.5/10</span>
+                      <a href="#collapseScreening6" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening6" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <a href="" class="mg-l-auto text-right">1 Fail</a>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-information-fill text-danger"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Insufficient Income</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">$2,600/month</span>
+                      <a href="#collapseIncome6" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome6" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$1,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Edit</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right d-flex align-items-center"><small class="mg-r-5">(Not employed)</small>$1,600/month</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-body">
+                          <h6 class="tx-12 tx-color-01">Add Guarantor</h6>
+                          <p class="tx-12 lh-4">Required income not reached yet. Applicant(s) may need to add a guarantor to qualify for the desired unit.</p>
+                          <a href="" class="btn btn-outline-primary btn-sm justify-content-center tx-12">Add Guarantor</a>
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateF -->
+
+                <div id="stateG" class="sb-state d-none">
+                  <div class="collapse-header body-bg">
+                    <div class="media">
+                      <i class="ri-information-fill text-danger"></i>
+                      <div class="media-body">
+                        <p>Background</p>
+                        <p>Status: Deny</p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <div class="text-right">
+                      <span class="d-block">9.5/10</span>
+                      <a href="#collapseScreening7" data-toggle="collapse" class="collapse-link">View</a>
+                    </div>
+                  </div><!-- collapse-header -->
+                  <div id="collapseScreening7" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Open Report</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Credit</span>
+                            <span class="mg-l-auto text-right">Complete</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Criminal</span>
+                            <span class="mg-l-auto text-right">Accept</span>
+                          </div>
+                          <div class="lgi-item">
+                            <span>Background Questions</span>
+                            <span class="mg-l-auto text-right">Pass</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+
+                  <div class="collapse-header body-bg mg-t-10">
+                    <div class="media">
+                      <i class="ri-information-fill text-danger"></i>
+                      <div class="media-body">
+                        <p class="tx-13">Income</p>
+                        <p class="tx-12-f">Status: <span class="text-dark">Insufficient Income</span></p>
+                      </div><!-- media-body -->
+                    </div><!-- media -->
+                    <span class="collapse-value">
+                      <span class="d-block">$4,600/month</span>
+                      <a href="#collapseIncome7" data-toggle="collapse" class="collapse-link">View</a>
+                    </span>
+                  </div><!-- collapse-header -->
+                  <div id="collapseIncome7" class="collapse">
+                    <ul class="list-group list-group-income">
+                      <li class="list-group-item">
+                        <div class="lgi-header bd-b-0 tx-12">
+                          <span>Required Income (2.5x)</span>
+                          <span class="mg-l-auto">$5,510/month</span>
+                        </div>
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Primary applicant"><i class="ri-star-fill"></i></span>
+                          <h6>Testo Cresto</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$2,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <h6>John Johnson</h6>
+                          <a href="">Edit</a>
+                        </div>
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right d-flex align-items-center"><small class="mg-r-5">(Not employed)</small>$1,600/month</span>
+                          </div>
+                        </div><!--lgi-body -->
+                      </li>
+                      <li class="list-group-item">
+                        <div class="lgi-header">
+                          <span class="text-muted mg-r-5" data-toggle="tooltip" data-title="Guarantor"><i class="ri-money-dollar-circle-fill"></i></span>
+                          <h6>Alex Hamilton</h6>
+                          <a href="">Edit</a>
+                        </div><!-- lgi-header -->
+                        <div class="lgi-body">
+                          <div class="lgi-item">
+                            <span>Income</span>
+                            <span class="mg-l-auto text-right">$1,000/month</span>
+                          </div>
+                        </div><!-- lgi-body -->
+                      </li>
+                    </ul>
+                  </div><!-- collapse -->
+                </div><!-- #stateG -->
+
+                <hr class="mg-y-25">
+
+                <div class="d-flex align-items-center justify-content-between mg-b-15">
+                  <h6 class="tx-14 tx-medium mg-b-0">Application Details</h6>
+                  <a href="lease.html" class="btn btn-xs btn-white">View Lease</a>
+                </div>
+
+                <hr class="mg-t-0 mg-b-8">
+
+                <ul class="list-group">
+                  <li class="list-group-item align-items-start">
+                    <span>Applicants</span>
+                    <div>
+                      <a href="#">Alice Testerly</a><br>
+                      <a href="#">Bob Testerly</a>
+                    </div>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Guarantor</span>
+                    <a href="#">Chester McTesters</a>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Move-In Date</span>
+                    <span>February 20, 2022</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Floor Plan</span>
+                    <span>1A</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Unit</span>
+                    <span>2091</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Rent</span>
+                    <span>$1,700</span>
+                  </li>
+                  <li class="list-group-item">
+                    <span>Lease Term</span>
+                    <span>12 months</span>
+                  </li>
+                </ul>
+              </div><!-- tab-pane -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- lead-sidebar -->
+        <div class="lead-body">
+          <div class="lead-panel">
+            <div id="leadPanelHeader" class="lead-panel-header pd-l-0-f">
+              <nav class="nav nav-lead-tab">
+                <a href="pipeline-lead.html" class="nav-link active">Activity</a>
+                <a href="applicants.html" class="nav-link">Applicants</a>
+                <a href="lease.html" class="nav-link d-none">Lease</a>
+                <a href="documents.html" class="nav-link">Documents</a>
+              </nav>
+              <div class="btn-group">
+                <!-- <a id="commCalls" href="" class="btn btn-white"><i class="ri-phone-line"></i> Calls</a> -->
+                <a id="commSms" href="" class="btn btn-white"><i class="ri-message-2-line"></i> SMS</a>
+                <a id="sendMail" href="#modalComposeMail" class="btn btn-white" data-toggle="modal" data-backdrop="static"><i class="ri-mail-line"></i> Email</a>
+                <a id="commCall" href="#" class="btn btn-white"><i class="ri-phone-line"></i> Call</a>
+              </div><!-- btn-group -->
+              <div class="btn-group">
+                <a href="" class="btn btn-white"><i class="ri-sticky-note-line"></i> Note</a>
+                <a href="" class="btn btn-white"><i class="ri-mail-line"></i> Task</a>
+                <a href="" class="btn btn-white"><i class="ri-calendar-todo-line"></i> Tour</a>
+              </div><!-- btn-group -->
+            </div><!-- lead-panel-header -->
+            <div class="lead-panel-body">
+              <div class="lead-panel-sidebar">
+                <div class="lps-header">
+                  <select class="select2">
+                    <option value="1" selected>All Activity</option>
+                    <optgroup label="">
+                      <option value="2">Notes</option>
+                      <option value="3">Updates</option>
+                      <option value="4">Calls</option>
+                      <option value="5">Emails</option>
+                      <option value="6">SMS</option>
+                      <option value="7">Chats</option>
+                    </optgroup>
+                  </select>
+                  <div class="form-search mg-t-10">
+                    <i data-feather="search"></i>
+                    <input type="text" class="form-control" placeholder="Search activity">
+                  </div><!-- form-search -->
+                </div><!-- lps-header -->
+                <div id="commItems" class="lps-body lps-body-comm">
+                  <div class="comm-item unread">
+                    <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Re:San Piedra Inquiry</h6>
+                        <small class="comm-dot over"></small>
+                        <span>Jan 17, 2021</span>
+                      </div>
+                      <p>Hi Dom, thank you for considering San Piedra as your next home. I'm ex...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item selected">
+                    <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Re:San Piedra Inquiry</h6>
+                        <span>Jan 03, 2021</span>
+                      </div>
+                      <p>Hi Dom, thank you for considering San Piedra as your next home. I'm ex...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item">
+                    <div class="avatar bg-dark"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Answered - 2:23</h6>
+                        <small class="comm-dot today"></small>
+                        <span>Dec 25, 2020</span>
+                      </div>
+                      <p>Transcript: Hi George, thank you for considering San Piedra...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item activity-item">
+                    <div class="avatar bg-gray-light"><i class="ri-user-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Update Lead</h6>
+                        <span>Aug 14, 2020</span>
+                      </div>
+                      <p>Stage updated to Tour Complete By: John Smith</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item">
+                    <div class="avatar bg-gray-lighter"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>12 Messages</h6>
+                        <small class="comm-dot today"></small>
+                        <span>Dec 12, 2020</span>
+                      </div>
+                      <p>Hi there, what is the average rental price for a 1 bed in the neighborhood...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item">
+                    <div class="avatar bg-secondary"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center mg-b-3">
+                        <h6>Answered - 2:23</h6>
+                        <small class="comm-dot over"></small>
+                        <span>Aug 25, 2020</span>
+                      </div>
+                      <p>Transcript: Hi George, thank you for considering San Piedra...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item align-items-center">
+                    <div class="avatar bg-dark"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between">
+                        <h6>Call Not Answered</h6>
+                        <span>Aug 05, 2020</span>
+                      </div>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item activity-item">
+                    <div class="avatar bg-gray-light"><i class="ri-sticky-note-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Added New Note</h6>
+                        <span>Aug 02, 2020</span>
+                      </div>
+                      <p>both apartment she was interested...<br>By: Brittany Williams</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item activity-item">
+                    <div class="avatar bg-gray-light"><i class="ri-user-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Update Lead</h6>
+                        <span>Aug 14, 2020</span>
+                      </div>
+                      <p>Stage updated to Tour Complete By: John Smith</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item">
+                    <div class="avatar bg-gray-lighter"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>12 Messages</h6>
+                        <small class="comm-dot today"></small>
+                        <span>Dec 12, 2020</span>
+                      </div>
+                      <p>Hi there, what is the average rental price for a 1 bed in the neighborhood...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item">
+                    <div class="avatar bg-secondary"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between mg-b-3">
+                        <h6>Answered - 2:23</h6>
+                        <small class="comm-dot over"></small>
+                        <span>Aug 25, 2020</span>
+                      </div>
+                      <p>Transcript: Hi George, thank you for considering San Piedra...</p>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                  <div class="comm-item align-items-center">
+                    <div class="avatar bg-dark"><i class="ri-phone-line"></i></div>
+                    <div class="comm-item-body">
+                      <div class="d-flex align-items-center justify-content-between">
+                        <h6>Call Not Answered</h6>
+                        <span>Aug 05, 2020</span>
+                      </div>
+                    </div><!-- comm-item-body -->
+                    <nav class="nav nav-comm">
+                      <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                      <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- comm-item -->
+                </div><!-- lps-body -->
+                <a id="showMore" href="#" class="arrow-more-count"><i class="ri-arrow-down-line"></i> 2 more</a>
+              </div><!-- lead-panel-sidebar -->
+
+              <div id="commContent" class="lead-panel-content lpc-comm">
+                <div class="lpc-date"><span>Fri, Mar 26</span></div>
+                <div class="lpc-item">
+                  <div class="lpc-item-body">
+                    <div class="card">
+                      <div class="card-header">
+                        <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                        <div class="flex-fill mg-l-10">
+                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                            <span>George McGovern - Email</span>
+                            <span>Jan 03, 2021</span>
+                          </div>
+                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                        </div>
+                        <nav class="nav nav-comm">
+                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                        </nav>
+                      </div><!-- card-header -->
+                      <div class="card-body">
+                        <p>Hello,</p>
+                        <p>These are proof of income for Angela Jacobs. I will send over Christina's info as soon as I get it. <span id="hl1" class="highlighted">When do I need to provide the deposit?</span></p>
+                        <p><span id="hl2" class="highlighted">Do you need paystubs for everyone?</span></p>
+                        <p class="text-center mg-b-0"><a href="">View entire message</a></p>
+                      </div><!-- card-body -->
+                      <div class="card-footer">
+                        <select class="custom-select">
+                          <option value="">Attachments (2)</option>
+                        </select>
+                        <a href="" class="btn btn-white btn-icon mg-l-5"><i class="ri-download-line"></i></a>
+                        <a href="" class="btn btn-white mg-l-auto "><i class="ri-reply-line"></i> Reply</a>
+                      </div><!-- card-footer -->
+                    </div><!-- card -->
+                  </div><!-- lpc-item-body -->
+                  <div class="lpc-hobbes">
+                    <div>
+                      <span class="snippet">Proof of income in the form of...</span>
+                      <a href="#hl1" class="avatar">
+                        <i class="ri-rocket-2-fill"></i>
+                      </a>
+                      <div class="card card-hobbes">
+                        <div class="card-header">
+                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                          <h6 class="mg-b-0">Hobbes</h6>
+                        </div><!-- card-header -->
+                        <div class="card-body">
+                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                        </div><!-- card-body -->
+                        <div class="card-footer">
+                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-fill"></i></button>
+                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-fill"></i></button>
+                        </div><!-- card-footer -->
+                      </div><!-- card -->
+                    </div>
+                    <div>
+                      <span class="snippet">Proof of income in the form of...</span>
+                      <a href="#hl2" class="avatar"><i class="ri-rocket-2-fill"></i></a>
+                      <div class="card card-hobbes">
+                        <div class="card-header">
+                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                          <h6 class="mg-b-0">Hobbes</h6>
+                        </div><!-- card-header -->
+                        <div class="card-body">
+                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                        </div><!-- card-body -->
+                        <div class="card-footer">
+                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-line"></i></button>
+                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-line"></i></button>
+                        </div><!-- card-footer -->
+                      </div><!-- card -->
+                    </div>
+                  </div><!-- lpc-hobbes -->
+                </div><!-- lpc-item -->
+                <div class="lpc-item flex-row-reverse">
+                  <div class="lpc-item-body">
+                    <div class="card card-call">
+                      <div class="card-header">
+                        <div class="flex-fill mg-r-10">
+                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                            <span>Property Agent - Outbound Call</span>
+                            <span>Dec 25, 2020</span>
+                          </div>
+                          <h6 class="mg-b-0">Answered</h6>
+                        </div>
+                        <div class="avatar bg-dark"><i class="ri-phone-line"></i></div>
+                        <nav class="nav nav-comm">
+                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                        </nav>
+                      </div><!-- card-header -->
+                      <div class="table-responsive">
+                        <table class="table">
+                          <tbody>
+                            <tr>
+                              <td><div class="avatar bg-secondary"><span>a</span></div></td>
+                              <td class="wd-20p">Person A</td>
+                              <td class="wd-15p">00:00:00</td>
+                              <td>Thank you for calling San Piedra, my name is Jordan. How may I help you today?</td>
+                            </tr>
+                            <tr>
+                              <td><div class="avatar"><span>a</span></div></td>
+                              <td class="wd-20p">Person B</td>
+                              <td class="wd-15p">00:00:07</td>
+                              <td>I am calling about two bedroom apartments. Do you have any available?</td>
+                            </tr>
+                            <tr>
+                              <td><div class="avatar bg-secondary"><span>a</span></div></td>
+                              <td class="wd-20p">Person A</td>
+                              <td class="wd-15p">00:00:11</td>
+                              <td>Sure we have four two bed units available. Do you have preference on number of bathrooms?</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div><!-- table-responsive -->
+                    </div><!-- card -->
+                  </div><!-- lpc-item-body -->
+                </div><!-- lpc-item -->
+                <div class="lpc-item">
+                  <div class="lpc-item-body">
+                    <div class="card card-comm-msg">
+                      <div class="card-header">
+                        <div class="avatar bg-gray-light"><i class="ri-chat-4-fill"></i></div>
+                        <div class="flex-fill mg-l-10">
+                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                            <span>12 Messages</span>
+                            <span>Aug 12, 2020</span>
+                          </div>
+                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                        </div>
+                        <nav class="nav nav-comm">
+                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                        </nav>
+                      </div><!-- card-header -->
+                      <div class="card-body">
+                        <div class="media comm-msg-item">
+                          <div class="avatar avatar-sm"><span>pa</span></div>
+                          <div class="media-body">
+                            <div>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using <span id="hl3" class="highlighted">Lorem Ipsum</span> is that it has a more-or-less normal distribution of letters, as opposed to...</div>
+                            <p><strong>Property Agent</strong> Aug 12, 2020 3:45 pm</p>
+                          </div><!-- media-body -->
+                        </div><!-- media -->
+                        <div class="media comm-msg-item flex-row-reverse">
+                          <div class="avatar avatar-sm bg-gray-light"><span>gm</span></div>
+                          <div class="media-body">
+                            <div>The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters</div>
+                            <p><strong>George McGovern</strong> Aug 12, 2020 3:59 pm</p>
+                          </div><!-- media-body -->
+                        </div><!-- media -->
+                      </div><!-- card-body -->
+                    </div><!-- card -->
+                  </div><!-- lpc-item-body -->
+                  <div class="lpc-hobbes">
+                    <div>
+                      <span class="snippet">Proof of income in the form of...</span>
+                      <a href="#hl3" class="avatar">
+                        <i class="ri-rocket-2-fill"></i>
+                      </a>
+                      <div class="card card-hobbes">
+                        <div class="card-header">
+                          <div class="avatar bg-warning"><i class="ri-rocket-2-fill"></i></div>
+                          <h6 class="mg-b-0">Hobbes</h6>
+                        </div><!-- card-header -->
+                        <div class="card-body">
+                          Proof of income in the form of direct account verification or the two most recent paysubs are required for all residents 18 and over.
+                        </div><!-- card-body -->
+                        <div class="card-footer">
+                          <button class="btn btn-sm btn-white"><i class="ri-file-copy-line"></i> Copy</button>
+                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Helpful"><i class="ri-thumb-up-fill"></i></button>
+                          <button class="btn btn-sm btn-white btn-icon" data-toggle="tooltip" data-title="Not helpful"><i class="ri-thumb-down-fill"></i></button>
+                        </div><!-- card-footer -->
+                      </div><!-- card -->
+                    </div>
+                  </div><!-- lpc-hobbes -->
+                </div><!-- lpc-item -->
+                <div class="lpc-date"><span>Wed, Mar 24</span></div>
+                <div class="lpc-item">
+                  <div class="lpc-item-body">
+                    <div class="card">
+                      <div class="card-header">
+                        <div class="avatar bg-gray-light"><i class="ri-mail-line"></i></div>
+                        <div class="flex-fill mg-l-10">
+                          <div class="d-flex align-items-center justify-content-between mg-b-3">
+                            <span>George McGovern - Email</span>
+                            <span>Jan 03, 2021</span>
+                          </div>
+                          <h6 class="mg-b-0">Re:San Piedra Inquiry</h6>
+                        </div>
+                        <nav class="nav nav-comm">
+                          <a href="#" data-toggle="tooltip" title="Edit"><i class="ri-edit-2-line"></i></a>
+                          <a href="#" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+                        </nav>
+                      </div><!-- card-header -->
+                      <div class="card-body">
+                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                      </div><!-- card-body -->
+                      <div class="card-footer">
+                        <select class="custom-select">
+                          <option value="">Attachments (1)</option>
+                        </select>
+                        <a href="" class="btn btn-white btn-icon mg-l-5"><i class="ri-download-line"></i></a>
+                        <a href="" class="btn btn-white mg-l-auto "><i class="ri-reply-line"></i> Reply</a>
+                      </div><!-- card-footer -->
+                    </div><!-- card -->
+                  </div><!-- lpc-item-body -->
+                </div><!-- lpc-item -->
+                <div class="lpc-date"><span>Mon, Mar 22</span></div>
+              </div><!-- lead-panel-content -->
+
+            </div><!-- lead-panel-body -->
+          </div><!-- lead-panel -->
+        </div><!-- lead-body -->
+      </div><!-- content-body -->
+    </div><!-- content-lead -->
+
+    <div class="modal modal-unit fade" id="modalUnit" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Select a Unit</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div><!-- modal-header -->
+          <div class="modal-body">
+            <label class="form-label">Filter By:</label>
+            <div class="media media-filter mg-b-20">
+              <select id="selectProperty" multiple>
+                <option value="1" selected>San Milan</option>
+                <option value="2">San Hacienda</option>
+                <option value="3">San Phoenix</option>
+              </select>
+              <select class="custom-select select-bedroom">
+                <option value="">Bedrooms</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+              <select class="custom-select select-bathroom">
+                <option value="">Bathrooms</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+              <input type="text" class="form-control" placeholder="Move-In Date">
+              <input type="text" class="form-control" placeholder="Unit Number">
+            </div><!-- media -->
+
+            <div class="d-flex align-items-center justify-content-between mg-b-20">
+              <label class="mg-b-0">8 matching units</label>
+              <a href="#modalMap" data-toggle="modal">View Community Map</a>
+            </div>
+            <div class="row row-xs mg-b-25">
+              <div class="col-4">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp1.png" alt="" class="img-fluid">
+                    <label class="label-unit">1c</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1C</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp2.png" alt="" class="img-fluid">
+                    <label class="label-unit">1A</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1A</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp3.png" alt="" class="img-fluid">
+                    <label class="label-unit">1B</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1B</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp3.png" alt="" class="img-fluid">
+                    <label class="label-unit">1B</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1B</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp1.png" alt="" class="img-fluid">
+                    <label class="label-unit">1c</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1C</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp2.png" alt="" class="img-fluid">
+                    <label class="label-unit">1A</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1A</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp1.png" alt="" class="img-fluid">
+                    <label class="label-unit">1c</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1C</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+              <div class="col-4 mg-t-10">
+                <div class="media media-unit">
+                  <div class="media-img">
+                    <img src="../assets/img/bp2.png" alt="" class="img-fluid">
+                    <label class="label-unit">1A</label>
+                  </div>
+                  <div class="media-body">
+                    <h6>#1A</h6>
+                    <p>Bedrooms: <strong>2</strong></p>
+                    <p>Bathrooms: <strong>1</strong></p>
+                    <p>Available: <strong>Now</strong></p>
+                    <p>Rent: <strong>$1,190 - $1,500</strong></p>
+                    <p>Floor plan: <strong>Opal</strong></p>
+                    <p><strong>San Milan</strong></p>
+                  </div><!-- media-body -->
+                </div><!-- media -->
+              </div><!-- col -->
+            </div><!-- row -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="btnSelectUnit" type="button" class="btn btn-secondary disabled">Select Unit</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-unit-floor" id="modalUnitFloor" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+          <img src="../assets/img/bp1.png" alt="">
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal" id="modalMap" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <img src="../assets/img/map.png" alt="" class="img-fluid">
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-compose-mail fade" id="modalComposeMail" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Compose Mail</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="form-group">
+              <label class="form-label">To:</label>
+              <h6 class="form-value">Sam Smith <span>(samsmith@gmail.com)</span></h6>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">From:</label>
+              <h6 class="form-value">Staging Team <span>(jake@liftlytics.com)</span></h6>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Subject">
+            </div><!-- form-group -->
+            <div class="form-group form-group-block">
+              <div id="mailToolbar">
+                <span class="ql-formats">
+                  <select class="ql-font"></select>
+                  <select class="ql-size"></select>
+                </span>
+                <span class="ql-formats">
+                  <button class="ql-bold"></button>
+                  <button class="ql-italic"></button>
+                  <button class="ql-underline"></button>
+                </span>
+                <span class="ql-formats">
+                  <select class="ql-color"></select>
+                  <select class="ql-background"></select>
+                </span>
+                <span class="ql-formats">
+                  <button class="ql-list" value="ordered"></button>
+                  <button class="ql-list" value="bullet"></button>
+                </span>
+                <span class="ql-formats">
+                  <button class="ql-link"></button>
+                  <button class="ql-image"></button>
+                </span>
+                <span class="ql-formats">
+                  <select class="ql-pholder">
+                    <option value="[=Lead full name=]">Lead full name</option>
+                    <option value="[=Lead first name=]">Lead first name</option>
+                    <option value="[=Lead last name=]">Lead last name</option>
+                  </select>
+                </span>
+              </div><!-- #mailToolbar -->
+
+              <div id="mailEditor"></div>
+            </div><!-- form-group -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <div class="d-flex mg-r-auto">
+              <select class="custom-select mg-r-10">
+                <option value="">Insert Template</option>
+                <option value="1">Test Template A</option>
+                <option value="2">Facetime remind email</option>
+                <option value="3">Self guided remind email</option>
+                <option value="4">Guided virtual tour remind email</option>
+                <option value="5">Confirmation of tour date</option>
+                <option value="6">In person remind email</option>
+              </select>
+              <button type="button" class="btn btn-white btn-icon" data-toggle="tooltip" title="Upload file"><i class="ri-upload-2-fill"></i></button>
+            </div>
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-white">Preview mail</button>
+            <button type="button" class="btn btn-primary">Send mail</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation" id="modalConfirmDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title" id="leaveModalLabel">Delete Applicant</h5>
+            <p class="modal-text">You are about to delete <strong>John Johnson</strong>. Continue delete?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">No</button>
+            <button type="button" class="btn btn-danger" data-dismiss="modal">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-applicant modal-roommates fade" id="modalAddRoommate" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Add Roommates</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div id="roommateGroup" class="modal-body">
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Roommate 1</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Firstname</label>
+                  <input type="text" class="form-control" placeholder="Enter firstname" value="Jane">
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Lastname</label>
+                  <input type="text" class="form-control" placeholder="Enter lastname" value="Johnson">
+                </div><!-- col -->
+                <div class="col-5 mg-t-20">
+                  <label class="form-label">Email address</label>
+                  <input type="text" class="form-control" placeholder="Enter email address" value="janejohnson@mail.com">
+                </div><!-- col -->
+                <div class="col mg-t-20">
+                  <label class="form-label">Phone number</label>
+                  <input type="text" class="form-control" placeholder="Enter phone number" value="024 6253 225">
+                </div><!-- col -->
+                <div class="col mg-t-20">
+                  <label class="form-label">Relationship to lead</label>
+                  <select class="custom-select">
+                    <option value="">Choose relationship</option>
+                    <option value="1" selected>Spouse</option>
+                    <option value="2">Partner</option>
+                    <option value="3">Roommate</option>
+                    <option value="4">Child</option>
+                    <option value="5">Guarantor</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Roommate 2</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Firstname</label>
+                  <input type="text" class="form-control" placeholder="Enter firstname" value="Josh">
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Lastname</label>
+                  <input type="text" class="form-control" placeholder="Enter lastname" value="Johnson">
+                </div><!-- col -->
+                <div class="col-5 mg-t-20">
+                  <label class="form-label">Email address</label>
+                  <input type="text" class="form-control" placeholder="Enter email address" value="joshjohnson@mail.com">
+                </div><!-- col -->
+                <div class="col mg-t-20">
+                  <label class="form-label">Phone number</label>
+                  <input type="text" class="form-control" placeholder="Enter phone number" value="042 2544 022">
+                </div><!-- col -->
+                <div class="col mg-t-20">
+                  <label class="form-label">Relationship to lead</label>
+                  <select class="custom-select">
+                    <option value="">Choose relationship</option>
+                    <option value="1">Spouse</option>
+                    <option value="2">Partner</option>
+                    <option value="3">Roommate</option>
+                    <option value="4" selected>Child</option>
+                    <option value="5">Guarantor</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button id="addRoommate" class="btn btn-outline-primary mg-r-auto"><i class="ri-add-circle-line"></i> Add Roommate</button>
+            <button class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button class="btn btn-primary" data-dismiss="modal">Save Roommates</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-applicant fade" id="detailRoommate" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Roommate Details</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="row mg-b-20">
+              <div class="col-4">First Name</div>
+              <div class="col">Jane</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Last Name</div>
+              <div class="col">Johnson</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Email Address</div>
+              <div class="col"><a href="">janejohnson@mail.com</a></div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Phone Number</div>
+              <div class="col"><a href="">024 6253 225</a></div>
+            </div><!-- row -->
+            <div class="row">
+              <div class="col-4">Relationship to Lead</div>
+              <div class="col">Spouse</div>
+            </div><!-- row -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button class="btn btn-white" data-dismiss="modal">Close</button>
+            <button id="btnEditRoommate" class="btn btn-primary" data-dismiss="modal">Edit</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation modal-delete-roommate" id="modalRoommateDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <h5 class="modal-title">Delete Roommate</h5>
+            <p class="modal-text">Do you wish to delete <strong>Josh Johnson</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deleteRoommate" type="button" class="btn btn-danger">Confirm Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-new-user fade" id="modalShareLead" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Share Lead</h5>
+              <p>Select the properties to share the lead with:</p>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body mg-t-0-f">
+            <div class="row row-sm">
+              <div class="col-6">
+                <div class="form-property">
+                  <div class="form-property-search">
+                    <i data-feather="search"></i>
+                    <input type="text" placeholder="Search...">
+                  </div><!-- form-property-search -->
+                  <div class="form-property-header">
+                    <a href="" class="mg-l-auto">Select None</a>
+                    <a href="">Select All</a>
+                  </div><!-- form-property-header -->
+                  <div class="form-property-body">
+                    <ul class="prop-group">
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Rosewood</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>Jeferson Chandler</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Warren Beecroft</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>Lakeside Drive Apartments</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Beecroft Management</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>Waterside at Ocotillo</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>The Reserve at Gilbert Town</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Trammel Crow Company</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>The Astor at Osborn</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Colin Brown</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>District Lofts</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Richmark Holdings</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Norterra</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Kevan Millstein</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Posada</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Hacienda</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>Mark Taylor</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Portales</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Milan</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Capella</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Valencia</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Prado</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Privada</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Travesia</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Palmilla</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>San Sonoma</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                      <li class="prop-item">
+                        <div class="prop-label">
+                          <div class="form-checkbox"><input type="checkbox"></div>
+                          <span>The Hudye Group</span>
+                        </div><!-- prop-label -->
+                        <ul class="prop-sub">
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>Retreat at the Raven</span>
+                          </li>
+                          <li class="prop-label">
+                            <div class="form-checkbox"><input type="checkbox"></div>
+                            <span>Ravenwood Heights</span>
+                          </li>
+                        </ul><!-- prop-sub -->
+                      </li>
+                    </ul>
+                  </div><!-- form-property-body -->
+                </div><!-- form-property -->
+              </div><!-- col -->
+              <div class="col-6">
+                <div class="form-property">
+                  <div class="form-property-search">
+                    <i data-feather="search"></i>
+                    <input type="text" placeholder="Search...">
+                  </div><!-- form-property-search -->
+                  <div class="form-property-header">
+                    <span>4 selected</span>
+                    <a href="" class="mg-l-auto">Clear all</a>
+                  </div><!-- form-property-header -->
+                  <div class="form-property-body">
+                    <ul class="prop-list">
+                      <li class="prop-list-item">
+                        <span>San Marbeya</span>
+                        <a href=""><i class="ri-close-line"></i></a>
+                      </li>
+                      <li class="prop-list-item">
+                        <span>Emerson Mill Avenue</span>
+                        <a href=""><i class="ri-close-line"></i></a>
+                      </li>
+                      <li class="prop-list-item">
+                        <span>San Portales</span>
+                        <a href=""><i class="ri-close-line"></i></a>
+                      </li>
+                      <li class="prop-list-item">
+                        <span>Remington Ranch</span>
+                        <a href=""><i class="ri-close-line"></i></a>
+                      </li>
+                    </ul>
+                  </div><!-- form-property-body -->
+                </div><!-- form-property -->
+              </div><!-- col -->
+            </div><!-- row -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary">Save Changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-applicant modal-roommates fade" id="modalAddPet" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Add Pet</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div id="petGroup" class="modal-body">
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Pet 1</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Name</label>
+                  <input type="text" class="form-control" placeholder="Enter pet name" value="">
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Type</label>
+                  <input type="text" class="form-control" placeholder="Select pet type" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Breed</label>
+                  <input type="text" class="form-control" placeholder="Enter pet breed" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Color</label>
+                  <input type="text" class="form-control" placeholder="Enter pet color" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Age</label>
+                  <select class="custom-select">
+                    <option value="">Select pet age</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Weight (lbs)</label>
+                  <input type="text" class="form-control" placeholder="Enter pet weight" value="">
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button id="addPet" class="btn btn-outline-primary mg-r-auto"><i class="ri-add-circle-line"></i> Add Pet</button>
+            <button class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button class="btn btn-primary" data-dismiss="modal">Save Pets</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation modal-delete-roommate" id="modalPetDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <h5 class="modal-title">Delete Pet</h5>
+            <p class="modal-text">Do you wish to delete <strong>Fido</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deletePet" type="button" class="btn btn-danger">Confirm Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-applicant fade" id="detailPet" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Pet Details</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="row mg-b-20">
+              <div class="col-4">Name</div>
+              <div class="col">Fido</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Type</div>
+              <div class="col">Dog</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Breed</div>
+              <div class="col">Boston Terrier</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Color</div>
+              <div class="col">Brown</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Age</div>
+              <div class="col">2 years</div>
+            </div><!-- row -->
+            <div class="row">
+              <div class="col-4">Weight (lbs)</div>
+              <div class="col">20lbs</div>
+            </div><!-- row -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button class="btn btn-white" data-dismiss="modal">Close</button>
+            <button id="btnEditPet" class="btn btn-primary" data-dismiss="modal">Edit</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-applicant modal-roommates fade" id="modalAddVehicle" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Add Vehicles</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div id="vehicleGroup" class="modal-body">
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Vehicle 1</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Year</label>
+                  <select class="custom-select">
+                    <option value="">Select vehicle year</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Make</label>
+                  <select class="custom-select">
+                    <option value="">Select vehicle make</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Model</label>
+                  <select class="custom-select">
+                    <option value="">Select vehicle model</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Color</label>
+                  <select class="custom-select">
+                    <option value="">Select vehicle color</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Plate Number</label>
+                  <input type="text" class="form-control" placeholder="Enter license plate number" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Plate State</label>
+                  <select class="custom-select">
+                    <option value="">Select license plate state</option>
+                  </select>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button id="addVehicle" class="btn btn-outline-primary mg-r-auto"><i class="ri-add-circle-line"></i> Add Vehicle</button>
+            <button class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button class="btn btn-primary" data-dismiss="modal">Save Vehicles</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-applicant fade" id="detailVehicle" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Vehicle Details</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="row mg-b-20">
+              <div class="col-4">Year</div>
+              <div class="col">2020</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Make</div>
+              <div class="col">Hyundai</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Model</div>
+              <div class="col">Tucson</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Color</div>
+              <div class="col">Gray</div>
+            </div><!-- row -->
+            <div class="row mg-b-20">
+              <div class="col-4">Plate Number</div>
+              <div class="col">YLP197</div>
+            </div><!-- row -->
+            <div class="row">
+              <div class="col-4">Plate State</div>
+              <div class="col">California</div>
+            </div><!-- row -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button class="btn btn-white" data-dismiss="modal">Close</button>
+            <button id="btnEditVehicle" class="btn btn-primary" data-dismiss="modal">Edit</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation modal-delete-roommate" id="modalVehicleDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <h5 class="modal-title">Delete Vehicle</h5>
+            <p class="modal-text">Do you wish to delete <strong>Chevrolet Camaro</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deleteVehicle" type="button" class="btn btn-danger">Confirm Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-initiate fade" id="modalInitiate" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Initiate Screening</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <p>To initiate screening of <strong class="tx-semibold">John Johnson</strong> please provide:</p>
+            <ul class="list-unstyled">
+              <li>- SSN</li>
+              <li>- Zipcode/Postal Code</li>
+              <li>- Address 1</li>
+              <li>- State</li>
+              <li>- City</li>
+            </ul>
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button class="btn btn-white" data-dismiss="modal">Close</button>
+            <a href="applicants.html" class="btn btn-primary">Edit Applicant</a>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-applicant modal-roommates fade" id="modalEditIncomeAssets" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Add Income</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div id="incomeGroup" class="modal-body">
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Employer 1</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Employer Name</label>
+                  <input type="text" class="form-control" placeholder="Enter name of employer" value="">
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Monthly Income ($)</label>
+                  <input type="text" class="form-control" placeholder="Enter monthly income" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Position/Title</label>
+                  <input type="text" class="form-control" placeholder="Enter position/title" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Employment Start Date</label>
+                  <select class="custom-select">
+                    <option value="">Select name of employer</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Supervisor Name</label>
+                  <input type="text" class="form-control" placeholder="Enter supervisor name" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Supervisor Contact Info</label>
+                  <div class="row row-xs">
+                    <div class="col-4">
+                      <select class="custom-select">
+                        <option value="email" selected>Email</option>
+                        <option value="phone">Phone</option>
+                      </select>
+                    </div>
+                    <div class="col">
+                      <input type="text" class="form-control" placeholder="Enter supervisor contact" value="">
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <a href="" class="btn btn-white btn-block justify-content-center">Add Paystub 1</a>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <a href="" class="btn btn-white btn-block justify-content-center">Add Paystub 2</a>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button id="addIncome" class="btn btn-outline-primary mg-r-auto"><i class="ri-add-circle-line"></i> Add Employer</button>
+            <button class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button class="btn btn-primary" data-dismiss="modal">Save Income</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-applicant modal-roommates fade" id="modalEditIncomeAssets2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Edit Income</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div id="incomeGroup2" class="modal-body">
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Employer 1</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Employer Name</label>
+                  <input type="text" class="form-control" placeholder="Enter name of employer" value="Amazon Inc.">
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Monthly Income ($)</label>
+                  <input type="text" class="form-control" placeholder="Enter monthly income" value="5,000">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Position/Title</label>
+                  <input type="text" class="form-control" placeholder="Enter position/title" value="Delivery Driver">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Employment Start Date</label>
+                  <select class="custom-select">
+                    <option value="">November 30, 2021</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Supervisor Name</label>
+                  <input type="text" class="form-control" placeholder="Enter supervisor name" value="">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Supervisor Contact Info</label>
+                  <div class="row row-xs">
+                    <div class="col-4">
+                      <select class="custom-select">
+                        <option value="email" selected>Email</option>
+                        <option value="phone">Phone</option>
+                      </select>
+                    </div>
+                    <div class="col">
+                      <input type="text" class="form-control" placeholder="Enter supervisor contact" value="">
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <div class="media media-paystub">
+                    <div class="media-body">Sep_15_2021_paystub.pdf</div>
+                    <a href=""><i class="ri-delete-bin-line"></i></a>
+                  </div>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <div class="media media-paystub">
+                    <div class="media-body">Aug_15_2021_paystub.pdf</div>
+                    <a href=""><i class="ri-delete-bin-line"></i></a>
+                  </div>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+            <div class="roommate-item">
+              <h6 class="section-title">
+                <span>Employer 2</span>
+                <a href="" class="remove-item"><i class="ri-delete-bin-line"></i> Remove</a>
+              </h6>
+              <div class="row row-sm">
+                <div class="col-6">
+                  <label class="form-label">Employer Name</label>
+                  <input type="text" class="form-control" placeholder="Enter name of employer" value="Abercrombie & Fitch">
+                </div><!-- col -->
+                <div class="col-6">
+                  <label class="form-label">Monthly Income ($)</label>
+                  <input type="text" class="form-control" placeholder="Enter monthly income" value="2,500">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Position/Title</label>
+                  <input type="text" class="form-control" placeholder="Enter position/title" value="Sales Rep">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Employment Start Date</label>
+                  <select class="custom-select">
+                    <option value="">Select name of employer</option>
+                  </select>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Supervisor Name</label>
+                  <input type="text" class="form-control" placeholder="Enter supervisor name" value="Michael Dukakis">
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <label class="form-label">Supervisor Contact Info</label>
+                  <div class="row row-xs">
+                    <div class="col-4">
+                      <select class="custom-select">
+                        <option value="email">Email</option>
+                        <option value="phone" selected>Phone</option>
+                      </select>
+                    </div>
+                    <div class="col">
+                      <input type="text" class="form-control" placeholder="Enter supervisor contact" value="(213) 735-5500">
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <div class="media media-paystub">
+                    <div class="media-body">Sep_15_2021_paystub.pdf</div>
+                    <a href=""><i class="ri-delete-bin-line"></i></a>
+                  </div>
+                </div><!-- col -->
+                <div class="col-6 mg-t-20">
+                  <a href="" class="btn btn-white btn-block justify-content-center">Add Paystub 2</a>
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- roommate-item -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button id="addIncome2" class="btn btn-outline-primary mg-r-auto"><i class="ri-add-circle-line"></i> Add Employer</button>
+            <button class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button class="btn btn-primary" data-dismiss="modal">Save Changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-confirmation modal-delete-roommate" id="modalIncomeDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <h5 class="modal-title">Delete Employer</h5>
+            <p class="modal-text">Do you wish to delete <strong>Employer 1</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deleteIncome" type="button" class="btn btn-danger">Confirm Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-confirmation modal-delete-roommate" id="modalIncomeDelete2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <h5 class="modal-title">Delete Employer</h5>
+            <p class="modal-text">Do you wish to delete <strong>Employer 2</strong>?</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="deleteIncome2" type="button" class="btn btn-danger">Confirm Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal modal-conditions fade" id="modalApprovalConditions" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Approval Conditions</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <i class="ri-close-line"></i>
+            </button>
+          </div>
+          <div class="modal-body">
+            <label class="d-block">Conditions <span class="text-secondary">(optional)</span></label>
+            <div class="form-group">
+              <div class="custom-control custom-checkbox">
+                <input type="checkbox" class="custom-control-input" id="cc1">
+                <label class="custom-control-label" for="cc1">Larger security deposit <span class="text-secondary">(Non-refundable: $1250 or Refundable: $550)</span></label>
+              </div>
+              <div class="custom-control custom-checkbox mg-t-5">
+                <input type="checkbox" class="custom-control-input" id="cc2">
+                <label class="custom-control-label" for="cc2">Require Guarantor</label>
+              </div>
+            </div><!-- form-group -->
+            <div class="form-group mg-b-0">
+              <label class="d-block">Message to applicants:</label>
+              <textarea class="form-control" rows="4" placeholder="Optional message to applicants"></textarea>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/quill/quill.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/lead.js"></script>
+    <script src="../assets/js/compose.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.select2').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%'
+        });
+
+        const ci = new PerfectScrollbar('#commItems', {
+          suppressScrollX: true
+        });
+
+        new PerfectScrollbar('#commContent', {
+          suppressScrollX: true
+        });
+
+        new PerfectScrollbar('#leadPanelHeader', {
+          suppressScrollY: true
+        });
+
+        $('.comm-item').on('click', function(e){
+          e.preventDefault();
+          $(this).addClass('selected').siblings().removeClass('selected');
+          $(this).closest('.lead-panel-body').addClass('show');
+        })
+
+        $('.lpc-hobbes a').on('click', function(e){
+          e.preventDefault();
+          var tar = $(this).attr('href');
+          $(tar).toggleClass('active').siblings('.highlighted').removeClass('active');
+          $(tar).parent().siblings('p').find('.highlighted').removeClass('active');
+
+          $('.card-hobbes').removeClass('show');
+          $(this).next().addClass('show');
+        });
+
+        $('.lpc-hobbes a').on('mouseover mouseleave', function(e){
+          $(this).parent().toggleClass('hover', (e.type == 'mouseover'));
+        });
+
+        // close hobbes comment
+        $(document).on('click touchstart', function(e){
+          e.stopPropagation();
+
+          // close switch property panel
+          var h = $(e.target).closest('.card-hobbes').length;
+          var a = $(e.target).closest('.lpc-hobbes').length;
+          if(!h && !a) {
+            $('.card-hobbes').removeClass('show');
+          }
+
+        });
+
+        $('#commCalls').on('click', function(e){
+          e.preventDefault();
+          $('#qcCallList .qc-list-item:first-child').trigger('click');
+        });
+
+        $('#commSms').on('click', function(e){
+          e.preventDefault();
+          $('#qcSmsList .qc-list-item:first-child').trigger('click');
+        });
+
+        $('#commChat').on('click', function(e){
+          e.preventDefault();
+          $('#qcChatList .qc-list-item:first-child').trigger('click');
+        });
+
+        $('#showMore').on('click', function(e){
+          e.preventDefault();
+
+          $('#showMore').addClass('hide');
+          $('#commItems').animate({
+            scrollTop: $('#commItems').prop('scrollHeight')
+          }, 500, 'swing', function() {
+             ci.update();
+          });
+        });
+
+      });
+    </script>
+  </body>
+</html>

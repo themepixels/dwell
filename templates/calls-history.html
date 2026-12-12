@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content d-block">
+      <div class="container-fluid pd-20-f">
+        <div class="content-navbar mb-4">
+          <nav class="nav nav-group nav-group-properties">
+            <a href="calls.html" class="nav-link"><span>Calls</span></a>
+            <a href="calls-history.html" class="nav-link active"><span>Calls History</span></a>
+          </nav>
+          <div class="d-flex align-items-center ml-auto">
+            <div class="dropdown-select">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-phone-find-line"></i> <span>Any Topic</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Topic</a>
+                <a href="" class="dropdown-item">Leasing</a>
+                <a href="" class="dropdown-item">General</a>
+                <a href="" class="dropdown-item">Resident Help</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-arrow-up-down-fill"></i> <span>Any Direction</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Direction</a>
+                <a href="" class="dropdown-item">Inbound</a>
+                <a href="" class="dropdown-item">Outbound</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="filterCallStatus" class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-phone-fill"></i> <span>Any Status</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Status</a>
+                <a href="" class="dropdown-item">Answered</a>
+                <a href="" class="dropdown-item">Missed</a>
+                <a href="" class="dropdown-item">Missed w/ Voicemail</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-user-follow-fill"></i> <span>Any Category</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Category</a>
+                <a href="" class="dropdown-item">Prospect</a>
+                <a href="" class="dropdown-item">Resident</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-user-voice-fill"></i> <span>Everyone</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Everyone</a>
+                <a href="" class="dropdown-item">Known Callers</a>
+                <a href="" class="dropdown-item">Unknown Callers</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+          </div>
+        </div><!-- content-navbar -->
+
+        <div class="table-responsive">
+          <table id="tableCalls" class="table table-alpha table-calls-history mg-b-0">
+            <thead>
+              <tr>
+                <th>&nbsp;</th>
+                <th>Direction</th>
+                <th>Call Status</th>
+                <th>Call Handled By</th>
+                <th>Call Duration</th>
+                <th>Call Source</th>
+                <th>Call Topic</th>
+                <th>Phone Number</th>
+                <th>Call Record</th>
+                <th>Date</th>
+                <th>Property</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><img src="../assets/img/call-success.png" class="call-img" alt=""></td>
+                <td>Inbound</td>
+                <td>Answered</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>02:31</td>
+                <td>Mark-Taylor.com</td>
+                <td>Resident Help</td>
+                <td>(732) 342-4242</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>02:31</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow1" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 5:27 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow1" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-success.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>Answered</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>10:49</td>
+                <td></td>
+                <td></td>
+                <td>(123) 423-7478</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>10:49</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow2" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 4:04 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow2" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-failed.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>No Answer</td>
+                <td>Cory Forrester (Virtual)</td>
+                <td>00:32</td>
+                <td></td>
+                <td></td>
+                <td>(480) 313-6345</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>00:32</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 8, 2022 10:04 AM</td>
+                <td>San Test</td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-failed.png" class="call-img" alt=""></td>
+                <td>Inbound</td>
+                <td>Missed</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>01:23</td>
+                <td>Google.com</td>
+                <td>Leasing</td>
+                <td>(234) 424-5231</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>01:31</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow3" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 7, 2022 1:00 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow3" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-failed.png" class="call-img" alt=""></td>
+                <td>Inbound</td>
+                <td>Missed</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>00:49</td>
+                <td>Yelp</td>
+                <td>Leasing</td>
+                <td>(234) 424-5231</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-indeterminate-circle-line"></i></a>
+                    <span>None</span>
+                  </div>
+                </td>
+                <td>Nov 7, 2022 1:00 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-success.png" class="call-img" alt=""></td>
+                <td>Inbound</td>
+                <td>Answered</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>02:31</td>
+                <td>Mark-Taylor.com</td>
+                <td>Resident Help</td>
+                <td>(732) 342-4242</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>02:31</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow4" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 5:27 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow4" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-success.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>Answered</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>10:49</td>
+                <td></td>
+                <td></td>
+                <td>(123) 423-7478</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>10:49</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow5" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 4:04 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow5" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-failed.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>No Answer</td>
+                <td>Cory Forrester (Virtual)</td>
+                <td>00:32</td>
+                <td></td>
+                <td></td>
+                <td>(480) 313-6345</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>00:32</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 8, 2022 10:04 AM</td>
+                <td>San Test</td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-success.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>Answered</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>10:49</td>
+                <td></td>
+                <td></td>
+                <td>(123) 423-7478</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>10:49</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow6" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 4:04 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow6" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-failed.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>No Answer</td>
+                <td>Cory Forrester (Virtual)</td>
+                <td>00:32</td>
+                <td></td>
+                <td></td>
+                <td>(480) 313-6345</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>00:32</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 8, 2022 10:04 AM</td>
+                <td>San Test</td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-success.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>Answered</td>
+                <td>Jake Mcagent (Office)</td>
+                <td>10:49</td>
+                <td></td>
+                <td></td>
+                <td>(123) 423-7478</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>10:49</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                    <a href="#noteRow7" class="icon-call-note"><i class="ri-sticky-note-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 9, 2022 4:04 PM</td>
+                <td>San Test</td>
+              </tr>
+              <tr id="noteRow7" class="notes-row">
+                <td colspan="11">
+                  <div class="card">
+                    <div class="card-header">Call Notes</div>
+                    <div class="card-body">Prospect is interested in renting a 2-bed home and prefers a 3rd floor. Looking to move in around mid-December. Has pets. I sent over a list of available 2-beds via email after the call.</div>
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr>
+                <td><img src="../assets/img/call-failed.png" class="call-img" alt=""></td>
+                <td>Outbound</td>
+                <td>No Answer</td>
+                <td>Cory Forrester (Virtual)</td>
+                <td>00:32</td>
+                <td></td>
+                <td></td>
+                <td>(480) 313-6345</td>
+                <td>
+                  <div class="call-record">
+                    <a href=""><i class="ri-play-circle-fill"></i></a>
+                    <span>00:32</span>
+                    <a href=""><i class="ri-voiceprint-fill"></i></a>
+                  </div>
+                </td>
+                <td>Nov 8, 2022 10:04 AM</td>
+                <td>San Test</td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <div class="content-navbar align-items-center pd-10 pd-l-20">
+          <div class="d-flex align-items-center mg-r-auto">
+            <span>Showing</span>
+            <select class="custom-select mg-x-8">
+              <option value="10">10</option>
+              <option value="20" selected>20</option>
+              <option value="30">30</option>
+              <option value="50">50</option>
+            </select>
+            <span>items</span>
+          </div>
+          <nav aria-label="Page navigation example">
+            <ul class="pagination pagination-lead mg-b-0">
+              <li class="page-item"><a class="page-link" href="#"><i class="ri-arrow-left-s-line"></i></a></li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#">4</a></li>
+              <li class="page-item"><a class="page-link" href="#"><i class="ri-arrow-right-s-line"></i></a></li>
+            </ul>
+          </nav>
+        </div><!-- content-navbar -->
+
+        <div class="mg-b-55"></div>
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        //$('[data-toggle="tooltip"]').tooltip();
+
+        $('.nav-item-communication .nav-link').addClass('active');
+
+
+        $('.icon-call-note').on('click', function(e){
+          e.preventDefault();
+
+          var target = $(this).attr('href');
+
+          $(target).toggleClass('show');
+          $(this).closest('tr').toggleClass('active');
+          $(this).toggleClass('active');
+        });
+      });
+    </script>
+  </body>
+</html>

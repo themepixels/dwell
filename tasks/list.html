@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-admin page-tasks">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="properties.html" class="nav-link active" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="clients.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="customers.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="users.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="site-contents.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content-sidebar font-inter">
+      <div class="py-4 pl-4 pr-3">
+        <div class="d-flex align-items-center ht-38 mb-3">
+          <h4 class="tx-semibold text-dark mb-0">Tasks</h4>
+        </div>
+
+        <div class="collapse-group mb-3">
+          <div class="collapse-header">
+            <a href="#collapseMyTasks" data-toggle="collapse" class="collapse-link">
+              <i class="ri-arrow-down-s-line"></i>
+              <span>My tasks</span>
+            </a>
+          </div>
+          <div class="collapse show" id="collapseMyTasks">
+            <ul class="nav">
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-pages-line"></i><span>All tasks</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-account-circle-line"></i><span>Assigned to me</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link active"><i class="ri-checkbox-circle-line"></i><span>Tasks due today</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-arrow-right-line"></i><span>Due tomorrow</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-at-line"></i><span>First contact</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-phone-line"></i><span>Call back</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-edit-box-line"></i><span>Pending applicant signature</span></a></li>
+              <li class="nav-item"><a href="" class="nav-link"><i class="ri-edit-2-line"></i><span>Ready to countersign</span></a></li>
+              <li class="nav-item editable">
+                <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Ben's tasks</span></a>
+                <nav class="nav-edit">
+                  <a href="#modalEditView" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+                  <a href="#modalDeleteView" data-toggle="modal"><i class="ri-close-large-fill"></i></a>
+                </nav>
+              </li>
+              <li class="nav-item editable">
+                <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Hannah's stuff</span></a>
+                <nav class="nav-edit">
+                  <a href="#modalEditView" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+                  <a href="#modalDeleteView" data-toggle="modal"><i class="ri-close-large-fill"></i></a>
+                </nav>
+              </li>
+            </ul>
+          </div><!-- collapse -->
+        </div>
+
+        <div class="collapse-group mb-3">
+          <div class="collapse-header editable">
+            <a href="#collapseSanSonoma" data-toggle="collapse" class="collapse-link collapsed">
+              <i class="ri-arrow-down-s-line"></i>
+              <span>San Sonoma agents</span>
+            </a>
+            <nav class="nav-edit">
+              <a href="#modalEditGroup" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+              <a href="#modalDeleteView" data-toggle="modal"><i class="ri-close-large-fill"></i></a>
+            </nav>
+          </div>
+          <div class="collapse" id="collapseSanSonoma">
+            <nav class="nav">
+              <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Jane's tasks</span></a>
+              <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>John's stuff</span></a>
+            </nav>
+          </div><!-- collapse -->
+        </div>
+        <div class="collapse-group mb-3">
+          <div class="collapse-header editable">
+            <a href="#collapseEmersonMill" data-toggle="collapse" class="collapse-link">
+              <i class="ri-arrow-down-s-line"></i>
+              <span>Emerson Mill crew</span>
+            </a>
+            <nav class="nav-edit">
+              <a href="#modalEditGroup" data-toggle="modal"><i class="ri-pencil-line"></i></a>
+              <a href="#modalDeleteView" data-toggle="modal"><i class="ri-close-large-fill"></i></a>
+            </nav>
+          </div><!-- collapse-header -->
+          <div class="collapse show" id="collapseEmersonMill">
+            <nav class="nav">
+              <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Jeremiah's jobs</span></a>
+              <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Tamara's tasks</span></a>
+              <a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Due today</span></a>
+            </nav>
+          </div><!-- collapse -->
+        </div>
+
+        <hr class="border border-top-0 mg-t-25 mg-b-20">
+
+        <div class="collapse-group mb-3">
+          <nav class="nav">
+            <a id="navSaveView" href="#modalSaveView" data-toggle="modal" class="nav-link"><i class="ri-focus-mode"></i><span>Save view</span></a>
+            <a id="navOrganize" href="" class="nav-link"><i class="ri-folders-line"></i><span>Organize</span></a>
+            <a id="navNewGroup" href="#modalNewGroup" data-toggle="modal" class="nav-link d-none"><i class="ri-layout-masonry-line"></i><span>New group</span></a>
+            <a id="navDoneOrganizing" href="" class="nav-link d-none"><i class="ri-check-line"></i><span>Done organizing</span></a>
+          </nav>
+        </div>
+      </div>
+    </div><!-- content-sidebar -->
+
+    <div class="content-panel font-inter">
+      <div class="py-4 pl-3 pr-4">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h4 class="tx-semibold text-dark mb-0">Tasks due today</h4>
+          <a href="#modalNewTask" data-toggle="modal" class="btn btn-primary px-3">
+            <i class="ri-add-circle-fill"></i>
+            <span class="mg-l-8">New</span>
+          </a>
+        </div>
+
+        <div class="content-toolbar mb-4">
+          <div class="form-search">
+            <i data-feather="search"></i>
+            <input type="text" class="form-control" placeholder="Search tasks">
+          </div><!-- form-search -->
+          <div class="dropdown-select dropdown-select-filter">
+            <a href="#" data-toggle="dropdown" class="dropdown-link">
+              <i class="ri-filter-line"></i> <span>Filter</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right">
+              <label class="d-block tx-semibold text-dark tx-12 pt-1 px-2 mb-0">Filter by</label>
+              <div class="dropdown-divider mt-2 mx-1"></div>
+
+              <ul class="list-unstyled">
+                <li>
+                  <a href="" class="dropdown-item unselectable">
+                    <i class="ri-calendar-schedule-line"></i>
+                    <span>Due date</span>
+                    <i class="ri-arrow-right-s-line ml-auto"></i>
+                  </a>
+                  <div class="dropdown-sub-item">
+                    <nav>
+                      <a href="" class="dropdown-item">Due today</a>
+                      <a href="" class="dropdown-item">Due tomorrow</a>
+                      <a href="" class="dropdown-item">Future tasks</a>
+                      <a href="" class="dropdown-item">Completed</a>
+                    </nav>
+                  </div>
+                </li>
+                <li>
+                  <a href="" class="dropdown-item unselectable">
+                    <i class="ri-hotel-line"></i>
+                    <span>Property</span>
+                    <i class="ri-arrow-right-s-line ml-auto"></i>
+                  </a>
+                  <div class="dropdown-sub-item">
+                    <nav>
+                      <a href="" class="dropdown-item">San Sonoma</a>
+                      <a href="" class="dropdown-item">Emerson Mill Avenue</a>
+                      <a href="" class="dropdown-item">El Dorado</a>
+                      <a href="" class="dropdown-item">Longway Apartments</a>
+                    </nav>
+                  </div>
+                </li>
+                <li>
+                  <a href="" class="dropdown-item unselectable">
+                    <i class="ri-group-line"></i>
+                    <span>Owner</span>
+                    <i class="ri-arrow-right-s-line ml-auto"></i>
+                  </a>
+                  <div class="dropdown-sub-item">
+                    <nav>
+                      <a href="" class="dropdown-item">Patrick Card</a>
+                      <a href="" class="dropdown-item">Hannah Banana</a>
+                      <a href="" class="dropdown-item">Lucy Goosey</a>
+                      <a href="" class="dropdown-item">Max Verstappen</a>
+                    </nav>
+                  </div>
+                </li>
+                <li>
+                  <a href="" class="dropdown-item unselectable">
+                    <i class="ri-map-2-line"></i>
+                    <span>Type</span>
+                    <i class="ri-arrow-right-s-line ml-auto"></i>
+                  </a>
+                  <div class="dropdown-sub-item">
+                    <nav>
+                      <a href="" class="dropdown-item">Tour</a>
+                      <a href="" class="dropdown-item">Call back</a>
+                      <a href="" class="dropdown-item">First contact</a>
+                      <a href="" class="dropdown-item">Reply</a>
+                      <a href="" class="dropdown-item">Follow up</a>
+                      <a href="" class="dropdown-item">Takeover</a>
+                    </nav>
+                  </div>
+                </li>
+                <li>
+                  <a href="" class="dropdown-item unselectable">
+                    <i class="ri-building-line"></i>
+                    <span>Office</span>
+                    <i class="ri-arrow-right-s-line ml-auto"></i>
+                  </a>
+                  <div class="dropdown-sub-item">
+                    <nav>
+                      <a href="" class="dropdown-item">On-site</a>
+                      <a href="" class="dropdown-item">Virtual</a>
+                    </nav>
+                  </div>
+                </li>
+              </ul>
+            </div><!-- dropdown-menu -->
+          </div><!-- dropdown -->
+          <span class="tx-13 pl-2">96 tasks</span>
+        </div><!-- content-toolbar -->
+
+        <h6 class="tx-semibold text-color-03 mb-3">Tours</h6>
+        <div class="table-responsive mb-5">
+          <table class="table table-alpha">
+            <thead>
+              <tr>
+                <th class="wd-3p"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                <th class="wd-3p">&nbsp;</th>
+                <th class="wd-10p"><span class="sort">Name</span></th>
+                <th class="wd-10p"><span class="sort">Tour Type</span></th>
+                <th class="wd-15p"><span class="sort">Tour Date</span></th>
+                <th class="wd-15p">Showing unit(s)</th>
+                <th class="">Description</th>
+                <th class="wd-10p">Owner</th>
+                <th class="wd-8p"><span class="sort">Property</span></th>
+                <th class="wd-3p text-center"><span class="sort">Status</span></th>
+                <th class="d-none"><span class="sort">Priority</span></th>
+                <th class="wd-3p">&nbsp;</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-dark"><span>jt</span></div></td>
+                <td><span class="text-wrap">Jake Tester</span></td>
+                <td><span class="text-wrap">In-Person Tour</span<</td>
+                <td><span class="text-wrap" title="Dec 13, 2022 9:30 AM">Dec 13, 2022 9:30 AM</span></td>
+                <td><span class="text-wrap" title="2219 (229-D), 3133 (3A)">2219 (229-D), 3133 (3A)</span></td>
+                <td>&nbsp;</td>
+                <td><span class="text-wrap">Clarence Agent</span></td>
+                <td><span class="text-wrap">San Testia</span></td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-indigo"><span>ab</span></div></td>
+                <td><span class="text-wrap">Alison Bot</span></td>
+                <td><span class="text-wrap">In-Person Tour</span></td>
+                <td><span class="text-wrap" title="Dec 13, 2022 11:30 AM">Dec 13, 2022 11:30 AM</span></td>
+                <td><span class="text-wrap">1001 (229-1Ds)</span></td>
+                <td>&nbsp;</td>
+                <td><span class="text-wrap">Clarence Agent</span></td>
+                <td><span class="text-wrap">San Testia</span></td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-success"><span>bt</span></div></td>
+                <td><span class="text-wrap">Barry Testing</span></td>
+                <td><span class="text-wrap">Self-Guided Tour</span></td>
+                <td><span class="text-wrap" title="Dec 13, 2022 2:45 PM">Dec 13, 2022 2:45 PM</span></td>
+                <td><span class="text-wrap" title="2219 (229-D), 3133 (3A)">2219 (229-D), 3133 (3A)</span></td>
+                <td>&nbsp;</td>
+                <td><span class="text-wrap">Clarence Agent</span></td>
+                <td><span class="text-wrap">San Testia</span></td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="low"><span></span>Low</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <h6 class="tx-semibold text-color-03 mb-3">Call Back</h6>
+        <div class="table-responsive mb-5">
+          <table class="table table-alpha table-calls">
+            <thead>
+              <tr>
+                <th class="wd-3p"><div id="checkAll" class="form-checkbox"><input type="checkbox" name="checkall"></div></th>
+                <th class="wd-3p">&nbsp;</th>
+                <th><span class="sort">Prospect/Resident</span></th>
+                <th><span class="sort">Call Source</span></th>
+                <th><span class="sort">Call Topic</span></th>
+                <th><span class="sort">Call Back Due</span></th>
+                <th>Phone Number</th>
+                <th><span class="sort">Call Status</span></th>
+                <th>Call Record</th>
+                <th>Owner</th>
+                <th><span class="sort">Property</span></th>
+                <th class="d-none"><span class="sort">Priority</span></th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-status="answered">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td><span class="text-wrap">Matthew Clark</span></td>
+                <td>GMB</td>
+                <td>Leasing</td>
+                <td>Aug 20, 2024</td>
+                <td>(267) 986-7739</td>
+                <td>
+                  <div class="d-flex align-items-center">
+                    <i data-feather="phone-call" class="svg"></i>
+                    <span class="pd-l-2">Answered</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="call-playable">
+                    <a href="" class="call-play">
+                      <i class="ri-play-circle-fill"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </a>
+                    <div class="time time-start">0:09</div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <div class="time time-end">0:48</div>
+                    <div class="dropdown dropdown-speed">
+                      <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">1x</a>
+                        <a href="" class="dropdown-item">1.25x</a>
+                        <a href="" class="dropdown-item">1.5x</a>
+                        <a href="" class="dropdown-item">1.75x</a>
+                        <a href="" class="dropdown-item">2x</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Clarence Agent</td>
+                <td>San Testia</td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown" data-placement="bottom"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-user-add-line"></i> Add as a new lead</a>
+                        <a href="" class="dropdown-item"><i class="ri-links-line"></i> Link to existing lead</a>
+                        <a href="" class="dropdown-item"><i class="ri-archive-drawer-line"></i> Archive Call</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr class="trans-row">
+                <td colspan="14">
+                  <div class="card card-call-trans">
+                    <div class="card-header">
+                      <h6 class="tx-13 tx-semibold mb-0">Call Transcription</h6>
+                    </div><!-- card-header -->
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <div class="avatar bg-dark"><span>A</span></div>
+                        <div class="list-item-name">Person A</div>
+                        <div class="list-item-time">00:00:00</div>
+                        <div class="list-item-text">Your call has been forwarded to</div>
+                      </li><!-- list-group-item -->
+                      <li class="list-group-item">
+                        <div class="avatar bg-primary"><span>B</span></div>
+                        <div class="list-item-name">Person B</div>
+                        <div class="list-item-time">00:00:01</div>
+                        <div class="list-item-text">An automatic voice</div>
+                      </li><!-- list-group-item -->
+                    </ul><!-- list-group -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr data-status="missed">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td><span class="text-wrap">Matthew Clark</span></td>
+                <td>Mark-Taylor</td>
+                <td>Leasing</td>
+                <td>Aug 16, 2024</td>
+                <td>(267) 986-7739</td>
+                <td>
+                  <div class="d-flex align-items-center">
+                    <i data-feather="phone-missed" class="svg"></i>
+                    <span class="pd-l-2">Missed</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="call-playable">
+                    <div class="call-play text-secondary">
+                      <i class="ri-indeterminate-circle-line"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </div>
+                    <div class="time time-end">None</div>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Clarence Agent</td>
+                <td>San Testia</td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="medium"><span></span>Medium</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown" data-placement="bottom"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-user-add-line"></i> Add as a new lead</a>
+                        <a href="" class="dropdown-item"><i class="ri-links-line"></i> Link to existing lead</a>
+                        <a href="" class="dropdown-item"><i class="ri-archive-drawer-line"></i> Archive Call</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h6 class="tx-semibold text-color-03 mb-3">Needs First Contact</h6>
+        <div class="table-responsive mb-5">
+          <table class="table table-alpha">
+            <thead>
+              <tr>
+                <th class="wd-3p"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                <th class="wd-3p">&nbsp;</th>
+                <th><span class="sort">Name</span></th>
+                <th><span class="sort">Source</span></th>
+                <th><span class="sort">First contact due</span></th>
+                <th><span class="sort">Owner</span></th>
+                <th><span class="sort">Property</span></th>
+                <th class="text-center"><span class="sort">Status</span></th>
+                <th class="d-none"><span class="sort">Priority</span></th>
+                <th class="wd-3p"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-success"><span>je</span></div></td>
+                <td><span class="text-wrap">Jennifer East</span></td>
+                <td><span class="text-wrap">ApartmentList</span></td>
+                <td>
+                  <div class="d-flex align-items-center text-danger"><i class="ri-flag-2-fill mg-r-5"></i>
+                    <span class="text-wrap">Dec 12, 2022 3:15 PM</span>
+                  </div>
+                </td>
+                <td>Clarence Agent</td>
+                <td>San Testia</td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-success"><span>gs</span></div></td>
+                <td><span class="text-wrap">George Stacks</span></td>
+                <td><span class="text-wrap">Mark-Taylor.com</span></td>
+                <td>
+                  <div class="d-flex align-items-center text-danger">
+                    <i class="ri-flag-2-fill mg-r-5"></i>
+                    <span class="text-wrap">Dec 12, 2022 4:15 PM</span>
+                  </div>
+                </td>
+                <td><span class="text-wrap">Clarence Agent</span></td>
+                <td><span class="text-wrap">San Testia</span></td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="medium"><span></span>Medium</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-dark"><span>km</span></div></td>
+                <td><span class="text-wrap">Kelly McAvenue</span></td>
+                <td><span class="text-wrap">Mark-Taylor.com</span></td>
+                <td><span class="text-wrap">Dec 13, 2022 1:30 PM</span></td>
+                <td><span class="text-wrap">Clarence Agent</span></td>
+                <td><span class="text-wrap">San Testia</span></td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-indigo"><span>yn</span></div></td>
+                <td><span class="text-wrap">Yordy Nordy</span></td>
+                <td><span class="text-wrap">Standalone</span></td>
+                <td><span class="text-wrap">Dec 13, 2022 2:30 PM</span></td>
+                <td><span class="text-wrap">Clarence Agent</span></td>
+                <td><span class="text-wrap">San Testia</span></td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <h6 class="tx-semibold text-color-03 mb-3">Reply Back</h6>
+        <div class="table-responsive mb-5">
+          <table class="table table-alpha">
+            <thead>
+              <tr>
+                <th class="wd-3p"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                <th class="wd-3p">&nbsp;</th>
+                <th><span class="sort">Name</span></th>
+                <th><span class="sort">Message Type</span></th>
+                <th><span class="sort">Reply Back Due</span></th>
+                <th>Message preview</th>
+                <th><span class="sort">Owner</span></th>
+                <th><span class="sort">Property</span></th>
+                <th class="text-center"><span class="sort">Status</span></th>
+                <th class="d-none"><span class="sort">Priority</span></th>
+                <th class="wd-3p"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-dark"><span>et</span></div></td>
+                <td>Erin Testing</td>
+                <td>Email</td>
+                <td>Dec 13, 2022 9:00 AM</td>
+                <td>Re:Application Sent - This is the body...</td>
+                <td>Clarence Agent</td>
+                <td>San Testia</td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="high"><span></span>High</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <h6 class="tx-semibold text-color-03 mb-3">Followups</h6>
+        <div class="table-responsive mb-5">
+          <table class="table table-alpha">
+            <thead>
+              <tr>
+                <th class="wd-3p"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                <th class="wd-3p">&nbsp;</th>
+                <th><span class="sort">Name</span></th>
+                <th><span class="sort">Task Type</span></th>
+                <th><span class="sort">Task Due</span></th>
+                <th>Description</th>
+                <th><span class="sort">Owner</span></th>
+                <th><span class="sort">Property</span></th>
+                <th class="text-center">Status</span></th>
+                <th class="d-none"><span class="sort">Priority</span></th>
+                <th class="wd-3p"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-dark"><span>jp</span></div></td>
+                <td>Jordan Peterson</td>
+                <td>1st Follow-up</td>
+                <td>Dec 13, 2022 9:00 AM</td>
+                <td>&nbsp;</td>
+                <td>Clarence Agent</td>
+                <td>San Testia</td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="medium"><span></span>Medium</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><div class="avatar bg-indigo"><span>pt</span></div></td>
+                <td>Patty Testingly</td>
+                <td>2nd Follow-up</td>
+                <td>Dec 13, 2022 9:00 AM</td>
+                <td>&nbsp;</td>
+                <td>Clarence Agent</td>
+                <td>San Testia</td>
+                <td class="text-center"><a href="" class="tasks-status"><i class="ri-check-line"></i></a></td>
+                <td class="d-none">
+                  <div class="dropdown dropdown-priority">
+                    <a href="" class="dropdown-link" data-toggle="dropdown">
+                      <label class="medium"><span></span>Medium</label>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><label class="no-priority">No Priority</label></a>
+                      <a href="" class="dropdown-item"><label class="urgent">Urgent</label></a>
+                      <a href="" class="dropdown-item"><label class="high"><span></span>High</label></a>
+                      <a href="" class="dropdown-item"><label class="medium"><span></span>Medium</label></a>
+                      <a href="" class="dropdown-item"><label class="low"><span></span>Low</label></a>
+                    </div>
+                  </div><!-- dropdown -->
+                </td>
+                <td class="text-right">
+                  <div class="task-options">
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                      <div class="dropdown-menu dropdown-menu-right">
+                        <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                        <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- task-options -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+        <br><br><br>
+      </div>
+    </div><!-- content-panel -->
+
+    <div id="modalSaveView" class="modal fade modal-basic" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="text-dark tx-18 mb-0">Save View</h5>
+            <a href="#" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-large-line"></i></a>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">View name</label>
+              <input type="text" class="form-control" placeholder="Enter name of view">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Group</label>
+              <select class="custom-select">
+                <option value="">Choose group</option>
+                <option value="San Sonoma">San Sonoma agents</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-footer justify-content-end">
+            <button type="button" class="btn btn-white px-3" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary px-4">Save</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div id="modalEditView" class="modal fade modal-basic" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="text-dark tx-18 mb-0">Edit View</h5>
+            <a href="#" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-large-line"></i></a>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">View name</label>
+              <input type="text" class="form-control" placeholder="Enter name of view" value="Ben's tasks">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Group</label>
+              <select class="custom-select">
+                <option value="">Choose group</option>
+                <option value="San Sonoma" selected>My tasks</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-footer justify-content-end">
+            <button type="button" class="btn btn-white px-3" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary px-4">Save</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-basic" id="modalDeleteView" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body p-3">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <h5 class="tx-18 mb-0">Delete</h5>
+              <a href="#" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-large-line"></i></a>
+            </div>
+            <p class="modal-text tx-14 mb-0">Are you sure you want to delete this view?</p>
+          </div>
+          <div class="modal-footer p-3 border-0">
+            <button type="button" class="btn btn-sm btn-white btn-no px-3 m-0" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-sm btn-danger px-3 m-0" data-dismiss="modal">Delete</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-basic" id="modalNewGroup" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body p-3">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <h5 class="tx-16 mb-0">New Group</h5>
+              <a href="#" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-large-line"></i></a>
+            </div>
+            <input type="text" class="form-control" placeholder="Enter name of group">
+          </div>
+          <div class="modal-footer p-3 border-0">
+            <button type="button" class="btn btn-sm btn-white btn-no px-3 m-0" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-sm btn-primary px-4 m-0" data-dismiss="modal">Save</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="modal modal-basic" id="modalEditGroup" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body p-3">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <h5 class="tx-16 mb-0">Edit Group</h5>
+              <a href="#" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-large-line"></i></a>
+            </div>
+            <input type="text" class="form-control" placeholder="Enter name of group" value="San Sonoma agents">
+          </div>
+          <div class="modal-footer p-3 border-0">
+            <button type="button" class="btn btn-sm btn-white btn-no px-3 m-0" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-sm btn-primary px-4 m-0" data-dismiss="modal">Save</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/lucide/lucide.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        //$('[data-toggle="tooltip"]').tooltip();
+        lucide.createIcons();
+
+        // Priority
+        $('.dropdown-priority .dropdown-item').on('click', function(e){
+          e.preventDefault();
+          var cont = $(this).html();
+          $(this).closest('.dropdown-priority').find('.dropdown-link').html(cont);
+        });
+
+        // Call trans
+        $('.call-trans').on('click', function(e){
+          e.preventDefault();
+
+          var p = $(this).closest('tr');
+
+          p.next().toggleClass('show');
+          p.next().siblings().removeClass('show');
+
+          p.toggleClass('active');
+          p.siblings().removeClass('active');
+          p.siblings().find('.call-trans').removeClass('active');
+
+          $(this).toggleClass('active');
+        });
+
+        // Organize
+        $('#navOrganize').on('click', function(e){
+          e.preventDefault();
+
+          $(this).addClass('d-none');
+          $('#navSaveView').addClass('d-none');
+
+          $('#navNewGroup').removeClass('d-none');
+          $('#navDoneOrganizing').removeClass('d-none');
+
+          $('.editable').addClass('editing');
+        });
+
+        // Done organizing
+        $('#navDoneOrganizing').on('click', function(e){
+          e.preventDefault();
+
+          $(this).addClass('d-none');
+          $('#navNewGroup').addClass('d-none');
+
+          $('#navSaveView').removeClass('d-none');
+          $('#navOrganize').removeClass('d-none');
+
+          $('.editable').removeClass('editing');
+        });
+
+
+        $('.dropdown-select-filter .dropdown-menu').on('mouseover mouseleave', function(e) {
+          if($(e.target).closest('li').length) {
+            $(this).find('li').removeClass('show');
+            $(e.target).closest('li').addClass('show');
+          } else {
+            $(this).find('li').removeClass('show');
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

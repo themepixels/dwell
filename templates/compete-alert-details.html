@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-compete-subpage content-compete-property">
+      <div class="container-fluid">
+        <div class="content-header">
+          <div class="mg-r-auto">
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="compete-home.html">Union Compete</a></li>
+                <li class="breadcrumb-item"><a href="compete-alerts.html">Alerts</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Scottsdale Summary</li>
+              </ol>
+            </nav>
+            <h4 class="content-title mg-b-0 mg-r-auto">Scottsdale Summary</h4>
+          </div>
+          <a href="#modalDeleteAlert" data-toggle="modal" class="btn btn-icon btn-white pd-x-0-f"><i class="ri-delete-bin-line mg-r-0-f"></i></a>
+        </div><!-- content-header -->
+        <div class="content-body">
+          <div class="row">
+            <div class="col-lg-4 col-xl-3">
+              <div class="card card-comprop">
+                <div class="card-header d-flex align-items-center justify-content-between">
+                  <h6 class="card-title mg-b-0-f">Details</h6>
+                  <a href="#modalEditAlert" data-toggle="modal" class="d-flex align-items-center"><i class="ri-pencil-line mg-r-5"></i> Edit</a>
+                </div><!-- card-header -->
+                <div class="card-body skeleton">
+                  <div class="item-group">
+                    <label class="item-label">Alert Name</label>
+                    <h6 class="item-value"><span class="skeleton-text sm wd-150 mg-t-7"></span></h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Tracked Assets</label>
+                    <h6 class="item-value"><div class="skeleton-text sm wd-30 mg-t-7"></div></h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Geo</label>
+                    <h6 class="item-value"><div class="skeleton-text sm wd-150 mg-t-7"></div></h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Frequency</label>
+                    <h6 class="item-value"><div class="skeleton-text sm wd-60 mg-t-7"></div></h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Last Sent On</label>
+                    <h6 class="item-value"><div class="skeleton-text sm wd-100 mg-t-7"></div></h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Status</label>
+                    <h6 class="item-value"><div class="skeleton-text sm wd-50 mg-t-7"></div></h6>
+                  </div><!-- item-group -->
+                </div><!-- card-body -->
+                <div class="card-body skeleton-content">
+                  <div class="item-group">
+                    <label class="item-label">Alert Name</label>
+                    <h6 class="item-value">Scottsdale Summary</h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Tracked Assets</label>
+                    <h6 class="item-value">34</h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Geo</label>
+                    <h6 class="item-value">South Scottsdale, North Scottsdale</h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Frequency</label>
+                    <h6 class="item-value">Weekly</h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Last Sent On</label>
+                    <h6 class="item-value">Nov 07, 2020 10:00am</h6>
+                  </div><!-- item-group -->
+                  <div class="item-group">
+                    <label class="item-label">Status</label>
+                    <h6 class="item-value"><span class="alert-status active">Active</span></h6>
+                  </div><!-- item-group -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-8 col-xl-9 mg-t-20 mg-lg-t-0">
+              <div class="card card-comprop">
+                <div class="card-header">
+                  <h6 class="card-title">Alert Log</h6>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <table id="tableAlertLog" class="table table-alpha table-compete mg-b-0-f">
+                    <thead>
+                      <tr>
+                        <th class="wd-30p">ID</th>
+                        <th class="wd-70p">Sent On</th>
+                      </tr>
+                    </thead>
+                    <tbody class="skeleton">
+                      <tr>
+                        <td><div class="skeleton-text sm wd-100"></div></td>
+                        <td><div class="skeleton-text sm wd-150"></div></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-text sm wd-100"></div></td>
+                        <td><div class="skeleton-text sm wd-150"></div></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-text sm wd-100"></div></td>
+                        <td><div class="skeleton-text sm wd-150"></div></td>
+                      </tr>
+                      <tr>
+                        <td><div class="skeleton-text sm wd-100"></div></td>
+                        <td><div class="skeleton-text sm wd-150"></div></td>
+                      </tr>
+                    </tbody>
+                    <tbody class="skeleton-content">
+                      <tr>
+                        <td>#004</td>
+                        <td>Nov 07, 2020 6:00am</td>
+                      </tr>
+                      <tr>
+                        <td>#003</td>
+                        <td>Nov 01, 2020 6:00am</td>
+                      </tr>
+                      <tr>
+                        <td>#002</td>
+                        <td>Oct 24, 2020 6:00am</td>
+                      </tr>
+                      <tr>
+                        <td>#001</td>
+                        <td>Oct 18, 2020 6:00am</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-new-alert fade" id="modalEditAlert" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Edit Alert</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="form-group">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control" placeholder="Enter name" value="Scottsdale Summary">
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Frequency</label>
+              <select class="select2a wd-100p">
+                <option value="weekly" selected>Weekly</option>
+                <option value="monthly">Monthly</option>
+              </select>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Tracked Assets</label>
+              <div class="custom-control custom-radio">
+                <input type="radio" id="customRadio1" name="trackedassets" class="custom-control-input" value="1">
+                <label class="custom-control-label" for="customRadio1">Track all assets in a market(s)</label>
+              </div>
+              <div class="custom-control custom-radio">
+                <input type="radio" id="customRadio2" name="trackedassets" class="custom-control-input" value="2" checked>
+                <label class="custom-control-label" for="customRadio2">Track all assets in a submarket(s)</label>
+              </div>
+              <div id="trackedAssets2" class="pd-l-25 pd-b-5">
+                <select class="select2b wd-100p" multiple>
+                  <option value="a">Asset A</option>
+                  <option value="b">Asset B</option>
+                  <option value="c">Asset C</option>
+                  <option value="d">Asset D</option>
+                  <option value="sa" selected>Submarket A</option>
+                  <option value="sb" selected>Submarket B</option>
+                </select>
+              </div>
+              <div class="custom-control custom-radio">
+                <input type="radio" id="customRadio3" name="trackedassets" class="custom-control-input" value="3">
+                <label class="custom-control-label" for="customRadio3">Track custom set of assets</label>
+              </div>
+              <div id="trackedAssets3" class="pd-l-25 pd-b-5 d-none">
+                <select class="select3b wd-100p" multiple>
+                  <option value="a">Custom A</option>
+                  <option value="b">Custom B</option>
+                  <option value="c">Custom C</option>
+                  <option value="d">Custom D</option>
+                  <option value="e">Custom E</option>
+                  <option value="f">Custom F</option>
+                </select>
+              </div>
+            </div><!-- form-group -->
+            <div class="form-group mg-b-0">
+              <label class="form-label">Status</label>
+              <div class="custom-control custom-radio">
+                <input type="radio" id="customRadio4" name="alertstatus" class="custom-control-input" value="1" checked>
+                <label class="custom-control-label" for="customRadio4">Active</label>
+              </div>
+              <div class="alert-status-text">Union will continue to generate data for this alert and notify you.</div>
+              <div class="custom-control custom-radio">
+                <input type="radio" id="customRadio5" name="alertstatus" class="custom-control-input" value="2">
+                <label class="custom-control-label" for="customRadio5">Pause</label>
+              </div>
+              <div class="alert-status-text">Union will pause all activity including generating data for this alert.</div>
+            </div><!-- form-group -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Save Changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-delete-alert" id="modalDeleteAlert" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Delete Alert</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <p>Do you want to delete alert <strong>Scottsdale Summary</strong>?</p>
+            <p class="mg-b-0">Deleting an alert will remove all associated alert logs and data. If you want to retain this data, but stop receiving alert notifications, we
+recommend pausing the alert and not deleting it.</p>
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-danger" data-dismiss="modal">Confirm Delete</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.select2a').select2({
+          minimumResultsForSearch: Infinity,
+          width: '100%',
+          dropdownParent: $('#modalEditAlert')
+        });
+
+        $('.select2b').select2({
+          width: '100%',
+          dropdownParent: $('#modalEditAlert')
+        });
+
+        $('.select3b').select2({
+          width: '100%',
+          dropdownParent: $('#modalNewAlert')
+        });
+
+        $('input[name="trackedassets"]').on('change', function(e){
+          console.log('change');
+          var ta2 = ($(this).val() !== '2')? true : false;
+          var ta3 = ($(this).val() !== '3')? true : false;
+
+          $('#trackedAssets2').toggleClass('d-none', ta2);
+          $('#trackedAssets3').toggleClass('d-none', ta3);
+        });
+
+        $('#tableAlertLog tbody tr').on('click', function(e){
+          window.location.href = 'compete-alert-rent.html';
+        });
+
+      });
+    </script>
+  </body>
+</html>

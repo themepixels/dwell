@@ -1,0 +1,102 @@
+.footer {
+  background-color: #0B2151;
+  color: rgba(#fff, .6);
+
+  .container {
+    padding-top: 80px;
+    padding-bottom: 30px;
+
+    @include media-breakpoint-up(lg) {
+      padding-bottom: 140px;
+    }
+
+    @include media-breakpoint-up(xl) {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  img {
+    width: 80%;
+    @include media-breakpoint-up(lg) { width: auto; }
+  }
+
+  .row {
+    flex-direction: column;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    @include media-breakpoint-up(lg) {
+      flex-direction: row;
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    .col:first-child {
+      @include media-breakpoint-down(lg) {
+        order: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 20px;
+        border-top: 1px solid rgba(#fff, .3);
+        padding-left: 0;
+        padding-right: 0;
+      }
+    }
+
+    .col:not(:first-child) {
+      @include media-breakpoint-down(lg) {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+    }
+  }
+
+  .nav { flex-direction: column; }
+
+  .nav-link {
+    padding-left: 0;
+    padding-right: 0;
+    color: inherit;
+    font-size: 15px;
+
+    &:hover { color: #fff; }
+  }
+
+  .union-logo {
+    color: #fff;
+    width: 120px;
+  }
+}
+
+.footer-copy {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.footer-title {
+  font-size: $font-size-base;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.footer-light {
+  background-color: #F7F8FC;
+  color: $secondary;
+
+  .union-logo { color: $dark; }
+
+  .footer-title { color: $dark; }
+
+  .nav-link:hover {
+    color: $dark;
+  }
+
+  .row {
+    .col:first-child {
+      @include media-breakpoint-down(lg) { border-top-color: rgba($border-color, .6); }
+    }
+  }
+}

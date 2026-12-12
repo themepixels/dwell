@@ -1,0 +1,180 @@
+@import "variables";
+
+
+$text-dark: darken(#98a4c1, 40%);
+$bordercolor: #b4bcd2;
+
+.page-body {
+  color: darken(#98a4c1, 25%);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 15px;
+
+  .page {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .input-field {
+    border-bottom: 0;
+    line-height: inherit;
+  }
+
+  .num-bottom-center::after {
+    font-size: 14px;
+    top: calc(100% - 55px);
+  }
+
+  &.to-pdf {
+    width: 435pt;
+    font-size: 8.1pt;
+    font-family: 'sans-serif';
+    line-height: 1.25;
+    padding-left: 16pt;
+    color: #000;
+
+    .page {
+      padding: 0;
+      width: auto;
+      height: auto;
+      margin: 0;
+      height: 750px;
+    }
+
+    .page-header {
+      .input-field { font-size: inherit; }
+      img { width: 65px; }
+    }
+
+    .card-form .form-group {
+      label {
+        font-size: 5.5pt;
+        white-space: nowrap;
+      }
+
+      span { font-size: 6.8pt; }
+    }
+  }
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: darken(#98a4c1, 30%);
+
+  .input-field {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  img { width: 100px; }
+}
+
+.page-headline {
+  text-align: center;
+  margin-bottom: 20px;
+
+  h2 {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: $text-dark;
+  }
+
+  h6 {
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: .5px;
+    color: inherit;
+    margin-bottom: 15px;
+  }
+
+  p { margin-bottom: 0; }
+
+  .input-field {
+    font-weight: 500;
+    color: $text-dark;
+  }
+}
+
+.card-form {
+  border: 1px solid $bordercolor;
+  position: relative;
+
+  + .card-form { margin-top: -1px; }
+
+  .card-header {
+    padding: 10px 12px;
+    background-color: rgba(#98a4c1, .45);
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+    color: $text-dark;
+    border-bottom: 1px solid $bordercolor;
+
+    &.light { background-color: rgba(#98a4c1, .1); }
+  }
+
+  .row {
+    border-bottom: 1px solid $bordercolor;
+
+    &:last-child { border-bottom: 0; }
+
+    > .col + .col { border-left: 1px solid $bordercolor; }
+  }
+
+  .form-group {
+    margin-bottom: 0;
+    padding: 12px 12px 10px;
+    font-size: 13px;
+
+    label {
+      display: block;
+      margin-bottom: 1px;
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 600;
+      color: $text-dark;
+      line-height: 1.2;
+    }
+
+    span {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      outline: none;
+    }
+  }
+
+  .card-body {
+    padding: 15px;
+    font-size: 14px;
+
+    h6 {
+      font-size: inherit;
+      font-weight: 500;
+      color: $text-dark;
+      margin-bottom: 12px;
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+  }
+
+  .disclaimer {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+
+    strong {
+      font-weight: 500;
+      padding: 0 5px;
+      color: $text-dark;
+    }
+
+    svg { line-height: 1; }
+
+    .input-field { font-weight: inherit; }
+  }
+}

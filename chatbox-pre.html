@@ -1,0 +1,282 @@
+<div id="qcMinGroup" class="qc-min-group">
+  <a id="qcLink" href="" class="qc-link">
+    <i class="ri-question-answer-fill"></i>
+    <span class="unread-count">2</span>
+  </a>
+  <div data-id="1" class="qc-min-item blinking">
+    <div class="avatar online"><i>21</i></div>
+    <span class="unread-count">2</span>
+    <a href="" class="qc-close"></a>
+  </div>
+</div><!-- qc-min-group -->
+
+<div id="qcGroup" class="qc-group d-none">
+  <div id="qcItemGroup" class="d-flex align-items-end flex-row-reverse">
+    <div id="qcItemEmail" class="qc-item qc-item-email minimize">
+      <div class="qc-item-header">
+        <div class="media">
+          <div class="avatar bg-dark"><i>JB</i></div>
+          <div id="qcEmailHeader" class="media-body">
+            <h6 class="mg-b-0">Jessica Bauman</h6>
+          </div><!-- media-body -->
+          <a id="qcEmailClose" href="" class="qc-header-link qc-link-close"><i class="ri-close-fill"></i></a>
+        </div><!-- media -->
+      </div><!-- qc-item-header -->
+      <div class="qc-item-body">
+        <div class="qc-email-recipient">
+          <label>To:</label>
+          <input type="text" class="form-control" value="Alison Johnson (alison.johnson@gmail.com)">
+          <a href="">Cc</a>
+        </div><!-- qc-email-recipient -->
+        <div class="qc-email-recipient">
+          <label>From:</label>
+          <input type="text" class="form-control" value="Azul at Spectrum team (azul@mark-taylor.com)">
+        </div><!-- qc-email-recipient -->
+        <div class="qc-email-recipient">
+          <input type="text" class="form-control mg-x-0-f" placeholder="Subject">
+        </div><!-- qc-email-recipient -->
+        <div class="qc-email-toolbar">
+          <a href="" class="btn btn-icon"><i class="ri-font-size"></i></a>
+          <a href="" class="btn btn-icon"><i class="ri-bold"></i></a>
+          <a href="" class="btn btn-icon"><i class="ri-italic"></i></a>
+          <div>&nbsp;</div>
+          <a href="" class="btn btn-icon"><i class="ri-list-ordered"></i></a>
+          <a href="" class="btn btn-icon"><i class="ri-list-unordered"></i></a>
+          <div>&nbsp;</div>
+          <a href="" class="btn btn-icon disabled"><i class="ri-indent-decrease"></i></a>
+          <a href="" class="btn btn-icon disabled"><i class="ri-indent-increase"></i></a>
+          <div>&nbsp;</div>
+          <a href="" class="btn btn-icon"><i class="ri-link-m"></i></a>
+          <a href="" class="btn btn-icon disabled"><i class="ri-link-unlink-m"></i></a>
+          <div>&nbsp;</div>
+          <button id="aiCompose" class="btn btn-xs btn-white tx-13 mg-l-auto">AI Compose <i class="ri-sparkling-line tx-18 lh-1 ml-2"></i></button>
+        </div><!-- qc-email-toolbar -->
+        <div class="qc-email-body">
+          <textarea class="form-control"></textarea>
+        </div><!-- qc-email-body -->
+      </div><!-- qc-item-body -->
+      <div class="qc-item-footer">
+        <div class="dropdown dropup dropdown-select m-0">
+          <a href="" class="dropdown-link" data-toggle="dropdown"><span>Insert Template</span></a>
+          <div class="dropdown-menu dropdown-menu-template">
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input type="text" class="form-control" placeholder="Search">
+            </div><!-- form-search -->
+
+            <label class="dropdown-label">A</label>
+            <a href="" class="dropdown-item">Add People - Updated Lease Agreement</a>
+            <a href="" class="dropdown-item">Application Instructions</a>
+
+            <label class="dropdown-label">F</label>
+            <a href="" class="dropdown-item">Final Follow-up Email</a>
+            <a href="" class="dropdown-item">Follow-up Email to Phone Call</a>
+            <a href="" class="dropdown-item">Follow-up to In-Person Tour</a>
+            <a href="" class="dropdown-item">Follow-up to Virtual Tour</a>
+
+            <label class="dropdown-label">G</label>
+            <a href="" class="dropdown-item">Guarantor Agreement Sent</a>
+            <a href="" class="dropdown-item">Guided Virtual Tour Reminder</a>
+
+            <label class="dropdown-label">I</label>
+            <a href="" class="dropdown-item">In-Person Tour Cancellation Email</a>
+            <a href="" class="dropdown-item">In-Person Tour Reminder</a>
+
+            <label class="dropdown-label">P</label>
+            <a href="" class="dropdown-item">Price Quote Floor Plan</a>
+            <a href="" class="dropdown-item">Price Quote Unit Type</a>
+          </div><!-- dropdown-menu -->
+        </div><!-- dropdown -->
+
+        <a id="btnUpload" href="" class="btn btn-white btn-icon"><i class="ri-upload-2-line"></i></a>
+        <input id="fileUpload" type="file" class="d-none">
+        <a href="" class="btn btn-white btn-icon"><i class="ri-close-line"></i></a>
+
+        <button class="btn btn-white mg-l-auto">Preview</button>
+        <button class="btn btn-primary px-4">Send</button>
+      </div><!-- qc-item-footer -->
+      <div class="alert alert-primary alert-email-preview d-none">
+        <i class="ri-eye-fill"></i>
+        <span>You're previewing this email. This is how your recipient will see this email message.</span>
+      </div><!-- alert -->
+    </div><!-- qc-item -->
+  </div>
+</div><!-- qc-group -->
+
+<script>
+  $(document).ready(function() {
+    'use strict'
+
+    const qc = new PerfectScrollbar('.qc-panel-body ', {
+      suppressScrollX: true
+    });
+
+    // open chat panel
+    $('#qcLink').on('click', function(e){
+      e.preventDefault();
+      $('#qcPanel').removeClass('d-none');
+
+      setTimeout(function(){
+        $('#qcChatListSkeleton').addClass('d-none');
+        $('#qcCallList').removeClass('d-none');
+        qc.update();
+      }, 1000);
+    });
+
+    $('#availableChat').tooltip();
+
+    // close email panel
+    $('#qcEmailClose').on('click', function(e){
+      e.preventDefault();
+      $('.qc-item-email').addClass('d-none').removeClass('minimize');
+    });
+
+    // open email panel
+    $('.qc-min-item[data-id="1"]').on('click', function(e){
+      e.preventDefault();
+      $('.qc-item-email').removeClass('d-none');
+    });
+
+    // minimize panel
+    $('#qcEmailHeader').on('click', function(e){
+      $('.qc-item-email').toggleClass('minimize');
+    });
+
+
+    // open chat
+    $('.qc-list-item').on('click', function(e){
+      e.preventDefault();
+
+      if($(this).hasClass('qc-list-call')) {
+        var ct = $(this).find('.list-item-header h6').text();
+        var av = $(this).find('.avatar span').text();
+
+        if($('#callLog').hasClass('d-none')) {
+          $('#callLog').removeClass('d-none');
+          $('#callLog .media-body h6').text(ct);
+          $('#callLog .qc-item-header .avatar span').text(av);
+        } else {
+          var an = $('#callLog').clone().appendTo('#qcItemGroup').removeAttr('id');
+          an.find('.media-body h6').text(ct);
+          an.find('.qc-item-header .avatar span').text(av);
+        }
+
+
+
+      } else {
+        var qc = $(this);
+        var did = qc.attr('data-id');
+
+        qc.removeClass('new').addClass('selected');
+        qc.siblings().removeClass('selected');
+
+        $.getJSON('../assets/data/chat.json', function(data) {
+          if(!$('.qc-item[data-id="'+did+'"]').length) {
+            var ci = $('#qcItemGroup .qc-item:first-child').clone().attr('data-id',did);
+            var ib = ci.find('.qc-item-body');
+            var dd = ci.find('.dropdown');
+
+            if(qc.hasClass('qc-join')) {
+              ci.addClass('qc-join');
+            }
+
+            dd.on('show.bs.dropdown', function(){
+              dd.closest('.qc-item').removeClass('minimize');
+            });
+
+            const qci = new PerfectScrollbar(ib[0], {
+              suppressScrollX: true,
+              wheelPropagation: true
+            });
+
+            $(ib).on('ps-scroll-y', function(){
+              qci.update();
+            });
+
+            if(qc.closest('#qcSmsList').length) {
+              ci.addClass('qc-item-sms');
+              ci.find('.qc-item-footer input').attr('placeholder', 'Write an SMS message');
+            }
+
+            if(typeof data[did].initial === 'undefined') {
+              ci.find('.qc-item-header .avatar').html('<i>'+data[did].id+'</i>');
+            } else {
+              ci.find('.qc-item-header .avatar').html('<span>'+data[did].initial+'</span>');
+            }
+
+            ci.find('.qc-item-header .avatar').attr('class', qc.find('.avatar').attr('class'));
+            ci.find('.media-body > h6').text(data[did].name);
+            ci.find('.media-body span').text(data[did].page);
+
+            $.each(data[did].chat, function(i,v){
+              var ms = ci.find('ul li:first-child').clone().appendTo(ci.find('ul'));
+
+              if(v.you === 'yes') {
+                ms.find('.avatar').addClass('bg-dark').html('<span>m</span>');
+                ms.addClass('you');
+              } else {
+                ms.find('.avatar').html(ci.find('.qc-item-header .avatar').html());
+                ms.find('.avatar').attr('class', ci.find('.qc-item-header .avatar').attr('class'));
+              }
+
+              ms.find('p').text(v.msg);
+              ms.find('small').text(v.time);
+            });
+
+            var qcl = $('#qcItemGroup .qc-item').length;
+            if(qcl > 3) {
+              var qcm = $('#qcItemGroup .qc-item:nth-child(2)');
+              var avatar = qcm.find('.qc-item-header .avatar');
+              var mi = '<div data-id="'+qcm.attr('data-id')+'" class="qc-min-item">'+avatar.prop('outerHTML')+'<a href="" class="qc-close"></a></div>';
+
+              $(mi).appendTo('#qcMinGroup');
+              qcm.remove();
+            }
+
+            ci.appendTo('#qcItemGroup');
+          }
+
+          // remove minimized chat avatar
+          $('#qcMinGroup').find('.qc-min-item[data-id="'+did+'"]').remove();
+        });
+      }
+    });
+
+    $('#qcItemGroup').on('click', '.qc-item-header', function(e){
+      if($(e.target).closest('.qc-header-link').length === 0) {
+        $(this).closest('.qc-item').toggleClass('minimize');
+      }
+    });
+
+    // join chat
+    $('#qcItemGroup').on('click', '.btn-join', function(e){
+      $(this).closest('.qc-item').removeClass('qc-join');
+    });
+
+    // close chat
+    $('#qcItemGroup').on('click', '.qc-link-close', function(e){
+      e.preventDefault();
+      var id = $(this).attr('data-id');
+
+      $('#qcMinGroup').find('.qc-min-item[data-id="'+id+'"]').remove();
+      $(this).closest('.qc-item').remove();
+    });
+
+    // open chat window from minimized thumb
+    $('#qcMinGroup').on('click', '.qc-min-item', function(e){
+      e.preventDefault();
+
+      if($(e.target).closest('.qc-close').length) {
+        $(this).remove();
+
+      } else {
+
+        var id = $(this).attr('data-id');
+        var qc = $('.qc-panel-body').find('.qc-list-item[data-id="'+id+'"');
+
+        qc.trigger('click');
+      }
+    });
+    
+  });
+</script>

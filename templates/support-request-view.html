@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+    <link href="../lib/quill/quill.core.css" rel="stylesheet">
+    <link href="../lib/quill/quill.snow.css" rel="stylesheet">
+    <link href="../lib/quill/quill.bubble.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-calls">
+      <div class="content-header mg-b-30">
+        <nav class="nav nav-tab-calls mg-r-auto">
+          <a href="support-request.html" class="nav-link active">Support Requests</a>
+          <a href="feature-request.html" class="nav-link">Feature Requests</a>
+        </nav>
+      </div><!-- content-header -->
+      <div class="container-fluid">
+        <h4 class="mg-b-25"><span class="tx-semibold text-dark ">Union Help Center</span> <span class="tx-normal text-secondary">(6)</span></h4>
+        <div class="rv-panel">
+          <div id="rvSidebar" class="rv-sidebar">
+            <div class="mg-b-20">
+              <label class="text-secondary mg-b-5">Requester:</label>
+              <div class="d-flex align-items-center">
+                <div class="avatar avatar-xxs mg-r-5"><span class="avatar-initial">tc</span></div>
+                <span>Testo Cresto</span>
+              </div>
+            </div>
+            <div class="mg-b-20">
+              <label class="text-secondary mg-b-5">Status:</label>
+              <div>In Progress</div>
+            </div>
+            <div class="mg-b-20">
+              <label class="text-secondary mg-b-5">Priority:</label>
+              <div id="dropdownPriority" class="dropdown dropdown-priority">
+                <a href="" class="dropdown-link tx-14-f" data-toggle="dropdown"><span class="sort medium">Medium</span></a>
+                <div class="dropdown-menu">
+                  <a href="" class="dm-priority veryhigh">Very High</a>
+                  <a href="" class="dm-priority high">High</a>
+                  <a href="" class="dm-priority medium">Medium</a>
+                  <a href="" class="dm-priority low">Low</a>
+                  <a href="" class="dm-priority verylow">Vey Low</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div>
+            <div class="mg-b-20">
+              <label class="text-secondary mg-b-5">Request Type:</label>
+              <div>Support Request</div>
+            </div>
+            <div class="mg-b-20">
+              <label class="text-secondary mg-b-5">Submitted:</label>
+              <div>Nov 07, 2022 6:13 PM</div>
+            </div>
+            <div class="mg-b-20">
+              <label class="text-secondary mb-2">Participants:</label>
+              <div class="participant-list mg-b-8">
+                <div class="media align-items-center">
+                  <div class="avatar avatar-xxxs mg-r-5"><img src="../assets/img/img1.png" alt=""></div>
+                  <span class="media-body">John Doe</span>
+                </div>
+                <div class="media align-items-center">
+                  <div class="avatar avatar-xxxs bg-primary mg-r-5"><span>s</span></div>
+                  <span class="media-body">Samantha Smith</span>
+                  <a href="#modalConfirmDelete" data-toggle="modal" class="remove">&times;</a>
+                </div>
+              </div>
+
+              <div id="invitePeople" class="d-none">
+                <div class="droplist">
+                  <input class="form-control" placeholder="Invite people" />
+                  <div class="droplist-menu">
+                    <div class="droplist-item">
+                      <div class="avatar avatar-initial bg-dark"><span>j</span></div>
+                      <span class="name">George</span>
+                    </div><!-- droplist-item -->
+                    <div class="droplist-item">
+                      <div class="avatar avatar-initial bg-success"><span>s</span></div>
+                      <span class="name">Shendi</span>
+                    </div><!-- droplist-item -->
+                    <div class="droplist-item">
+                      <div class="avatar avatar-initial bg-primary"><span>d</span></div>
+                      <span class="name">Dustin</span>
+                    </div><!-- droplist-item -->
+                    <div class="droplist-item">
+                      <div class="avatar avatar-initial bg-indigo"><span>c</span></div>
+                      <span class="name">Chao</span>
+                    </div><!-- droplist-item -->
+                  </div><!-- droplist-menu -->
+                </div>
+                <div class="d-flex mt-2">
+                  <button class="btn btn-sm btn-primary mr-1">Add Person</button>
+                  <button id="inviteCancel" class="btn btn-sm btn-white">Cancel</button>
+                </div>
+              </div>
+              <a id="addParticipant" href="" class="tx-14 tx-medium">&plus; Add Participant</a>
+
+              <div class="mb-5"></div>
+            </div>
+          </div><!-- rv-sidebar -->
+          <div class="rv-body">
+            <div class="rvb-header">
+              <a id="rvSidebarMenu" href="" class="rv-menu"><i class="ri-arrow-left-line"></i></a>
+              <span class="badge">USR-27</span>
+              <h6>Locked out of account</h6>
+              <a href="support-request.html" class="close"><i class="ri-close-fill"></i></a>
+            </div>
+            <div id="rvbBody" class="rvb-body position-relative">
+              <div>From: Testo Cresto <span class="text-secondary">&lt;testo@customer.com&gt;</span></div>
+              <div>Date: Mon, Oct 13, 2022 at 3:38 PM</div>
+              <div>Subject: Re:Locked out of Union</div>
+              <div>To: Michael Daughtry <span class="text-secondary">&lt;mike@gounion.com&gt;</span></div>
+              <br>
+              <p>Hi Mike, I am locked out of Union</p>
+              <p>-Testo</p>
+              <hr>
+              <div class="mb-5">
+                <label class="d-block tx-13 text-secondary">Attachment:</label>
+                <div class="attachment-group">
+                  <div class="attachment-item">
+                    <div class="attachment-icon"><i class="ri-file-zip-line"></i></div>
+                    <div class="attachment-body">
+                      <h6><a href="#">Documents.zip</a></h6>
+                      <span>812 KB</span>
+                    </div>
+                  </div><!-- attachment-item -->
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-8">
+                  <label class="d-block tx-13 text-secondary mb-3">Comments:</label>
+                  <div class="media mb-3">
+                    <div class="avatar bg-dark mr-3"><span class="avatar-initial">EL</span></div>
+                    <div class="media-body">
+                      <input id="addComment" type="text" class="form-control" placeholder="Add a comment">
+                      <div class="sr-comment d-none">
+                        <div id="editorComment"></div>
+                        <div class="d-flex mt-2">
+                          <button class="btn btn-primary mr-1">Save</button>
+                          <button id="commentCancel" class="btn btn-white">Cancel</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- media -->
+
+                  <div class="comment-list">
+                    <div class="media">
+                      <div class="avatar bg-dark mr-3"><span class="avatar-initial">EL</span></div>
+                      <div class="media-body">
+                        <p class="text-secondary mb-2">Ethan L Sep 10, 2023 at 6:18 PM</p>
+                        <p class="mb-0">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.</p>
+                      </div>
+                    </div><!-- media -->
+                    <div class="media mt-3">
+                      <div class="avatar bg-primary mr-3"><span class="avatar-initial">JT</span></div>
+                      <div class="media-body">
+                        <p class="text-secondary mb-2">Jake T Sep 9, 2023 at 10:20 AM</p>
+                        <p class="mb-0">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. </p>
+                      </div>
+                    </div><!-- media -->
+                  </div><!-- comment-lsit -->
+                </div><!-- col -->
+              </div><!-- row -->
+            </div><!-- rvb-body -->
+          </div><!-- rv-body -->
+        </div><!-- rv-panel -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-confirmation" id="modalConfirmDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title" id="leaveModalLabel">Confirm Delete</h5>
+            <p class="modal-text">You are about to delete this participany <strong>Samantha Smith</strong>.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-danger" data-dismiss="modal">Continue delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/quill/quill.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use strict'
+
+      const psSidebar = new PerfectScrollbar('#rvSidebar', {
+        suppressScrollX: true
+      });
+
+      const psBody = new PerfectScrollbar('#rvbBody', {
+        suppressScrollX: true
+      });
+
+      $('#rvSidebarMenu').on('click', function(e){
+        e.preventDefault();
+        $('.rv-panel').toggleClass('show');
+      });
+
+      $('#addParticipant').on('click', function(e){
+        e.preventDefault();
+        $(this).addClass('d-none');
+        $('#invitePeople').removeClass('d-none');
+      });
+
+      $('.droplist .form-control').on('focusin focusout', function(e){
+        $(this).closest('.droplist').toggleClass('show');
+      });
+
+      $('#inviteCancel').on('click', function(){
+        $(this).closest('#invitePeople').addClass('d-none');
+        $('#addParticipant').removeClass('d-none');
+      });
+
+      var quill2 = new Quill('#editorComment', {
+        modules: {
+          toolbar: [
+            ['bold', 'italic'],
+            ['link', 'blockquote', 'code-block', 'image'],
+            [{ list: 'ordered' }, { list: 'bullet' }]
+          ]
+        },
+        placeholder: 'Write some comment...',
+        theme: 'snow'
+      });
+
+      $('#addComment').on('focusin', function(){
+        $(this).addClass('d-none');
+        $(this).siblings('.sr-comment').removeClass('d-none');
+
+        psBody.update();
+      });
+
+      $('#commentCancel').on('click', function(e){
+        e.preventDefault();
+        $(this).closest('.media-body').find('#addComment').removeClass('d-none');
+        $(this).closest('.sr-comment').addClass('d-none');
+
+        psBody.update();
+      });
+
+      $('.dm-priority').on('click', function(e){
+        e.preventDefault();
+        $(this).addClass('selected').siblings().removeClass('selected');
+
+        var text = $(this).text();
+        var className = $(this).attr('class').split(' ');
+        var label = $(this).closest('.dropdown').find('.dropdown-link span');
+
+        if(text != 'All Priority') {
+          label.attr('class', 'sort ' + className[1]);
+          label.text(text);
+
+          $('#requestItems tr').each(function(e) {
+            var isShow = $(this).find('.' + className[1]).length;
+            if(isShow) $(this).removeClass('d-none');
+            else $(this).addClass('d-none');
+          });
+
+        } else {
+          $('#requestItems tr').removeClass('d-none');
+
+          label.attr('class', 'sort all');
+          label.text('All Priority');
+        }
+      });
+    </script>
+  </body>
+</html>

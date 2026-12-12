@@ -1,0 +1,256 @@
+.page-usd {
+  .nav-line {
+    .nav-link {
+      color: rgba($dark, .65);
+      //text-transform: uppercase;
+
+      &:hover,
+      &:focus { color: $dark; }
+
+      &.active {
+        color: $dark;
+
+        &::before { border-color: $dark; }
+      }
+    }
+
+
+    &.flex-column {
+      .nav-link {
+        color: rgba($dark, .5);
+
+        &:hover,
+        &:focus { color: $dark; }
+      }
+    }
+  }
+
+  .calendar-month-group .month-item.checked {
+    &::before {
+      background-color: #001129;
+    }
+
+    .month-tick {
+      border-color: #001129;
+      background-color: lighten(#001129, 85%);
+      color: lighten(#001129, 30%);
+    }
+  }
+
+  .card-pager { height: 36px; }
+}
+
+.card-report {
+  //border-radius: 6px;
+  box-shadow: $shadow-base;
+
+  //.btn { border-radius: 6px; }
+}
+
+.icon-report {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  //border-radius: 8px;
+  font-size: 24px;
+
+  &.ir-danger {
+    background-color: rgba($danger, .2);
+    color: $danger;
+  }
+
+  &.ir-success {
+    background-color: rgba($success, .2);
+    color: $success;
+  }
+
+  &.ir-primary {
+    background-color: rgba($blue, .2);
+    color: $blue;
+  }
+}
+
+.card-refund-method {
+  //border-radius: 8px;
+  border-width: 2px;
+  border-color: $blue;
+  background-color: rgba($blue, .05);
+
+  .card-body {
+    display: flex;
+    align-items: center;
+  }
+
+  .badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 8px;
+    //border-radius: 4px;
+    border-width: 0;
+  }
+
+  .badge-success {
+    background-color: rgba($success, .2);
+    color: $success;
+  }
+
+  .badge-primary {
+    background-color: rgba($blue, .2);
+    color: $blue;
+  }
+}
+
+.card-ach {
+  //border-radius: 6px;
+  width: 50%;
+
+  .card-body {
+    padding: 25px;
+  }
+
+  .form-group { margin-bottom: 20px; }
+}
+
+.ach-info {
+  padding: 20px;
+  background-color: $gray-100;
+}
+
+.payment-history-item {
+  display: flex;
+  align-items: center;
+  grid-gap: 10px;
+  padding: 20px;
+  border-left: 2px solid transparent;
+
+  i {
+    font-size: 24px;
+    line-height: 1;
+  }
+
+  + .payment-history-item { margin-top: 5px; }
+
+  &.completed {
+    border-left-color: $success;
+    background-color: rgba($success, .1);
+
+    i { color: $success; }
+    div:last-child { color: $success; }
+  }
+
+  &.upcoming {
+    border-left-color: $blue;
+    background-color: rgba($blue, .1);
+
+    i { color: $blue; }
+    div:last-child { color: $blue; }
+  }
+}
+
+.refund-icon-group {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    height: 3px;
+    top: 14px;
+  }
+
+  &::before { background-color: $gray-300; }
+
+  &::after {
+    background-color: $blue;
+    width: 0;
+  }
+
+  &.step-1::after { width: 31.5%; }
+  &.step-2::after { width: 62.5%; }
+  &.step-3::after { width: 94.5%; }
+
+  &.no-step {
+    &::before,
+    &::after { display: none; }
+  }
+}
+
+.refund-icon-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  > div {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    border: 1px solid $gray-500;
+    margin-bottom: 5px;
+    background-color: #fff;
+    position: relative;
+    z-index: 10;
+  }
+
+  span {
+    font-size: 13px;
+    min-width: 80px;
+    display: inline-block;
+    text-align: center;
+  }
+
+  &.active > div {
+    background-color: $blue;
+    border-width: 0;
+    color: #fff;
+  }
+}
+
+.card-refund-status {
+  background-color: rgba($blue, .1);
+  border-color: rgba($blue, .8);
+
+  &.crs-warning {
+    background-color: rgba($warning, .1);
+    border-color: rgba($warning, .8);
+  }
+
+  &.crs-success {
+    background-color: rgba($success, .1);
+    border-color: rgba($success, .8);
+  }
+}
+
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+
+  &.icon-circle-primary {
+    background-color: $blue;
+    color: #fff;
+  }
+
+  &.icon-circle-warning {
+    background-color: $warning;
+    color: #fff;
+  }
+
+  &.icon-circle-success {
+    background-color: $success;
+    color: #fff;
+  }
+}

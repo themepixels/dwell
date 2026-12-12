@@ -1,0 +1,75 @@
+/* ###### Background  ###### */
+
+.bg-transparent { background-color: transparent; }
+
+.bg-gray-100 { background-color: $gray-100; }
+.bg-gray-200 { background-color: $gray-200; }
+.bg-gray-300 { background-color: $gray-300; }
+.bg-gray-400 { background-color: $gray-400; }
+.bg-gray-500 { background-color: $gray-500; }
+.bg-gray-600 { background-color: $gray-600; }
+.bg-gray-700 { background-color: $gray-700; }
+.bg-gray-800 { background-color: $gray-800; }
+.bg-gray-900 { background-color: $gray-900; }
+
+.bg-white-1 { background-color: rgba(#fff, .1); }
+.bg-white-2 { background-color: rgba(#fff, .2); }
+.bg-white-3 { background-color: rgba(#fff, .3); }
+.bg-white-4 { background-color: rgba(#fff, .4); }
+.bg-white-5 { background-color: rgba(#fff, .5); }
+.bg-white-6 { background-color: rgba(#fff, .6); }
+.bg-white-7 { background-color: rgba(#fff, .7); }
+.bg-white-8 { background-color: rgba(#fff, .8); }
+.bg-white-9 { background-color: rgba(#fff, .9); }
+
+.bg-black-1 { background-color: rgba(#000, .1); }
+.bg-black-2 { background-color: rgba(#000, .2); }
+.bg-black-3 { background-color: rgba(#000, .3); }
+.bg-black-4 { background-color: rgba(#000, .4); }
+.bg-black-5 { background-color: rgba(#000, .5); }
+.bg-black-6 { background-color: rgba(#000, .6); }
+.bg-black-7 { background-color: rgba(#000, .7); }
+.bg-black-8 { background-color: rgba(#000, .8); }
+.bg-black-9 { background-color: rgba(#000, .9); }
+
+.bg-gray-1 { background-color: rgba($gray-900, .1); }
+.bg-gray-2 { background-color: rgba($gray-900, .2); }
+.bg-gray-3 { background-color: rgba($gray-900, .3); }
+.bg-gray-4 { background-color: rgba($gray-900, .4); }
+.bg-gray-5 { background-color: rgba($gray-900, .5); }
+.bg-gray-6 { background-color: rgba($gray-900, .6); }
+.bg-gray-7 { background-color: rgba($gray-900, .7); }
+.bg-gray-8 { background-color: rgba($gray-900, .8); }
+.bg-gray-9 { background-color: rgba($gray-900, .9); }
+
+// Light theme background colors
+.bg-primary-light { background-color: rgba($blue, .15); }
+.bg-success-light { background-color: rgba($green, .18); }
+.bg-warning-light { background-color: rgba($orange, .18); }
+.bg-pink-light { background-color: rgba($pink, .18); }
+.bg-indigo-light { background-color: rgba($indigo, .18); }
+.bg-gray-light { background-color: #c1c8de !important; }
+.bg-gray-lighter { background-color: lighten(#c1c8de, 5%); }
+
+.bg-success-lighter { background-color: rgba($green, .1); }
+
+// Extra background colors
+.bg-indigo { background-color: $indigo !important; }
+.bg-purple { background-color: $purple !important; }
+.bg-pink { background-color: $pink !important; }
+.bg-orange { background-color: $orange !important; }
+.bg-teal { background-color: $teal !important; }
+
+// Other colors
+.bg-blue-100 { background-color: #e0f2fe; }
+.bg-pink-100 { background-color: #fce7f3; }
+.bg-amber-100 { background-color: #fef3c7; }
+.bg-violet-100 { background-color: #ede9fe; }
+.bg-teal-100 { background-color: #ccfbf1; }
+.bg-green-100 { background-color: #dcfce7; }
+.bg-lime-100 { background-color: #ecfccb; }
+.bg-red-100 { background-color: #fee2e2; }
+
+// Brand colors
+.bg-emerson { background-color: #9f6850; }
+.bg-mt { background-color: #ff8d6b; }

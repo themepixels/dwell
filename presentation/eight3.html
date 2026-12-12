@@ -1,0 +1,3294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-create-plan mt-pitch" data-step="1">
+
+    <div class="content">
+      <div class="container-fluid position-relative p-3">
+        <div class="d-flex">
+          <div class="content-navbar content-navbar-pipeline shadow-sharp mr-2">
+            <div class="h-100 d-flex align-items-center justify-content-center wd-300">
+              <h6 class="mb-0">Welcome Travis, have a great Friday!</h6>
+            </div>
+          </div>
+          <div class="content-navbar content-navbar-pipeline shadow-sharp flex-fill">
+            <div class="d-flex align-items-center mg-l-5 mr-auto">
+              <span class="mr-2">Filter:</span>
+              <div id="propFilter" class="dropdown dropdown-select">
+                <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">
+                  <span class="mn-wd-120">Union Commons</span>
+                </a>
+                <div class="dropdown-menu">
+                  <label class="dropdown-label">Filter Tasks</label>
+                  <a href="" class="dropdown-item">All Properties</a>
+                  <a href="" class="dropdown-item">Union Quarters</a>
+                  <a href="" class="dropdown-item disabled">Union Commons</a>
+                  <a href="" class="dropdown-item">Union Residences</a>
+                  <label class="dropdown-label">Owner</label>
+                  <a href="" class="dropdown-item di-owner">Travis Espetia</a>
+                  <a href="" class="dropdown-item di-owner">Dyana Gomez</a>
+                  <a href="" class="dropdown-item di-owner">Triana Silva</a>
+                  <a href="" class="dropdown-item di-owner">Michelle Wheeler</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+              <div id="checkUnassignedTasks" class="custom-control custom-checkbox ml-3">
+                <input type="checkbox" class="custom-control-input" id="customCheck1" checked>
+                <label class="custom-control-label" for="customCheck1">Display only unassigned tasks</label>
+              </div>
+            </div>
+
+            <nav class="nav nav-group mg-r-10">
+              <a href="#modalAgentAvailability" data-toggle="modal" class="nav-link mn-wd-0-f pd-x-10-f wd-40">
+                <i class="ri-user-settings-fill tx-18"></i>
+              </a>
+            </nav>
+
+            <div id="navRightOne" class="navbar-right">
+              <div class="form-search">
+                <i data-feather="search"></i>
+                <input type="text" class="form-control" placeholder="Search">
+              </div><!-- form-search -->
+              <a href="#modalNewTask" data-toggle="modal" class="btn btn-primary btn-new-task mg-l-10"><i class="ri-add-circle-fill"></i> Task</a>
+              <a href="#modalBulkReassign" data-toggle="modal" class="btn btn-primary btn-bulk-reassign mg-l-10 d-none"><i class="ri-edit-2-fill mg-r-5"></i> Bulk Reassign</a>
+            </div>
+          </div><!-- content-navbar -->
+        </div>
+
+        <div class="planner-group">
+          <div class="card card-planner wd-320">
+            <div class="card-header">
+              <div class="planner-pager">
+                <div class="pager-header">
+                  <a href=""><i class="ri-arrow-left-s-line"></i></a>
+                  <span>Fri</span>
+                  <a href=""><i class="ri-arrow-right-s-line"></i></a>
+                </div>
+                <div class="pager-body">7</div>
+              </div>
+              <div class="planner-header">
+                <label>Daily Plan</label>
+                <h5 class="mb-0">Travis Espetia <span>Union Commons</span></h5>
+              </div>
+            </div><!-- card-header -->
+            <div class="card-subheader">
+              <a href="" class="btn btn-block btn-white btn-xs">&plus;</a>
+            </div><!-- card-subheader -->
+            <div class="card-body">
+              <div class="planner-closed-item">
+                <span>Office Closed</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>9 AM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>10 AM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>11 AM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>12 PM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>1 PM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>2 PM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>3 PM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>4 PM</span>
+              </div>
+              <div class="planner-schedule-item">
+                <span>5 PM</span>
+              </div>
+              <div class="planner-closed-item">
+                <span>Office Closed</span>
+              </div>
+
+              <div class="planner-schedule">
+                <div class="property-plan-group" data-property="san-capella">
+                  <div class="property-block">
+                    <span>Union Quarters</span>
+                  </div>
+                  <div class="property-task">
+                    <div class="property-task-item" data-status="pending">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div>
+                        <div>
+                          <span>TASK</span>
+                          <span>Drop off keys unit #2241</span>
+                        </div>
+                      </div>
+                      <a href="" class="card-plus card-minus"><i class="ri-subtract-line"></i></a>
+                    </div>
+                    <div class="property-task-item">
+                      <i class="ri-map-pin-time-fill"></i>
+                      <div>
+                        <div>
+                          <span>APPT</span>
+                          <span>John Jay</span>
+                        </div>
+                        <div>
+                          <span>WHEN</span>
+                          <span>9:30 AM - 11:30 PM</span>
+                        </div>
+                        <div>
+                          <span>WHERE</span>
+                          <span>Union Quarters - Leasing Office</span>
+                        </div>
+                      </div>
+                      <nav class="nav nav-task-action">
+                        <a href="" data-action="completed" data-toggle="tooltip" title="Mark completed"><i data-lucide="circle-check"></i></a>
+                        <a href="" data-action="canceled" data-toggle="tooltip" title="Mark canceled"><i data-lucide="circle-x"></i></a>
+                        <a href="" data-action="noshow" data-toggle="tooltip" title="Mark no show"><i data-lucide="circle-slash"></i></a>
+                      </nav>
+                    </div>
+                    <div class="property-task-item">
+                      <i class="ri-home-8-fill"></i>
+                      <div>
+                        <div>
+                          <span>TOUR</span>
+                          <span>Alex Hamilton</span>
+                        </div>
+                        <div>
+                          <span>WHEN</span>
+                          <span>11:30 AM - 12:30 PM</span>
+                        </div>
+                        <div>
+                          <span>WHERE</span>
+                          <span>Union Quarters #2113</span>
+                        </div>
+                      </div>
+                      <nav class="nav nav-task-action">
+                        <a href="" data-action="completed" data-toggle="tooltip" title="Mark completed"><i data-lucide="circle-check"></i></a>
+                        <a href="" data-action="canceled" data-toggle="tooltip" title="Mark canceled"><i data-lucide="circle-x"></i></a>
+                        <a href="" data-action="noshow" data-toggle="tooltip" title="Mark no show"><i data-lucide="circle-slash"></i></a>
+                      </nav>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="property-plan-group" data-property="san-sonoma">
+                  <div class="property-block">
+                    <span>Union Commons</span>
+                  </div>
+                  <div id="propertySanSonoma" class="property-task">
+                    <div class="property-task-item" data-status="pending">
+                      <i class="ri-checkbox-circle-fill"></i>
+                      <div>
+                        <div>
+                          <span>TASK</span>
+                          <span>Drop off keys unit #2241</span>
+                        </div>
+                      </div>
+                      <a href="" class="card-plus card-minus"><i class="ri-subtract-line"></i></a>
+                    </div>
+                    <div class="property-task-item">
+                      <i class="ri-home-8-fill"></i>
+                      <div>
+                        <div>
+                          <span>TOUR</span>
+                          <span>Tom Jefferson</span>
+                        </div>
+                        <div>
+                          <span>WHEN</span>
+                          <span>2:00 PM - 3:00 PM</span>
+                        </div>
+                        <div>
+                          <span>WHERE</span>
+                          <span>Union Commons #1109</span>
+                        </div>
+                      </div>
+                      <nav class="nav nav-task-action">
+                        <a href="" data-action="completed" data-toggle="tooltip" title="Mark completed"><i data-lucide="circle-check"></i></a>
+                        <a href="" data-action="canceled" data-toggle="tooltip" title="Mark canceled"><i data-lucide="circle-x"></i></a>
+                        <a href="" data-action="noshow" data-toggle="tooltip" title="Mark no show"><i data-lucide="circle-slash"></i></a>
+                      </nav>
+                    </div>
+                  </div>
+                </div>
+                <div id="taskTemplate" class="property-task-item d-none" data-status="pending" data-id="">
+                  <i class="ri-checkbox-circle-fill"></i>
+                  <div>
+                    <div>
+                      <span>TASK</span>
+                      <span class="task-name"></span>
+                    </div>
+                  </div>
+                  <a href="" class="card-plus card-minus"><i class="ri-subtract-line"></i></a>
+                </div>
+              </div>
+            </div><!-- card-body -->
+          </div><!-- card-planner -->
+
+          <div id="plannerList" class="planner-list">
+            <div id="pageCursor" class="presentation-cursor pc-planner d-none"><span></span></div>
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">General</h5>
+                  <div class="dropdown dropdown-plan-filter">
+                    <a href="" data-toggle="dropdown" class="tx-18 text-secondary">
+                      <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <label class="dropdown-title">Sort by...</label>
+                      <div class="pd-5">
+                        <a href="" class="dropdown-item active">Priority</a>
+                        <a href="" class="dropdown-item">Due date</a>
+                        <a href="" class="dropdown-item">Time to complete</a>
+                        <a href="" class="dropdown-item">Title</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-subheader">
+                <a href="" class="btn btn-block btn-outline btn-xs btn-add">&plus;</a>
+              </div><!-- card-subheader -->
+              <div id="planGeneral" data-group="plan" class="card-body p-2">
+                <div class="card card-plan" data-id="task1">
+                  <div class="card-header">
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Pest Control Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" id="planSlot3pm" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+
+                        <div class="d-flex border-top pd-t-10">
+                          <button id="btnAddDailyPlan" class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-6">Pest Control Inquiry</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#1126 Pest Control </span>
+                    </div>
+                    <p class="mb-0">Note - schedule pest control to come out on Tuesday 7/9</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task2">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Move In</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Move In</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-19">Move-in Terms</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#2032 MI documents</span>
+                    </div>
+                    <p class="mb-0"><i class="ri-file-pdf-2-line"></i> 2032_Swanson_Renters_Insurance.pdf</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task3">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Roommate Removal</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Roommate Removal</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-17">Roommate Removal</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#3115 Roommate removal - Ledwig</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Email manager to approve</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Send roommate addendum</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Send lease renewal</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task31">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Service Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Service Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-10">Service Inquiry</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#1024 Water bill issue</span>
+                    </div>
+                    <p class="mb-0">Note - Not sure how to handle. Resident's water charge is $170.55- upstairs neighbor is $32.73. Maintenance chcked the water header and found no issues...</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task32">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Roommate Removal</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Roommate Removal</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-17">Roommate Removal</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#2061 Roommate removal</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>POI Lauren</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Sign roommate addendum</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Sign lease</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Order decals for Union Quarters</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card-link-show">
+                  <a href="">Show Completed</a>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">NTVs</h5>
+                  <div class="dropdown dropdown-plan-filter">
+                    <a href="" data-toggle="dropdown" class="tx-18 text-secondary">
+                      <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <label class="dropdown-title">Sort by...</label>
+                      <div class="pd-5">
+                        <a href="" class="dropdown-item active">Priority</a>
+                        <a href="" class="dropdown-item">Due date</a>
+                        <a href="" class="dropdown-item">Time to complete</a>
+                        <a href="" class="dropdown-item">Title</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-subheader">
+                <a href="" class="btn btn-block btn-white btn-xs btn-add">&plus;</a>
+              </div><!-- card-subheader -->
+              <div data-group="plan" class="card-body p-2">
+                <div class="card card-plan" data-id="task4">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Rogers #2007 - 06/21/24</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Rogers #2007 - 06/21/24</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-3">NTV</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>NTV signed</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Lease break fee ticket sent to PFO</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Pre move-out inspection scheduled</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Add to Daily</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Email AMCO / MCO to add to ResMan</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task5">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Simons #1329 - 06/31/24</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Simons #1329 - 06/31/24</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-3">NTV</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>NTV signed</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Lease break fee ticket sent to PFO</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Pre move-out inspection scheduled</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Add to Daily</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Email AMCO / MCO to add to ResMan</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card-link-show">
+                  <a href="">Show Completed</a>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">Renewal Inquiry</h5>
+                  <div class="dropdown dropdown-plan-filter">
+                    <a href="" data-toggle="dropdown" class="tx-18 text-secondary">
+                      <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <label class="dropdown-title">Sort by...</label>
+                      <div class="pd-5">
+                        <a href="" class="dropdown-item active">Priority</a>
+                        <a href="" class="dropdown-item">Due date</a>
+                        <a href="" class="dropdown-item">Time to complete</a>
+                        <a href="" class="dropdown-item">Title</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-subheader">
+                <a href="" class="btn btn-block btn-white btn-xs btn-add">&plus;</a>
+              </div><!-- card-subheader -->
+              <div data-group="plan" class="card-body p-2">
+                <div class="card card-plan" data-id="task6">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Renewal Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Renewal Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-5">Renewal Inquiry</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#1028 Renewal Inquiry</span>
+                    </div>
+                    <p class="mb-0"><i class="ri-file-pdf-2-line"></i> #1028 Renewal Quote.pdf</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task7">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Renewal Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Renewal Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-5">Renewal Inquiry</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#3054 Renewal Offer</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task8">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Renewal Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Renewal Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-5">Renewal Inquiry</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#2017 6 month renewal request</span>
+                    </div>
+                    <p class="mb-0"><i class="ri-file-pdf-2-line"></i> #2017 Sellers Renewal Request.pdf</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task81">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Renewal Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Renewal Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-5">Renewal Inquiry</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#2095 Renewal Cancel</span>
+                    </div>
+                    <p class="mb-0">Note - Cancelled renewal</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card-link-show">
+                  <a href="">Show Completed</a>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">Renewal Confirm</h5>
+                  <div class="dropdown dropdown-plan-filter">
+                    <a href="" data-toggle="dropdown" class="tx-18 text-secondary">
+                      <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <label class="dropdown-title">Sort by...</label>
+                      <div class="pd-5">
+                        <a href="" class="dropdown-item active">Priority</a>
+                        <a href="" class="dropdown-item">Due date</a>
+                        <a href="" class="dropdown-item">Time to complete</a>
+                        <a href="" class="dropdown-item">Title</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-subheader">
+                <a href="" class="btn btn-block btn-white btn-xs btn-add">&plus;</a>
+              </div><!-- card-subheader -->
+              <div data-group="plan" class="card-body p-2">
+                <div class="card card-plan" data-id="task9">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Renewal Confirmed</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Renewal Confirmed</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-16">Renewal Confirmed</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#2025 MTM</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task91">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Renewal Confirmed</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Renewal Confirmed</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-16">Renewal Confirmed</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#1214 Countersign Renewal</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">Resident Inquiry</h5>
+                  <div class="dropdown dropdown-plan-filter">
+                    <a href="" data-toggle="dropdown" class="tx-18 text-secondary">
+                      <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <label class="dropdown-title">Sort by...</label>
+                      <div class="pd-5">
+                        <a href="" class="dropdown-item active">Priority</a>
+                        <a href="" class="dropdown-item">Due date</a>
+                        <a href="" class="dropdown-item">Time to complete</a>
+                        <a href="" class="dropdown-item">Title</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-subheader">
+                <a href="" class="btn btn-block btn-white btn-xs btn-add">&plus;</a>
+              </div><!-- card-subheader -->
+              <div data-group="plan" class="card-body p-2">
+                <div class="card card-plan" data-id="task10">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Resident Inquiry | NTV</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Resident Inquiry | NTV</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-1">Resident Inquiry</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#2091 Pre-Move Out Scheduled</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar"><span>EL</span></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task11">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Resident Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Resident Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-1">Resident Inquiry</label>
+                    <div class="mb-2">
+                      <div class="form-checkbox"></div>
+                      <span>#3029 Rent payment tracking</span>
+                    </div>
+                    <p class="mb-0">Note - Tracking number for rent payment</p>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task111">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Resident Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Resident Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#1124 James Trainor</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card-link-show">
+                  <a href="">Show Completed</a>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">Manager Items</h5>
+                  <div class="dropdown dropdown-plan-filter">
+                    <a href="" data-toggle="dropdown" class="tx-18 text-secondary">
+                      <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <label class="dropdown-title">Sort by...</label>
+                      <div class="pd-5">
+                        <a href="" class="dropdown-item active">Priority</a>
+                        <a href="" class="dropdown-item">Due date</a>
+                        <a href="" class="dropdown-item">Time to complete</a>
+                        <a href="" class="dropdown-item">Title</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-subheader">
+                <a href="" class="btn btn-block btn-white btn-xs btn-add">&plus;</a>
+              </div><!-- card-subheader -->
+              <div data-group="plan" class="card-body p-2">
+                <div class="card card-plan" data-id="task12">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Resident Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Resident Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-1">Resident Inquiry</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Union Residences pest control list</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#3064 A/C Credit</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card card-plan" data-id="task121">
+                  <div class="card-header">
+                    <span data-toggle="modal" data-target="#modalTaskDetails" class="task-title">Service Inquiry</span>
+                    <div class="dropdown ml-auto">
+                      <a href="" class="card-plus">
+                        <i class="ri-add-line"></i>
+                      </a>
+                      <div class="dropdown-schedule">
+                        <div class="property-task-item d-none" data-property="san-sonoma">
+                          <i class="ri-home-8-fill"></i>
+                          <div>
+                            <div>
+                              <span>TASK</span>
+                              <span>Service Inquiry</span>
+                            </div>
+                            <div>
+                              <span>WHERE</span>
+                              <span>Union Commons</span>
+                            </div>
+                            <div>
+                              <span>WHEN</span>
+                              <span class="when-content"></span>
+                            </div>
+                          </div>
+                        </div><!-- property-task-item -->
+                        <p class="dropdown-label pd-l-0-f mb-3">Choose slot</p>
+                        <div class="row row-xs mg-b-10">
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6">
+                            <a href="" class="plan-slot"><span>9:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>10:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:00 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>11:30 AM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>12:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>12:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>1:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>1:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot disabled"><span>2:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>3:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:00 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>4:30 PM</span></a>
+                          </div><!-- col-6 -->
+                          <div class="col-6 mg-t-10">
+                            <a href="" class="plan-slot"><span>5:00 PM</span></a>
+                          </div><!-- col-6 -->
+                        </div><!-- row -->
+                        <div class="d-flex border-top pd-t-10">
+                          <button class="btn btn-sm btn-primary justify-content-center flex-fill btn-slot-submit disabled">Add to Daily Plan</button>
+                          <button class="btn btn-sm btn-outline mg-l-8 btn-slot-cancel">Cancel</button>
+                        </div>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="card-plus card-minus d-none"><i class="ri-subtract-line"></i></a>
+                  </div><!-- card-header -->
+                  <div class="card-body">
+                    <label class="task-label task-10">Service Inquiry</label>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>#1024 water bill inquiry</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox flex-shrink-0"></div>
+                      <span>Order more manilla envelopes for Union Quarters and Union Commons</span>
+                    </div>
+                    <div>
+                      <div class="form-checkbox"></div>
+                      <span>Geico insurance claim for car accident</span>
+                    </div>
+                  </div><!-- card-body -->
+                  <div class="card-prefooter">
+                    <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+                    <div class="avatar avatar-plus"><i class="ri-add-line"></i></div>
+                    <span class="bg-danger-100 tx-sans mr-auto">
+                      <i class="ri-calendar-2-line"></i>
+                      <span>06/21</span>
+                    </span>
+                    <span><i class="ri-time-fill lh-1"></i> 30 Mins</span>
+                    <i data-lucide="signal-high"></i>
+                  </div><!-- card-prefooter -->
+                  <div class="card-footer">
+                    <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+                    <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+                  </div><!-- card-footer -->
+                </div><!-- card -->
+                <div class="card-link-show">
+                  <a href="">Show Completed</a>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+            <div class="card card-planner">
+              <div class="card-header d-block">
+                <div class="h-100 d-flex align-items-center px-1">
+                  <h5 class="flex-fill text-center mb-0">Teamboard</h5>
+                </div>
+              </div><!-- card-header -->
+              <div class="card-body d-block p-3">
+                <label class="teamboard-label mb-3">
+                  <span>Today</span>
+                  <span>66%</span>
+                </label>
+                <h6>Appointments</h6>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Dyana</div>
+                  <div class="line"></div>
+                  <div>2 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Michelle</div>
+                  <div class="line"></div>
+                  <div>1 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Travis</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 1</div>
+                </div>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Triana</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 0</div>
+                </div>
+
+                <hr class="op-0 my-2">
+
+                <h6>Tasks</h6>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Dyana</div>
+                  <div class="line"></div>
+                  <div>2 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Michelle</div>
+                  <div class="line"></div>
+                  <div>1 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Travis</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 1</div>
+                </div>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Triana</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 0</div>
+                </div>
+
+                <br>
+
+                <label class="teamboard-label my-3">
+                  <span>Yesterday</span>
+                  <span>80%</span>
+                </label>
+                <h6>Appointments</h6>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Dyana</div>
+                  <div class="line"></div>
+                  <div>2 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Michelle</div>
+                  <div class="line"></div>
+                  <div>1 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Travis</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 1</div>
+                </div>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Triana</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 0</div>
+                </div>
+
+                <hr class="op-0 my-2">
+
+                <h6>Tasks</h6>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Dyana</div>
+                  <div class="line"></div>
+                  <div>2 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Michelle</div>
+                  <div class="line"></div>
+                  <div>1 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Travis</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 1</div>
+                </div>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Triana</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 0</div>
+                </div>
+
+                <br>
+
+                <label class="teamboard-label my-3">
+                  <span>This Week</span>
+                  <span>87%</span>
+                </label>
+
+                <h6>Appointments</h6>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Dyana</div>
+                  <div class="line"></div>
+                  <div>2 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Michelle</div>
+                  <div class="line"></div>
+                  <div>1 <span>of</span> 2</div>
+                </div>
+                <div class="tb-item">
+                  <div></div>
+                  <div>Travis</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 1</div>
+                </div>
+                <div class="tb-item">
+                  <div class="checked"><i class="ri-check-line"></i></div>
+                  <div>Triana</div>
+                  <div class="line"></div>
+                  <div>0 <span>of</span> 0</div>
+                </div>
+              </div><!-- card-body -->
+            </div><!-- card-planner -->
+          </div><!-- planner-list -->
+        </div><!-- planner-group -->
+
+        <div id="popoverAddTask" class="popover-add-task">
+          <div class="mb-2">
+            <input class="form-control" name="taskname" placeholder="Enter a task name">
+          </div>
+          <div class="form-group-icon mb-2">
+            <i class="ri-calendar-line"></i>
+            <input id="taskDueDate" type="text" class="form-control" placeholder="Set due date">
+          </div>
+          <div class="dropdown dropdown-select mb-2">
+            <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">
+              <i class="ri-user-add-line"></i>
+              <span class="mn-wd-120">Assign</span>
+            </a>
+            <div class="dropdown-menu">
+              <label class="dropdown-label">Assign to:</label>
+              <a href="" class="dropdown-item">Travis Espetia</a>
+              <a href="" class="dropdown-item">Dayana Gomez</a>
+              <a href="" class="dropdown-item">Triana Silva</a>
+              <a href="" class="dropdown-item">Michelle Wheeler</a>
+            </div><!-- dropdown-menu -->
+          </div><!-- dropdown -->
+          <button id="btnAddTask" class="btn btn-primary btn-block">Add Task</button>
+        </div><!-- popover-add-task -->
+
+        <div class="create-plan-header">
+          <a href="#modalConfirmPlan" data-toggle="modal" class="btn btn-primary px-4">Submit Daily Plan</a>
+        </div>
+
+        <div id="popoverAddTask" class="popover-add-task">
+          <div class="mb-2">
+            <input class="form-control" name="taskname" placeholder="Enter a task name">
+          </div>
+          <div class="form-group-icon mb-2">
+            <i class="ri-calendar-line"></i>
+            <input id="taskDueDate" type="text" class="form-control" placeholder="Set due date">
+          </div>
+          <div class="dropdown dropdown-select mb-2">
+            <a href="#" data-toggle="dropdown" data-display="static" class="dropdown-link">
+              <i class="ri-user-add-line"></i>
+              <span class="mn-wd-120">Assign</span>
+            </a>
+            <div class="dropdown-menu">
+              <label class="dropdown-label">Assign to:</label>
+              <a href="" class="dropdown-item">Travis Espetia</a>
+              <a href="" class="dropdown-item">Dayana Gomez</a>
+              <a href="" class="dropdown-item">Triana Silva</a>
+              <a href="" class="dropdown-item">Michelle Wheeler</a>
+            </div><!-- dropdown-menu -->
+          </div><!-- dropdown -->
+          <button id="btnAddTask" class="btn btn-primary btn-block">Add Task</button>
+        </div><!-- popover-add-task -->
+
+        <div id="cloneCardPlan" class="card card-plan d-none">
+          <div class="card-header">
+            <span data-toggle="modal" data-target="#modalTaskDetails">&nbsp;</span>
+            <a href="" class="card-plus"><i class="ri-add-line"></i></a>
+          </div><!-- card-header -->
+          <div data-group="task" class="card-body">
+
+          </div>
+          <div class="card-prefooter">
+            <a href="#modalTaskDetails" class="link-view" data-toggle="modal">View</a>
+            <div class="avatar"><span>EL</span></div>
+            <span class="bg-danger-100 tx-sans mr-auto">
+              <i class="ri-calendar-2-line"></i>
+              <span class="due-date">06/28</span>
+            </span>
+            <span><i class="ri-time-fill lh-1"></i> Just now</span>
+            <i data-lucide="signal-high"></i>
+          </div><!-- card-prefooter -->
+          <div class="card-footer">
+            <button class="btn btn-xs btn-white"><i class="ri-phone-fill"></i> <span>Call</span></button>
+            <button class="btn btn-xs btn-white"><i class="ri-message-2-fill"></i> <span>SMS</span></button>
+            <button class="btn btn-xs btn-white"><i class="ri-mail-fill"></i> <span>Email</span></button>
+          </div><!-- card-footer -->
+        </div><!-- card -->
+
+        <div id="clonePlanTask" class="d-none">
+          <div class="form-checkbox"></div>
+          <span></span>
+        </div>
+
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+
+    <div class="modal fade" id="modalAgentAvailability" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header align-items-center justify-content-end">
+            <h6 class="tx-18 mb-0">Agent Availability</h6>
+            <input type="text" id="datePicker" value="June 12, 2024" class="date-agent-availability wd-150 ml-auto">
+            <button type="button" class="close ml-3 p-0 pr-3" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><i class="ri-close-line"></i></span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="d-flex align-items-center py-2">
+              <span class="flex-fill mr-4">Dyana Gomez</span>
+              <select class="custom-select wd-150">
+                <option value="">Choose one</option>
+                <option value="Working" selected>Working</option>
+                <option value="Out of Office">Out of Office</option>
+              </select>
+            </div>
+            <hr class="my-0">
+            <div class="d-flex align-items-center py-2">
+              <span class="flex-fill mr-4">Triana Silva</span>
+              <select class="custom-select wd-150">
+                <option value="">Choose one</option>
+                <option value="Working">Working</option>
+                <option value="Out of Office" selected>Out of Office</option>
+              </select>
+            </div>
+            <hr class="my-0">
+            <div class="d-flex align-items-center py-2">
+              <span class="flex-fill mr-4">Travis Espetia</span>
+              <select class="custom-select wd-150">
+                <option value="">Choose one</option>
+                <option value="Working" selected>Working</option>
+                <option value="Out of Office">Out of Office</option>
+              </select>
+            </div>
+            <hr class="my-0">
+            <div class="d-flex align-items-center py-2">
+              <span class="flex-fill mr-4">Michelle Wheeler</span>
+              <select class="custom-select wd-150">
+                <option value="">Choose one</option>
+                <option value="Working" selected>Working</option>
+                <option value="Out of Office">Out of Office</option>
+              </select>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary">Submit &amp; Continue</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalConfirmPlan" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h6 class="tx-18 mb-0">Confirm Daily Plan</h6>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true"><i class="ri-close-line"></i></span>
+            </button>
+          </div>
+          <div class="modal-body p-3">
+            <p class="mb-0 tx-16">Your daily plan looks good, submit it?</p>
+          </div><!-- modal-body -->
+          <div class="modal-footer border-top-0 pt-0">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button id="btnSubmitPlan" type="button" class="btn btn-primary"><i class="ri-check-line mr-2"></i> Yes, submit plan</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal" id="modalPlanSubmitted" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content">
+          <div class="modal-body p-4">
+            <div class="d-flex align-items-center">
+              <i class="ri-calendar-check-line tx-64 text-success"></i>
+              <div class="flex-fill ml-3">
+                <h5>Great Job!</h5>
+                <p class="mb-0">Redirecting you now</p>
+              </div>
+            </div>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div id="modalTaskDetails" class="modal modal-task-details" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <div class="ht-20 d-flex align-items-center mb-1">
+              <h5 class="mb-0">Gonzalez #1329 - 06/31/24</h5>
+              <button type="button" class="close ml-auto" data-dismiss="modal" aria-label="Close">
+                <i class="ri-close-line"></i>
+              </button>
+            </div>
+            <div class="position-relative tx-13">
+              <span class="text-secondary">Assignee:</span>
+              <span class="tx-medium text-dark">Travis L</span>
+            </div>
+
+            <hr class="op-0 mb-0">
+
+            <div class="d-flex mb-2">
+              <i class="ri-price-tag-line tx-18 mr-2"></i>
+              <div class="d-flex align-items-center flex-wrap">
+                <a href="" class="link-add-label">
+                  <i class="ri-add-line tx-16 lh-1"></i><span>Add Label</span>
+                </a>
+              </div>
+            </div>
+
+            <div id="taskLabelWrapper" class="form-select w-75 d-none">
+              <select id="taskLabel" class="custom-select">
+                <option value="">Choose label</option>
+                <option value="Resident Inquiry" data-color="task-1">Resident Inquiry</option>
+                <option value="Application Inquiry" data-color="task-2">Application Inquiry</option>
+                <option value="NTV" data-color="task-3">NTV</option>
+                <option value="Lease Inquiry" data-color="task-4">Lease Inquiry</option>
+                <option value="Renewal Inquiry" data-color="task-5">Renewal Inquiry</option>
+                <option value="Pest Control Inquiry" data-color="task-6">Pest Control Inquiry</option>
+                <option value="Vendor Inquiry" data-color="task-7">Vendor Inquiry</option>
+                <option value="Daily" data-color="task-8">Daily</option>
+                <option value="Clubhouse/Guest Suite Inquiry" data-color="task-9">Clubhouse/Guest Suite Inquiry</option>
+                <option value="Service Inquiry" data-color="task-10">Service Inquiry</option>
+                <option value="Fob/Decal" data-color="task-11">Fob/Decal</option>
+                <option value="Fire Extinguisher" data-color="task-12">Fire Extinguisher</option>
+                <option value="Management" data-color="task-13">Management</option>
+                <option value="Keys Turn In" data-color="task-14">Keys Turn In</option>
+                <option value="Renters Insurance" data-color="task-15">Renters Insurance</option>
+                <option value="Renewal Confirmed" data-color="task-16">Renewal Confirmed</option>
+                <option value="Roommate Removal" data-color="task-17">Roommate Removal</option>
+                <option value="Garage Add" data-color="task-18">Garage Add</option>
+                <option value="Move-in Terms" data-color="task-19">Move-in Terms</option>
+                <option value="Pre Move-in" data-color="task-20">Pre Move-in</option>
+                <option value="Business Center" data-color="task-21">Business Center</option>
+              </select>
+            </div>
+
+            <br>
+
+            <div class="row row-sm">
+              <div class="col-6">
+                <label class="form-label">Start Date</label>
+                <div class="form-group-icon">
+                  <i class="ri-calendar-line"></i>
+                  <input id="dateStart" type="text" class="form-control" placeholder="Set start date">
+                </div>
+              </div><!-- col -->
+              <div class="col-6">
+                <label class="form-label">Due Date</label>
+                <div class="form-group-icon">
+                  <i class="ri-calendar-line"></i>
+                  <input id="dateDue" type="text" class="form-control" placeholder="Set due date" value="July 10, 2024">
+                </div>
+              </div><!-- col -->
+              <div class="col-12 mg-t-20">
+                <label class="form-label">Description</label>
+                <textarea class="form-control" rows="2" placeholder="Type your description of the task here"></textarea>
+              </div><!-- col -->
+              <div class="col-12 mg-t-20">
+                <label class="form-label">Checklist</label>
+                <div class="task-checklist">
+                  <div class="checklist-item">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="ck1">
+                        <label class="custom-control-label" for="ck1">NTV signed</label>
+                    </div>
+                    <nav class="nav nav-icon">
+                      <a href=""><i class="ri-arrow-up-down-line"></i></a>
+                      <a href=""><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div>
+                  <div class="checklist-item">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="ck2">
+                        <label class="custom-control-label" for="ck2">Lease break fee ticket sent to PFO</label>
+                    </div>
+                    <nav class="nav nav-icon">
+                      <a href=""><i class="ri-arrow-up-down-line"></i></a>
+                      <a href=""><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- checklist-item -->
+                  <div class="checklist-item">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="ck3">
+                        <label class="custom-control-label" for="ck3">Pre move-out inspection scheduled</label>
+                    </div>
+                    <nav class="nav nav-icon">
+                      <a href=""><i class="ri-arrow-up-down-line"></i></a>
+                      <a href=""><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- checklist-item -->
+                  <div class="checklist-item">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="ck4">
+                        <label class="custom-control-label" for="ck4">Add to Daily</label>
+                    </div>
+                    <nav class="nav nav-icon">
+                      <a href=""><i class="ri-arrow-up-down-line"></i></a>
+                      <a href=""><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- checklist-item -->
+                  <div class="checklist-item">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="ck5">
+                        <label class="custom-control-label" for="ck5">Email AMCO / MCO to add to ResMan</label>
+                    </div>
+                    <nav class="nav nav-icon">
+                      <a href=""><i class="ri-arrow-up-down-line"></i></a>
+                      <a href=""><i class="ri-delete-bin-line"></i></a>
+                    </nav>
+                  </div><!-- checklist-item -->
+                  <div class="checklist-item">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="ck6">
+                      <label class="custom-control-label" contenteditable="true">Add an item</label>
+                    </div>
+                  </div><!-- checklist-item -->
+                </div>
+              </div><!-- col -->
+              <div class="col-5 mg-t-20">
+                <label class="form-label">Attachments</label>
+                <a href="" class="btn btn-sm btn-outline justify-content-center">Add attachment</a>
+              </div>
+            </div><!-- row -->
+
+            <div class="d-flex align-items-center justify-content-end mt-5">
+              <button type="button" class="btn btn-outline px-3 mr-2" data-dismiss="modal">Close</button>
+              <button type="button" class="btn btn-primary px-3">Save changes</button>
+            </div>
+          </div><!-- modal-body -->
+        </div>
+      </div>
+    </div><!-- modal -->
+
+    <div class="mt-navigator">
+      <div id="indNext" class="mt-btn"><i class="ri-arrow-right-line"></i></div>
+      <div id="indClick" class="mt-btn d-none"><i class="ri-cursor-line"></i><span></span></div>
+      <div id="indWait" class="mt-btn d-none"><i class="ri-loader-4-line rotating"></i></div>
+    </div><!-- mt-navigator -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/lucide/lucide.min.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(function() {
+        'use strict'
+
+        // append header panel
+        $.ajax({
+          url: 'header-plan.html',
+          success: function(result){
+            $('.dw-header').remove();
+            $('body').prepend(result);
+          }
+        });
+
+        lucide.createIcons();
+
+        $('#datePicker').datepicker({
+          dateFormat: 'MM dd, yy'
+        });
+
+        $('#taskDueDate').datepicker({
+          dateFormat: 'MM dd, yy',
+          minDate: new Date(),
+          onSelect: function(dateText, inst) {
+            var due = (inst.selectedMonth + 1) + '/' + inst.selectedDay;
+            $('#taskDueDate').attr('data-date', due);
+          }
+        });
+
+        $('#dateStart').datepicker({
+          dateFormat: 'MM dd, yy',
+          minDate: new Date()
+        });
+
+        $('#dateDue').datepicker({
+          dateFormat: 'MM dd, yy',
+          minDate: new Date()
+        });
+
+        $('#propFilter .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          if($(this).hasClass('di-owner')) {
+            $('#checkUnassignedTasks').addClass('d-none');
+          } else {
+            $('#checkUnassignedTasks').removeClass('d-none');
+          }
+        });
+
+        $('#btnSubmitPlan').on('click', function(e){
+          e.preventDefault();
+          $('#modalConfirmPlan').removeClass('fade');
+          $('#modalConfirmPlan').modal('hide');
+          $('#modalPlanSubmitted').modal('show');
+          $('#modalConfirmPlan').addClass('fade');
+
+          setTimeout(function(){
+            window.location = 'eight4.html';
+          }, 1000);
+        });
+
+        $('.dropdown-plan-filter .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          $(this).addClass('active');
+          $(this).siblings().removeClass('active');
+        });
+
+        $('.property-task-item').on('mouseenter mouseleave', function(e) {
+          if(e.type == 'mouseenter') $(this).addClass('show-action');
+          else $(this).removeClass('show-action');
+        });
+
+        $('.nav-task-action a').on('click', function(e){
+          e.preventDefault();
+
+          var action = $(this).attr('data-action');
+          $(this).closest('.property-task-item').attr('data-status', action);
+          $(this).closest('.property-task-item').removeClass('show-action');
+
+          $(this).tooltip('hide');
+        });
+
+        $('#plannerList .btn-add').on('click', function(e) {
+          e.preventDefault();
+
+          $('#popoverAddTask .form-control').val('');
+          $('#popoverAddTask .dropdown-item').removeClass('disabled');
+          $('#popoverAddTask .dropdown-link span').text('Assign');
+
+          $('#popoverAddTask').insertAfter($(this));
+        });
+
+        $('#btnAddTask').on('click', function(e){
+          e.preventDefault();
+
+          var taskName = $(this).closest('#popoverAddTask').find('[name="taskname"]').val();
+          console.log(taskName);
+
+          var cardBody = $(this).closest('.card-planner').find('[data-group="plan"]');
+          var newPlan = $('#cloneCardPlan').clone();
+
+          newPlan.removeAttr('id');
+          newPlan.removeClass('d-none');
+          newPlan.find('.card-header span').text(taskName);
+          newPlan.find('.due-date').text($('#taskDueDate').attr('data-date'));
+
+          cardBody.prepend(newPlan);
+          newPlan.addClass('new');
+
+          setTimeout(function(){
+            newPlan.removeClass('new');
+          }, 3000);
+
+          $('#popoverAddTask').insertAfter($('.planner-group'));
+        });
+
+        $(document).on('click touchstart', function(e){
+          e.stopPropagation();
+
+          // close add task when clicking outside of it
+          var addTask = $(e.target).closest('#popoverAddTask').length;
+          var btnAdd = $(e.target).closest('.btn-add').length;
+
+          if(!addTask && !btnAdd) {
+            $('#popoverAddTask').insertAfter($('.planner-group'));
+          }
+
+          // close dropdown schedule
+          var taskPlus = $(e.target).closest('.card-plus').length;
+          var dropSched = $(e.target).closest('.dropdown-schedule').length;
+
+          if(!taskPlus && !dropSched) {
+            $('.dropdown-schedule').removeClass('show');
+          }
+        });
+
+        $('.dropdown-plan-filter').on('show.bs.dropdown', function () {
+          $('.dropdown-schedule').removeClass('show');
+        })
+
+        $('.card-plus').on('click', function(e) {
+          e.preventDefault();
+
+          $(this).siblings('.dropdown-schedule').toggleClass('show');
+        });
+
+        $('.plan-slot').on('click', function(e) {
+          e.preventDefault();
+
+          if(!$(this).hasClass('disabled')) {
+            var slots = $(this).closest('.row').find('.plan-slot');
+            slots.each(function() {
+              $(this).removeClass('selected');
+            });
+
+            $(this).addClass('selected');
+            $(this).closest('.dropdown-schedule').find('.btn-slot-submit').removeClass('disabled');
+
+            var time = $(this).find('span').text();
+            $(this).closest('.dropdown-schedule').find('.when-content').text(time);
+            $(this).closest('.dropdown-schedule').find('.property-task-item').removeClass('d-none');
+          }
+        });
+
+        $('.btn-slot-submit').on('click', function(e) {
+          e.preventDefault();
+
+          var taskName = $(this).closest('.card-header').find('.task-title').text();
+          var taskId = $(this).closest('.card-plan').attr('data-id');
+          var slotTime = $('.plan-slot.selected').text();
+
+          $(this).closest('.card-header').find('.card-minus').removeClass('d-none');
+
+          $(this).closest('.dropdown-schedule').removeClass('show');
+          $(this).closest('.dropdown').addClass('d-none');
+
+          $('.plan-slot.selected').removeClass('selected');
+
+          var newTask = $('#taskTemplate').clone();
+          newTask.find('.task-name').text('#1126 Pest Control');
+          newTask.attr('data-id', taskId);
+          newTask.removeClass('d-none');
+          newTask.removeAttr('id');
+          newTask.appendTo('#propertySanSonoma');
+        });
+
+        $('.btn-slot-cancel').on('click', function(e) {
+          e.preventDefault();
+          $(this).closest('.dropdown-schedule').removeClass('show');
+        });
+
+        $('.planner-schedule').on('click', '.card-minus', function(e) {
+          e.preventDefault();
+
+          var taskId = $(this).closest('.property-task-item').attr('data-id');
+
+          $(this).closest('.property-task-item').remove();
+
+
+          $('.card-plan[data-id="' + taskId + '"]').find('.dropdown').removeClass('d-none');
+          $('.card-plan[data-id="' + taskId + '"]').find('.card-minus').addClass('d-none');
+        });
+
+        $('.link-add-label').on('click', function(e){
+          e.preventDefault();
+          $('#taskLabelWrapper').removeClass('d-none');
+          $(this).addClass('d-none');
+        });
+
+        $('#taskLabel option').on('click', function(){
+          var value = $(this).attr('value');
+          var dataColor = $(this).attr('data-color');
+
+          $(this).parent().attr('data-color', dataColor);
+          $(this).prop('disabled', true);
+
+          var newLabel = '<label class="task-label '+ dataColor +'">' + value + ' <a href=""><i class="ri-close-line"></i></a></label>';
+          $(newLabel).insertBefore($('.link-add-label'));
+
+          $('.link-add-label').removeClass('d-none');
+          $('#taskLabelWrapper').addClass('d-none');
+          $('#taskLabel').val('');
+        });
+      });
+
+      $('html').keydown(function(e){
+        var dataStep = parseInt($('body').attr('data-step'));
+
+        // left arrow key
+        if(e.which == 37) {
+          window.location.href = 'eight2.html';
+        }
+
+        // right arrow key
+        if(e.which == 39) {
+          switch(dataStep) {
+            case 1:
+              $('body').addClass('highlight-plan');
+              $('body').attr('data-step', 2);
+            break;
+            case 2:
+              if(!$('body').hasClass('animating')) {
+                $('body').addClass('animating');
+
+                $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+                $('#pageCursor').removeClass('d-none');
+
+                setTimeout(function(){
+                  $('#pageCursor').addClass('click-add-slot');
+
+                  setTimeout(function(){
+                    $('#pageCursor').addClass('click');
+                    $('.card-plan[data-id="task1"] .card-plus').trigger('click');
+
+                    setTimeout(function(){
+                      $('#pageCursor').toggleClass('click click-3-pm');
+
+                      setTimeout(function(){
+                        $('#pageCursor').addClass('click');
+                        $('#planSlot3pm').trigger('click');
+
+                        setTimeout(function(){
+                          $('#pageCursor').toggleClass('click d-none');
+
+                          $('body').attr('data-step', 3); // update step indicator
+                          $('body').removeClass('animating');
+
+                          $('#indNext').removeClass('d-none').siblings().addClass('d-none');
+                        }, 800);
+                      }, 800);
+                    }, 800);
+                  }, 800);
+                }, 800);
+              }
+            break;
+            case 3:
+              if(!$('body').hasClass('animating')) {
+                $('body').addClass('animating');
+
+                $('#indWait').removeClass('d-none').siblings().addClass('d-none');
+
+                $('#pageCursor').removeClass('d-none');
+
+                setTimeout(function(){
+                  $('#pageCursor').addClass('click-daily-plan');
+
+                  var scrollTop = $('#planGeneral').offset().top;
+                  $(window).scrollTop(scrollTop);
+
+                  setTimeout(function(){
+                    $('#pageCursor').addClass('click');
+                    $('#btnAddDailyPlan').trigger('click');
+
+                    setTimeout(function(){
+                      $('#pageCursor').toggleClass('click d-none');
+
+                      $('body').attr('data-step', 4); // update step indicator
+                      $('body').removeClass('animating');
+
+                      $('#indClick').removeClass('d-none').siblings().addClass('d-none');
+                      $('#indClick span').text('Click Submit Daily Plan');
+                    }, 800);
+                  }, 800);
+                }, 800);
+              }
+            break;
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

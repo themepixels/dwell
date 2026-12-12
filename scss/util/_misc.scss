@@ -1,0 +1,205 @@
+/* ###### Misc   ###### */
+
+.img-fit-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.inline-flex { display: inline-flex; }
+
+.bd { border: 1px solid $border-color; }
+.bd-0-f { border: 0 !important; }
+.bd-t-0-f { border-top: 0 !important; }
+.bd-b-0-f { border-bottom: 0 !important; }
+.bd-b { border-bottom: 1px solid $border-color; }
+.bd-r { border-right: 1px solid $border-color; }
+.bd-t { border-top: 1px solid $border-color; }
+
+.bd-color-01 { border-color: $color-bd-01; }
+.bd-color-02 { border-color: $color-bd-02; }
+
+.bd-wd-1 { border-width: 1px !important; }
+
+.bd-top-dashed { border-top: 1px dashed $border-color !important; }
+
+.border-orange { border-color: $orange !important; }
+.border-pink { border-color: $pink !important; }
+.border-blue { border-color: $blue !important; }
+
+.cursor-pointer { cursor: pointer; }
+
+.pos-relative { position: relative; }
+
+.rounded-4 { border-radius: 4px; }
+
+.t-0 { top: 0; }
+.t-1 { top: 1px; }
+.t-3 { top: 3px; }
+.r-0 { right: 0; }
+
+.b-10 { bottom: 10px; }
+.b-15 { bottom: 15px; }
+.b-20 { bottom: 20px; }
+
+.transition-none { transition: none !important; }
+
+.gap-1 { grid-gap: .25rem; }
+.gap-2 { grid-gap: .5rem; }
+
+.z-10 { z-index: 10; }
+
+// Shadow
+.shadow-10 {
+  box-shadow: rgba(17, 24, 39, 0.25) 0px 4px 8px -2px,
+              rgba(17, 24, 39, 0.08) 0px 0px 0px 1px;
+}
+
+.shadow-20 {
+  box-shadow: rgba(55, 65, 81, 0.25) 0px 2px 5px -1px,
+              rgba(17, 24, 39, 0.3) 0px 1px 3px -1px;
+}
+
+.shadow-30 {
+  box-shadow: rgba(75, 85, 99, 0.3) 0px 1px 2px 0px,
+              rgba(75, 85, 99, 0.15) 0px 1px 3px 1px;
+}
+
+.shadow-40 {
+  box-shadow: rgba(17, 24, 39, 0.1) 0px 1px 3px 0px,
+              rgba(17, 24, 39, 0.06) 0px 1px 2px 0px;
+}
+
+.shadow-50 {
+  box-shadow: rgba(17, 24, 39, 0.16) 0px 10px 10px -10px;
+}
+
+.shadow-60 {
+  box-shadow: rgba(17, 24, 39, 0.1) 0px 1px 0px;
+}
+
+.shadow-70 {
+  box-shadow: rgba(17, 24, 39, 0.1) 0px 1px 0px,
+              rgba(17, 24, 39, 0.1) 0px 8px 24px,
+              rgba(17, 24, 39, 0.1) 0px 16px 48px;
+}
+
+.shadow-80 {
+  box-shadow: rgba(156, 163, 175, 0.24) 0px 1px 1px,
+              rgba(107, 114, 128, 0.13) 0px 0px 1px 1px;
+}
+
+.shadow-90 {
+  box-shadow: rgba(17, 24, 39, 0.25) 0px 4px 8px -2px,
+              rgba(17, 24, 39, 0.08) 0px 0px 0px 1px;
+}
+
+.shadow-100 {
+  box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset,
+              rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+              rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.shadow-110 {
+  box-shadow: rgba(17, 24, 39, 0.2) 0px 12px 28px 0px,
+              rgba(17, 24, 39, 0.1) 0px 2px 4px 0px,
+              rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+}
+
+.shadow-120 {
+  box-shadow: rgba(3, 7, 18, 0.05) 0px 6px 24px 0px,
+              rgba(229, 231, 235, 1) 0px 0px 0px 1px;
+}
+
+.shadow-130 {
+  box-shadow: rgba(14, 63, 126, 0.04) 0px 0px 0px 1px,
+              rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px,
+              rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px,
+              rgba(42, 51, 70, 0.04) 0px 6px 6px -3px,
+              rgba(14, 63, 126, 0.04) 0px 12px 12px -6px,
+              rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;
+}
+
+.shadow-140 {
+  box-shadow: rgba(11, 24, 55, 0.05) 0px 1px 5px 0px;
+}
+
+.shadow-150 {
+  box-shadow: rgba(14, 63, 126, 0.04) 0px 0px 0px 1px,
+              rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px,
+              rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px,
+              rgba(42, 51, 70, 0.04) 0px 6px 6px -3px,
+              rgba(14, 63, 126, 0.04) 0px 12px 12px -6px,
+              rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;
+}
+
+.shadow-160 {
+  box-shadow: rgba(14, 63, 126, 0.04) 0px 0px 0px 1px,
+              rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px,
+              rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px,
+              rgba(42, 51, 70, 0.04) 0px 6px 6px -3px,
+              rgba(14, 63, 126, 0.04) 0px 12px 12px -6px,
+              rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;
+}
+
+.shadow-170 {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+              rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+}
+
+.shadow-180 {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+              rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+}
+
+.shadow-sharp {
+  //box-shadow: 0 .125rem .25rem rgba($gray-900, .45);
+  @include shadow-sharp($color-bg-02);
+}
+
+.noresize { resize: none; }
+
+.hidden { display: none !important; }
+
+// This generate a class name of .op-1 having a style of opacity: 0.1.
+// Values goes up to 0.9;
+$num: 0;
+@while $num < 10 {
+  .op-#{$num} { opacity: 0 + ($num * 0.1); }
+  $num: $num + 1;
+}
+
+@mixin do-opacity($viewport) {
+  $num: 0;
+  @while $num < 10 {
+    .op-#{$viewport}-#{$num} { opacity: 0 + ($num * 0.1); }
+    $num: $num + 1;
+  }
+}
+
+@media (min-width: 480px) {
+  @include do-opacity("xs");
+}
+
+@include media-breakpoint-up(sm) {
+  @include do-opacity("sm");
+
+  .border-sm-left { border-left: 1px solid $border-color; }
+}
+
+@include media-breakpoint-up(md) {
+  @include do-opacity("md");
+}
+
+@include media-breakpoint-up(lg) {
+  @include do-opacity("lg");
+}
+
+@include media-breakpoint-up(xl) {
+  @include do-opacity("xl");
+}
+
+// Custom
+.overflow-y-auto {
+  overflow-y: auto;
+}

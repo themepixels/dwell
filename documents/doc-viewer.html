@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="Union">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Document Viewer &amp; PDF Converter</title>
+
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/viewer.css">
+    <link rel="stylesheet" href="css/docs.css">
+  </head>
+  <body>
+
+    <div class="viewer-toolbar">
+      <a href="" class="viewer-link white"><i class="ri-zoom-out-line"></i></a>
+      <span class="zoom-size" contenteditable="true">100%</span>
+      <a href="" class="viewer-link white"><i class="ri-zoom-in-line"></i></a>
+
+      <div class="doc-pager">
+        <a id="pagerPrev" href="" class="viewer-link white hidden"><i class="ri-arrow-left-line"></i></a>
+        <div class="dropdown">
+          <a id="selectDoc" href="" class="dropdown-link"><i class="ri-file-text-line"></i> <span>Choose Document</span></a>
+          <div id="dropMenuDoc" class="dropdown-menu">
+            <label class="dropdown-label">A</label>
+            <a href="architectural-design-elements-addendum.html" class="dropdown-item">Architectural And Design Elements Addendum</a>
+            <a href="arizona-deposit-agreement.html" class="dropdown-item">Arizona Deposit Agreement</a>
+            <a href="arizona-lease-agreement-a.html" class="dropdown-item">Arizona Lease Agreement - A</a>
+            <a href="arizona-lease-agreement-b.html" class="dropdown-item">Arizona Lease Agreement - B</a>
+            <a href="assistive-animal-addendum.html" class="dropdown-item">Assistive Animal Addendum</a>
+            <a href="association-addendum.html" class="dropdown-item">Association Addendum</a>
+            <a href="authorization-agreement-for-direct-payment-addendum.html" class="dropdown-item">Authorization Agreement for Direct Payment Addendum</a>
+            <a href="automatic-gate-entry-addendum.html" class="dropdown-item">Automatic Gate Entry Addendum</a>
+
+            <label class="dropdown-label">B</label>
+            <a href="bicycle-storage-rental-agreement.html" class="dropdown-item">Bicycle Storage Rental Agreement</a>
+            <a href="bicycle-use-agreement-addendum.html" class="dropdown-item">Bicycle Use Agreement Addendum</a>
+            <a href="building-facilities-addendum.html" class="dropdown-item">Building and Facilities Fee Addendum</a>
+
+            <label class="dropdown-label">C</label>
+            <a href="care-sheet-ar-addendum.html" class="dropdown-item">Care Sheet AR Addendum</a>
+            <a href="carport-addendum.html" class="dropdown-item">Carport Addendum</a>
+            <a href="club-house-addendum.html" class="dropdown-item">Club House Addendum</a>
+            <a href="community-policies-addendum.html" class="dropdown-item">Community Policies Addendum</a>
+            <a href="concession-addendum.html" class="dropdown-item">Concession Addendum</a>
+            <a href="construction-addendum.html" class="dropdown-item">Construction Addendum</a>
+            <a href="crime-free-addendum.html" class="dropdown-item">Crime Free Addendum</a>
+
+            <label class="dropdown-label">D</label>
+            <a href="delivery-date-agreement.html" class="dropdown-item">Delivery Date Agreement</a>
+            <a href="detached-garage-use-addendum.html" class="dropdown-item">Detached Garage Use Addendum</a>
+
+            <label class="dropdown-label">E</label>
+            <a href="elevator-use-addendum.html" class="dropdown-item">Elevator Use Addendum</a>
+            <a href="employee-addendum.html" class="dropdown-item">Employee Addendum</a>
+            <a href="employee-rent-discount-addendum.html" class="dropdown-item">Employee Rent Discount Addendum</a>
+
+            <label class="dropdown-label">F</label>
+            <a href="fitness-center-addendum.html" class="dropdown-item">Fitness Center Addendum</a>
+
+            <label class="dropdown-label">G</label>
+            <a href="garage-use-addendum.html" class="dropdown-item">Garage Use Addendum</a>
+            <a href="garage-use-addendum-b.html" class="dropdown-item">Garage Use Addendum - B</a>
+            <a href="green-lease-addendum.html" class="dropdown-item">Green Lease Addendum</a>
+            <a href="guarantor-addendum.html" class="dropdown-item">Guarantor Addendum</a>
+
+            <label class="dropdown-label">I</label>
+            <a href="insurance-addendum.html" class="dropdown-item">Insurance Addendum</a>
+
+            <label class="dropdown-label">L</label>
+            <a href="lake-liability-addendum.html" class="dropdown-item">Lake Liability Addendum</a>
+            <a href="low-income-housing-tax-credit-addendum.html" class="dropdown-item">Low Income Housing Tax Credit Addendum</a>
+
+            <label class="dropdown-label">M</label>
+            <a href="mold-mildew-addendum.html" class="dropdown-item">Mold and Mildew Addendum</a>
+            <a href="movie-policies-addendum.html" class="dropdown-item">Movie Library Policies Addendum</a>
+            <a href="mt-plus-addendum.html" class="dropdown-item">MT+ Addendum (Subscription: Off)</a>
+            <a href="mt-plus-addendum.html?subscription=true" class="dropdown-item">MT+ Addendum (Subscription: On)</a>
+            <a href="mt-plus-addendum-b.html" class="dropdown-item">MT+ Addendum - B</a>
+            <a href="municipal-taxation-addendum.html" class="dropdown-item">Municipal Taxation Addendum</a>
+
+            <label class="dropdown-label">N</label>
+            <a href="nevada-deposit-agreement.html" class="dropdown-item">Nevada Deposit Agreement</a>
+            <a href="nevada-lease-agreement.html" class="dropdown-item">Nevada Lease Agreement</a>
+            <a href="non-refundable-deposit-addendum.html" class="dropdown-item">Non-Refundable Deposit Addendum</a>
+            <a href="notice-to-vacate.html" class="dropdown-item">Notice To Vacate</a>
+
+            <label class="dropdown-label">P</label>
+            <a href="package-management-addendum.html" class="dropdown-item">Package Management Addendum</a>
+            <a href="package-liability-waiver.html" class="dropdown-item">Package Liability Waiver</a>
+            <a href="parking-addendum.html" class="dropdown-item">Parking Addendum</a>
+            <a href="parking-addendum-b.html" class="dropdown-item">Parking Addendum - B</a>
+            <a href="parking-addendum-c.html" class="dropdown-item">Parking Addendum - C</a>
+            <a href="parking-and-garage-addendum.html" class="dropdown-item">Parking And Garage Addendum</a>
+            <a href="parking-policy-enforcement-schedule.html" class="dropdown-item">Parking Policy And Enforcement Schedule</a>
+            <a href="personal-security-camera-addendum.html" class="dropdown-item">Personal Security Camera Addendum</a>
+            <a href="pest-control-addendum.html" class="dropdown-item">Pest Control Addendum</a>
+            <a href="pet-addendum.html" class="dropdown-item">Pet Addendum</a>
+            <a href="pool-key-release.html" class="dropdown-item">Pool Key Release</a>
+            <a href="pooprints-enrollment-addendum.html" class="dropdown-item">PooPrints Enrollment Addendum</a>
+            <a href="power-devices-addendum.html" class="dropdown-item">Power Devices Addendum</a>
+            <a href="property-damage-liability-waiver.html" class="dropdown-item">Property Damage Liability Waiver</a>
+
+            <label class="dropdown-label">R</label>
+            <a href="reasonable-accommodation-addendum.html" class="dropdown-item">Reasonable Accommodation Addendum</a>
+            <a href="renters-insurance-addendum.html" class="dropdown-item">Renter's Insurance Addendum</a>
+            <a href="resort-facilities-access-addendum.html" class="dropdown-item">Resort Facilities Access Addendum</a>
+            <a href="risk-release-addendum.html" class="dropdown-item">Risk Release Addendum</a>
+            <a href="roommate-addendum.html" class="dropdown-item">Roommate Addendum</a>
+            <a href="rp-deposit-opt-out-fee-and-deposit-table.html" class="dropdown-item">RP Deposit Opt Out Fee and Deposit Table</a>
+
+            <label class="dropdown-label">S</label>
+            <a href="satellite-dish-addendum.html" class="dropdown-item">Satellite Dish Addendum</a>
+            <a href="security-policy-addendum.html" class="dropdown-item">Security Policy Addendum</a>
+            <a href="smart-home-equipment-addendum-a.html" class="dropdown-item">Smart Home Equipment Addendum - A</a>
+            <a href="smart-home-equipment-addendum-b.html" class="dropdown-item">Smart Home Equipment Addendum - B</a>
+            <a href="smoke-free-addendum.html" class="dropdown-item">Smoke Free Addendum</a>
+            <a href="storage-addendum.html" class="dropdown-item">Storage Addendum</a>
+            <a href="swimming-pool-addendum.html" class="dropdown-item">Swimming Pool Addendum</a>
+
+            <label class="dropdown-label">T</label>
+            <a href="tenant-rights-under-violence-against-women.html" class="dropdown-item">Tenant Rights Under Violence Against Women</a>
+            <a href="tip-trip-addendum.html" class="dropdown-item">Tip Trip Addendum</a>
+            <a href="transfer-agreement.html" class="dropdown-item">Transfer Agreement</a>
+            <a href="trash-disposal-addendum.html" class="dropdown-item">Trash Disposal Addendum</a>
+            <a href="trash-removal-addendum.html" class="dropdown-item">Trash Removal Addendum</a>
+            <a href="turf-addendum.html" class="dropdown-item">Turf Addendum</a>
+
+            <label class="dropdown-label">U</label>
+            <a href="utility-billing-addendum.html" class="dropdown-item">Utility Billing Addendum</a>
+            <a href="utility-billing-addendum2.html" class="dropdown-item">Utility Billing Addendum (Revised)</a>
+
+            <label class="dropdown-label">V</label>
+            <a href="vinyl-flooring-lease-addendum.html" class="dropdown-item">Vinyl Flooring Lease Addendum</a>
+
+            <label class="dropdown-label">W</label>
+            <a href="waitlist-agreement.html" class="dropdown-item">Waitlist Agreement</a>
+            <a href="wildlife-addendum.html" class="dropdown-item">Wildlife Addendum</a>
+          </div><!-- dropdown-menu -->
+        </div><!-- dropdown -->
+        <a id="pagerNext" href="" class="viewer-link white hidden"><i class="ri-arrow-right-line"></i></a>
+      </div><!-- doc-pager -->
+
+      <a id="btnExport" href="" class="viewer-link wide disabled"><i class="ri-printer-line"></i> <span>Export to PDF</span></a>
+    </div><!-- viewer-toolbar -->
+
+    <div id="docFrame" class="doc-frame empty"></div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/html2canvas/html2canvas.min.js"></script>
+    <script src="../lib/jspdf/jspdf.umd.min.js"></script>
+
+    <script src="js/docs.js"></script>
+    <script>
+
+      const { jsPDF } = window.jspdf;
+
+      const docFrame = document.getElementById('docFrame');
+      const selectDoc = document.getElementById('selectDoc');
+      const dropMenuDoc = document.getElementById('dropMenuDoc');
+
+      const pagerPrev = document.getElementById('pagerPrev');
+      const pagerNext = document.getElementById('pagerNext');
+
+      const btnExport = document.getElementById('btnExport');
+
+      btnExport.onclick = function(e){
+        e.preventDefault();
+
+        const input = document.getElementById('pageGroup');
+        const frame = document.getElementById('docFrame');
+
+        input.classList.add('to-pdf');
+        frame.classList.add('loading');
+
+        const doc = new jsPDF('p', 'pt', 'letter');
+
+        const fontRegular = new XMLHttpRequest();
+        fontRegular.open('GET', 'font/PublicSans-Regular.txt', false);
+        fontRegular.send();
+
+        const fontItalic = new XMLHttpRequest();
+        fontItalic.open('GET', 'font/PublicSans-Italic.txt', false);
+        fontItalic.send();
+
+        const fontBold = new XMLHttpRequest();
+        fontBold.open('GET', 'font/PublicSans-Bold.txt', false);
+        fontBold.send();
+
+        const publicSansRegular = fontRegular.responseText;
+        const publicSansItalic = fontItalic.responseText;
+        const publicSansBold = fontBold.responseText;
+
+        doc.addFileToVFS('PublicSans-Regular.ttf', publicSansRegular);
+        doc.addFileToVFS('PublicSans-Italic.ttf', publicSansItalic);
+        doc.addFileToVFS('PublicSans-Bold.ttf', publicSansBold);
+        doc.addFont('PublicSans-Regular.ttf', 'PublicSans', 'normal');
+        doc.addFont('PublicSans-Italic.ttf', 'PublicSans', 'italic');
+        doc.addFont('PublicSans-Bold.ttf', 'PublicSans', 'bold');
+        doc.setFont('PublicSans');
+
+        doc.setProperties({
+          title: docFrame.getAttribute('data-title'),
+        });
+
+        doc.html(input, {
+          callback: function(doc) {
+            console.log(doc);
+            //doc.save(frame.getAttribute('data-filename')+'.pdf');
+            doc.output('dataurlnewwindow', {
+              filename: docFrame.getAttribute('data-title')
+            });
+
+            input.classList.remove('to-pdf');
+            frame.classList.remove('loading');
+          },
+          x: 10,
+          y: 10
+        });
+      };
+
+      document.querySelectorAll('.doc-pager .viewer-link').forEach((pager) => {
+        pager.addEventListener('click', function(e) {
+          e.preventDefault();
+
+          const docFile = this.getAttribute('data-target');
+          loadDocument(docFile);
+          setCurrentDocument(docFile);
+        });
+      });
+
+      function setCurrentDocument(docFile) {
+        dropMenuDoc.querySelectorAll('.dropdown-item').forEach((item) => {
+          const itemFile = item.getAttribute('href');
+          const itemText = item.textContent;
+
+          if(docFile == itemFile) {
+            item.classList.add('current');
+            selectDoc.querySelector('span').textContent = itemText;
+
+            setDocumentTarget(item);
+          } else { item.classList.remove('current'); }
+        });
+      }
+
+      selectDoc.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.target.closest('.dropdown').classList.toggle('show');
+      });
+
+      dropMenuDoc.querySelectorAll('.dropdown-item').forEach((dropItem) => {
+        dropItem.addEventListener('click', (e) => {
+          e.preventDefault();
+
+          btnExport.classList.remove('disabled');
+
+          // set current item active
+          const curItem = e.target.parentElement.querySelector('.current');
+          if(curItem) curItem.classList.remove('current');
+          e.target.classList.add('current');
+
+          const href = e.target.getAttribute('href');
+          const title = e.target.textContent;
+
+          selectDoc.querySelector('span').textContent = title;
+          e.target.closest('.dropdown').classList.remove('show');
+
+          setDocumentTarget(e.target);
+          loadDocument(href);
+        });
+      });
+
+      function setDocumentTarget(current) {
+        var prevItem = current.previousElementSibling;
+        var nextItem = current.nextElementSibling;
+
+        if(prevItem && prevItem.classList.contains('dropdown-label')) prevItem = prevItem.previousElementSibling;
+        if(nextItem && nextItem.classList.contains('dropdown-label')) nextItem = nextItem.nextElementSibling;
+
+        if(prevItem) {
+          pagerPrev.setAttribute('data-target', prevItem.getAttribute('href'));
+          pagerPrev.classList.remove('hidden');
+        } else pagerPrev.classList.add('hidden');
+
+        if(nextItem) {
+          pagerNext.setAttribute('data-target', nextItem.getAttribute('href'));
+          pagerNext.classList.remove('hidden');
+        } else pagerNext.classList.add('hidden');
+      }
+
+      function loadDocument(href) {
+        fetch(href)
+        .then((response) => response.text())
+        .then((html) => {
+          const selectedDoc = document.createElement('div');
+          selectedDoc.innerHTML = html;
+
+          const pageGroup = selectedDoc.querySelector('#pageGroup');
+          generatePageNumber(pageGroup);
+
+          docFrame.innerHTML = pageGroup.outerHTML;
+          docFrame.classList.remove('empty');
+          docFrame.scrollTop = 0;
+
+          docFrame.setAttribute('data-title', selectedDoc.querySelector('title').textContent);
+
+          if(href.split('?')[1]) getURLParams('?'+ href.split('?')[1], docFrame);
+        })
+        .catch((error) => console.log(error));
+      }
+
+      // Click interaction in page
+      document.addEventListener('click', (e) => {
+        e.stopPropagation();
+
+        // Closing dropdown menu
+        if (!e.target.closest('#dropMenuDoc') && !e.target.closest('#selectDoc')) {
+          selectDoc.parentElement.classList.remove('show');
+        }
+      });
+    </script>
+
+  </body>
+</html>

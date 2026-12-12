@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+    <link href="../lib/quill/quill.core.css" rel="stylesheet">
+    <link href="../lib/quill/quill.snow.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-prospect">
+
+    <div class="content content-prospect">
+      <div class="prospect-header">
+        <div class="prospect-task-pager">
+          <nav class="nav">
+            <a href="" class="nav-link"><i class="ri-arrow-left-s-line"></i></a>
+            <a id="nextTaskPager" href="" class="nav-link"><span>Next Task</span><i class="ri-arrow-right-s-line"></i></a>
+          </nav>
+          <div class="progress">
+            <div class="progress-bar" role="progressbar" style="width: 50%;" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+          </div>
+          <div class="prospect-task-panel">
+            <div class="panel-label">
+              <strong>Next Task</strong>
+              <span>3 of 5 complete</span>
+            </div><!-- panel-label -->
+            <div class="prospect-task-item mg-b-20">
+              <span class="task-dot bg-danger"></span>
+              <span>2nd Follow-up</span>
+              <span>Courtney Osborne</span>
+            </div><!-- prospect-task-item -->
+            <div class="panel-label">
+              <strong>Tours</strong>
+              <span>1 of 3 complete</span>
+            </div><!-- panel-label -->
+            <div class="prospect-task-item">
+              <span class="task-dot bg-danger"></span>
+              <span>Alina Loman</span>
+              <span>2:30pm</span>
+              <nav class="nav">
+                <a href="#" data-toggle="tooltip" title="Tour Completed"><i class="ri-checkbox-circle-line"></i></a>
+                <a href="#" data-toggle="tooltip" title="Cancel Tour"><i class="ri-close-circle-line"></i></a>
+              </nav>
+            </div><!-- prospect-task-item -->
+            <div class="prospect-task-item">
+              <span class="task-dot bg-secondary"></span>
+              <span>David Terrence</span>
+              <span>3:30pm</span>
+              <nav class="nav">
+                <a href="#" data-toggle="tooltip" title="Tour Completed"><i class="ri-checkbox-circle-line"></i></a>
+                <a href="#" data-toggle="tooltip" title="Cancel Tour"><i class="ri-close-circle-line"></i></a>
+              </nav>
+            </div><!-- prospect-task-item -->
+          </div><!-- prospect-task-panel -->
+        </div><!-- prospect-task-pager -->
+        <div class="prospect-header-content">
+          <div class="prospect-header-toolbar">
+            <div class="toolbar-item">
+              <label>Last Followup Date</label>
+              <span class="toolbar-value">3 days ago</span>
+            </div>
+            <div class="toolbar-item">
+              <label>Last Activity Date</label>
+              <span class="toolbar-value">1 day ago</span>
+            </div>
+
+            <div class="toolbar-item p-lg-0 mg-l-auto">
+              <label class="d-lg-none">Stage</label>
+              <div class="dropdown-toolbar">
+                <a href="" class="dropdown-link dropdown-link-stage" data-toggle="dropdown"><span class="contactmade">Contact Made</span></a>
+                <div class="dropdown-menu dropdown-menu-right dropdown-menu-stage">
+                  <a href="" class="dropdown-item inquiry">Inquiry</a>
+                  <a href="" class="dropdown-item contactmade">Contact Made</a>
+                  <a href="" class="dropdown-item tourset">Tour Set</a>
+                  <a href="" class="dropdown-item tourcompleted">Tour Completed</a>
+                  <a href="" class="dropdown-item waitlist">Waitlist</a>
+                  <a href="" class="dropdown-item apppending">Application Pending</a>
+                  <a href="" class="dropdown-item appcomplete">Application Complete</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown-toolbar -->
+            </div>
+
+            <div class="toolbar-item p-lg-0">
+              <label class="d-lg-none">Assignee</label>
+              <div class="dropdown-toolbar">
+                <a href="" class="dropdown-link dropdown-link-assignee" data-toggle="dropdown"><div class="avatar"></div> <span>Unassigned</span></a>
+                <div class="dropdown-menu dropdown-menu-right dropdown-menu-assignee">
+                  <a href="" class="dropdown-item"><div class="avatar"></div> <span>Unassigned</span></a>
+                  <hr>
+                  <a href="" class="dropdown-item"><div class="avatar bg-primary">e</div> <span>Ethan Lacey</span></a>
+                  <a href="" class="dropdown-item"><div class="avatar bg-success">d</div> <span>Dmitry Shesterikov</span></a>
+                  <a href="" class="dropdown-item"><div class="avatar bg-info">g</div> <span>Gustavo Garcia</span></a>
+                  <a href="" class="dropdown-item"><div class="avatar bg-danger">j</div> <span>Jake Tsacudakis</span></a>
+                  <a href="" class="dropdown-item"><div class="avatar bg-warning">j</div> <span>Jorge Sanchez</span></a>
+                  <a href="" class="dropdown-item"><div class="avatar bg-purple">l</div> <span>Lena Shakurova</span></a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown-toolbar -->
+            </div>
+
+            <div class="toolbar-item p-lg-0">
+              <label class="d-lg-none">Status</label>
+              <div class="dropdown-toolbar">
+                <a href="" class="dropdown-link dropdown-link-status" data-toggle="dropdown">Test</a>
+                <div class="dropdown-menu dropdown-menu-right dropdown-menu-status">
+                  <a href="" class="dropdown-item">
+                    <strong>Active</strong>
+                    <span>Active leads impact reporting metrics, surface on the Pipeline page and all associated tasks are active for completion.</span>
+                  </a>
+                  <a href="" class="dropdown-item">
+                    <strong>Leased</strong>
+                    <span>Leased leads impact reporting metrics and all associated lease related tasks are marked completed.</span>
+                  </a>
+                  <a href="" class="dropdown-item">
+                    <strong>Lost</strong>
+                    <span>Lost leads impact reporting metrics, do not surface on the Pipeline page and all associated tasks are deleted.</span>
+                  </a>
+                  <a href="" class="dropdown-item selected">
+                    <strong>Test</strong>
+                    <span>Test leads do not impact reporting, do not surface on the Pipeline page and associated tasks are not listed as a part of the Tasks page or daily team tasking.</span>
+                  </a>
+                  <a href="" class="dropdown-item">
+                    <strong>Deleted</strong>
+                    <span>Deleted leads impact reporting, do not surface on the Pipeline page and associated tasks are not listed as a part of the Tasks page or daily team tasking.</span>
+                  </a>
+                </div>
+              </div><!-- dropdown-toolbar -->
+            </div>
+
+
+          </div><!-- prospect-header-toolbar -->
+          <div class="media">
+            <div class="avatar bg-info"><span>g</span></div>
+            <div class="media-body">
+              <h6>George McGovern</h6>
+              <div><span class="text-success">Synced</span> <span class="text-secondary">7 minutes ago</span></div>
+            </div><!-- media-body -->
+          </div><!-- media -->
+          <div class="dropdown-more">
+            <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+            <div class="dropdown-menu dropdown-menu-right">
+              <a href="" class="dropdown-item"><i class="ri-share-line"></i> Share Lead</a>
+              <a href="" class="dropdown-item"><i class="ri-mail-send-line"></i> Send Application</a>
+              <a href="" class="dropdown-item"><i class="ri-book-line"></i> Manual Application</a>
+            </div><!-- dropdown-menu -->
+          </div><!-- dropdown-more -->
+          <a id="linkCollapseProspect" href="" class="link-collapse"><i class="ri-arrow-down-s-line"></i></a>
+        </div>
+      </div><!-- prospect-header -->
+
+      <a id="prospectToggleMenu" href="" class="prospect-toggle-menu"><i class="ri-arrow-left-s-line"></i></a>
+
+      <div id="prospectSidebar" class="prospect-sidebar">
+        <div class="card card-prospect mg-b-8">
+          <div class="card-header">
+            <a href="#cardUpcomingTaskBody" data-toggle="collapse" class="card-title">Upcoming Tasks</a>
+          </div><!-- card-header -->
+          <div id="cardUpcomingTaskBody" class="collapse show">
+            <div class="ptask-item">
+              <h6 class="ptask-title">Send Security Deposit Agreement</h6>
+              <p class="ptask-assignee">Assigned to: <a href="">Property Agent</a></p>
+              <p class="ptask-status"><span class="ptask-status bg-warning"></span><strong>Due:</strong> Sep 09, 2022 (3 days)</p>
+
+              <nav class="nav nav-icon">
+                <a href="" class="nav-link" data-toggle="tooltip" title="Mark as Complete"><i class="ri-checkbox-line"></i></a>
+                <a href="" class="nav-link" data-toggle="tooltip" title="Edit"><i class="ri-pencil-line"></i></a>
+                <a href="" class="nav-link" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+              </nav>
+            </div><!-- ptask-item -->
+          </div><!-- card-body -->
+        </div><!-- card -->
+        <div class="card card-prospect mg-b-8">
+          <div class="card-header">
+            <a href="#cardCompletedTaskBody" data-toggle="collapse" class="card-title collapsed">Completed Tasks</a>
+          </div><!-- card-header -->
+          <div id="cardCompletedTaskBody" class="collapse">
+            <div class="ptask-item">
+              <h6 class="ptask-title">First Follow-Up</h6>
+              <p class="ptask-assignee">Assigned to: <a href="">Property Agent</a></p>
+              <p class="ptask-status"><span class="ptask-status bg-success"></span><strong>Completed</strong> 2 days ago</p>
+
+              <nav class="nav nav-icon">
+                <a href="" class="nav-link" data-toggle="tooltip" title="Edit"><i class="ri-pencil-line"></i></a>
+                <a href="" class="nav-link" data-toggle="tooltip" title="Delete"><i class="ri-delete-bin-line"></i></a>
+              </nav>
+            </div><!-- ptask-item -->
+          </div><!-- card-body -->
+        </div><!-- card -->
+
+        <a href="" class="btn btn-primary btn-block justify-content-center">Add New Task</a>
+
+        <hr class="op-0">
+
+        <label class="content-label">Leasing Progress</label>
+        <div class="card card-prospect">
+          <div class="card-header">
+            <a href="#cardCollapse1" data-toggle="collapse" class="card-title collapsed">
+              <div>
+                <small>Step 4 of 9</small>
+                <h6>Send Lease</h6>
+              </div>
+            </a><!-- card-title -->
+          </div><!-- card-header -->
+          <div id="cardCollapse1" class="collapse collapse-steps">
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 1:</span> Submit Application</div>
+              <div class="step-item-body">
+                <div><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span>4 days ago</span></div>
+                <div><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span>4 days ago</span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 2:</span> Pay Application Fees</div>
+              <div class="step-item-body">
+                <div><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span>4 days ago</span></div>
+                <div><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span>3 days ago</span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 3:</span> Make Application Decision</div>
+              <div class="step-item-body">
+                <div><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span>2 days ago</span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item active">
+              <div class="step-item-header"><span>Step 4:</span> Send Lease</div>
+              <div class="step-item-body">
+                <div><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span>Today</span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 5:</span> Sign Lease</div>
+              <div class="step-item-body">
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span></span></div>
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span></span></div>
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Chester McTesters</span><span></span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 6:</span> Countersign Lease</div>
+              <div class="step-item-body">
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span></span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 7:</span> Send Deposit Agreement</div>
+              <div class="step-item-body">
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>San Travesia</span><span></span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 8:</span> Sign Deposit Agreement</div>
+              <div class="step-item-body">
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span></span></div>
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Bob Testerly</span><span></span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+            <div class="step-item">
+              <div class="step-item-header"><span>Step 9:</span> Countersign Deposit Agreement</div>
+              <div class="step-item-body">
+                <div class="inactive"><i class="ri-checkbox-circle-fill"></i><span>Alice Testerly</span><span></span></div>
+              </div><!-- step-item-body -->
+            </div><!-- step-item -->
+          </div><!-- collapse -->
+        </div><!-- card -->
+
+        <hr class="op-0">
+
+        <label class="content-label">Application Decision</label>
+        <div class="card card-prospect mg-b-8">
+          <div class="card-header">
+            <a href="#cardCollapse2" data-toggle="collapse" class="card-title collapsed"><i class="ri-question-line"></i> Awaiting Property Decision</a>
+          </div><!-- card-header -->
+          <div id="cardCollapse2" class="collapse">
+            <div class="pd-15">...</div>
+          </div><!-- card-body -->
+        </div><!-- card -->
+
+
+      </div><!-- prospect-sidebar -->
+
+      <div class="prospect-content-header">
+        <div id="navWrapperProspect" class="nav-wrapper">
+          <nav class="nav nav-text">
+            <a href="pipeline-lead.new.html" class="nav-link active">Activity</a>
+            <a href="applicants.new.html" class="nav-link">Applicants</a>
+            <a href="lease.new.html" class="nav-link">Lease</a>
+            <a href="documents.new.html" class="nav-link">Documents</a>
+          </nav>
+        </div><!-- nav-wrapper -->
+        <div class="nav-icon-wrapper">
+          <nav class="nav nav-icon d-none d-lg-flex">
+            <a href="" class="nav-link" data-toggle="tooltip" title="SMS"><i class="ri-message-2-line"></i></a>
+            <a href="" class="nav-link" data-toggle="tooltip" title="Email"><i class="ri-mail-line"></i></a>
+            <a href="" class="nav-link" data-toggle="tooltip" title="Chat"><i class="ri-chat-1-line"></i></a>
+            <a href="" class="nav-link" data-toggle="tooltip" title="Note"><i class="ri-sticky-note-line"></i></a>
+            <a href="" class="nav-link" data-toggle="tooltip" title="Task"><i class="ri-mail-line"></i></a>
+            <a href="" class="nav-link" data-toggle="tooltip" title="Tour"><i class="ri-calendar-todo-line"></i></a>
+          </nav>
+          <div class="dropdown-more d-lg-none">
+            <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+            <div class="dropdown-menu dropdown-menu-right">
+              <a href="" class="dropdown-item"><i class="ri-message-2-line"></i> SMS</a>
+              <a href="" class="dropdown-item"><i class="ri-mail-line"></i> Email</a>
+              <a href="" class="dropdown-item"><i class="ri-chat-1-line"></i> Chat</a>
+              <a href="" class="dropdown-item"><i class="ri-sticky-note-line"></i> Note</a>
+              <a href="" class="dropdown-item"><i class="ri-mail-line"></i> Task</a>
+              <a href="" class="dropdown-item"><i class="ri-calendar-todo-line"></i> Tour</a>
+            </div><!-- dropdown-menu -->
+          </div><!-- dropdown-more -->
+        </div><!-- nav-icon-wrapper -->
+      </div><!-- prospect-content-header -->
+
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/quill/quill.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/lead.js"></script>
+
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        const prsSbar = new PerfectScrollbar('#prospectSidebar', {
+          suppressScrollX: true
+        });
+
+        new PerfectScrollbar('#navWrapperProspect', {
+          suppressScrollY: true
+        });
+
+        $('.collapse').on('hidden.bs.collapse', function () {
+          prsSbar.update();
+        });
+
+        // Next Task Pager
+        $('#nextTaskPager').on('mouseover', function(){
+          $(this).closest('.prospect-task-pager').addClass('show');
+        });
+
+        $('.prospect-task-pager').on('mouseleave', function(){
+          $(this).removeClass('show');
+        });
+
+        // Dropdown Stage
+        $('.dropdown-menu-stage .dropdown-item').on('click', function(e){
+          e.preventDefault();
+          var txt = $(this).text();
+          var cls = $(this).attr('class').split(' ');
+          var dl = $(this).closest('.dropdown-toolbar').find('.dropdown-link span');
+
+          dl.text(txt)
+          dl.attr('class', cls[1]);
+        });
+
+        // Dropdow Assignee
+        $('.dropdown-menu-assignee .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          var html = $(this).html();
+          $(this).closest('.dropdown-toolbar').find('.dropdown-link').html(html);
+        });
+
+        // Dropdown Status
+        $('.dropdown-menu-status .dropdown-item').on('click', function(e){
+          e.preventDefault();
+          var txt = $(this).find('strong').text();
+
+          $(this).closest('.dropdown-toolbar').find('.dropdown-link').text(txt);
+        });
+
+        // Prospect header more info in mobile
+        $('#linkCollapseProspect').on('click', function(e){
+          e.preventDefault();
+          $(this).toggleClass('show');
+          $('.prospect-header-toolbar').toggleClass('show');
+        });
+
+        // Toggle sidebar
+        $('#prospectToggleMenu').on('click', function(e){
+          e.preventDefault();
+
+          if (window.matchMedia('(min-width: 1200px)').matches) {
+            $(this).parent().toggleClass('toggle');
+          } else {
+            $(this).parent().toggleClass('sidebar-show');
+          }
+        });
+
+        $('.prospect-sidebar').on('mouseenter mouseleave', function(e){
+          if($('.content-prospect').hasClass('toggle')) {
+            setTimeout(function(){
+              $('.content-prospect').toggleClass('onhover');
+            }, 300);
+          }
+        });
+
+      });
+    </script>
+  </body>
+</html>

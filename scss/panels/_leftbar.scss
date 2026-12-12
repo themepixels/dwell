@@ -1,0 +1,144 @@
+.leftbar-show {
+  overflow: hidden;
+
+  .leftbar { left: 0; }
+  .dw-header,
+  .content { transform: translateX($leftbar-width); }
+
+  .dw-backdrop {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.leftbar {
+  position: fixed;
+  top: 0;
+  left: -$leftbar-width;
+  bottom: 0;
+  width: $leftbar-width;
+  z-index: 900;
+  background-color: #fff;
+
+  @include transition(all 0.25s);
+
+  @include media-breakpoint-up(sm) {
+    left: 0;
+    box-shadow: 0 3px 5px rgba($color-bg-03, .2);
+    border-right: 1px solid $color-bg-02;
+  }
+
+  .tooltip {
+
+    .tooltip-inner {
+      border-radius: 3px;
+      white-space: nowrap;
+      padding: 0 12px;
+      height: $height-sm - 2px;
+      display: flex;
+      align-items: center;
+      font-size: $font-size-sm;
+      background-color: rgba(#000, .95);
+    }
+  }
+
+  .header-switch-menu { border-right-width: 0; }
+
+  ~ .content {
+    @include media-breakpoint-up(sm) {
+      margin-left: $leftbar-width;
+    }
+  }
+
+  ~ .content-site {
+    margin-top: $leftbar-width;
+  }
+}
+
+.leftbar-header {
+  height: $header-height;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid $color-bg-02;
+}
+
+.u-logo {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 65%;
+    height: auto;
+    position: relative;
+  }
+}
+
+.leftbar-body {
+  height: calc(100vh - #{$header-height});
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: $header-height;
+
+  .nav {
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    flex-wrap: nowrap;
+  }
+
+  .nav-link {
+    position: relative;
+    outline: none;
+    padding: 0;
+    font-size: 22px;
+    font-weight: 400;
+    color: rgba($color-tx-02, .75);
+    width: $height-base;
+    height: $height-base;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: $border-radius;
+
+    i { line-height: 1; }
+
+    i.ri-group-fill,
+    i.ri-group-line {
+      font-size: 21px;
+    }
+
+    @include hover-focus() {
+      background-color: $gray-100;
+    }
+
+    + .nav-link { margin-top: 15px; }
+
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: -12px;
+      border-left: 1px solid $color-ui-01;
+      display: none;
+    }
+
+    &.active {
+      background-color: rgba($color-ui-01, .12);
+      color: $color-ui-01;
+    }
+  }
+}
+
+.leftbar-nav {
+  .nav-link {
+    + .nav-link { margin-top: 10px; }
+  }
+}

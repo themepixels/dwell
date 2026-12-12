@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="card mb-4">
+          <div class="d-flex p-3">
+            <div id="reportDropdownSelect" class="dropdown-select">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-bar-chart-fill"></i> <span>Untitled Dashboard 08/15/23 / 8:45am</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="../reports/overview.html" class="dropdown-item">Overview Reports</a>
+                <a href="../reports/marketing.html" class="dropdown-item">Marketing Reports</a>
+                <a href="../reports/agent-overview.html" class="dropdown-item">Agent &amp; Office Reports</a>
+                <div class="dropdown-divider"></div>
+                <a href="" data-value="untitled" class="dropdown-item disabled">Untitled Dashboard 08/15/23 / 8:45am</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="reportTitleGroup">
+              <div class="d-flex align-items-center">
+                <h5 id="reportTitle" class="text-dark tx-semibold mb-0 ml-3">Untitled Dashboard 08/15/23 / 8:45am</h5>
+                <a href="" class="btn btn-white btn-icon ht-40 wd-40 ml-3"><i class="ri-pencil-line"></i></a>
+                <a href="../reports/overview.html" class="btn btn-white d-flex align-items-center ht-40 ml-2">Discard Dashboard <i class="ri-close-circle-fill ml-2 tx-18 lh-1 op-5"></i></a>
+              </div>
+            </div>
+            <div id="reportEditTitle" class="report-title-form ml-2 mr-4 d-none">
+              <input type="text" class="form-control" value="">
+            </div>
+
+            <div class="d-flex align-items-center ml-auto">
+              <div class="report-info">
+                <label>Time Period:</label>
+                <div>Aug 02 - Sep 13, 2023</div>
+              </div>
+              <div class="report-info">
+                <label>Last Updated:</label>
+                <div class="d-flex align-items-center">
+                  <span id="syncSuccess" class="sync sync-success">25 minutes ago</span>
+                  <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                  <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- card-body -->
+        </div><!-- card -->
+
+        <div id="alertPrompt" class="alert alert-warning un-alert d-flex align-items-center mg-b-25">
+          <i class="ri-question-fill tx-18 lh-1"></i>
+          <span id="hobbesQuestion" class="ml-1"></span>
+          <span class="alert-time ml-auto">August 21, 2023 11:25 AM</span>
+          <nav class="nav ml-auto d-none">
+            <a id="regenerateData" href="" data-toggle="tooltip" title="Regenerate Data"><i class="ri-refresh-line"></i></a>
+            <a id="editPrompt" href="" data-toggle="tooltip" title="Edit Prompt"><i class="ri-pencil-line"></i></a>
+          </nav>
+        </div><!-- alert -->
+
+        <div class="row">
+          <div class="col-6">
+            <div class="card card-reports">
+              <div class="save-indicator saved" data-toggle="tooltip" data-title="Saved"></div>
+              <div class="card-header">
+                <h6 class="card-title tx-16 mb-1">Number of Calls</h6>
+                <span class="card-text text-secondary">Tuesdays during business hours</span>
+              </div>
+              <div class="card-body p-3">
+                <div id="chartContainer"></div>
+              </div><!-- card-body -->
+              <div class="card-options">
+                <a href="" class="btn btn-secondary disabled">Saved</a>
+                <a href="" class="btn btn-white btn-flex">Save to <i class="ri-arrow-down-s-line"></i></a>
+                <a href="" class="btn btn-white">Discard</a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item"><i class="ri-download-2-line"></i> Download Raw Data</a>
+                    <a href="" class="dropdown-item"><i class="ri-bar-chart-2-line"></i> View Request</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-options -->
+            </div>
+          </div><!-- col -->
+          <div class="col-6">
+            <div id="reportAverageCallVolume" class="card card-reports">
+              <div class="save-indicator" data-toggle="tooltip" data-title="Unsaved"></div>
+              <div class="card-header">
+                <h6 class="card-title tx-16 mb-1">Average Call Volume</h6>
+                <span class="card-text text-secondary">Average call volume by day of the week</span>
+              </div>
+              <div class="card-body p-3">
+                <div id="chartContainer2"></div>
+              </div><!-- card-body -->
+              <div class="card-options">
+                <a href="" data-targ="#reportAverageCallVolume" class="btn btn-primary btn-save-report">Save</a>
+                <a href="" class="btn btn-white btn-flex">Save to <i class="ri-arrow-down-s-line"></i></a>
+                <a href="" class="btn btn-white">Discard</a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item"><i class="ri-download-2-line"></i> Download Raw Data</a>
+                    <a href="" class="dropdown-item"><i class="ri-bar-chart-2-line"></i> View Request</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-options -->
+            </div>
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div id="reportTotalProspectMessages" class="card card-reports">
+              <div class="save-indicator" data-toggle="tooltip" data-title="Unsaved"></div>
+              <div class="card-header">
+                <h6 class="card-title tx-16 mb-1">Total Prospect Messages</h6>
+                <span class="card-text text-secondary">By channel and day of the week</span>
+              </div>
+              <div class="card-body p-3">
+                <div id="chartContainer3"></div>
+              </div><!-- card-body -->
+              <div class="card-options">
+                <a href="#" data-targ="#reportTotalProspectMessages" class="btn btn-primary btn-save-report">Save</a>
+                <a href="" class="btn btn-white btn-flex">Save to <i class="ri-arrow-down-s-line"></i></a>
+                <a href="" class="btn btn-white">Discard</a>
+                <div class="dropdown">
+                  <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                  <div class="dropdown-menu dropdown-menu-right">
+                    <a href="" class="dropdown-item"><i class="ri-download-2-line"></i> Download Raw Data</a>
+                    <a href="" class="dropdown-item"><i class="ri-bar-chart-2-line"></i> View Request</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-options -->
+            </div>
+          </div><!-- col -->
+        </div><!-- row -->
+
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div id="qcMinGroup" class="qc-min-group">
+      <a id="callsPanelShow" href="" class="qc-link">
+        <i class="ri-question-answer-fill"></i>
+        <span class="unread-count">2</span>
+      </a>
+      <div data-id="1" class="qc-min-item">
+        <div class="avatar online bg-dark"><img src="../assets/img/chatbot.png" class="w-50" alt=""></div>
+        <a href="" class="qc-close"></a>
+      </div>
+    </div><!-- qc-min-group -->
+
+    <div class="chatbot-group">
+      <div class="qc-item"></div>
+      <div id="chatbot1" class="qc-item bot d-none">
+        <div class="qc-item-header">
+          <div class="media">
+            <div class="avatar online bg-dark"><img src="../assets/img/chatbot.png" class="w-50" alt=""></div>
+            <div class="media-body">
+              <h6 class="mg-b-0">Hobbes</h6>
+              <span>Union Commons</span>
+            </div><!-- media-body -->
+            <a href="" class="qc-header-link qc-link-close"><i class="ri-close-fill"></i></a>
+          </div><!-- media -->
+        </div><!-- qc-item-header -->
+        <div id="qcItemBody" class="qc-item-body scroll">
+          <div id="userRes1" class="bot-response answered pd-t-10 d-none">
+            <div class="bot-response-body"></div>
+            <small>Just now</small>
+          </div>
+          <div id="botRes1" class="bot-question d-none">
+            <div id="botRes1A" class="bot-question-body full">
+              <p class="mb-3">To answer your question, I must gather, load and analyze relevant data. It may take a while to complete this task.</p>
+
+              <div id="progressTextCancel" class="mb-3 d-none">The report request has been canceled</div>
+              <div id="progressText" class="d-flex justify-content-between mb-1">
+                <span>Gathering data...</span>
+                <a id="progressCancel" href="">Cancel</a>
+              </div>
+              <div id="qcProgress" class="progress progress-qc mb-3">
+                <div id="qcProgressBar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+
+              <p class="tx-13 text-secondary mb-0">If you close or minimize Hobbes chat, you will be notified when data is available.</p>
+            </div><!-- bot-question-body -->
+            <div id="botRes1B" class="bot-question-body full d-none">
+              <p class="mb-3">On average, leasing agents field twenty seven calls every Tuesday during business hours between 10am and 5pm.</p>
+              <div id="chartContainer4" class="mb-2"></div>
+              <p class="mb-2 w-100">
+                <a href="../reports/new.html" class="btn btn-primary justify-content-center">View Report</a>
+              </p>
+              <p class="mb-0 text-secondary text-sm">Unsaved reports expire in 30 minutes</p>
+            </div><!-- bot-question-body -->
+            <small>Hobbes - Just now</small>
+          </div><!-- bot-question -->
+
+          <div id="botTyping" class="bot-typing d-none">
+            <div class="response-typing">
+              <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+              </div><!-- spinner -->
+            </div>
+          </div><!-- bot-typing -->
+        </div><!-- qc-item-body -->
+        <div class="card card-chat-ai">
+            <div class="card-header">
+              <i class="ri-stack-line"></i>
+              Suggested Topics
+            </div><!-- card-header -->
+            <div id="ask1" class="card-body">
+              <a href="" class="chat-ai-item"><div>community features</div> <span><i class="ri-command-line"></i></span><span>1</span></a>
+              <a href="" class="chat-ai-item"><div>apartment features</div> <span><i class="ri-command-line"></i></span><span>2</span></a>
+              <a href="" class="chat-ai-item"><div>amenity hours</div> <span><i class="ri-command-line"></i></span><span>3</span></a>
+              <a href="" class="chat-ai-item"><div>parking policy</div> <span><i class="ri-command-line"></i></span><span>4</span></a>
+            </div><!-- card-body -->
+          </div>
+        <div class="qc-item-footer">
+          <div class="msg-input">
+            <input id="qcInput" type="text" class="form-control" placeholder="Ask about property topics">
+          </div><!-- msg-input -->
+        </div>
+      </div><!-- qc-item -->
+    </div><!-- chatbot-group -->
+
+    <div class="modal modal-confirmation" id="modalConfirmSave" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+
+            <h5 class="modal-title mb-1">Do you wish to save this dashboard?</h5>
+            <p class="modal-text text-secondary">You can only save a chart to a permanent dashboard.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">No</button>
+            <button id="btnSaveReport" type="button" class="btn btn-primary">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/chart.js/Chart.bundle.min.js"></script>
+
+    <script src="https://cdn.fusioncharts.com/fusioncharts/latest/fusioncharts.js"></script>
+    <script src="https://cdn.fusioncharts.com/fusioncharts/latest/themes/fusioncharts.theme.gammel.js"></script>
+
+    <script>
+      'use strict'
+
+      // initialize tooltip
+      $('[data-toggle="tooltip"]').tooltip();
+
+      // append header panel
+      $.ajax({
+        url: '../header.html',
+        success: function(result){
+          $('body').prepend(result);
+        }
+      });
+
+      // hobbes question
+      var hq = localStorage.getItem('hobbes-question');
+      $('#hobbesQuestion').text(hq);
+
+      $('.qc-min-item').on('click', function(e){
+        e.preventDefault();
+        var id = $(this).attr('data-id');
+        $('#chatbot'+id).removeClass('d-none');
+      });
+
+      // mouse over prompt
+      $('#alertPrompt').on('mouseenter mouseleave', function(){
+        $(this).find('.alert-time').toggleClass('d-none');
+        $(this).find('.nav').toggleClass('d-none');
+      });
+
+      // regenerate data
+      $('#regenerateData').on('click', function(e){
+        e.preventDefault();
+
+        var qcText = $('#hobbesQuestion').text();
+
+        $('#chatbot1').removeClass('d-none');
+        $('#userRes1').find('.bot-response-body').text(qcText);
+        $('#userRes1').removeClass('d-none');
+
+        $('#botRes1').removeClass('d-none');
+        makeProgress();
+      })
+
+      // edit prompt
+      $('#editPrompt').on('click', function(e){
+        e.preventDefault();
+
+        var qcText = $('#hobbesQuestion').text();
+
+        $('#qcInput').val(qcText);
+        $('#chatbot1').removeClass('d-none');
+      });
+
+      // save report
+      $('.btn-save-report').on('click', function(e){
+        e.preventDefault();
+
+        var targ = $(this).attr('data-targ');
+        $('#modalConfirmSave').attr('data-target', targ);
+        $('#modalConfirmSave').modal('show');
+      });
+
+      $('#btnSaveReport').on('click', function(){
+        var target = $(this).closest('.modal').attr('data-target');
+        $(target).find('.save-indicator').addClass('saved');
+
+        $(target).find('.btn-save-report').toggleClass('btn-primary btn-secondary disabled');
+        $(target).find('.btn-save-report').text('Saved');
+
+        $('#modalConfirmSave').modal('hide');
+      });
+
+      var i = 0;
+      function makeProgress(){
+        if(i < 100){
+          i = i + 1;
+
+          $('#qcProgressBar').css('width', i + '%');
+          $('#qcProgressBar').attr('aria-valuenow', i);
+
+          if(i > 25) $('#progressText span').text('Analyzing data...');
+          if(i > 50) $('#progressText span').text('Loading data...');
+          if(i > 75) $('#progressText span').text('Displaying data...');
+
+        } else {
+          $('#botRes1A').addClass('d-none');
+          $('#botRes1B').removeClass('d-none');
+        }
+
+        // Wait for sometime before running this script again
+        setTimeout('makeProgress()', 150);
+      }
+
+      $('#progressCancel').on('click', function(e){
+        e.preventDefault();
+
+        $('#progressText').remove();
+        $('#qcProgress').remove();
+
+        $('#progressTextCancel').removeClass('d-none');
+
+      });
+
+      $('#qcInput').on('keypress', function(e){
+        if(e.key == 'Enter') {
+          var val = $(this).val();
+
+          $('#userRes1').removeClass('d-none');
+          $('#userRes1').find('.bot-response-body').text(val);
+
+          setTimeout(function(){
+            $('#botTyping').removeClass('d-none');
+          }, 500);
+
+          setTimeout(function(){
+            $('#botTyping').addClass('d-none');
+          }, 2500);
+
+          setTimeout(function(){
+            $('#botRes1').removeClass('d-none');
+
+            makeProgress();
+          }, 3000);
+        }
+      });
+
+      $('#reportTitle').on('click', function(){
+        var text = $(this).text();
+
+        $('#reportTitleGroup').addClass('d-none');
+
+        $('#reportEditTitle').removeClass('d-none');
+        $('#reportEditTitle input').val(text).focus().select();
+      });
+
+      $('#reportEditTitle input').on('focusout keypress', function(e){
+        var val = $(this).val();
+
+        if(e.type == 'focusout' || e.key == 'Enter') {
+          $('#reportTitle').text(val);
+
+          $('#reportDropdownSelect .dropdown-link span').text(val);
+          $('#reportDropdownSelect .dropdown-item[data-value="untitled"]').text(val);
+
+          $('#reportEditTitle').addClass('d-none');
+          $('#reportTitleGroup').removeClass('d-none');
+        }
+      });
+
+      // show report options
+      $('.card-reports').on('mouseenter mouseleave', function(e){
+        $(this).toggleClass('hover');
+      });
+
+      /////////////////////////////////////
+
+      // Number of Calls
+      FusionCharts.ready(function() {
+        var chart = new FusionCharts({
+          type: 'column2d',
+          renderAt: 'chartContainer',
+          width: '100%',
+          height: '400',
+          dataFormat: 'json',
+          dataSource: {
+            "chart": {
+              // "caption": "Number of Calls",
+              // "subCaption": "Tuesdays during business hours",
+              "xAxisName": "Tuesdays",
+              "yAxisName": "Call Count",
+              "theme": "gammel"
+            },
+            "data": [
+              {
+                "label": "June 04",
+                "value": "50"
+              },
+              {
+                "label": "July 11",
+                "value": "40"
+              },
+              {
+                "label": "July 18",
+                "value": "35"
+              },
+              {
+                "label": "July 25",
+                "value": "30"
+              },
+              {
+                "label": "Aug 01",
+                "value": "37"
+              }
+            ]
+          }
+        });
+        chart.render();
+      });
+
+      // Average Call Volume
+      FusionCharts.ready(function() {
+        var chart = new FusionCharts({
+          type: 'line',
+          renderAt: 'chartContainer2',
+          width: '100%',
+          height: '400',
+          dataFormat: 'json',
+          dataSource: {
+            "chart": {
+              // "caption": "Average Call Volume",
+              // "subCaption": "Average call volume by day of the week",
+              "xAxisName": "Day of the Week",
+              "yAxisName": "Avg. Call Volume",
+              "theme": "gammel"
+            },
+            "data": [
+              {
+                "label": "Monday",
+                "value": "50"
+              },
+              {
+                "label": "Tuesday",
+                "value": "40"
+              },
+              {
+                "label": "Wednesday",
+                "value": "35"
+              },
+              {
+                "label": "Thursday",
+                "value": "30"
+              },
+              {
+                "label": "Friday",
+                "value": "37"
+              },
+              {
+                "label": "Saturday",
+                "value": "31"
+              },
+              {
+                "label": "Sunday",
+                "value": "22"
+              }
+            ]
+          }
+        });
+        chart.render();
+      });
+
+      // Total Prospect Messages
+      FusionCharts.ready(function() {
+        var fusioncharts = new FusionCharts({
+          type: 'stackedcolumn2d',
+          renderAt: 'chartContainer3',
+          width: '100%',
+          height: '400',
+          dataFormat: 'json',
+          dataSource: {
+            "chart": {
+              // "caption": "Total Prospect Messages",
+              // "subCaption": "By channel and day of the week",
+              "xAxisname": "Day of the Week",
+              "yAxisName": "Number of Messages",
+              "theme": "gammel"
+            },
+            "categories": [
+              {
+                "category": [
+                  { "label": "Monday" },
+                  { "label": "Tuesday" },
+                  { "label": "Wednesday" },
+                  { "label": "Thursday" },
+                  { "label": "Friday" },
+                  { "label": "Saturday" },
+                  { "label": "Sunday" }
+                ]
+              }
+            ],
+            "dataset": [
+              {
+                "seriesname": "Chat",
+                "data": [
+                  { "value": "15" },
+                  { "value": "17" },
+                  { "value": "22" },
+                  { "value": "19" },
+                  { "value": "23" },
+                  { "value": "21" },
+                  { "value": "20" }
+                ]
+              },
+              {
+                "seriesname": "Email",
+                "data": [
+                  { "value": "20" },
+                  { "value": "18" },
+                  { "value": "25" },
+                  { "value": "22" },
+                  { "value": "27" },
+                  { "value": "24" },
+                  { "value": "22" }
+                ]
+              },
+              {
+                "seriesname": "SMS",
+                "data": [
+                  { "value": "12" },
+                  { "value": "14" },
+                  { "value": "18" },
+                  { "value": "16" },
+                  { "value": "19" },
+                  { "value": "17" },
+                  { "value": "15" }
+                ]
+              },
+              {
+                "seriesname": "Calls",
+                "data": [
+                  { "value": "10" },
+                  { "value": "11" },
+                  { "value": "13" },
+                  { "value": "12" },
+                  { "value": "14" },
+                  { "value": "13" },
+                  { "value": "12" }
+                ]
+              }
+            ]
+          }
+        });
+        fusioncharts.render();
+      });
+
+      // Number of Calls 2
+      FusionCharts.ready(function() {
+        var chart = new FusionCharts({
+          type: 'column2d',
+          renderAt: 'chartContainer4',
+          width: '100%',
+          height: '160',
+          dataFormat: 'json',
+          dataSource: {
+            "chart": {
+              // "caption": "Number of Calls",
+              // "subCaption": "Tuesdays during business hours",
+              //"xAxisName": "Tuesdays",
+              //"yAxisName": "Call Count",
+              "theme": "gammel"
+            },
+            "data": [
+              {
+                "label": "June 04",
+                "value": "50"
+              },
+              {
+                "label": "July 11",
+                "value": "40"
+              },
+              {
+                "label": "July 18",
+                "value": "35"
+              },
+              {
+                "label": "July 25",
+                "value": "30"
+              },
+              {
+                "label": "Aug 01",
+                "value": "37"
+              }
+            ]
+          }
+        });
+        chart.render();
+      });
+
+      var dateNow = '';
+      var now = new Date(Date.now());
+      dateNow += now.toDateString();
+      dateNow += ' ' + now.toLocaleTimeString();
+
+      $('.alert-time').text(dateNow);
+
+    </script>
+  </body>
+</html>

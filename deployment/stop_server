@@ -1,0 +1,3 @@
+#!/bin/bash
+source /home/ubuntu/design/deployment/load_npm
+pm2 stop -s pm2_config.json  || :

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+
+      <div class="container-fluid position-relative pd-t-20-f">
+        <div class="mg-b-15"><h3 class="content-title mg-b-0">Reports</h3></div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-30">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Jan 1, 2023 - Dec 4, 2023</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">4 minutes ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This year</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item disabled">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-4 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-pie-chart-line"></i> <span>Overall</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Overall</a>
+                  <a href="" class="dropdown-item">Performance</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Previous periods</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-building-line"></i> <span>Selected portfolio or submarket</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Selected portfolio or submarket</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-bar-chart-fill"></i> <span>Lease Reports</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" data-value="overview" class="dropdown-item">Overview Reports</a>
+                  <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                  <a href="" data-value="agentoffice" class="dropdown-item">Agent &amp; Office Reports</a>
+                  <a href="" data-value="lease" class="dropdown-item disabled">Lease Reports</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="content-body">
+          <div class="card card-report">
+            <div class="card-header d-flex align-items-center">
+              <h6 class="card-title mb-0 mg-r-auto">Lease Activity Report</h6>
+              <a href="" class="btn btn-icon btn-sm btn-white" data-toggle="tooltip" title="Download Report"><i class="ri-download-line"></i></a>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-overview mb-0 tx-13">
+                  <colgroup>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th rowspan="2" class="mn-wd-250">Property Team</th>
+                      <th colspan="4" class="text-center">New Applications</th>
+                      <th colspan="5" class="text-center">Renewal Leases</th>
+                    </tr>
+                    <tr>
+                      <th class="mn-wd-150 text-center">Started<br>Applications</th>
+                      <th class="mn-wd-150 text-center">Completed<br>Applications</th>
+                      <th class="mn-wd-150 text-center">Approved<br>Applications</th>
+                      <th class="mn-wd-150 text-center">New Leases<br>Signed</th>
+                      <th class="mn-wd-150 text-center">Up For Renewal</th>
+                      <th class="mn-wd-150 text-center">Decided To Renew</th>
+                      <th class="mn-wd-150 text-center">Decided To Vacate</th>
+                      <th class="mn-wd-150 text-center">Renewal Lease<br>Signed</th>
+                      <th class="mn-wd-150 text-center">Notice To Vacate<br>Signed</th>
+                    </tr>
+                    <tr class="tx-sans">
+                      <th>TOTAL:</th>
+                      <th class="text-center">
+                        619 <span class="text-danger">10.9%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-760)</span>
+                      </th>
+                      <th class="text-center">
+                        8.2% <span class="text-success">100%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(4.1)</span>
+                      </th>
+                      <th class="text-center">
+                        1.1% <span class="text-danger">78%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-3.9)</span>
+                      </th>
+                      <th class="text-center">
+                        400 <span class="text-success">5.7%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(320)</span>
+                      </th>
+                      <th class="text-center">
+                        199 <span class="text-danger">10.9%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-760)</span>
+                      </th>
+                      <th class="text-center">
+                        8.2% <span class="text-success">100%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(4.1)</span>
+                      </th>
+                      <th class="text-center">
+                        1.1% <span class="text-danger">78%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-3.9)</span>
+                      </th>
+                      <th class="text-center">
+                        8.2% <span class="text-success">100%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(4.1)</span>
+                      </th>
+                      <th class="text-center">
+                        900 <span class="text-success">9.7%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(799)</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="text-left">Property A</td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="text-left">Property B</td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+
+              </div><!-- table-responsive -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-report mg-t-20">
+            <div class="card-header d-flex align-items-center">
+              <h6 class="card-title mb-0 mg-r-auto">Screening Results Report</h6>
+              <a href="" class="btn btn-icon btn-sm btn-white" data-toggle="tooltip" title="Download Report"><i class="ri-download-line"></i></a>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-overview tx-13 mb-0">
+                  <colgroup>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th class="mn-wd-250">Property Team</th>
+                      <th class="text-center">Completed<br>Applications</th>
+                      <th class="text-center">Approved</th>
+                      <th class="text-center">Approve With<br>Conditions</th>
+                      <th class="text-center">Decline</th>
+                      <th class="text-center">Pending</th>
+                    </tr>
+                    <tr class="tx-sans">
+                      <th class="">TOTAL:</th>
+                      <th class="text-center">
+                        619 <span class="text-danger">10.9%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-760)</span>
+                      </th>
+                      <th class="text-center">
+                        8.2% <span class="text-success">100%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(4.1)</span>
+                      </th>
+                      <th class="text-center">
+                        1.1% <span class="text-danger">78%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-3.9)</span>
+                      </th>
+                      <th class="text-center">
+                        900 <span class="text-success">9.7%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(799)</span>
+                      </th>
+                      <th class="text-center">
+                        199 <span class="text-danger">10.9%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-760)</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="text-left">Property A</td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="text-left">Property B</td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+
+              </div><!-- table-responsive -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+
+          <div class="card card-report mg-t-20">
+            <div class="card-header d-flex align-items-center">
+              <h6 class="card-title mb-0 mg-r-auto">Application Decision Report</h6>
+              <a href="" class="btn btn-icon btn-sm btn-white" data-toggle="tooltip" title="Download Report"><i class="ri-download-line"></i></a>
+            </div><!-- card-header -->
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-overview tx-13 mb-0">
+                  <colgroup>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                    <col></col>
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th class="mn-wd-250">Property Team</th>
+                      <th class="text-center">Completed<br>Applications</th>
+                      <th class="text-center">Approved</th>
+                      <th class="text-center">Conditionally<br>Approved</th>
+                      <th class="text-center">Declined</th>
+                      <th class="text-center">Canceled</th>
+                    </tr>
+                    <tr class="tx-sans">
+                      <th class="">TOTAL:</th>
+                      <th class="text-center">
+                        619 <span class="text-danger">10.9%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-760)</span>
+                      </th>
+                      <th class="text-center">
+                        8.2% <span class="text-success">100%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(4.1)</span>
+                      </th>
+                      <th class="text-center">
+                        1.1% <span class="text-danger">78%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-3.9)</span>
+                      </th>
+                      <th class="text-center">
+                        900 <span class="text-success">9.7%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(799)</span>
+                      </th>
+                      <th class="text-center">
+                        199 <span class="text-danger">10.9%<i class="ri-arrow-down-line"></i></span> <span class="op-6">(-760)</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="text-left">Property A</td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="text-left">Property B</td>
+                      <td class="text-center tx-sans">
+                        458 <span class="text-success">20.6%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(24)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        270 <span class="text-success">70.2%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(258)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        11% <span class="text-success">14.4%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(65)</span>
+                      </td>
+                      <td class="text-center tx-sans">
+                        0.2% <span class="text-danger">90.8%<i class="ri-arrow-up-line"></i></span> <span class="op-6">(-14)</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+
+              </div><!-- table-responsive -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/chart.js/Chart.bundle.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.nav-item-reports .nav-link').addClass('active');
+
+        $('.show-more').on('click', function(e){
+          e.preventDefault();
+          $(this).closest('.table-responsive').find('.more').toggleClass('d-none');
+
+          if($(this).find('span').text() == 'Show more') {
+            $(this).find('span').text('Show less');
+          } else {
+            $(this).find('span').text('Show more');
+          }
+        });
+
+        $('.table-overview tbody td').on('click', function(e) {
+          $(this).closest('tr').toggleClass('selected');
+          $(this).closest('tr').siblings().removeClass('selected');
+        });
+
+
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+/* ###### Height   ###### */
+
+//height mixin
+@mixin make-height($num, $viewport: "") {
+  $p: $num + "%";
+
+  @if $viewport == "" {
+    $viewport: "-";
+  } @else {
+    $viewport: "-" + $viewport + "-";
+  }
+
+  .ht#{$viewport}#{$num} { height: #{$num}px; }
+  .ht#{$viewport}#{$num}p { height: #{$p}; }
+  .mx-ht#{$viewport}#{$num}p { max-height: #{$p}; }
+  .mn-ht#{$viewport}#{$num}p { min-height: #{$p}; }
+
+  .ht#{$viewport}#{$num}-f { height: #{$num}px !important; }
+  .ht#{$viewport}#{$num}p-f { height: #{$p} !important; }
+}
+
+@mixin do-make-height($viewport) {
+  $num: 5;
+  @while $num <= 100 {
+    @include make-height($num,$viewport);
+    $num: $num + 5;
+  }
+}
+
+@mixin do-make-height-lg($viewport) {
+  $num: 150;
+  @while $num <= 850 {
+    @include make-height($num,$viewport);
+    $num: $num + 50;
+  }
+}
+
+$num: 5;
+@while $num <= 100 {
+  @include make-height($num);
+  $num: $num + 5;
+}
+
+//height: 100px to 800px with step of 50px
+$num: 150;
+@while $num < 850 {
+  .ht-#{$num} { height: #{$num}px; }
+  .mn-ht-#{$num} { min-height: #{$num}px; }
+  $num: $num + 50;
+}
+
+// media queries
+@media (min-width: 480px) {
+  @include do-make-height("xs");
+  @include do-make-height-lg("xs");
+  .ht-xs-100v { height: 100vh; }
+}
+
+@include media-breakpoint-up(sm) {
+  @include do-make-height("sm");
+  @include do-make-height-lg("sm");
+  .ht-sm-100v { height: 100vh; }
+}
+
+@include media-breakpoint-up(md) {
+  @include do-make-height("md");
+  @include do-make-height-lg("md");
+  .ht-md-100v { height: 100vh; }
+}
+
+@include media-breakpoint-up(lg) {
+  @include do-make-height("lg");
+  @include do-make-height-lg("lg");
+  .ht-lg-100v { height: 100vh; }
+}
+
+@include media-breakpoint-up(xl) {
+  @include do-make-height("xl");
+  @include do-make-height-lg("xl");
+  .ht-xl-100v { height: 100vh; }
+}
+
+
+// Custom
+.ht-xs { height: $height-xs !important; }
+.ht-sm { height: $height-sm; }
+.ht-base { height: $height-base !important; }
+.ht-auto { height: auto !important; }
+
+.ht-12 { height: 12px; }
+.ht-16 { height: 16px; }
+.ht-32 { height: 32px !important; }
+.ht-70p { height: 70%; }
+.ht-38 { height: 38px; }
+.ht-42 { height: 42px; }
+.ht-26 { height: 26px; }
+.ht-180 { height: 180px; }
+.ht-200 { height: 200px; }
+.ht-220 { height: 220px; }
+.ht-320 { height: 320px; }
+
+// Custom forced styles
+.ht-73-f { height: 72px !important; }
+.ht-173-f { height: 173px !important; }
+.ht-175-f { height: 175px !important; }
+.ht-205-f { height: 205px !important; }
+.ht-335-f { height: 335px !important; }
+
+.mn-ht-0-f { min-height: 0 !important; }

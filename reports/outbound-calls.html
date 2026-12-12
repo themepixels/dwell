@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/apexcharts/apexcharts.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content content-reports flex-column">
+      <div class="container-fluid position-relative">
+        <div class="d-flex justify-content-between align-items-center mg-b-15">
+          <h3 class="content-title mg-b-0">Inbound &amp; Outbound Calls</h3>
+          <nav class="nav nav-line">
+            <a href="inbound-calls.html" class="nav-link">Inbound Calls</a>
+            <a href="outbound-calls.html" class="nav-link active">Outbound Calls</a>
+          </nav>
+        </div>
+
+        <div class="d-md-flex align-items-center justify-content-between mg-b-20">
+          <div class="d-flex align-items-center">
+            <div class="report-info">
+              <label>Time Period:</label>
+              <div>Apr 01 - Apr 22, 2023</div>
+            </div>
+            <div class="report-info">
+              <label>Last Updated:</label>
+              <div class="d-flex align-items-center">
+                <span id="syncSuccess" class="sync sync-success">a minute ago</span>
+                <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row row-xs row-report-option mg-t-20 mg-lg-t-0">
+            <div class="col-5 col-sm-3 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-calendar-line"></i> <span>This week</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Today</a>
+                  <a href="" class="dropdown-item disabled">This week</a>
+                  <a href="" class="dropdown-item">Last week</a>
+                  <a href="" class="dropdown-item">This month</a>
+                  <a href="" class="dropdown-item">Last month</a>
+                  <a href="" class="dropdown-item">This quarter</a>
+                  <a href="" class="dropdown-item">Last quarter</a>
+                  <a href="" class="dropdown-item">This year</a>
+                  <a href="" class="dropdown-item">Last year</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-4 col-md">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-arrow-left-right-line"></i> <span>Compare to</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item">Previous periods</a>
+                  <a href="" class="dropdown-item">Company wide averages</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-5 col-md mg-t-10 mg-sm-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-pie-chart-line"></i> <span>Overall</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" class="dropdown-item disabled">Overall</a>
+                  <a href="" class="dropdown-item">Performance</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+            <div class="col-7 col-sm-5 col-md mg-t-10 mg-md-t-0">
+              <div class="dropdown-select">
+                <a href="#" data-toggle="dropdown" class="dropdown-link">
+                  <i class="ri-bar-chart-fill"></i> <span>Overview Reports</span>
+                </a>
+                <div class="dropdown-menu">
+                  <a href="" data-value="overview" class="dropdown-item disabled">Overview Reports</a>
+                  <a href="" data-value="marketing" class="dropdown-item">Marketing Reports</a>
+                  <a href="" data-value="operations" class="dropdown-item d-none">Operations Reports</a>
+                </div><!-- dropdown-menu -->
+              </div><!-- dropdown -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div>
+
+        <div class="mg-b-20 d-flex align-items-center">
+          <div class="section-option ml-auto">
+            <div class="custom-control custom-checkbox custom-control-inline">
+              <input type="checkbox" class="custom-control-input" id="opt1">
+              <label class="custom-control-label" for="opt1">Business Hours</label>
+            </div>
+            <div class="custom-control custom-checkbox custom-control-inline mr-0">
+              <input type="checkbox" class="custom-control-input" id="opt2">
+              <label class="custom-control-label" for="opt2">After-Hours</label>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row row-sm mb-5">
+          <div class="col-6">
+            <div class="row row-sm">
+              <div class="col-12">
+                <div class="card card-reports h-100">
+                  <div class="card-body">
+                    <div class="text-center">
+                      <h1 class="card-value mb-1">100</h1>
+                      <label class="d-block mb-0">Total Outbound Calls</label>
+                    </div>
+
+                    <div class="progress progress-inbound ht-20 mt-3 mb-4">
+                      <div class="progress-bar" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">20%</div>
+                      <div class="progress-bar bg-pink" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
+                    </div>
+
+                    <div class="inbound-group justify-content-center">
+                      <div class="inbound-item">
+                        <h4 class="card-value mb-1">20<small class="text-muted tx-normal ml-1">20%</small></h4>
+                        <label><span class="square bg-primary"></span> Answered</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h4 class="card-value mb-1">80<small class="text-muted tx-normal ml-1">80%</small></h4>
+                        <label><span class="square bg-pink"></span> Went to VM</label>
+                      </div>
+                    </div><!-- inbound-group -->
+                  </div><!-- card-body -->
+                </div><!-- card -->
+              </div><!-- col -->
+              <div class="col-6 mg-t-20">
+                <div class="card card-reports ht-150">
+                  <div class="card-body d-flex flex-column align-items-center justify-content-center">
+                    <h1 class="card-value mb-1">5min</h1>
+                    <label class="d-block mb-0">Avg Time on Call</label>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+              </div><!-- col -->
+              <div class="col-6 mg-t-20">
+                <div class="card card-reports ht-150">
+                  <div class="card-body d-flex flex-column align-items-center justify-content-center">
+                    <h1 class="card-value mb-1">70%</h1>
+                    <label class="d-block mb-0">Avg Call Score</label>
+                  </div><!-- card-body -->
+                </div><!-- card -->
+              </div><!-- col -->
+            </div><!-- row -->
+          </div><!-- col -->
+          <div class="col-6">
+            <div class="card card-reports h-100">
+              <div class="card-header">
+                <h6 class="mb-0 tx-15">Answered Calls - Total: 20</h6>
+              </div><!-- card-header -->
+              <div class="card-body pd-t-0-f">
+                <div id="chartOne" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-header">
+                <h6 class="mb-0 tx-15">Time Spent on Calls - Outbound Prospect - Total: 500min</h6>
+              </div><!-- card-header -->
+              <div class="card-body pd-t-0-f">
+                <div id="chartNine" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 tx-15">Average Call Score</h6>
+                <div class="dropdown dropdown-reports">
+                  <a href="" class="dropdown-link tx-15" data-toggle="dropdown"><span>Overall</span></a>
+                  <div class="dropdown-menu">
+                    <a href="#overall1" class="dropdown-item active">Overall</a>
+                    <a href="#agent1" class="dropdown-item">Agent</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-header -->
+              <div class="card-body pt-0">
+                <div id="overall1">
+                  <div id="chartTen" class="chart-one"></div>
+                </div><!-- tab-pane -->
+                <div id="agent1" class="d-none">
+                  <div id="chartEleven" class="chart-one"></div>
+                </div><!-- tab-pane -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports h-100">
+              <div class="card-header">
+                <h6 class="mb-0 tx-15">Call Score - Outbound Prospect Categories - Average: 70%</h6>
+              </div><!-- card-header -->
+              <div class="card-body pd-t-0">
+                <div id="chartThirteen" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+        </div><!-- row -->
+
+        <h5 class="tx-16 text-dark tx-semibold mg-b-25 bd-b pd-b-10">Agent Productivity</h5>
+        <div class="row row-sm">
+          <div class="col-6">
+            <div class="card card-reports">
+              <div class="card-header">
+                <h6 class="mb-0 tx-15">Number of Calls Made - Total: 100</h6>
+              </div><!-- card-header -->
+              <div class="card-body">
+                <div class="row row-xs align-items-center">
+                  <div class="col">
+                    <div id="chartTwo" class="chart-one"></div>
+                  </div><!-- col -->
+                  <div class="col-12 mg-t-20">
+                    <div class="inbound-group justify-content-center">
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">30.0%</h5>
+                        <label><span class="square bg-primary"></span> Shendi</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">25.0%</h5>
+                        <label><span class="square bg-success"></span> Cass</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">45.0%</h5>
+                        <label><span class="square bg-pink"></span> S'mo</label>
+                      </div>
+                    </div><!-- inbound-group -->
+                  </div><!-- col -->
+                </div><!-- row -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6">
+            <div class="card card-reports h-100">
+              <div class="card-header">
+                <h6 class="mb-0 tx-15">Time Spent on Calls - Total: 500min</h6>
+              </div><!-- card-header -->
+              <div class="card-body">
+                <div class="row row-xs align-items-center">
+                  <div class="col">
+                    <div id="chartThree" class="chart-one"></div>
+                  </div><!-- col -->
+                  <div class="col-12 mg-t-20">
+                    <div class="inbound-group justify-content-center">
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">30.0%</h5>
+                        <label><span class="square bg-primary"></span> Shendi</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">25.0%</h5>
+                        <label><span class="square bg-success"></span> Cass</label>
+                      </div>
+                      <div class="inbound-item">
+                        <h5 class="card-value mb-1">45.0%</h5>
+                        <label><span class="square bg-pink"></span> S'mo</label>
+                      </div>
+                    </div><!-- inbound-group -->
+                  </div><!-- col -->
+                </div><!-- row -->
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+          <div class="col-6 mg-t-20">
+            <div class="card card-reports">
+              <div class="card-header d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 tx-15">Number Calls Made - Total: 100</h6>
+                <div class="dropdown dropdown-reports">
+                  <a href="" class="dropdown-link tx-15" data-toggle="dropdown"><span>All Agents</span></a>
+                  <div class="dropdown-menu">
+                    <a href="#allAgents" class="dropdown-item active">All Agents</a>
+                    <a href="#userShendi" class="dropdown-item">Shendi</a>
+                    <a href="#userCass" class="dropdown-item">Cass</a>
+                    <a href="#userSmo" class="dropdown-item">S'mo</a>
+                  </div><!-- dropdown-menu -->
+                </div><!-- dropdown -->
+              </div><!-- card-header -->
+              <div class="card-body pt-0">
+                <div id="allAgents"><div id="chartFive" class="chart-one"></div>
+                <div id="userShendi" class="d-none"><div id="chartFiveA" class="chart-one"></div>
+                <div id="userCass" class="d-none"><div id="chartFiveB" class="chart-one"></div>
+                <div id="userSmo" class="d-none"><div id="chartFiveC" class="chart-one"></div>
+              </div><!-- card-body -->
+            </div><!-- card -->
+          </div><!-- col -->
+        </div><!-- row -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use strict'
+
+      $('.dropdown-reports .dropdown-item').on('click', function(e){
+        e.preventDefault();
+        var text = $(this).text();
+        var target = $(this).attr('href');
+
+        $(this).closest('.dropdown-reports').find('.dropdown-link span').text(text);
+        $(this).addClass('active').siblings().removeClass('active');
+
+        $(target).removeClass('d-none').siblings().addClass('d-none');
+      });
+
+      var optionOne = {
+        series: [{
+          data: [3, 4, 2, 1, 1, 4, 5]
+        }],
+        chart: {
+          type: 'bar',
+          height: 305,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 5,
+          tickAmount: 5
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartOne = new ApexCharts(document.querySelector('#chartOne'), optionOne);
+      chartOne.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionTwo = {
+        series: [30, 25, 45],
+        labels: ['Shendi', 'Cass', 'S\'mo'],
+        chart: {
+          type: 'donut',
+          height: 320
+        },
+        colors: ['#0168fa','#24ba7b', '#e83e8c'],
+        plotOptions: {
+          pie: {
+            donut: {
+              size: '50%',
+              labels: {
+                total: {
+                  showAlways: true
+                }
+              }
+            }
+          }
+        },
+        dataLabels: {
+          formatter: function(val) {
+            return parseInt(val);
+          }
+        },
+        legend: {
+          show: false
+        }
+      };
+
+      var chartTwo = new ApexCharts(document.querySelector('#chartTwo'), optionTwo);
+      chartTwo.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionThree = {
+        series: [30, 25, 45],
+        labels: ['Shendi', 'Cass', 'S\'mo'],
+        chart: {
+          type: 'donut',
+          height: 320
+        },
+        colors: ['#0168fa','#24ba7b', '#e83e8c'],
+        plotOptions: {
+          pie: {
+            donut: {
+              size: '50%',
+              labels: {
+                total: {
+                  showAlways: true
+                }
+              }
+            }
+          }
+        },
+        dataLabels: {
+          formatter: function(val) {
+            return Math.round((val/100) * 500);
+          }
+        },
+        legend: {
+          show: false
+        }
+      };
+
+      var chartThree = new ApexCharts(document.querySelector('#chartThree'), optionThree);
+      chartThree.render();
+
+      /////////////////////////////////////////////////
+
+      var optionFive = {
+        series: [{
+          name: 'Shendi',
+          data: [5, 8, 5, 3, 7, 5, 6]
+        }, {
+          name: 'Cass',
+          data: [2, 4, 5, 6, 1, 3, 3]
+        }, {
+          name: 'S\'mo',
+          data: [6, 7, 3, 8, 3, 5, 5]
+        }],
+        chart: {
+          type: 'bar',
+          height: 350,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa', '#6c4cd6', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 20,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartFive = new ApexCharts(document.querySelector('#chartFive'), optionFive);
+      chartFive.render();
+
+      var optionFiveA = {
+        series: [{
+          name: 'S\'mo',
+          data: [6, 7, 3, 8, 3, 5, 5]
+        }],
+        chart: {
+          type: 'bar',
+          height: 350,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 8,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartFiveA = new ApexCharts(document.querySelector('#chartFiveA'), optionFiveA);
+      chartFiveA.render();
+
+      var optionFiveB = {
+        series: [{
+          name: 'Cass',
+          data: [2, 4, 5, 6, 1, 3, 3]
+        }],
+        chart: {
+          type: 'bar',
+          height: 350,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#6c4cd6'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 6,
+          tickAmount: 3
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartFiveB = new ApexCharts(document.querySelector('#chartFiveB'), optionFiveB);
+      chartFiveB.render();
+
+      var optionFiveC = {
+        series: [{
+          name: 'Cass',
+          data: [5, 8, 5, 3, 7, 5, 6]
+        }],
+        chart: {
+          type: 'bar',
+          height: 350,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 8,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartFiveC = new ApexCharts(document.querySelector('#chartFiveC'), optionFiveC);
+      chartFiveC.render();
+
+      $('#chartFiveSelect').on('change', function(e){
+        var val = $(this).val();
+        $(val).removeClass('d-none').siblings().addClass('d-none');
+        window.dispatchEvent(new Event('resize'));
+      });
+
+      ///////////////////////////////////////////////
+
+      var optionNine = {
+        series: [{
+          name: 'Prospect',
+          data: [200, 150, 75, 75]
+        }],
+        chart: {
+          type: 'bar',
+          height: 350,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 200,
+          tickAmount: 4
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Intro', 'Rent', 'Application', 'Amenities']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartNine = new ApexCharts(document.querySelector('#chartNine'), optionNine);
+      chartNine.render();
+
+
+      /////////////////////////////////////////////
+
+      var optionTen = {
+        series: [{
+          data: [100, 100, 95, 90, 95, 90, 95]
+        }],
+        chart: {
+          type: 'bar',
+          height: 340,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 100,
+          tickAmount: 4,
+          labels: {
+            formatter: function (value) {
+              return value + '%';
+            }
+          }
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartTen = new ApexCharts(document.querySelector('#chartTen'), optionTen);
+      chartTen.render();
+
+      //////////////////////////////////////////////////
+
+      var optionEleven = {
+        series: [{
+          data: [80, 60, 70]
+        }],
+        chart: {
+          type: 'bar',
+          height: 340,
+          stacked: true,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'], //['#0168fa', '#0dcaf0'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 80,
+          tickAmount: 4,
+          labels: {
+            formatter: function (value) {
+              return value + '%';
+            }
+          }
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Shendi', 'Cass', 'S\'mo']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartEleven = new ApexCharts(document.querySelector('#chartEleven'), optionEleven);
+      chartEleven.render();
+
+      ///////////////////////////////////////////////////
+
+      var optionThirteen = {
+        series: [{
+          data: [90, 80, 70, 60, 60]
+        }],
+        chart: {
+          type: 'bar',
+          height: 350,
+          stacked: false,
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: true
+          }
+        },
+        colors: ['#0168fa'],
+        plotOptions: {
+          bar: {
+            columnWidth: '50%',
+            horizontal: false,
+            dataLabels: {
+              position: 'top',
+              total: {
+                enabled: false
+              }
+            }
+          },
+        },
+        yaxis: {
+          max: 100,
+          tickAmount: 4,
+          labels: {
+            formatter: function (value) {
+              return value + '%';
+            }
+          }
+        },
+        xaxis: {
+          type: 'categories',
+          categories: ['Introduction and...', 'Qualifying Questions', 'Amenities and Bene...', 'Closing', 'Overall Impression']
+        },
+        grid: {
+          borderColor: '#d5dcf4',
+          padding: {
+            bottom: 5
+          }
+        },
+        legend: { offsetY: 6 },
+        fill: { opacity: 1 },
+        tooltip: { enabled: false }
+      };
+
+      var chartThirteen = new ApexCharts(document.querySelector('#chartThirteen'), optionThirteen);
+      chartThirteen.render();
+    </script>
+  </body>
+</html>

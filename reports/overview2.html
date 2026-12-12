@@ -1,0 +1,3948 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-report-overview">
+
+    <div class="content content-reports flex-column">
+      <div class="content-head d-none">
+        <div class="container-fluid">
+          <h3 class="content-title mg-b-0">Reports</h3>
+          <a href="" class="btn btn-white btn-icon" data-toggle="tooltip" title="Download Report" data-placement="top"><i class="ri-download-2-line"></i></a>
+        </div><!-- container-fluid -->
+      </div><!-- content-head -->
+
+      <div class="container-fluid position-relative pd-20-f">
+        <div class="card mg-b-20">
+          <div class="d-md-flex p-3">
+            <div id="reportDropdownSelect" class="dropdown-select">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-bar-chart-fill"></i> <span>Overview Reports</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="overview.html" class="dropdown-item disabled">Overview Reports</a>
+                <a href="marketing.html" class="dropdown-item">Marketing Reports</a>
+                <a href="agent-overview.html" class="dropdown-item">Agent &amp; Office Reports</a>
+                <div class="dropdown-divider"></div>
+                <a href="new.html" data-value="untitled" class="dropdown-item">Untitled Dashboard</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="reportTitleGroup">
+              <div class="ht-40 d-flex align-items-center">
+                <h5 id="reportTitle" class="text-dark tx-semibold mb-0 mg-md-l-10 mg-lg-l-15">Overview Reports</h5>
+              </div>
+            </div>
+            <div id="reportEditTitle" class="report-title-form ml-2 mr-4 d-none">
+              <input type="text" class="form-control" value="">
+            </div>
+
+            <div class="d-flex align-items-center ml-auto">
+              <div class="report-info">
+                <label>Time Period:</label>
+                <div>Sep 01 - Sep 07, 2024</div>
+              </div>
+              <div class="report-info">
+                <label>Last Updated:</label>
+                <div class="d-flex align-items-center">
+                  <span id="syncSuccess" class="sync sync-success">25 minutes ago</span>
+                  <span id="syncFailed" class="sync sync-failed d-none">Update failed</span>
+                  <a id="linkRefreshReport" href="" class="link-sync" data-toggle="tooltip" title="Refresh"><i class="ri-refresh-line"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- card-body -->
+        </div><!-- card -->
+
+        <div class="content-body">
+          <div class="row row-sm">
+            <div class="col-lg-6">
+              <div class="card card-report">
+                <div class="card-header pd-b-30-f">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f">Lead-to-Lease Report</h5>
+                  <p class="tx-14 op-7 mb-0">Understanding how your team's lead-to-lease pipeline is progressing in the selected time range.</p>
+                  <a href="#modalDrillDown1" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Lead Source Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="position-relative">
+                    <div class="d-sm-flex mg-b-5">
+                      <div class="position-relative pd-sm-r-15 pd-lg-r-20">
+                        <a href="#modalDataLead" data-toggle="modal" class="d-flex align-items-center mb-1">
+                          <span class="tx-medium text-dark op-9 mr-1">Total Leads</span>
+                          <i class="ri-external-link-fill tx-14 tx-bold lh-1"></i>
+                        </a>
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">98</p>
+                        <p class="d-flex align-items-center tx-sans mb-0">
+                          <span class="tx-12 text-success">1.2%</span>
+                          <i class="ri-arrow-up-line tx-14 lh-2 text-success"></i>
+                          <span class="tx-12">(+14)</span>
+                          <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                        </p>
+                      </div>
+                      <div class="position-relative border-sm-left pd-sm-x-15 pd-lg-x-20 mg-t-15 mg-sm-t-0">
+                        <a href="#modalDataTours" data-toggle="modal" class="d-flex align-items-center mb-1">
+                          <span class="tx-medium text-dark op-9 mr-1">Total Tours</span>
+                          <i class="ri-external-link-fill tx-14 tx-bold lh-1"></i>
+                        </a>
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">30</p>
+                        <p class="d-flex align-items-center tx-sans mb-0">
+                          <span class="tx-12 text-danger">0.1%</span>
+                          <i class="ri-arrow-down-line tx-14 lh-2 text-danger"></i>
+                          <span class="tx-12">(-6)</span>
+                          <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                        </p>
+                      </div>
+                      <div class="position-relative border-sm-left pd-sm-l-15 pd-lg-l-20 mg-t-15 mg-sm-t-0">
+                        <a href="#modalDataLeases" data-toggle="modal" class="d-flex align-items-center mb-1">
+                          <span class="tx-medium text-dark op-9 mr-1">Total Leases</span>
+                          <i class="ri-external-link-fill tx-14 tx-bold lh-1"></i>
+                        </a>
+                        <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">68</p>
+                        <p class="d-flex align-items-center tx-sans mb-0">
+                          <span class="tx-12 text-success">0.8%</span>
+                          <i class="ri-arrow-up-line tx-14 lh-2 text-success"></i>
+                          <span class="tx-12">(+3)</span>
+                          <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-lead-to-lease">
+                    <div id="chartLead2Lease" class="chart-wrapper"></div>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-center tx-12 text-secondary mt-1">
+                    <div class="d-flex align-items-center">
+                      <span class="badge-dot badge-md rounded-0" style="background-color:#0168fa"></span>
+                      <span class="op-8 pl-1">Total Leads</span>
+                    </div>
+                    <div class="d-flex align-items-center ml-4">
+                      <span class="badge-dot badge-md rounded-0" style="background-color:#6366f1"></span>
+                      <span class="op-8 pl-1">Total Tours</span>
+                    </div>
+                    <div class="d-flex align-items-center ml-4">
+                      <span class="badge-dot badge-md rounded-0" style="background-color:#2dd4bf"></span>
+                      <span class="op-8 pl-1">Total Leases</span>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-6 mg-t-20 mg-lg-t-0">
+              <div class="card card-report">
+                <div class="card-header pd-b-30-f">
+                  <div class="d-sm-flex align-items-center justify-content-between mb-2">
+                    <h5 class="tx-18 text-dark tx-semibold mg-b-5 mg-lg-b-0">Engagement Report</h5>
+                    <div class="d-flex align-items-center tx-13">
+                      <span>Showing times:</span>
+                      <div class="dropdown">
+                        <a href="" class="dropdown-link dl-hours" data-toggle="dropdown" data-display="static">During business hours</a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                          <a href="" class="dropdown-item">During business hours</a>
+                          <a href="" class="dropdown-item">During non-business hours</a>
+                        </div><!-- dropdown-menu -->
+                      </div><!-- dropdown -->
+                    </div><!-- d-flex -->
+                  </div>
+                  <p class="tx-14 op-7 mb-0">See how fast your team is following up with leads and signing leases.</p>
+                </div><!-- card-header -->
+                <div class="card-body d-sm-flex align-items-start">
+                  <div class="wd-sm-45p flex-shrink-0">
+                    <div class="pd-b-25 pd-r-30 border-bottom">
+                      <p class="tx-medium lh-1 mg-b-12">Avg. Lead Response Time (hrs)</p>
+                      <div class="d-flex align-items-end mb-1">
+                        <p class="tx-24 tx-numeric lh-1 mb-0 d-flex align-items-end">
+                          <span class="text-dark ls--1">2.8 hrs</span>
+                        </p>
+                        <small class="report-comparison text-success mg-b-1"><i class="ri-arrow-up-line"></i>100%</small>
+                      </div>
+                    </div>
+                    <div class="mg-t-25 pd-b-25 pd-r-30 border-bottom">
+                      <p class="tx-medium lh-1 mg-b-12">Avg. Time to Sign Lease (days)</p>
+                      <div class="d-flex align-items-end">
+                        <p class="tx-24 tx-numeric lh-1 mb-0">
+                          <span class="d-inline-block text-dark ls--1">0.6 days</span>
+                        </p>
+                        <small class="report-comparison text-danger mg-b-1"><i class="ri-arrow-down-line"></i>0.9%</small>
+                      </div>
+                    </div>
+                    <div class="mg-t-25 pd-r-30">
+                      <p class="tx-medium lh-1 mg-b-12">Avg. No. of Followups to Sign Lease</p>
+                      <div class="d-flex align-items-end">
+                        <p class="tx-24 tx-numeric lh-1 mb-0">
+                          <span class="d-inline-block text-dark ls--1">24</span>
+                        </p>
+                        <small class="report-comparison text-success mg-b-1"><i class="ri-arrow-up-line"></i>1.52%</small>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex-fill pd-sm-l-30 border-sm-left">
+                    <p class="tx-medium lh-1 mb-4">Lead Response Time Range</p>
+
+                    <div class="progress progress-engagement-report tx-sans mb-4">
+                      <div class="progress-bar" role="progressbar" style="width: 40%;background-color:#0168fa" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">45%</div>
+                      <div class="progress-bar" role="progressbar" style="width: 25%;background-color:#6366f1" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">25%</div>
+                      <div class="progress-bar" role="progressbar" style="width: 15%;background-color:#2dd4bf" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">15%</div>
+                      <div class="progress-bar" role="progressbar" style="width: 20%;background-color:#d946ef" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">20%</div>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-between border-bottom pd-y-12">
+                      <div class="tx-11 tx-sans tx-medium text-uppercase op-7">Followup</div>
+                      <div class="tx-11 tx-sans tx-medium text-uppercase op-7">Percentage</div>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between border-bottom pd-y-12">
+                      <div>
+                        <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#0168fa"></span>
+                        Within 2 hours
+                      </div>
+                      <div class="tx-medium tx-sans">40%</div>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between border-bottom pd-y-12">
+                      <div>
+                        <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#6366f1"></span>
+                        Within 8 hours
+                      </div>
+                      <div class="tx-medium tx-sans">25%</div>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between border-bottom pd-y-12">
+                      <div>
+                        <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#2dd4bf"></span>
+                        Within 24 hours
+                      </div>
+                      <div class="tx-medium tx-sans">15%</div>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between pd-t-12">
+                      <div>
+                        <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#d946ef"></span>
+                        More than 24 hours
+                      </div>
+                      <div class="tx-medium tx-sans">20%</div>
+                    </div>
+                  </div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-8 mg-t-20 d-none">
+              <div class="card card-report">
+                <div class="card-header">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f">Tours Report</h5>
+                  <p class="wd-80p tx-14 op-7 mb-0">Understanding which tour types are requested the most by prospects and how the different tour types convert to leases for a selected time period.</p>
+                  <a href="#modalDrillDown3" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Tours Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body row">
+                  <div class="col-sm-6">
+                    <p class="tx-medium lh-1 mb-2">Total Tours</p>
+                    <div class="d-flex align-items-end mg-b-5">
+                      <h2 class="report-value lh--9 mg-b-0">86</h2>
+                      <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>81.7%</small>
+                    </div>
+                    <h6 class="mg-t-25 mg-b-15">Tours By Type</h6>
+                    <!-- <div class="chart-wrapper-three"><canvas id="chartBar5"></canvas></div> -->
+                  </div><!-- col -->
+                  <div class="col-sm-6 mg-t-20 mg-sm-t-0">
+                    <p class="tx-medium lh-1 mb-2">Total Leases</p>
+                    <div class="d-flex align-items-end mg-b-5">
+                      <h2 class="report-value lh--9 mg-b-0">49</h2>
+                      <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>20.3%</small>
+                    </div>
+                    <h6 class="mg-t-25 mg-b-15">Leases By Tour Type</h6>
+                    <!-- <div class="chart-wrapper-three"><canvas id="chartBar6"></canvas></div> -->
+                  </div><!-- col -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-4 mg-t-20 d-none">
+              <div class="card card-report card-report-activity">
+                <div class="card-header">
+                  <h5 class="tx-16 text-dark tx-semibold mg-b-5-f">Activity Report</h5>
+                  <p class="tx-14 op-7 mb-0">Understanding how productive your team with their lead activities in the selected time period.</p>
+                  <a href="#modalDrillDown2" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Activity Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body d-block">
+                  <p class="tx-medium lh-1 mb-2">Total Activity</p>
+                  <div class="d-flex align-items-end mg-b-45">
+                    <h2 class="report-value lh--9 mg-b-0">18</h2>
+                    <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>100%</small>
+                  </div>
+                  <!-- <div class="chart-wrapper w-100"><canvas id="chartBar2"></canvas></div> -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-12 mg-t-20">
+              <div class="card card-report">
+                <div class="card-header pd-b-25-f">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f">Calls Report</h5>
+                  <p class="tx-14 op-7 mb-0">Understanding how your team is managing phone call leads in the selected time range.</p>
+                  <a href="#modalDrillDown4" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Calls Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="row row-xs flex-lg-nowrap">
+                    <div class="col-lg">
+                      <div class="border rounded p-3">
+                        <div class="d-flex align-items-center px-1 pt-1 mg-b-25">
+                          <p class="tx-15 tx-medium mb-0 mr-auto">Total Inbound Calls</p>
+                          <span class="d-block tx-12 op-6 pd-b-2 mr-1">Caller Type:</span>
+                          <nav class="nav nav-switch tx-11 text-uppercase">
+                            <a href="#tabAllCalls" data-toggle="tab" class="nav-link active">All</a>
+                            <a href="#tabProspect" data-toggle="tab" class="nav-link">Prospect</a>
+                            <a href="#tabResident" data-toggle="tab" class="nav-link">Resident</a>
+                            <a href="#tabOther" data-toggle="tab" class="nav-link">Other</a>
+                          </nav>
+                        </div>
+
+                        <div class="tab-content">
+                          <div id="tabAllCalls" class="tab-pane active show">
+                            <div class="d-flex p-1 mg-t-20 mg-b-5">
+                              <div class="position-relative pd-r-20">
+                                <p class="tx-medium lh-1 mg-b-10">All Calls</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">156</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                  <span class="tx-sans tx-12 text-success">0.1%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-x-20">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Time (min)</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">1.15 min</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                  <span class="tx-sans tx-12 text-success">0.1%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-l-20">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Score</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">90%</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                  <span class="tx-sans tx-12 text-danger">0.2%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                              <div class="flex-fill px-1">
+                                <div class="d-flex align-items-center border-bottom pd-t-5 pd-b-10">
+                                  <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Call Results</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7"># of Calls</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#2563eb"></span>
+                                    <span>Answered</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">106</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">67.9%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#22d3ee"></span>
+                                    <span>Missed</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">29</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">18.6%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#9333ea"></span>
+                                    <span>Busy</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">21</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">8.3%</div>
+                                </div>
+
+                              </div>
+                              <div class="chart-inbound-calls flex-shrink-0 mg-t-10">
+                                <div id="chartInboundCalls"></div>
+                                <div class="chart-inbound-total">
+                                  <span></span>
+                                  <h2>156</h2>
+                                  <span>All Calls</span>
+                                </div><!-- chart-inbound-total -->
+                              </div>
+                            </div>
+                          </div><!-- tab-pane -->
+                          <div id="tabProspect" class="tab-pane">
+                            <div class="d-flex p-1 mg-t-20 mg-b-5">
+                              <div class="position-relative pd-r-20">
+                                <p class="tx-medium lh-1 mg-b-10">Prospect Calls</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">63</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                  <span class="tx-sans tx-12 text-danger">0.1%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-x-20">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Time (min)</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">0.89 min</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                  <span class="tx-sans tx-12 text-success">0.2%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-l-20">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Score</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">78%</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                  <span class="tx-sans tx-12 text-danger">0.2%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                              <div class="flex-fill px-1">
+                                <div class="d-flex align-items-center border-bottom pd-t-5 pd-b-10">
+                                  <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Call Status</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7"># of Calls</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#2563eb"></span>
+                                    <span>Answered</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">26</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">41.3%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#22d3ee"></span>
+                                    <span>Missed</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">18</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">28.6%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#9333ea"></span>
+                                    <span>Busy</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">19</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">19.0%</div>
+                                </div>
+
+                              </div>
+                              <div class="chart-inbound-calls flex-shrink-0 mg-t-10">
+                                <div id="chartProspectCalls"></div>
+                                <div class="chart-inbound-total">
+                                  <span></span>
+                                  <h2>63</h2>
+                                  <span>Prospect Calls</span>
+                                </div><!-- chart-inbound-total -->
+                              </div>
+                            </div>
+                          </div><!-- tab-pane -->
+                          <div id="tabResident" class="tab-pane">
+                            <div class="d-flex p-1 mg-t-20 mg-b-5">
+                              <div class="position-relative pd-r-20">
+                                <p class="tx-medium lh-1 mg-b-10">Resident Calls</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">51</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                  <span class="tx-sans tx-12 text-danger">0.1%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-x-20">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Time (min)</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">0.22 min</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                  <span class="tx-sans tx-12 text-success">0.2%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-l-20">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Score</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">56%</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                  <span class="tx-sans tx-12 text-success">0.1%</span>
+                                  <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="d-flex align-items-center">
+                              <div class="flex-fill px-1">
+                                <div class="d-flex align-items-center border-bottom pd-t-5 pd-b-10">
+                                  <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Call Status</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7"># of Calls</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#2563eb"></span>
+                                    <span>Answered</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">17</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">33.3%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#22d3ee"></span>
+                                    <span>Missed</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">15</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">29.4%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#9333ea"></span>
+                                    <span>Busy</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">18</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">19.7%</div>
+                                </div>
+
+                              </div>
+                              <div class="chart-inbound-calls flex-shrink-0 mg-t-10">
+                                <div id="chartResidentCalls"></div>
+                                <div class="chart-inbound-total">
+                                  <span></span>
+                                  <h2>51</h2>
+                                  <span>Resident Calls</span>
+                                </div><!-- chart-inbound-total -->
+                              </div>
+                            </div>
+                          </div><!-- tab-pane -->
+                          <div id="tabOther" class="tab-pane">
+                            <div class="d-flex p-2 mg-t-20 mg-b-5">
+                              <div class="position-relative pd-r-25">
+                                <p class="tx-medium lh-1 mg-b-10">Prospect Calls</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">42</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                  <span class="tx-sans tx-12 text-danger">0.1%</span>
+
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-x-25">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Time (min)</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">0.21 min</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                  <span class="tx-sans tx-12 text-danger">0.2%</span>
+
+                                </div>
+                              </div>
+                              <div class="position-relative border-left pd-l-25">
+                                <p class="tx-medium lh-1 mg-b-10">Avg. Call Score</p>
+                                <div class="d-flex align-items-end mg-b-2">
+                                  <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">48%</p>
+                                  <div class="d-none align-items-center text-danger pd-b-2">
+                                    <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                    <span class="tx-12"></span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                  <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                  <span class="tx-sans tx-12 text-success">0.1%</span>
+
+                                </div>
+                              </div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                              <div class="flex-fill px-1">
+                                <div class="d-flex align-items-center border-bottom pd-t-5 pd-b-10">
+                                  <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Call Status</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7"># of Calls</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#2563eb"></span>
+                                    <span>Answered</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">13</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">30.2%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#22d3ee"></span>
+                                    <span>Missed</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">12</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">28.0%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#9333ea"></span>
+                                    <span>Busy</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">18</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">23.2%</div>
+                                </div>
+
+                              </div>
+                              <div class="chart-inbound-calls flex-shrink-0 mg-t-10">
+                                <div id="chartOtherCalls"></div>
+                                <div class="chart-inbound-total">
+                                  <span></span>
+                                  <h2>42</h2>
+                                  <span>Other Calls</span>
+                                </div><!-- chart-inbound-total -->
+                              </div>
+                            </div>
+                          </div><!-- tab-pane -->
+                        </div><!-- tab-content -->
+                      </div>
+                    </div><!-- col -->
+                    <div class="col-lg">
+                      <div class="border rounded p-3">
+                        <div class="d-flex align-items-center px-1 pt-1 mg-b-25">
+                          <p class="tx-15 tx-medium mb-0 mr-auto">Answered Calls</p>
+                          <span class="d-block tx-12 op-6 pd-b-2 mr-1">Caller Type:</span>
+                          <nav class="nav nav-switch tx-11 text-uppercase">
+                            <a href="" data-toggle="tab" class="nav-link active">All</a>
+                            <a href="" data-toggle="tab" class="nav-link">Prospect</a>
+                            <a href="" data-toggle="tab" class="nav-link">Resident</a>
+                            <a href="" data-toggle="tab" class="nav-link">Other</a>
+                          </nav>
+                        </div>
+                        <div class="flex-fill">
+                          <div class="d-flex p-1 mg-t-20 mg-b-5">
+                            <div class="position-relative pd-r-20">
+                              <p class="tx-medium lh-1 mg-b-10">Answered Calls</p>
+                              <div class="d-flex align-items-end mg-b-2">
+                                <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">106 <small class="tx-18 op-6 tx-light valign-baseline">67.9%</small></p>
+                                <div class="d-none align-items-center text-danger pd-b-2">
+                                  <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                  <span class="tx-12"></span>
+                                </div>
+                              </div>
+                              <div class="d-flex align-items-center">
+                                <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                                <span class="tx-sans tx-12 text-danger">0.1%</span>
+                                <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                              </div>
+                            </div>
+                            <div class="position-relative border-left pd-x-20">
+                              <p class="tx-medium lh-1 mg-b-10">Calls Transferred</p>
+                              <div class="d-flex align-items-end mg-b-2">
+                                <p class="tx-24 tx-numeric text-dark lh-1 ls--1 mb-0">28 <small class="tx-18 op-6 tx-light valign-baseline">51.4%</small></p>
+                                <div class="d-none align-items-center text-danger pd-b-2">
+                                  <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                                  <span class="tx-12"></span>
+                                </div>
+                              </div>
+                              <div class="d-flex align-items-center">
+                                <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                                <span class="tx-sans tx-12 text-success">0.1%</span>
+                                <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                              </div>
+                            </div>
+
+                          </div>
+                          <div class="d-flex align-items-center">
+                            <div class="flex-fill px-1">
+                              <div class="position-relative">
+                                <div class="d-flex align-items-center border-bottom pd-t-5 pd-b-10">
+                                  <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Answered By</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7"># of Calls</div>
+                                  <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#22c55e"></span>
+                                    <span>Virtual Office</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">25</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">23.58%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#0ea5e9"></span>
+                                    <span>Property</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">47</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">44.34%</div>
+                                </div>
+                                <div class="d-flex align-items-center border-bottom pd-y-12">
+                                  <div class="mr-auto">
+                                    <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#1d4ed8"></span>
+                                    <span>Hobbes</span>
+                                  </div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">34</div>
+                                  <div class="wd-65 text-right tx-medium tx-sans">32.08%</div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="chart-inbound-calls flex-shrink-0 mg-t-10">
+                              <div id="chartAnsweredCalls"></div>
+                              <div class="chart-inbound-total">
+                                <span></span>
+                                <h2>106</h2>
+                                <span>Answered Calls</span>
+                              </div>
+                            </div>
+                          </div>
+
+                        </div>
+
+                      </div>
+                    </div><!-- col -->
+                    <div class="col-lg-3">
+                      <div class="border rounded p-3 h-100">
+                        <div class="d-flex align-items-center px-2 pt-1 mg-b-15">
+                          <p class="tx-15 tx-medium mb-0 mr-auto">Calls By Source</p>
+                        </div>
+
+                        <div class="mg-b-8">
+                          <div id="chartCallSource"></div>
+                        </div>
+
+                        <div class="position-relative px-2">
+                          <div class="d-flex align-items-center border-bottom pd-t-5 pd-b-10">
+                            <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Source</div>
+                            <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7"># of Calls</div>
+                            <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">%</div>
+                          </div>
+                          <div class="d-flex align-items-center border-bottom pd-y-12">
+                            <div class="mr-auto">
+                              <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#84cc16"></span>
+                              <span>Standalone Website</span>
+                            </div>
+                            <div class="wd-65 text-right tx-medium tx-sans">25</div>
+                            <div class="wd-65 text-right tx-medium tx-sans">23.58%</div>
+                          </div>
+                          <div class="d-flex align-items-center border-bottom pd-y-12">
+                            <div class="mr-auto">
+                              <span class="badge-dot badge-md rounded-0 mr-1" style="background-color:#7779f0"></span>
+                              <span>Mark-Taylor.com</span>
+                            </div>
+                            <div class="wd-65 text-right tx-medium tx-sans">47</div>
+                            <div class="wd-65 text-right tx-medium tx-sans">44.34%</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+
+            <div class="col-6 mg-t-20">
+              <div class="card card-report">
+                <div class="card-header pd-b-20-f">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f">Call Scoring</h5>
+                  <p class="tx-14 op-7 mb-0">Understanding how productive your team is with their lead activities in the selected time period.</p>
+                </div><!-- card-header -->
+                <div class="card-body">
+
+                  <div class="d-flex p-1 mg-b-10">
+                    <div class="position-relative pd-r-20">
+                      <a href="modalScoredCalls" class="d-block tx-medium lh-1 mg-b-10">
+                        <span class="text-dark">Avg. Call Score</span>
+                        <i class="ri-external-link-fill tx-14 tx-bold lh-1"></i>
+                      </a>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">60.5%</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <p class="tx-medium lh-1 mg-b-10">Avg. Call Score By Category</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">73.2%</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-20">
+                      <p class="tx-medium lh-1 mg-b-10">Avg. Call Score By Agent</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">82.6%</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                        <span class="tx-sans tx-12 text-danger">0.2%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-ai-calls mg-b-15">
+                    <div id="chartCallScoring" class="chart-wrapper"></div>
+                  </div>
+
+                  <div class="row row-xs mg-t-25">
+                    <div class="col-6">
+                      <div class="border rounded p-3">
+                        <div class="d-flex align-items-center border-bottom pd-b-10">
+                          <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Call Score By Category</div>
+                          <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">Score</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">General Percentage Score</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">67.9%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Introduction and Lead Information</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">18.6%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Qualifying Questions</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">26.3%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Amenities &amp; Benefits</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">32.1%</div>
+                        </div>
+                        <div class="d-flex align-items-center pd-t-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Overall Impression</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">12.1%</div>
+                        </div>
+                      </div>
+                    </div><!-- col -->
+                    <div class="col-6">
+                      <div class="border rounded p-3">
+                        <div class="d-flex align-items-center border-bottom pd-b-10">
+                          <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Call Score By Agent</div>
+                          <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">Score</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">George Washington</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">48.9%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Alexander Great</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">28.6%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Thomas Jefferson</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">29.4%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Ben Franklin</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">24.5%</div>
+                        </div>
+                        <div class="d-flex align-items-center pd-t-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Socrates Itumay</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">8.3%</div>
+                        </div>
+
+                      </div>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-6 mg-t-20">
+              <div class="card card-report">
+                <div class="card-header pd-b-20-f">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f">Task Report</h5>
+                  <p class="tx-14 op-7 mb-0">Understanding how efficient your team is with their prospect tasks in the selected time period.</p>
+                </div><!-- card-header -->
+                <div class="card-body">
+
+                  <div class="d-flex p-1 mg-b-10">
+                    <div class="position-relative pd-r-20">
+                      <a href="#modalTaskCompletion" class="d-block tx-medium lh-1 mg-b-10">
+                        <span class="text-dark">Avg. Completion Rate</span>
+                        <i class="ri-external-link-fill tx-14 tx-bold lh-1"></i>
+                      </a>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">60.5%</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <p class="tx-medium lh-1 mg-b-10">Avg. Completion By Type</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">73.2%</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-l-20">
+                      <p class="tx-medium lh-1 mg-b-10">Avg. Completion By Agent</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">82.6%</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-down-line tx-12 text-danger lh-1"></i>
+                        <span class="tx-sans tx-12 text-danger">0.2%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="chart-ai-calls mg-b-15">
+                    <div id="chartTaskReport" class="chart-wrapper"></div>
+                  </div>
+
+                  <div class="row row-xs mg-t-25">
+                    <div class="col-6">
+                      <div class="border rounded p-3">
+                        <div class="d-flex align-items-center border-bottom pd-b-10">
+                          <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Completion Rate By Type</div>
+                          <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">Score</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Tours</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">67.9%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Prospect Tasks</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">18.6%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Resident Tasks</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">22.2%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Calls</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">22.2%</div>
+                        </div>
+                        <div class="d-flex align-items-center pd-t-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Followups</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">8.3%</div>
+                        </div>
+                      </div>
+                    </div><!-- col -->
+                    <div class="col-6">
+                      <div class="border rounded p-3">
+                        <div class="d-flex align-items-center border-bottom pd-b-10">
+                          <div class="flex-fill tx-11 tx-sans tx-medium text-uppercase op-7 mr-auto">Completion Rate By Agent</div>
+                          <div class="wd-65 text-right tx-11 tx-sans tx-medium text-uppercase op-7">Score</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">George Washington</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">67.9%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Alexander Great</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">18.6%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Thomas Jefferson</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">29.4%</div>
+                        </div>
+                        <div class="d-flex align-items-center border-bottom pd-y-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Ben Franklin</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">24.5%</div>
+                        </div>
+                        <div class="d-flex align-items-center pd-t-10">
+                          <div class="mr-auto">
+                            <span class="tx-13">Socrates Itumay</span>
+                          </div>
+                          <div class="wd-65 text-right tx-medium tx-sans tx-13">8.3%</div>
+                        </div>
+
+                      </div>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+
+            <div class="col-8 mg-t-20">
+              <div class="card card-report">
+                <div class="card-header pd-b-20-f">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f">Tours Report</h5>
+                  <p class="tx-14 op-7 mb-0 wd-85p">Understanding which tour types are requested the most by prospects and how the different tour types convert to leases for a selected time period.</p>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="d-flex p-1 mg-b-25">
+                    <div class="position-relative pd-r-20">
+                      <p class="tx-medium lh-1 mg-b-10">Total Tours</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">86</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                    <div class="position-relative border-left pd-x-20">
+                      <p class="tx-medium lh-1 mg-b-10">Total Leases</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">49</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row row-xs">
+                    <div class="col-6">
+                      <div class="border rounded py-3 pd-x-20">
+                        <p class="tx-15 tx-medium mg-b-10">Tours By Type</p>
+                        <div class="chart-wrapper-three"><canvas id="chartBar5"></canvas></div>
+                      </div>
+                    </div><!-- col -->
+                    <div class="col-6">
+                      <div class="border rounded py-3 pd-x-20">
+                        <p class="tx-15 tx-medium mg-b-10">Leases By Tour Type</p>
+                        <div class="chart-wrapper-three"><canvas id="chartBar6"></canvas></div>
+                      </div>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-4 mg-t-20">
+              <div class="card card-report h-100">
+                <div class="card-header pd-b-20-f">
+                  <h5 class="tx-18 text-dark tx-semibold mg-b-5-f">Activity Report</h5>
+                  <p class="tx-14 op-7 mb-0">Understanding how productive your team is with their lead activities in the selected time period.</p>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="d-flex p-1 mg-b-25">
+                    <div class="position-relative">
+                      <p class="tx-medium lh-1 mg-b-10">Total Activity</p>
+                      <div class="d-flex align-items-end mg-b-2">
+                        <p class="tx-24 tx-sans tx-medium text-dark lh-1 ls--1 mb-0">98</p>
+                        <div class="d-none align-items-center text-danger pd-b-2">
+                          <i class="ri-arrow-down-line tx-12 lh-1"></i>
+                          <span class="tx-12"></span>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <i class="ri-arrow-up-line tx-12 text-success lh-1"></i>
+                        <span class="tx-sans tx-12 text-success">0.1%</span>
+                        <span class="tx-12 tx-sans op-6 ml-1">vs last week</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="border rounded py-3 pd-x-20">
+                    <div class="chart-wrapper w-100" style="height:180px"><canvas id="chartBar2"></canvas></div>
+                  </div>
+                </div>
+              </div>
+            </div><!-- col -->
+          </div><!-- row -->
+
+          <br><br>
+
+          <div id="reportOverview" class="row d-none">
+            <div class="col-12 col-lg-8">
+              <div class="card card-report">
+                <div class="card-header">
+                  <h6 class="card-title">Lead-to-lease Report</h6>
+                  <span class="card-text">Understanding how your team's lead-to-lease pipeline is progressing in the selected time range.</span>
+                  <a href="#modalDrillDown1" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Lead Source Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-header skeleton">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-50p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="row row-sm">
+                    <div class="col-4">
+                      <h2 class="report-value report-value-one report-value-leads">156 <i class="ri-bar-chart-fill"></i></h2>
+                      <a href="#modalDataLead" class="report-label report-label-link" data-toggle="modal">Total Leads</a>
+                      <p class="report-text d-flex"><span class="text-success">1.2% <i class="ri-arrow-up-line"></i></span> (+14)</p>
+                    </div><!-- col -->
+                    <div class="col-4">
+                      <h2 class="report-value report-value-one report-value-tours">28 <i class="ri-bar-chart-fill"></i></h2>
+                      <a href="#modalDataTours" class="report-label report-label-link" data-toggle="modal">Total Tours</a>
+                      <p class="report-text d-flex"><span class="text-danger">0.1% <i class="ri-arrow-down-line"></i></span> (-6)</p>
+                    </div><!-- col -->
+                    <div class="col-4">
+                      <h2 class="report-value report-value-one report-value-leases">16 <i class="ri-bar-chart-fill"></i></h2>
+                      <a href="#modalDataLeases" class="report-label report-label-link" data-toggle="modal">Total Leases</a>
+                      <p class="report-text d-flex"><span class="text-success">0.8% <i class="ri-arrow-up-line"></i></span> (+3)</p>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                  <div class="chart-wrapper-one"><canvas id="chartBar1"></canvas></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+              <div class="card card-report mg-t-25">
+                <div class="card-header">
+                  <h6 class="card-title">Calls Report</h6>
+                  <span class="card-text">Understanding how your team is managing phone call leads in the selected time range.</span>
+                  <a href="#modalDrillDown4" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Calls Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body row">
+                  <div class="col-md-6">
+                    <div class="d-flex align-items-end mg-b-10">
+                      <h2 class="report-value report-value-one report-value-calls lh--8"><i data-feather="phone"></i> 32</h2>
+                      <small class="report-comparison text-danger"><i class="ri-arrow-down-line"></i>13.5%</small>
+                    </div>
+                    <label class="report-label">Total Inbound Calls</label>
+                    <hr class="op-0">
+                    <div class="chart-wrapper-three"><canvas id="chartBar3"></canvas></div>
+                  </div><!-- col -->
+                  <div class="col-md-6 mg-t-50 mg-md-t-0">
+                    <div class="d-flex align-items-end mg-b-10">
+                      <h2 class="report-value report-value-one report-value-time lh--8"><i data-feather="clock"></i> 1.15 <small>min</small></h2>
+                      <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>28.2%</small>
+                    </div>
+                    <label class="report-label">Avg. call time (min)</label>
+                    <hr class="op-0">
+                    <div class="chart-wrapper-three"><canvas id="chartBar4"></canvas></div>
+                  </div><!-- col -->
+                  <div class="col-md-6 mg-t-50">
+                    <label class="report-label mg-b-15">Call Results</label>
+                    <div class="donut-wrapper-one mg-b-15"><canvas id="chartDonut2"></canvas></div>
+                    <ul class="donut-legend-group">
+                      <li class="legend-item busy">Calls Busy</li>
+                      <li class="legend-item answered">Calls Answered</li>
+                      <li class="legend-item missed">Calls Missed</li>
+                    </ul>
+                  </div><!-- col -->
+                  <div class="col-md-6 mg-t-50">
+                    <label class="report-label mg-b-15">Calls By Source</label>
+                    <div class="donut-wrapper-one mg-b-15"><canvas id="chartDonut3"></canvas></div>
+                    <ul class="donut-legend-group">
+                      <li class="legend-item web1">Stand Alone Website</li>
+                      <li class="legend-item web2">MarkTaylor.com</li>
+                    </ul>
+                  </div><!-- col -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-4 mg-t-25 mg-lg-t-0">
+              <div class="card card-report h-100">
+                <div class="card-header">
+                  <h6 class="card-title">Engagement Report</h6>
+                  <span class="card-text">See how fast your team is following up with leads and signing leases.</span>
+                  <a href="#modalDrillDown5" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Engagement Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="d-flex align-items-end mg-b-10">
+                    <h2 class="report-value lh--9 mg-b-0">2.8<small>hrs</small></h2>
+                    <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>100%</small>
+                  </div>
+                  <label class="report-label">Avg. Lead Response Time (hrs)</label>
+                  <div class="card-sublabel">
+                    <span>Showing times:</span>
+                    <div class="dropdown">
+                      <a href="" class="dropdown-link" data-toggle="dropdown" data-display="static">During business hours</a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">During business hours</a>
+                        <a href="" class="dropdown-item">During non-business hours</a>
+                      </div><!-- dropdown-menu -->
+                    </div><!-- dropdown -->
+                  </div><!-- d-flex -->
+                  <div class="chart-wrapper-two"><canvas id="chartLine1"></canvas></div>
+
+                  <hr class="mg-y-50">
+
+                  <div class="d-flex align-items-end mg-b-10">
+                    <h2 class="report-value lh--9 mg-b-0">0.6 <small>days</small></h2>
+                    <small class="report-comparison text-danger"><i class="ri-arrow-down-line"></i>0.9%</small>
+                  </div>
+                  <label class="report-label">Avg. time to sign lease (days)</label>
+                  <div class="chart-wrapper-two"><canvas id="chartLine2"></canvas></div>
+
+                  <hr class="mg-y-50">
+                  <div class="d-flex align-items-end mg-b-10">
+                    <h2 class="report-value lh--9 mg-b-0">24</h2>
+                    <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>1.52%</small>
+                  </div>
+                  <label class="report-label">Avg. number of followups to sign lease</label>
+                  <div class="chart-wrapper-two"><canvas id="chartLine3"></canvas></div>
+
+                  <hr class="mg-y-50">
+
+                  <label class="report-label">Lead response time range</label>
+                  <ul class="list-group list-group-lead-range">
+                    <li class="list-group-item"><span>Followup within 2 hrs</span><span>45%</span></li>
+                    <li class="list-group-item"><span>Followup within 24 hrs</span><span>25%</span></li>
+                    <li class="list-group-item"><span>Followup within 48 hrs</span><span>10%</span></li>
+                    <li class="list-group-item"><span>Followup more than 48 hrs</span><span>20%</span></li>
+                  </ul>
+                  <div class="chart-wrapper-donut mg-t-30"><canvas id="chartDonut"></canvas></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-12 mg-t-25">
+              <div class="card card-report">
+                <div class="card-header">
+                  <h6 class="card-title">Call Scoring</h6>
+                  <span class="card-text">Understanding how productive your team is with their lead activities in the selected time period.</span>
+                  <a href="#modalDrillDown8" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Activity Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body d-block">
+                  <div class="row row-sm">
+                    <div class="col-lg-7 col-xl-4">
+                      <div class="d-flex align-items-end mg-b-3">
+                        <h2 class="report-value report-value-one report-value-time lh--8">60<small>%</small></h2>
+                        <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>28.2%</small>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <a href="#modalScoredCalls" data-toggle="modal" class="d-flex align-items-center tx-uppercase tx-semibold tx-12"><i class="ri-download-2-fill text-xs lh-9 mg-r-5"></i> Avg. call score</a>
+                      </div>
+                      <div class="chart-wrapper-two ht-200 mg-t-20 mg-r-30"><canvas id="chartLine4"></canvas></div>
+                    </div><!--col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <label class="report-label mg-b-15">Avg. Call Category Source</label>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th>Categories</th>
+                            <th>Score</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>General Percentage Score</td>
+                            <td>75% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>10%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Introduction and Lead Information</td>
+                            <td>50% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>5%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Qualifying Questions</td>
+                            <td>66% <small class="report-comparison d-inline text-danger"><i class="ri-arrow-down-line"></i>12%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Amenities and Benefits</td>
+                            <td>90% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>15%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Closing</td>
+                            <td>100% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>5%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Overall Impression</td>
+                            <td>70% <small class="report-comparison d-inline text-danger"><i class="ri-arrow-down-line"></i>5%</small></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <label class="report-label mg-b-15">Avg. Call Score By Property Agent (All-Time)</label>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th>Property Agents</th>
+                            <th>Score</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>George Washington</td>
+                            <td>75%</td>
+                          </tr>
+                          <tr>
+                            <td>Alexander Great</td>
+                            <td>50%</td>
+                          </tr>
+                          <tr>
+                            <td>Socrates Itumay</td>
+                            <td>66%</td>
+                          </tr>
+                          <tr>
+                            <td>Thomas Jefferson</td>
+                            <td>90%</td>
+                          </tr>
+                          <tr>
+                            <td>Ben Franklin</td>
+                            <td>100%</td>
+                          </tr>
+                          <tr>
+                            <td>Dwayne Wade</td>
+                            <td>70%</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-12 mg-t-25">
+              <div class="card card-report">
+                <div class="card-header">
+                  <h6 class="card-title">Task Report</h6>
+                  <span class="card-text">Understanding how efficient your team is with their prospect tasks in the selected time period.</span>
+                  <!-- <a href="#modalDrillDown8" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Activity Drilldown"><i class="ri-fullscreen-line"></i></span></a> -->
+                </div><!-- card-header -->
+                <div class="card-body d-block">
+                  <div class="row row-sm">
+                    <div class="col-lg-7 col-xl-4">
+                      <div class="d-flex align-items-end mg-b-3">
+                        <h2 class="report-value report-value-one report-value-time lh--8">76.1<small>%</small></h2>
+                        <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>2.5%</small>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <a href="#modalTaskCompletion" data-toggle="modal" class="d-flex align-items-center tx-uppercase tx-semibold tx-12"><i class="ri-download-2-fill text-xs lh-9 mg-r-5"></i> Avg. Task Completion Rate</a>
+                      </div>
+                      <div class="chart-wrapper-two ht-200 mg-t-20 mg-r-30"><canvas id="chartLine4a"></canvas></div>
+                    </div><!--col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <label class="report-label mg-b-15">Avg. Task Type Completion %</label>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th>Task Type</th>
+                            <th>Completion %</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>Tours</td>
+                            <td>75% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>10%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Prospect Tasks</td>
+                            <td>50% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>5%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Calls</td>
+                            <td>66% <small class="report-comparison d-inline text-danger"><i class="ri-arrow-down-line"></i>12%</small></td>
+                          </tr>
+                          <tr>
+                            <td>Followups</td>
+                            <td>90% <small class="report-comparison d-inline text-success"><i class="ri-arrow-up-line"></i>15%</small></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <label class="report-label mg-b-15">Avg. Task Completion % By Property Agent</label>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th>Property Agents</th>
+                            <th>Completion %</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>George Washington</td>
+                            <td>75%</td>
+                          </tr>
+                          <tr>
+                            <td>Alexander Great</td>
+                            <td>50%</td>
+                          </tr>
+                          <tr>
+                            <td>Socrates Itumay</td>
+                            <td>66%</td>
+                          </tr>
+                          <tr>
+                            <td>Thomas Jefferson</td>
+                            <td>90%</td>
+                          </tr>
+                          <tr>
+                            <td>Ben Franklin</td>
+                            <td>100%</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+          <div id="reportMarketing" class="row d-none">
+            <div class="col-12">
+              <div class="card card-report">
+                <div class="card-header">
+                  <h6 class="card-title">Lead Source Report</h6>
+                  <span class="card-text">Get a sense of how each lead source is performing for your team and generating key business outcomes.</span>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="table-responsive">
+                    <table class="table table-report">
+                      <thead>
+                        <tr>
+                          <th>Source</th>
+                          <th>Type</th>
+                          <th>Leads</th>
+                          <th>Tours</th>
+                          <th>Leases</th>
+                          <th>Calls</th>
+                          <th>Leased Rate (%)</th>
+                          <th>Tour Completed Rate (%)</th>
+                          <th>Spend</th>
+                          <th>Cost Per Lead</th>
+                          <th>Cost Per Tour</th>
+                          <th>Cost Per Lease</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><small>Apartments.com</small></td>
+                          <td><small>Non-paid</small></td>
+                          <td><span>120</span></td>
+                          <td><span>75</span></td>
+                          <td><span>48</span></td>
+                          <td><span>86</span></td>
+                          <td><span>5.3<i>%</i></span></td>
+                          <td><span>18.6<i>%</i></span></td>
+                          <td><span><i>$</i>58.00</span></td>
+                          <td><span><i>$</i>10.50</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>93.00</span></td>
+                        </tr>
+                        <tr>
+                          <td><small>ApartmentFinder.com</small></td>
+                          <td><small>Non-paid</small></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0<i>%</i></span></td>
+                          <td><span>0<i>%</i></span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                        </tr>
+                        <tr>
+                          <td><small>ApartmentList.com</small></td>
+                          <td><small>Non-paid</small></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0<i>%</i></span></td>
+                          <td><span>0<i>%</i></span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                          <td><span>0</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div><!-- table-responsive -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-12 mg-t-30">
+              <div class="card card-report">
+                <div class="card-header">
+                  <h6 class="card-title">Lead Lost Report</h6>
+                  <span class="card-text">Use this report to better understand why leads are not leasing units at your property.</span>
+                  <a href="#modalDrillDown6" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Lead-Lost Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="mg-b-20">
+                    <div class="d-flex align-items-end mg-b-10">
+                      <h2 class="report-value lh--9 mg-b-0">11</h2>
+                      <small class="report-comparison text-success"><i class="ri-arrow-up-line"></i>1.52%</small>
+                    </div>
+                    <label class="report-label">Total Leads Lost</label>
+                  </div>
+                  <div class="ht-300"><canvas id="chartBar8"></canvas></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+          <div id="reportOperations" class="row d-none">
+            <div class="col-12">
+              <div class="card card-report card-report-market">
+                <div class="card-body">
+                  <div class="media">
+                    <div class="media-left">
+                      <h6 class="card-title">Market Comp Report</h6>
+                      <span class="card-text mg-b-8">Get an understanding on how your property rent compares to direct competitions in the market.</span>
+                      <a href="#modalDrillDown7" data-toggle="modal" class="report-drilldown-link"><span data-toggle="tooltip" data-title="Market Comp Drilldown"><i class="ri-fullscreen-line"></i></span></a>
+                      <div class="card-sublabel">
+                        <span>Showing unit class:</span>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown" data-display="static">Studio</a>
+                          <div class="dropdown-menu">
+                            <a href="" class="dropdown-item">Studio</a>
+                            <a href="" class="dropdown-item">One Bed</a>
+                            <a href="" class="dropdown-item">Two Beds</a>
+                            <a href="" class="dropdown-item">Three Beds</a>
+                            <a href="" class="dropdown-item">Penthouse</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- d-flex -->
+
+                      <hr class="mg-y-10 op-0">
+
+                      <div class="card-box">
+                        <h2 class="report-value report-value-one report-value-leads"><small class="pd-r-3">$</small> 870<small>.00</small></h2>
+                        <label class="report-label">Average Market Rent</label>
+                        <p class="report-text d-flex"><span class="text-success">1.2% <i class="ri-arrow-up-line"></i></span> than last week</p>
+                      </div><!-- card-box -->
+
+                      <div class="card-box mg-t-20">
+                        <h2 class="report-value report-value-one report-value-leads"><small class="pd-r-3">$</small> 560<small>.00</small></h2>
+                        <label class="report-label">Average Effective Rent</label>
+                        <p class="report-text d-flex"><span class="text-danger">0.8% <i class="ri-arrow-down-line"></i></span> than last week</p>
+                      </div><!-- card-box -->
+                    </div><!-- media-left -->
+                    <div  class="media-body">
+                      <div class="chart-wrapper"><canvas id="chartBar7"></canvas></div>
+                    </div><!-- media-body -->
+                  </div><!-- media -->
+                  <div class="table-responsive">
+                    <table class="table table-report mg-b-0">
+                      <thead>
+                        <tr>
+                          <th>Property</th>
+                          <th>Unit Class</th>
+                          <th>Market<br>Rent Low</th>
+                          <th>Market<br>Rent High</th>
+                          <th>Market<br>Rent</th>
+                          <th>Effective<br>Rent Low</th>
+                          <th>Effective<br>Rent High</th>
+                          <th>Effective<br>Rent</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><small>C2</small></td>
+                          <td><small>Studio</small></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                        </tr>
+                        <tr>
+                          <td><small>C2</small></td>
+                          <td><small>Studio</small></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                          <td><span><i>$</i>0.00</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div><!-- table-responsive -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div><!-- content-body -->
+
+        <div class="content-body skeleton position-relative">
+          <div id="msgLoading" class="content-loading d-none">
+            <i class="ri-refresh-line"></i> Collecting data, please wait...<span></span>
+          </div>
+
+          <div class="row">
+            <div class="col-12 col-lg">
+              <div class="card card-report">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-50p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="row row-sm mg-b-30">
+                    <div class="col-4">
+                      <div class="skeleton-box wd-80 mg-b-15"></div>
+                      <div class="skeleton-text sm wd-100 d-block mg-b-10"></div>
+                      <div class="skeleton-text xs wd-80 d-block"></div>
+                    </div><!-- col -->
+                    <div class="col-4">
+                      <div class="skeleton-box wd-80 mg-b-15"></div>
+                      <div class="skeleton-text sm wd-100 d-block mg-b-10"></div>
+                      <div class="skeleton-text xs wd-80 d-block"></div>
+                    </div><!-- col -->
+                    <div class="col-4">
+                      <div class="skeleton-box wd-80 mg-b-15"></div>
+                      <div class="skeleton-text sm wd-100 d-block mg-b-10"></div>
+                      <div class="skeleton-text xs wd-80 d-block"></div>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                  <div class="chart-wrapper-one"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+              <div class="card card-report mg-t-25">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-50p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body row">
+                  <div class="col-sm-6">
+                    <div class="skeleton-box wd-80 mg-b-15"></div>
+                    <div class="skeleton-text sm wd-100 d-block mg-b-30"></div>
+                    <div class="skeleton-text wd-150 d-block mg-b-20"></div>
+                    <div class="chart-wrapper-three"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                  </div><!-- col -->
+                  <div class="col-sm-6 mg-t-20 mg-sm-t-0">
+                    <div class="skeleton-box wd-80 mg-b-15"></div>
+                    <div class="skeleton-text sm wd-100 d-block mg-b-30"></div>
+                    <div class="skeleton-text wd-150 d-block mg-b-20"></div>
+                    <div class="chart-wrapper-three"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                  </div><!-- col -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+              <div class="card card-report card-report-activity mg-t-25">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-70p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div>
+                    <div class="skeleton-box wd-80 mg-b-15"></div>
+                    <div class="skeleton-text sm wd-100 d-block mg-b-30"></div>
+                  </div>
+                  <div class="chart-wrapper"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+
+              <div class="card card-report mg-t-25">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-50p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body row">
+                  <div class="col-md-6">
+                    <div class="skeleton-box wd-80 mg-b-15"></div>
+                    <div class="skeleton-text sm wd-100 d-block mg-b-30"></div>
+                    <div class="skeleton-text wd-150 d-block mg-b-20"></div>
+                    <div class="chart-wrapper-three"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                  </div><!-- col -->
+                  <div class="col-md-6 mg-t-50 mg-md-t-0">
+                    <div class="skeleton-box wd-80 mg-b-15"></div>
+                    <div class="skeleton-text sm wd-100 d-block mg-b-30"></div>
+                    <div class="skeleton-text wd-150 d-block mg-b-20"></div>
+                    <div class="chart-wrapper-three"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                  </div><!-- col -->
+                  <div class="col-md-6 mg-t-50">
+                    <div class="skeleton-text wd-150 d-block mg-b-20"></div>
+                    <div class="donut-wrapper-one"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                  </div><!-- col -->
+                  <div class="col-md-6 mg-t-50">
+                    <div class="skeleton-text wd-150 d-block mg-b-20"></div>
+                    <div class="donut-wrapper-one"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                  </div><!-- col -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-lg-4 mg-t-25 mg-lg-t-0">
+              <div class="card card-report">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body">
+                  <div class="skeleton-box wd-80 mg-b-15"></div>
+                  <div class="skeleton-text sm wd-100 d-block mg-b-10"></div>
+                  <div class="skeleton-text xs wd-80 d-block mg-b-20"></div>
+                  <div class="chart-wrapper-two"><div class="skeleton-box wd-100p ht-100p"></div></div>
+
+                  <hr class="mg-y-50">
+
+                  <div class="skeleton-box wd-80 mg-b-15"></div>
+                  <div class="skeleton-text sm wd-100 d-block mg-b-20"></div>
+                  <div class="chart-wrapper-two"><div class="skeleton-box wd-100p ht-100p"></div></div>
+
+                  <hr class="mg-y-50">
+
+                  <div class="skeleton-box wd-80 mg-b-15"></div>
+                  <div class="skeleton-text sm wd-100 d-block mg-b-20"></div>
+                  <div class="chart-wrapper-two"><div class="skeleton-box wd-100p ht-100p"></div></div>
+
+                  <hr class="mg-y-50">
+
+                  <div class="skeleton-text sm wd-100 d-block mg-b-25"></div>
+
+                  <div class="d-flex justify-content-between"><div class="skeleton-text sm wd-45p"></div> <div class="skeleton-text sm wd-30"></div></div>
+                  <div class="d-flex justify-content-between mg-t-15"><div class="skeleton-text sm wd-50p"></div> <div class="skeleton-text sm wd-30"></div></div>
+                  <div class="d-flex justify-content-between mg-t-15"><div class="skeleton-text sm wd-150"></div> <div class="skeleton-text sm wd-30"></div></div>
+                  <div class="d-flex justify-content-between mg-t-15"><div class="skeleton-text sm wd-100"></div> <div class="skeleton-text sm wd-30"></div></div>
+
+                  <div class="chart-wrapper-donut"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-12 mg-t-25">
+              <div class="card card-report">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-70p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body d-block">
+                  <div class="row row-sm">
+                    <div class="col-lg-7 col-xl-4">
+                      <div class="skeleton-box wd-80 mg-b-15"></div>
+                      <div class="skeleton-text xs wd-80 d-block mg-b-20"></div>
+                      <div class="chart-wrapper-two mg-0 pd-r-20"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                    </div><!--col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <div class="skeleton-text xs wd-75p d-block mg-b-20"></div>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th class="wd-75p"><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></th>
+                            <th class="wd-25p"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-80p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-65p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-50p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-40p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-55p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <div class="skeleton-text xs wd-90p d-block mg-b-20"></div>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th class="wd-75p"><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></th>
+                            <th class="wd-25p"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-70p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-55p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-50p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-55p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+            <div class="col-8 mg-t-25">
+              <div class="card card-report">
+                <div class="card-header">
+                  <div class="skeleton-text md wd-200 d-block mg-b-15"></div>
+                  <div class="skeleton-text sm wd-70p d-block"></div>
+                </div><!-- card-header -->
+                <div class="card-body d-block">
+                  <div class="row row-sm">
+                    <div class="col-lg-7 col-xl-4">
+                      <div class="skeleton-box wd-80 mg-b-15"></div>
+                      <div class="skeleton-text xs wd-80 d-block mg-b-20"></div>
+                      <div class="chart-wrapper-two mg-0 pd-r-20"><div class="skeleton-box wd-100p ht-100p"></div></div>
+                    </div><!--col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <div class="skeleton-text xs wd-75p d-block mg-b-20"></div>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th class="wd-75p"><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></th>
+                            <th class="wd-25p"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-80p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-65p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-50p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                    <div class="col-lg-6 col-xl mg-t-40 mg-xl-t-0">
+                      <div class="skeleton-text xs wd-90p d-block mg-b-20"></div>
+                      <table class="table table-bordered table-scoring">
+                        <thead>
+                          <tr>
+                            <th class="wd-75p"><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></th>
+                            <th class="wd-25p"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-70p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-60p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-55p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                          <tr>
+                            <td><div class="skeleton-text xs d-block mg-y-5 wd-50p"></div></td>
+                            <td class="text-right"><div class="skeleton-text xs d-inline-block mg-y-5 wd-50"></div></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div><!-- col -->
+                  </div><!-- row -->
+                </div><!-- card-body -->
+              </div><!-- card -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div><!-- content-body -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-data-table fade" id="modalDataLead" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-lead modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Total Leads</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha mg-b-0">
+              <thead>
+                <tr>
+                  <th class="wd-5p"></th>
+                  <th><span class="sort">Name</span></th>
+                  <th><span class="sort">Email</span></th>
+                  <th><span class="sort">Source</span></th>
+                  <th><span class="sort">Created</span></th>
+                  <th><span class="sort">Acquisition Date</span></th>
+                  <th><span class="sort">Engagement Date</span></th>
+                  <th><span class="sort">Property Team Owner</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="avatar bg-secondary"><span>jw</span></div></td>
+                  <td><strong>Joshua Williamson</strong></td>
+                  <td>joshua@mark-taylor.com</td>
+                  <td></td>
+                  <td>Mar 02, 2020</td>
+                  <td>Mar 04, 2020</td>
+                  <td>Feb 28, 2020</td>
+                  <td>Support Union</td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-success"><span>da</span></div></td>
+                  <td><strong>Dyanne Aceron</strong></td>
+                  <td>dyanne@mark-taylor.com</td>
+                  <td></td>
+                  <td>Mar 02, 2020</td>
+                  <td>Mar 04, 2020</td>
+                  <td>Feb 28, 2020</td>
+                  <td>Support Union</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDataTours" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-tours modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Total Tours</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha mg-b-0">
+              <thead>
+                <tr>
+                  <th class="wd-5p"></th>
+                  <th><span class="sort">Name</span></th>
+                  <th><span class="sort">Email</span></th>
+                  <th><span class="sort">Source</span></th>
+                  <th><span class="sort">Tour Date</span></th>
+                  <th><span class="sort">Property Team Owner</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="avatar bg-primary"><span>jw</span></div></td>
+                  <td><strong>Joshua Williamson</strong></td>
+                  <td>joshua@mark-taylor.com</td>
+                  <td></td>
+                  <td>Mar 02, 2020</td>
+                  <td>Support Union</td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-success"><span>da</span></div></td>
+                  <td><strong>Dyanne Aceron</strong></td>
+                  <td>dyanne@mark-taylor.com</td>
+                  <td></td>
+                  <td>Mar 02, 2020</td>
+                  <td>Support Union</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDataLeases" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-tours modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Total Leases</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha mg-b-0">
+              <thead>
+                <tr>
+                  <th class="wd-5p"></th>
+                  <th><span class="sort">Name</span></th>
+                  <th><span class="sort">Email</span></th>
+                  <th><span class="sort">Source</span></th>
+                  <th><span class="sort">Tour Date</span></th>
+                  <th><span class="sort">Property Team Owner</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="avatar bg-secondary"><span>jw</span></div></td>
+                  <td><strong>Joshua Williamson</strong></td>
+                  <td>joshua@mark-taylor.com</td>
+                  <td></td>
+                  <td>Mar 02, 2020</td>
+                  <td>Support Union</td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-success"><span>da</span></div></td>
+                  <td><strong>Dyanne Aceron</strong></td>
+                  <td>dyanne@mark-taylor.com</td>
+                  <td></td>
+                  <td>Mar 02, 2020</td>
+                  <td>Support Union</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown1" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-lead modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Lead-to-lease Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill1 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Leads</span></th>
+                  <th><span class="sort">Tours</span></th>
+                  <th><span class="sort">Leases</span></th>
+                  <th><span class="sort">Lead-to-Tour Rate</span></th>
+                  <th><span class="sort">Tour-to-Lease Rate</span></th>
+                  <th><span class="sort">Leased Rate</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Waterside at Ocotillo</strong></td>
+                  <td>24</td>
+                  <td>2</td>
+                  <td>3</td>
+                  <td>8.3%</td>
+                  <td>95%</td>
+                  <td>12.5%</td>
+                </tr>
+                <tr>
+                  <td><strong>San Milan</strong></td>
+                  <td>15</td>
+                  <td>4</td>
+                  <td>0</td>
+                  <td>26.7%</td>
+                  <td>0%</td>
+                  <td>0%</td>
+                </tr>
+                <tr>
+                  <td><strong>San Hacienda</strong></td>
+                  <td>2</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0%</td>
+                  <td>0%</td>
+                  <td>0%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-tours modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Activity Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill1 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Total Activity</span></th>
+                  <th><span class="sort">Emails</span></th>
+                  <th><span class="sort">Phone Calls</span></th>
+                  <th><span class="sort">Tasks</span></th>
+                  <th><span class="sort">Notes</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Waterside at Ocotillo</strong></td>
+                  <td>282</td>
+                  <td>272</td>
+                  <td>0</td>
+                  <td>2</td>
+                  <td>8</td>
+                </tr>
+                <tr>
+                  <td><strong>The Reserve at Gilbert Towne Center</strong></td>
+                  <td>37</td>
+                  <td>37</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td><strong>The Astor at Osborn</strong></td>
+                  <td>8</td>
+                  <td>6</td>
+                  <td>0</td>
+                  <td>1</td>
+                  <td>1</td>
+                </tr>
+                <tr>
+                  <td><strong>The Regents at Scottsdale</strong></td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown3" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-tours modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Tours Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill1 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Total Tours</span></th>
+                  <th><span class="sort">Total Leases</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>San Milan</strong></td><td>4</td><td>0</td></tr>
+                <tr><td><strong>The Astor at Osborn</strong></td><td>1</td><td>0</td></tr>
+                <tr><td><strong>Allegro At La Entrada</strong></td><td>0</td><td>0</td></tr>
+                <tr><td><strong>The Regents at Scottsdale</strong></td><td>0</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown4" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-tours modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Calls Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill1 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Total Prospect Calls</span></th>
+                  <th><span class="sort">Avg. Call Time (min)</span></th>
+                  <th><span class="sort">Call Answered</span></th>
+                  <th><span class="sort">Call Missed</span></th>
+                  <th><span class="sort">Call Busy</span></th>
+                  <th><span class="sort">Call Failed</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>San Milan</strong></td><td>31</td><td>1.5</td><td>6.5%</td><td>9.7%</td><td>0%</td><td>0%</td></tr>
+                <tr><td><strong>Allegro At La Entrada</strong></td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+                <tr><td><strong>The Regents at Scottsdale</strong></td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+                <tr><td><strong>Stone Oaks</strong></td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+                <tr><td><strong>Shadow Hills at Lone Mountain</strong></td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown5" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-tours modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Engagement Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill2 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Avg. Lead Response time (hrs)</span></th>
+                  <th><span class="sort">Avg. Lead Response time (hrs)</span></th>
+                  <th><span class="sort">Avg. Number of Followups Sign Lease</span></th>
+                  <th><span class="sort">Followup within 2 hrs</span></th>
+                  <th><span class="sort">Followup within 24 hrs</span></th>
+                  <th><span class="sort">Followup within 48 hrs</span></th>
+                  <th><span class="sort">Followup more than 48 hrs</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>San Milan</strong></td><td>493.1</td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>100%</td></tr>
+                <tr><td><strong>The Reserve at Gilbert Towne Center</strong></td><td>48.5</td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>100%</td></tr>
+                <tr><td><strong>Waterside at Ocotillo</strong></td><td>244.6</td><td>0</td><td>0</td><td>25%</td><td>0%</td><td>0%</td><td>75%</td></tr>
+                <tr><td><strong>Allegro At La Entrada</strong></td><td>0</td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+                <tr><td><strong>The Regents at Scottsdale</strong></td><td>0</td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+                <tr><td><strong>Stone Oaks</strong></td><td>0</td><td>0</td><td>0</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown6" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-lead modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Lead-Lost Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill1 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Total Leads Lost</span></th>
+                  <th><span class="sort">Oversized/unallowable pet</span></th>
+                  <th><span class="sort">Bought/rented house instead</span></th>
+                  <th><span class="sort">Changed their mind</span></th>
+                  <th><span class="sort">Test</span></th>
+                  <th><span class="sort">Duplicate</span></th>
+                  <th><span class="sort">Bedroom size</span></th>
+                  <th><span class="sort">Road construction</span></th>
+                  <th><span class="sort">Inactive</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Tempe Metro</strong></td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td><strong>San Sonoma</strong></td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td><strong>Retreat at the Raven</strong></td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td><strong>Level at Sixteenth</strong></td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td><strong>San Posada</strong></td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalDrillDown7" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-lead modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Market Comp Drilldown</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-drill1 mg-b-0">
+              <thead>
+                <tr>
+                  <th><span class="sort">Property</span></th>
+                  <th><span class="sort">Unit class</span></th>
+                  <th><span class="sort">Market rent low</span></th>
+                  <th><span class="sort">Market rent high</span></th>
+                  <th><span class="sort">Market rent</span></th>
+                  <th><span class="sort">Effective rent low</span></th>
+                  <th><span class="sort">Effective rent high</span></th>
+                  <th><span class="sort">Effective rent</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>The Astor at Osborn</strong></td><td>Studio</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td></tr>
+                <tr><td><strong>San Hacienda</strong></td><td>Studio</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td></tr>
+                <tr><td><strong>Waterside at Ocotillo</strong></td><td>Studio</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td></tr>
+                <tr><td><strong>Aviva</strong></td><td>Studio</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td><td>$0.00</td></tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalScoredCalls" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-lead modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Scored Calls</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-call-score mg-b-0">
+              <thead>
+                <tr>
+                  <th class="wd-5p"></th>
+                  <th><span class="sort">Name</span></th>
+                  <th><span class="sort">Call Source</span></th>
+                  <th><span class="sort">Phone Number</span></th>
+                  <th><span class="sort">Agent Name</span></th>
+                  <th><span class="sort">Call Record</span></th>
+                  <th><span class="sort">Date</span></th>
+                  <th><span class="sort">Score</span></th>
+                  <th class="wd-10p"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="avatar bg-secondary"><span>jb</span></div></td>
+                  <td><strong>Julian Berger</strong></td>
+                  <td>ApartmentList.com</td>
+                  <td>(602) 445-2136</td>
+                  <td>Dustin Frye</td>
+                  <td>
+                    <div class="call-playable">
+                      <a href="" class="call-play">
+                        <i class="ri-play-circle-fill"></i>
+                        <i class="ri-pause-circle-line"></i>
+                      </a>
+                      <span class="time time-end">3:59</span>
+                    </div>
+                  </td>
+                  <td>Jan 03, 2021 1:43PM</td>
+                  <td><a href="" class="link-score">96.7%</a></td>
+                  <td><a href="" class="btn btn-primary">Rescore</a></td>
+                </tr>
+                <tr class="row-score">
+                  <td colspan="9">
+                    <div class="row no-gutters">
+                      <div class="col"><span>Q1:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q2:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q3:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q4:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                      <div class="col"><span>Q5:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q6:</span><i class="ri-checkbox-circle-fill text-success"></i><span>8pts</span></div>
+                      <div class="col"><span>Q7:</span><i class="ri-close-circle-fill text-danger"></i><span>0pts</span></div>
+                      <div class="col"><span>Q8:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-pink"><span>sa</span></div></td>
+                  <td><strong>Samantha Audrey</strong></td>
+                  <td>ApartmentList.com</td>
+                  <td>(602) 445-2136</td>
+                  <td>Dustin Frye</td>
+                  <td>
+                    <div class="call-playable">
+                      <a href="" class="call-play">
+                        <i class="ri-play-circle-fill"></i>
+                        <i class="ri-pause-circle-line"></i>
+                      </a>
+                      <span class="time time-end">3:59</span>
+                    </div>
+                  </td>
+                  <td>Jan 03, 2021 1:43PM</td>
+                  <td><a href="" class="link-score">96.7%</a></td>
+                  <td><a href="" class="btn btn-primary">Rescore</a></td>
+                </tr>
+                <tr class="row-score">
+                  <td colspan="9">
+                    <div class="row no-gutters">
+                      <div class="col"><span>Q1:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q2:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q3:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q4:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                      <div class="col"><span>Q5:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q6:</span><i class="ri-checkbox-circle-fill text-success"></i><span>8pts</span></div>
+                      <div class="col"><span>Q7:</span><i class="ri-close-circle-fill text-danger"></i><span>0pts</span></div>
+                      <div class="col"><span>Q8:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-primary"><span>bk</span></div></td>
+                  <td><strong>Billie Ko</strong></td>
+                  <td>ApartmentList.com</td>
+                  <td>(602) 445-2136</td>
+                  <td>Dustin Frye</td>
+                  <td>
+                    <div class="call-playable">
+                      <a href="" class="call-play">
+                        <i class="ri-play-circle-fill"></i>
+                        <i class="ri-pause-circle-line"></i>
+                      </a>
+                      <span class="time time-end">3:59</span>
+                    </div>
+                  </td>
+                  <td>Jan 03, 2021 1:43PM</td>
+                  <td><a href="" class="link-score">96.7%</a></td>
+                  <td><a href="" class="btn btn-primary">Rescore</a></td>
+                </tr>
+                <tr class="row-score">
+                  <td colspan="9">
+                    <div class="row no-gutters">
+                      <div class="col"><span>Q1:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q2:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q3:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q4:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                      <div class="col"><span>Q5:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q6:</span><i class="ri-checkbox-circle-fill text-success"></i><span>8pts</span></div>
+                      <div class="col"><span>Q7:</span><i class="ri-close-circle-fill text-danger"></i><span>0pts</span></div>
+                      <div class="col"><span>Q8:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-success"><span>hb</span></div></td>
+                  <td><strong>Helder Bongcaras</strong></td>
+                  <td>ApartmentList.com</td>
+                  <td>(602) 445-2136</td>
+                  <td>Dustin Frye</td>
+                  <td>
+                    <div class="call-playable">
+                      <a href="" class="call-play">
+                        <i class="ri-play-circle-fill"></i>
+                        <i class="ri-pause-circle-line"></i>
+                      </a>
+                      <span class="time time-end">3:59</span>
+                    </div>
+                  </td>
+                  <td>Jan 03, 2021 1:43PM</td>
+                  <td><a href="" class="link-score">96.7%</a></td>
+                  <td><a href="" class="btn btn-primary">Rescore</a></td>
+                </tr>
+                <tr class="row-score">
+                  <td colspan="9">
+                    <div class="row no-gutters">
+                      <div class="col"><span>Q1:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q2:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q3:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q4:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                      <div class="col"><span>Q5:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q6:</span><i class="ri-checkbox-circle-fill text-success"></i><span>8pts</span></div>
+                      <div class="col"><span>Q7:</span><i class="ri-close-circle-fill text-danger"></i><span>0pts</span></div>
+                      <div class="col"><span>Q8:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><div class="avatar bg-purple"><span>ka</span></div></td>
+                  <td><strong>Kirby Avendula</strong></td>
+                  <td>ApartmentList.com</td>
+                  <td>(602) 445-2136</td>
+                  <td>Dustin Frye</td>
+                  <td>
+                    <div class="call-playable">
+                      <a href="" class="call-play">
+                        <i class="ri-play-circle-fill"></i>
+                        <i class="ri-pause-circle-line"></i>
+                      </a>
+                      <span class="time time-end">3:59</span>
+                    </div>
+                  </td>
+                  <td>Jan 03, 2021 1:43PM</td>
+                  <td><a href="" class="link-score">96.7%</a></td>
+                  <td><a href="" class="btn btn-primary">Rescore</a></td>
+                </tr>
+                <tr class="row-score">
+                  <td colspan="9">
+                    <div class="row no-gutters">
+                      <div class="col"><span>Q1:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q2:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q3:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q4:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                      <div class="col"><span>Q5:</span><i class="ri-checkbox-circle-fill text-success"></i><span>5pts</span></div>
+                      <div class="col"><span>Q6:</span><i class="ri-checkbox-circle-fill text-success"></i><span>8pts</span></div>
+                      <div class="col"><span>Q7:</span><i class="ri-close-circle-fill text-danger"></i><span>0pts</span></div>
+                      <div class="col"><span>Q8:</span><i class="ri-checkbox-circle-fill text-success"></i><span>10pts</span></div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-data-table fade" id="modalTaskCompletion" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-lead modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Task Completion</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <table class="table table-alpha table-call-score mg-b-0">
+              <thead>
+                <tr>
+                  <th class="wd-10p"><span class="sort">Date</span></th>
+                  <th class="wd-15p"><span class="sort">Agent Name</span></th>
+                  <th class="text-right"><span class="sort">Completion %</span></th>
+                  <th class="text-right"><span class="sort">Tours Completed</span></th>
+                  <th class="text-right"><span class="sort">Tours Incomplete</span></th>
+                  <th class="text-right"><span class="sort">Prospect Task Completed</span></th>
+                  <th class="text-right"><span class="sort">Prospect Task Incomplete</span></th>
+                  <th class="text-right"><span class="sort">Calls Completed</span></th>
+                  <th class="text-right"><span class="sort">Calls Incomplete</span></th>
+                  <th class="text-right"><span class="sort">Followups Completed</span></th>
+                  <th class="text-right"><span class="sort">Followups Incomplete</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Jan 03, 2021</td>
+                  <td><strong>Dustin Frye</strong></td>
+                  <td class="text-right">96.7%</td>
+                  <td class="text-right">2</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">12</td>
+                  <td class="text-right">2</td>
+                  <td class="text-right">7</td>
+                  <td class="text-right">1</td>
+                  <td class="text-right">11</td>
+                  <td class="text-right">-</td>
+                </tr>
+                <tr>
+                  <td>Jan 03, 2021</td>
+                  <td><strong>Jillian Cordoba</strong></td>
+                  <td class="text-right">98.2%</td>
+                  <td class="text-right">1</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">11</td>
+                  <td class="text-right">1</td>
+                  <td class="text-right">9</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">12</td>
+                  <td class="text-right">-</td>
+                </tr>
+                <tr>
+                  <td>Jan 03, 2021</td>
+                  <td><strong>Ethan Lacey</strong></td>
+                  <td class="text-right">87.5%</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">1</td>
+                  <td class="text-right">13</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">8</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">10</td>
+                  <td class="text-right">1</td>
+                </tr>
+                <tr>
+                  <td>Jan 03, 2021</td>
+                  <td><strong>Chao Yun</strong></td>
+                  <td class="text-right">88.7%</td>
+                  <td class="text-right">3</td>
+                  <td class="text-right">-</td>
+                  <td class="text-right">12</td>
+                  <td class="text-right">2</td>
+                  <td class="text-right">7</td>
+                  <td class="text-right">1</td>
+                  <td class="text-right">11</td>
+                  <td class="text-right">-</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- modal-body -->
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/chart.js/Chart.bundle.min.js"></script>
+    <script src="../lib/apexcharts/apexcharts.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use script';
+
+      ////// Lead-to-Lease Report Chart //////
+      var optionLead2Lease = {
+        series: [{
+          name: 'Total Leads',
+          data: [120, 120, 75, 50, 140, 50, 160]
+        }, {
+          name: 'Total Tours',
+          data: [100, 150, 40, 110, 80, 120, 90]
+        }, {
+          name: 'Total Leases',
+          data: [60, 90, 100, 20, 50, 70, 40]
+        }],
+        chart: {
+          type: 'bar',
+          height: 203,
+          parentHeightOffset: 0,
+          toolbar: { show: false }
+        },
+        grid: {
+          borderColor: 'rgba(72,94,144, 0.12)',
+        },
+        colors: ['#0168fa', '#6366f1', '#2dd4bf'],
+        plotOptions: {
+          bar: {
+            columnWidth: '55%'
+          },
+        },
+        stroke: {
+          show: true,
+          width: 3,
+          colors: ['transparent']
+        },
+        tooltip: { enabled: false },
+        dataLabels: { enabled: false },
+        legend: { show: false },
+        fill: { opacity: 1 },
+        xaxis: {
+          type: 'categories',
+          categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+        },
+        yaxis: {
+          max: 180,
+          tickAmount: 4,
+          labels: {
+            style: {
+              colors: ['#a2abb5'],
+              fontSize: '11px'
+            }
+          }
+        }
+      };
+
+      var chartLead2Lease = new ApexCharts(document.querySelector('#chartLead2Lease'), optionLead2Lease);
+      chartLead2Lease.render();
+
+      ///// Lead Response Time Range /////
+      var optionLeadResponse = {
+        series: [44, 55, 41, 17, 15],
+        labels: ['Within 2 hours', 'Within 24 hours', 'Within 48 hours', 'More than 48 hours'],
+        chart: {
+          type: 'donut',
+          width: '100%',
+          height: 200
+        },
+        plotOptions: {
+          pie: {
+            donut: {
+              size: '60%'
+            }
+          }
+        },
+        dataLabels: {
+          style: {
+            fontWeight: 'normal',
+            //fontSize: 20
+          },
+          dropShadow: {
+            enabled: false
+          }
+        },
+        legend: {
+          show: false,
+          position: 'bottom'
+        }
+      };
+
+      var chartLeadResponse = new ApexCharts(document.querySelector("#chartLeadResponse"), optionLeadResponse);
+      chartLeadResponse.render();
+
+
+      ///// Total Inbound Calls /////
+      var optionInboundCalls = {
+        series: [106, 29, 21], // 67.9%, 18.6%, 8.3%, 5.1%
+        labels: ['Answered', 'Missed', 'Busy'],
+        colors: ['#2563eb', '#22d3ee', '#9333ea'],
+        chart: {
+          type: 'donut',
+          height: '100%'
+        },
+        plotOptions: {
+          pie: {
+            offsetX: 0,
+            offsetY: 14,
+            customScale: 1.15,
+            expandOnClick: false
+          }
+        },
+        dataLabels: {
+          style: {
+            fontSize: '8px',
+            fontWeight: '500'
+          },
+          dropShadow: {
+            enabled: false
+          }
+        },
+        legend: {
+          show: false
+        }
+      };
+
+      var chartInboundCalls = new ApexCharts(document.querySelector("#chartInboundCalls"), optionInboundCalls);
+      chartInboundCalls.render();
+
+
+      ///// Total Inbound Calls Prospect /////
+      var optionProspectCalls = {
+        series: [26, 18, 19],
+        labels: ['Answered', 'Missed', 'Busy'],
+        colors: ['#2563eb', '#22d3ee', '#9333ea'],
+        chart: {
+          type: 'donut',
+          height: '100%'
+        },
+        plotOptions: {
+          pie: {
+            offsetX: 0,
+            offsetY: 14,
+            customScale: 1.15,
+            expandOnClick: false
+          }
+        },
+        dataLabels: {
+          style: {
+            fontSize: '8px',
+            fontWeight: '500'
+          },
+          dropShadow: {
+            enabled: false
+          }
+        },
+        legend: {
+          show: false
+        }
+      };
+
+      var chartProspectCalls = new ApexCharts(document.querySelector("#chartProspectCalls"), optionProspectCalls);
+      chartProspectCalls.render();
+
+      ///// Total Inbound Calls Resident /////
+      var optionResidentCalls = {
+        series: [17, 15, 19],
+        labels: ['Answered', 'Missed', 'Busy'],
+        colors: ['#2563eb', '#22d3ee', '#9333ea'],
+        chart: {
+          type: 'donut',
+          height: '100%'
+        },
+        plotOptions: {
+          pie: {
+            offsetX: 0,
+            offsetY: 14,
+            customScale: 1.15,
+            expandOnClick: false
+          }
+        },
+        dataLabels: {
+          style: {
+            fontSize: '8px',
+            fontWeight: '500'
+          },
+          dropShadow: {
+            enabled: false
+          }
+        },
+        legend: {
+          show: false
+        }
+      };
+
+      var chartResidentCalls = new ApexCharts(document.querySelector("#chartResidentCalls"), optionResidentCalls);
+      chartResidentCalls.render();
+
+      ///// Total Inbound Calls Resident /////
+      var optionOtherCalls = {
+        series: [13, 12, 18],
+        labels: ['Answered', 'Missed', 'Busy'],
+        colors: ['#2563eb', '#22d3ee', '#9333ea'],
+        chart: {
+          type: 'donut',
+          height: '100%'
+        },
+        plotOptions: {
+          pie: {
+            offsetX: 0,
+            offsetY: 14,
+            customScale: 1.15,
+            expandOnClick: false
+          }
+        },
+        dataLabels: {
+          style: {
+            fontSize: '8px',
+            fontWeight: '500'
+          },
+          dropShadow: {
+            enabled: false
+          }
+        },
+        legend: {
+          show: false
+        }
+      };
+
+      var chartOtherCalls = new ApexCharts(document.querySelector("#chartOtherCalls"), optionOtherCalls);
+      chartOtherCalls.render();
+
+
+
+      ///// Total Inbound Calls /////
+      var optionAnsweredCalls = {
+        series: [25, 47, 34], // 67.9%, 18.6%, 8.3%, 5.1%
+        labels: ['Virtual Office', 'Property', 'Hobbes'],
+        colors: ['#22c55e', '#0ea5e9', '#1d4ed8'],
+        chart: {
+          type: 'donut',
+          height: '100%'
+        },
+        plotOptions: {
+          pie: {
+            offsetX: 0,
+            offsetY: 14,
+            customScale: 1.15,
+            expandOnClick: false,
+            // donut: {
+            //   size: '70%'
+            // }
+          }
+        },
+        dataLabels: {
+          style: {
+            fontSize: '7px',
+            fontWeight: '500'
+          },
+          dropShadow: {
+            enabled: false
+          }
+        },
+        legend: {
+          show: false
+        },
+        tooltip: {
+          enabled: true
+        }
+      };
+
+      var chartAnsweredCalls = new ApexCharts(document.querySelector("#chartAnsweredCalls"), optionAnsweredCalls);
+      chartAnsweredCalls.render();
+
+
+      var optionCallSource = {
+        series: [25, 47],
+        chart: {
+          type: 'radialBar',
+          offsetY: -20,
+          height: 310,
+          sparkline: {
+            enabled: true
+          }
+        },
+        plotOptions: {
+          radialBar: {
+            startAngle: -90,
+            endAngle: 90,
+            track: {
+              background: "#e7e7e7",
+              strokeWidth: '97%',
+              //margin: 5, // margin is in pixels
+              dropShadow: {
+                enabled: false
+              }
+            },
+            dataLabels: {
+              name: {
+                show: false
+              },
+              value: {
+                offsetY: -2,
+                fontSize: '18px'
+              }
+            }
+          }
+        },
+        labels: ['Standalone Website', 'Mark-Taylor.com'],
+        colors: ['#84cc16', '#6366f1'],
+      };
+
+        var chartCallSource = new ApexCharts(document.querySelector("#chartCallSource"), optionCallSource);
+        chartCallSource.render();
+
+
+
+      ///////////////////////////////////
+
+
+
+      $(document).ready(function() {
+        'use strict'
+
+        //$('.nav-item-reports .nav-link').addClass('active');
+
+        ///------ CHARTS ------ ////
+
+        var ctx1 = document.getElementById('chartBar1').getContext('2d');
+        new Chart(ctx1, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [150,110,90,115,125,160,160],
+              backgroundColor: 'rgba(0,87,146, .9)'
+            },{
+              data: [180,140,120,135,155,170,180],
+              backgroundColor: 'rgba(0,187,240, .9)'
+            },{
+              data: [120,100,110,100,90,100,130],
+              backgroundColor: 'rgba(17,203,215, .9)'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              xAxes: [{
+                display: false,
+                barPercentage: .95
+              }],
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  fontColor: '#8392a5',
+                  fontSize: 10,
+                  min: 80,
+                  max: 200
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx2 = document.getElementById('chartLine1').getContext('2d');
+        var gradient1 = ctx2.createLinearGradient(0, 0, 0, 150);
+        gradient1.addColorStop(0, 'rgba(76,148,251,.3)');
+        gradient1.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx2, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [20, 60, 50, 45, 50, 60, 70],
+              borderColor: '#2e75f9',
+              pointBackgroundColor: '#2e75f9',
+              borderWidth: 1,
+              backgroundColor: gradient1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11,
+                  fontColor: '#6b7280'
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx3 = document.getElementById('chartLine2').getContext('2d');
+        var gradient2 = ctx3.createLinearGradient(0, 0, 0, 150);
+        gradient2.addColorStop(0, 'rgba(86,204,138,.3)');
+        gradient2.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx3, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [10, 40, 30, 40, 60, 55, 45],
+              borderColor: '#36b96a',
+              pointBackgroundColor: '#36b96a',
+              backgroundColor: gradient2,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx4 = document.getElementById('chartLine3').getContext('2d');
+        var gradient3 = ctx4.createLinearGradient(0, 0, 0, 150);
+        gradient3.addColorStop(0, 'rgba(253,126,20,.3)');
+        gradient3.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx4, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [60, 55, 45, 10, 40, 30, 40],
+              borderColor: '#fc5e07',
+              pointBackgroundColor: '#fc5e07',
+              backgroundColor: gradient3,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx5 = document.getElementById('chartDonut');
+        var myDonutChart = new Chart(ctx5, {
+          type: 'doughnut',
+          data: {
+            labels: ['2', '24', '48', '48+'],
+            datasets: [{
+              data: [45,25,10,20],
+              backgroundColor: ['#0053cc', '#0cb67a','#fc5e07','#df236d']
+            }]
+          },
+          options: {
+            cutoutPercentage: 60,
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+            },
+            animation: {
+              animateScale: true,
+              animateRotate: true
+            }
+          }
+        });
+
+
+        var ctx6 = document.getElementById('chartBar2').getContext('2d');
+        new Chart(ctx6, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['Emails', 'Phone calls', 'Tasks', 'Notes'],
+            datasets: [{
+              data: [50, 25, 10, 15],
+              backgroundColor: '#2e75f9'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.6,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx7 = document.getElementById('chartBar3').getContext('2d');
+        new Chart(ctx7, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [20, 60, 50, 45, 50, 60, 70],
+              backgroundColor: '#0cb67a'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e7ebf3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                barPercentage: 0.3,
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 10
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx8 = document.getElementById('chartBar4').getContext('2d');
+        new Chart(ctx8, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [45, 50, 60, 70, 20, 60, 50],
+              backgroundColor: '#5838f1'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e7ebf3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                barPercentage: 0.3,
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 10
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx9 = document.getElementById('chartBar5').getContext('2d');
+        new Chart(ctx9, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['In-Person', 'Virtual Tour', 'Guided Virtual Tour', 'Facetime'],
+            datasets: [{
+              data: [50, 25, 10, 15],
+              backgroundColor: '#6366f1'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.6,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx10 = document.getElementById('chartBar6').getContext('2d');
+        new Chart(ctx10, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['In-Person', 'Virtual Tour', 'Guided Virtual Tour', 'Facetime'],
+            datasets: [{
+              data: [10, 15, 50, 25],
+              backgroundColor: '#d946ef'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.6,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx11 = document.getElementById('chartBar7').getContext('2d');
+        new Chart(ctx11, {
+          type: 'bar',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [125,160,160,150,110,90,115],
+              backgroundColor: '#0ec1e8'
+            },{
+              data: [155,170,180,180,140,120,135],
+              backgroundColor: '#213aec'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              xAxes: [{
+                gridLines: { display: false },
+                barPercentage: 0.3
+              }],
+              yAxes: [{
+                gridLines: {
+                  color: '#ebeef3'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  stepSize: 30
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx12 = document.getElementById('chartDonut2');
+        var myDonutChart = new Chart(ctx12, {
+          type: 'doughnut',
+          data: {
+            labels: ['2', '24', '48'],
+            datasets: [{
+              data: [25,20,25],
+              backgroundColor: ['#f3c623', '#00b7c2','#e8505b']
+            }]
+          },
+          options: {
+            cutoutPercentage: 60,
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+            },
+            animation: {
+              animateScale: true,
+              animateRotate: true
+            }
+          }
+        });
+
+        var ctx13 = document.getElementById('chartDonut3');
+        var myDonutChart = new Chart(ctx13, {
+          type: 'doughnut',
+          data: {
+            labels: ['2', '24', '48', '48+'],
+            datasets: [{
+              data: [45,55],
+              backgroundColor: ['#303960', '#ea9a96']
+            }]
+          },
+          options: {
+            cutoutPercentage: 60,
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+            },
+            animation: {
+              animateScale: true,
+              animateRotate: true
+            }
+          }
+        });
+
+
+        var ctx14 = document.getElementById('chartBar8').getContext('2d');
+        new Chart(ctx14, {
+          type: 'horizontalBar',
+          data: {
+            labels: ['Test', 'Duplicate', 'Inactive (Lack of Response)', 'Spam', 'Availability', 'Cancelled', 'Not moving', 'Denied', 'Rented at MRT Community', 'Price', 'Parking', 'Rented Elsewhere'],
+            datasets: [{
+              data: [50, 30, 10, 20, 40, 25, 10, 35, 45, 60, 20, 30],
+              backgroundColor: '#2e75f9'
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  display: false
+                },
+                barPercentage: 0.6,
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 13,
+                  fontColor: '#414d5e'
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero:true,
+                  fontSize: 11,
+                  fontColor: '#6b7280',
+                  max: 100
+                }
+              }]
+            }
+          }
+        });
+
+
+        var ctx15 = document.getElementById('chartLine4').getContext('2d');
+        var gradient4 = ctx15.createLinearGradient(0, 0, 0, 150);
+        gradient4.addColorStop(0, 'rgba(223,35,109,.3)');
+        gradient4.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx15, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [60, 55, 45, 10, 40, 30, 40],
+              borderColor: '#df236d',
+              pointBackgroundColor: '#df236d',
+              backgroundColor: gradient4,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+        var ctx16 = document.getElementById('chartLine4a').getContext('2d');
+        var gradient5 = ctx16.createLinearGradient(0, 0, 0, 150);
+        gradient5.addColorStop(0, 'rgba(12,182,122,.3)');
+        gradient5.addColorStop(1, 'rgba(255,255,255,.0)');
+        new Chart(ctx16, {
+          type: 'line',
+          data: {
+            labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+            datasets: [{
+              data: [60, 55, 45, 10, 40, 30, 40],
+              borderColor: '#0cb67a',
+              pointBackgroundColor: '#0cb67a',
+              backgroundColor: gradient5,
+              borderWidth: 1,
+              lineTension: 0
+            }]
+          },
+          options: {
+            maintainAspectRatio: false,
+            legend: {
+              display: false,
+              labels: {
+                display: false
+              }
+            },
+            scales: {
+              yAxes: [{
+                gridLines: {
+                  color: '#e5e9f2'
+                },
+                ticks: {
+                  beginAtZero: true,
+                  fontSize: 10,
+                  fontColor: '#6b7280',
+                  stepSize: 20,
+                  max: 80
+                }
+              }],
+              xAxes: [{
+                gridLines: {
+                  display: false
+                },
+                ticks: {
+                  fontSize: 11
+                }
+              }]
+            }
+          }
+        });
+
+        $('.link-score').on('click', function(e){
+          e.preventDefault();
+          $(this).toggleClass('toggle');
+          $(this).closest('tr').toggleClass('selected');
+          $(this).closest('tr').siblings('tr:not(.row-score)').removeClass('selected');
+        })
+
+        // Link Refresh Report
+        $('#linkRefreshReport').on('click', function(e){
+          e.preventDefault();
+
+          if(!$(this).hasClass('disabled')) {
+            $('.content-body:not(.skeleton)').addClass('skeleton-content');
+            $('.content-body.skeleton').removeClass('d-none');
+
+            $(this).addClass('disabled');
+            $('#msgLoading').removeClass('d-none');
+            $('.tooltip').remove();
+
+            dataPercent();
+          }
+        });
+
+        function dataPercent() {
+          var interval = setInterval(frame, 100);
+          var percent = 0;
+          function frame() {
+            if (percent < 100) {
+              percent++;
+              $('#msgLoading span').text(percent + '%');
+            } else {
+              clearInterval(interval);
+              percent = 0;
+
+              $('#linkRefreshReport').removeClass('disabled');
+              $('.content-body:not(.skeleton)').removeClass('skeleton-content');
+              $('.content-body.skeleton').addClass('d-none');
+              $('#msgLoading').addClass('d-none');
+            }
+          }
+        }
+
+
+        ////// Call Scoring //////
+        var optionCallScoring = {
+          series: [{
+            name: 'Avg. Call Score',
+            data: [67, 53, 72, 45, 68, 46, 59]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#6366f1'],
+          plotOptions: {
+            bar: {
+              columnWidth: '30%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 100,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+        var chartCallScoring = new ApexCharts(document.querySelector('#chartCallScoring'), optionCallScoring);
+        chartCallScoring.render();
+
+
+        ////// Call Scoring //////
+        var optionTaskReport = {
+          series: [{
+            name: 'Avg. Completion Rate',
+            data: [55, 68, 76, 49, 37, 53, 62]
+          }],
+          chart: {
+            type: 'bar',
+            height: 200,
+            parentHeightOffset: 0,
+            toolbar: { show: false }
+          },
+          grid: {
+            borderColor: 'rgba(72,94,144, 0.12)',
+          },
+          colors: ['#2dd4bf'],
+          plotOptions: {
+            bar: {
+              columnWidth: '30%'
+            },
+          },
+          stroke: {
+            show: true,
+            width: 3,
+            colors: ['transparent']
+          },
+          tooltip: { enabled: true },
+          dataLabels: { enabled: false },
+          legend: { show: false },
+          fill: { opacity: 1 },
+          xaxis: {
+            type: 'categories',
+            categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+          },
+          yaxis: {
+            max: 100,
+            tickAmount: 4,
+            labels: {
+              style: {
+                colors: ['#a2abb5'],
+                fontSize: '11px'
+              }
+            }
+          }
+        };
+
+
+        var chartTaskReport = new ApexCharts(document.querySelector('#chartTaskReport'), optionTaskReport);
+        chartTaskReport.render();
+
+
+        // For displaying modal directly from url
+        // For demo use only
+        $.urlParam = function(name){
+        	var results = new RegExp('[\?&]' + name + '=([^&#]*)').exec(window.location.href);
+        	return (results!=null)? results[1] || 0 : 0;
+        }
+
+        if($.urlParam('settings') && $.urlParam('settings') === 'advanced') {
+          $('body').addClass('page-advanced-report');
+        }
+
+        if($.urlParam('update') && $.urlParam('update') === 'failed') {
+          $('#syncFailed').removeClass('d-none');
+          $('#syncSuccess').addClass('d-none');
+        }
+
+
+
+      });
+    </script>
+  </body>
+</html>

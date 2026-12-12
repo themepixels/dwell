@@ -1,0 +1,116 @@
+
+// Variables & Mixins
+@import "variables";
+@import "mixins";
+
+// Bootstrap Framework
+@import "../node_modules/bootstrap/scss/functions";
+@import "../node_modules/bootstrap/scss/variables";
+@import "../node_modules/bootstrap/scss/mixins";
+
+// New styles
+@import "new/panels";
+@import "new/components";
+@import "new/page";
+@import "new/leases";
+@import "new/reports";
+@import "new/settings";
+
+@import "sites/panel";
+@import "sites/section";
+@import "sites/elements";
+@import "sites/media";
+@import "sites/components";
+
+// Panel Styles
+@import "panels/body";
+@import "panels/leftbar";
+@import "panels/property";
+@import "panels/header";
+@import "panels/content";
+@import "panels/chatbox";
+@import "panels/quickchat";
+@import "panels/proschat";
+@import "panels/helpsupport";
+@import "panels/hybrid";
+@import "panels/mobile";
+@import "panels/header.new";
+@import "panels/property-profile";
+@import "panels/call";
+@import "panels/chatbot";
+@import "panels/price-quote";
+@import "panels/consent";
+@import "panels/chat-hobbes";
+@import "panels/sidebar";
+
+// demo use only
+@import "panels/demo";
+
+// Page Styles
+@import "pages/chat";
+@import "pages/chats";
+@import "pages/calls";
+@import "pages/config";
+@import "pages/lead";
+@import "pages/lead2";
+@import "pages/tasks";
+@import "pages/emails";
+@import "pages/bulk";
+@import "pages/reports";
+@import "pages/reports2";
+@import "pages/roommate";
+@import "pages/leadnotes";
+@import "pages/leademail";
+@import "pages/leadcalls";
+@import "pages/leadchats";
+@import "pages/leadapplicant";
+@import "pages/prospect";
+@import "pages/pipeline";
+@import "pages/pipeline-tasks";
+@import "pages/settings";
+@import "pages/knowledge";
+@import "pages/properties";
+@import "pages/clients";
+@import "pages/customers";
+@import "pages/users";
+@import "pages/site-contents";
+@import "pages/login";
+@import "pages/compete";
+@import "pages/compete-property";
+@import "pages/compete-comparison";
+@import "pages/compete-alert";
+@import "pages/hobbes";
+@import "pages/billing";
+@import "pages/leaseaddenda";
+@import "pages/dashboard";
+@import "pages/pdf-converter";
+@import "pages/manage-docs";
+@import "pages/activity";
+@import "pages/documents";
+@import "pages/property-profile";
+@import "pages/experimental";
+@import "pages/experimental-task";
+@import "pages/communication";
+@import "pages/payportal";
+@import "pages/support";
+@import "pages/nurture";
+@import "pages/prospects";
+@import "pages/resident";
+@import "pages/presentation";
+
+
+// compete v2
+@import "compete/header";
+@import "compete/content";
+
+// Utilities
+@import "util/background";
+@import "util/height";
+@import "util/margin";
+@import "util/misc";
+@import "util/padding";
+@import "util/width";
+@import "util/typography";
+
+// Style guide
+//@import "pages/styleguide";

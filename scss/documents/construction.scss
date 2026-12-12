@@ -1,0 +1,58 @@
+@import "variables";
+
+.multipage-body {
+  &.to-pdf {
+    width: 430pt;
+    font-size: 8pt;
+    line-height: 1.2;
+    padding-left: 16pt;
+    word-spacing: -1pt;
+
+    p { margin-bottom: 12px; }
+
+    .page {
+      padding: 0;
+      width: auto;
+      height: auto;
+      margin: 0;
+      height: 750px;
+
+      &:first-child {
+        padding-top: 10px;
+        margin-bottom: 50px;
+      }
+    }
+
+    .page-title.mb-4 { margin-bottom: 20px !important; }
+
+    .row:not(.no-gutters) {
+      margin-right: -6pt;
+      margin-left: -6pt;
+
+      > div {
+        padding-left: 6pt;
+        padding-right: 6pt;
+      }
+    }
+
+    .ordered-list > li + li { margin-top: 10px; }
+    .unordered-list li { padding-left: 4px; }
+    .ordered-sublist > li + li { margin-top: 5px; }
+
+    .page-footer { bottom: 0; }
+
+    .mw-200 { min-width: 160px; }
+    .mw-100 { min-width: 80px; }
+  }
+
+  .ordered-list > li {
+    + li { margin-top: 10px; }
+    p { margin-bottom: 10px; }
+  }
+
+  .ordered-sublist > li + li { margin-top: 5px; }
+}
+
+.mw-200 { min-width: 200px; }
+.mw-100 { min-width: 100px; }
+.mw-80 { min-width: 80px; }

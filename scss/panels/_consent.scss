@@ -1,0 +1,49 @@
+.cookie-consent {
+  background-color: #fff;
+  padding: 1rem;
+  color: #475569;
+  line-height: 1.4;
+  box-shadow: $shadow-03;
+  font-size: 14px;
+  font-family: system-ui,-apple-system,'Segoe UI','Helvetica Neue',sans-serif;
+
+  @include media-breakpoint-up(md) {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 340px;
+    padding: 1.25rem;
+    border-radius: 6px;
+  }
+}
+
+.cookie-consent-header {
+  display: flex;
+  align-items: center;
+  grid-gap: 8px;
+
+  h5 {
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  i {
+    font-size: 22px;
+    line-height: 1;
+
+    @include media-breakpoint-up(lg) { font-size: 24px; }
+  }
+}
+
+.cookie-consent-footer {
+  display: flex;
+  align-items: center;
+  grid-gap: 10px;
+
+  .btn {
+    justify-content: center;
+    min-height: 38px;
+    flex: 1;
+  }
+}

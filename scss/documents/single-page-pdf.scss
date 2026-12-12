@@ -1,0 +1,37 @@
+@import "variables";
+
+.page-body {
+  &.to-pdf {
+    line-height: 1.25;
+
+    .ordered-list > li + li { margin-top: 8px; }
+
+    .page-footer {
+      bottom: -24px;
+      opacity: .75;
+    }
+  }
+}
+
+.card-table {
+  border: 1px solid $border-color;
+
+  span[contenteditable="true"] {
+    font-weight: 700;
+    outline: none;
+  }
+
+  .input-field { border-bottom: 0; }
+
+  .card-body {
+    .row > div {
+      padding: 8px 10px;
+
+      + div {
+        border-left: 1px solid $border-color;
+      }
+    }
+
+    .row + .row { border-top: 1px solid $border-color; }
+  }
+}

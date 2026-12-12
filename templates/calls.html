@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body>
+
+    <div class="content">
+      <div class="container-fluid pd-20-f">
+        <div class="content-navbar mb-4">
+          <nav class="nav nav-group nav-group-properties">
+            <a href="calls.html" class="nav-link active"><span>Calls</span></a>
+            <a href="calls-history.html" class="nav-link"><span>Calls History</span></a>
+          </nav>
+          <div class="d-flex align-items-center ml-auto">
+            <div class="dropdown-select">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-phone-find-line"></i> <span>Any Topic</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Topic</a>
+                <a href="" class="dropdown-item">Leasing</a>
+                <a href="" class="dropdown-item">General</a>
+                <a href="" class="dropdown-item">Resident Help</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-arrow-up-down-fill"></i> <span>Any Direction</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Direction</a>
+                <a href="" class="dropdown-item">Inbound</a>
+                <a href="" class="dropdown-item">Outbound</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div id="filterCallStatus" class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-phone-fill"></i> <span>Any Status</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Status</a>
+                <a href="" class="dropdown-item">Answered</a>
+                <a href="" class="dropdown-item">Missed</a>
+                <a href="" class="dropdown-item">Missed w/ Voicemail</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-user-follow-fill"></i> <span>Any Category</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Any Category</a>
+                <a href="" class="dropdown-item">Prospect</a>
+                <a href="" class="dropdown-item">Resident</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+            <div class="dropdown-select ml-2">
+              <a href="#" data-toggle="dropdown" class="dropdown-link">
+                <i class="ri-user-voice-fill"></i> <span>Everyone</span>
+              </a>
+              <div class="dropdown-menu">
+                <a href="" class="dropdown-item disabled">Everyone</a>
+                <a href="" class="dropdown-item">Known Callers</a>
+                <a href="" class="dropdown-item">Unknown Callers</a>
+              </div><!-- dropdown-menu -->
+            </div><!-- dropdown -->
+          </div>
+        </div><!-- content-navbar -->
+
+        <div class="table-responsive">
+          <table id="tableCalls" class="table table-alpha table-calls mg-b-0">
+            <thead>
+              <tr>
+                <th><div id="checkAll" class="form-checkbox"><input type="checkbox" name="checkall"></div></th>
+                <th>&nbsp;</th>
+                <th>Call Handled By</th>
+                <th>Lead/Resident</th>
+                <th>Call Topic</th>
+                <th>Call Category</th>
+                <th>Call Source</th>
+                <th>Phone Number</th>
+                <th>Call Status</th>
+                <th>Known Caller</th>
+                <th>Call Record</th>
+                <th>Direction</th>
+                <th>Date</th>
+                <th>Property</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-status="answered">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Candace Miller (Virtual)</td>
+                <td><a href="">Matthew Clark</a></td>
+                <td>Leasing</td>
+                <td>Prospect</td>
+                <td><span class="tx-medium">Internal</span></td>
+                <td>(267) 986-7739</td>
+                <td><i data-feather="phone-call" class="svg"></i> Answered</td>
+                <td>Yes</td>
+                <td>
+                  <div class="call-playable">
+                    <a href="" class="call-play">
+                      <i class="ri-play-circle-fill"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </a>
+                    <div class="time time-start">0:09</div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <div class="time time-end">0:48</div>
+                    <div class="dropdown dropdown-speed">
+                      <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">1x</a>
+                        <a href="" class="dropdown-item">1.25x</a>
+                        <a href="" class="dropdown-item">1.5x</a>
+                        <a href="" class="dropdown-item">1.75x</a>
+                        <a href="" class="dropdown-item">2x</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Outbound</td>
+                <td>Oct 03, 2020 11:05am</td>
+                <td>Localhost</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr class="trans-row">
+                <td colspan="15">
+                  <div class="card card-call-trans">
+                    <div class="card-header">
+                      <h6 class="card-title">Call Transcription</h6>
+                    </div><!-- card-header -->
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <div class="avatar bg-dark"><span>A</span></div>
+                        <div class="list-item-name">Person A</div>
+                        <div class="list-item-time">00:00:00</div>
+                        <div class="list-item-text">Your call has been forwarded to</div>
+                      </li><!-- list-group-item -->
+                      <li class="list-group-item">
+                        <div class="avatar bg-primary"><span>B</span></div>
+                        <div class="list-item-name">Person B</div>
+                        <div class="list-item-time">00:00:01</div>
+                        <div class="list-item-text">An automatic voice</div>
+                      </li><!-- list-group-item -->
+                    </ul><!-- list-group -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr data-status="answered">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Candace Miller (Virtual)</td>
+                <td><a href="">Matthew Clark</a></td>
+                <td>Leasing</td>
+                <td>Resident</td>
+                <td><span class="tx-medium">Internal</span></td>
+                <td>(267) 986-7739</td>
+                <td><i data-feather="phone-call" class="svg"></i> Answered</td>
+                <td>Yes</td>
+                <td>
+                  <div class="call-playable">
+                    <a href="" class="call-play">
+                      <i class="ri-play-circle-fill"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </a>
+                    <div class="time time-start">0:09</div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <div class="time time-end">0:48</div>
+                    <div class="dropdown dropdown-speed">
+                      <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">1x</a>
+                        <a href="" class="dropdown-item">1.25x</a>
+                        <a href="" class="dropdown-item">1.5x</a>
+                        <a href="" class="dropdown-item">1.75x</a>
+                        <a href="" class="dropdown-item">2x</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Outbound</td>
+                <td>Jun 05, 2024 05:30pm</td>
+                <td>Localhost</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr class="trans-row">
+                <td colspan="15">
+                  <div class="card card-call-trans">
+                    <div class="card-header">
+                      <h6 class="card-title">Call Transcription</h6>
+                    </div><!-- card-header -->
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <div class="avatar bg-dark"><span>A</span></div>
+                        <div class="list-item-name">Person A</div>
+                        <div class="list-item-time">00:00:00</div>
+                        <div class="list-item-text">Your call has been forwarded to</div>
+                      </li><!-- list-group-item -->
+                      <li class="list-group-item">
+                        <div class="avatar bg-primary"><span>B</span></div>
+                        <div class="list-item-name">Person B</div>
+                        <div class="list-item-time">00:00:01</div>
+                        <div class="list-item-text">An automatic voice</div>
+                      </li><!-- list-group-item -->
+                    </ul><!-- list-group -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr data-status="missed">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Daniel Hood (Office)</td>
+                <td><a href="">Daniel Hale</a></td>
+                <td>Resident Help</td>
+                <td>Prospect</td>
+                <td><span class="tx-medium">Google.com</span></td>
+                <td>(765) 408-0136</td>
+                <td><i data-feather="phone-missed" class="svg"></i> Missed</td>
+                <td>Yes</td>
+                <td>
+                  <div class="d-flex align-items-center op-6">
+                    <i class="ri-indeterminate-circle-line tx-24 text-indent--2"></i>
+                    <span class="d-block mg-l-5 tx-xs">None</span>
+                  </div>
+                </td>
+                <td>Inbound</td>
+                <td>Jun 06, 2024 11:05am</td>
+                <td>QA Site</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr data-status="missed">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Candace Miller (Virtual)</td>
+                <td><a href="">Matthew Clark</a></td>
+                <td>Leasing</td>
+                <td>Prospect</td>
+                <td><span class="tx-medium">Internal</span></td>
+                <td>(267) 986-7739</td>
+                <td><i data-feather="phone-missed" class="svg"></i> Missed</td>
+                <td>Yes</td>
+                <td>
+                  <div class="d-flex align-items-center op-6">
+                    <i class="ri-indeterminate-circle-line tx-24 text-indent--2"></i>
+                    <span class="d-block mg-l-5 tx-xs">None</span>
+                  </div>
+                </td>
+                <td>Outbound</td>
+                <td>Oct 03, 2020 11:05am</td>
+                <td>Localhost</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr data-status="answered">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Candace Miller (Virtual)</td>
+                <td><a href="">Matthew Clark</a></td>
+                <td>Leasing</td>
+                <td>Prospect</td>
+                <td><span class="tx-medium">Internal</span></td>
+                <td>(267) 986-7739</td>
+                <td><i data-feather="phone-call" class="svg"></i> Answered</td>
+                <td>Yes</td>
+                <td>
+                  <div class="call-playable">
+                    <a href="" class="call-play">
+                      <i class="ri-play-circle-fill"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </a>
+                    <div class="time time-start">0:09</div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <div class="time time-end">0:48</div>
+                    <div class="dropdown dropdown-speed">
+                      <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">1x</a>
+                        <a href="" class="dropdown-item">1.25x</a>
+                        <a href="" class="dropdown-item">1.5x</a>
+                        <a href="" class="dropdown-item">1.75x</a>
+                        <a href="" class="dropdown-item">2x</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Outbound</td>
+                <td>Jun 05, 2024 05:30pm</td>
+                <td>Localhost</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr class="trans-row">
+                <td colspan="15">
+                  <div class="card card-call-trans">
+                    <div class="card-header">
+                      <h6 class="card-title">Call Transcription</h6>
+                    </div><!-- card-header -->
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <div class="avatar bg-dark"><span>A</span></div>
+                        <div class="list-item-name">Person A</div>
+                        <div class="list-item-time">00:00:00</div>
+                        <div class="list-item-text">Your call has been forwarded to</div>
+                      </li><!-- list-group-item -->
+                      <li class="list-group-item">
+                        <div class="avatar bg-primary"><span>B</span></div>
+                        <div class="list-item-name">Person B</div>
+                        <div class="list-item-time">00:00:01</div>
+                        <div class="list-item-text">An automatic voice</div>
+                      </li><!-- list-group-item -->
+                    </ul><!-- list-group -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr data-status="missed">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Daniel Hood (Office)</td>
+                <td><a href="">Daniel Hale</a></td>
+                <td>Resident Help</td>
+                <td>Resident</td>
+                <td><span class="tx-medium">Google.com</span></td>
+                <td>(765) 408-0136</td>
+                <td><i data-feather="phone-missed" class="svg"></i> Missed</td>
+                <td>Yes</td>
+                <td>
+                  <div class="d-flex align-items-center op-6">
+                    <i class="ri-indeterminate-circle-line tx-24 text-indent--2"></i>
+                    <span class="d-block mg-l-5 tx-xs">None</span>
+                  </div>
+                </td>
+                <td>Inbound</td>
+                <td>Jun 06, 2024 11:05am</td>
+                <td>QA Site</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr data-status="missed-voicemail">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Candace Miller (Virtual)</td>
+                <td><a href="">Matthew Clark</a></td>
+                <td>Leasing</td>
+                <td>Resident</td>
+                <td><span class="tx-medium">Internal</span></td>
+                <td>(267) 986-7739</td>
+                <td><i data-feather="phone-missed" class="svg"></i> Missed</td>
+                <td>Yes</td>
+                <td>
+                  <div class="call-playable">
+                    <a href="" class="call-play">
+                      <i class="ri-play-circle-fill"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </a>
+                    <div class="time time-start">0:09</div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <div class="time time-end">0:48</div>
+                    <div class="dropdown dropdown-speed">
+                      <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">1x</a>
+                        <a href="" class="dropdown-item">1.25x</a>
+                        <a href="" class="dropdown-item">1.5x</a>
+                        <a href="" class="dropdown-item">1.75x</a>
+                        <a href="" class="dropdown-item">2x</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Outbound</td>
+                <td>Oct 03, 2020 11:05am</td>
+                <td>Localhost</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr class="trans-row">
+                <td colspan="15">
+                  <div class="card card-call-trans">
+                    <div class="card-header">
+                      <h6 class="card-title">Call Transcription</h6>
+                    </div><!-- card-header -->
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <div class="avatar bg-dark"><span>A</span></div>
+                        <div class="list-item-name">Person A</div>
+                        <div class="list-item-time">00:00:00</div>
+                        <div class="list-item-text">Your call has been forwarded to</div>
+                      </li><!-- list-group-item -->
+                      <li class="list-group-item">
+                        <div class="avatar bg-primary"><span>B</span></div>
+                        <div class="list-item-name">Person B</div>
+                        <div class="list-item-time">00:00:01</div>
+                        <div class="list-item-text">An automatic voice</div>
+                      </li><!-- list-group-item -->
+                    </ul><!-- list-group -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+              <tr data-status="answered">
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td><a href="" class="btn-calling with-label with-label"><i data-lucide="phone-outgoing"></i></a></td>
+                <td>Candace Miller (Virtual)</td>
+                <td><a href="">Matthew Clark</a></td>
+                <td>Leasing</td>
+                <td>Resident</td>
+                <td><span class="tx-medium">Internal</span></td>
+                <td>(267) 986-7739</td>
+                <td><i data-feather="phone-call" class="svg"></i> Answered</td>
+                <td>Yes</td>
+                <td>
+                  <div class="call-playable">
+                    <a href="" class="call-play">
+                      <i class="ri-play-circle-fill"></i>
+                      <i class="ri-pause-circle-line"></i>
+                    </a>
+                    <div class="time time-start">0:09</div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    <div class="time time-end">0:48</div>
+                    <div class="dropdown dropdown-speed">
+                      <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                      <div class="dropdown-menu">
+                        <a href="" class="dropdown-item">1x</a>
+                        <a href="" class="dropdown-item">1.25x</a>
+                        <a href="" class="dropdown-item">1.5x</a>
+                        <a href="" class="dropdown-item">1.75x</a>
+                        <a href="" class="dropdown-item">2x</a>
+                      </div><!-- dropdown-menu -->
+                    </div>
+                    <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                  </div><!-- call-playable -->
+                </td>
+                <td>Outbound</td>
+                <td>Jun 05, 2024 05:30pm</td>
+                <td>Localhost</td>
+                <td>
+                  <nav class="nav nav-icon">
+                    <a href="#modalNewLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Add as a new lead"><i class="ri-user-add-line"></i></span></a>
+                    <a href="#modalExtLead" data-toggle="modal"><span data-toggle="tooltip" data-title="Link to existing lead"><i class="ri-links-line"></i></span></a>
+                    <a href="" class="nav-archive"><span data-toggle="tooltip" data-title="Archive call"><i class="ri-archive-drawer-line"></i></span></a>
+                  </nav>
+                </td>
+              </tr>
+              <tr class="trans-row">
+                <td colspan="15">
+                  <div class="card card-call-trans">
+                    <div class="card-header">
+                      <h6 class="card-title">Call Transcription</h6>
+                    </div><!-- card-header -->
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <div class="avatar bg-dark"><span>A</span></div>
+                        <div class="list-item-name">Person A</div>
+                        <div class="list-item-time">00:00:00</div>
+                        <div class="list-item-text">Your call has been forwarded to</div>
+                      </li><!-- list-group-item -->
+                      <li class="list-group-item">
+                        <div class="avatar bg-primary"><span>B</span></div>
+                        <div class="list-item-name">Person B</div>
+                        <div class="list-item-time">00:00:01</div>
+                        <div class="list-item-text">An automatic voice</div>
+                      </li><!-- list-group-item -->
+                    </ul><!-- list-group -->
+                  </div><!-- card -->
+                </td>
+              </tr>
+          </table>
+        </div><!-- table-responsive -->
+
+        <div class="content-navbar align-items-center pd-10 pd-l-20">
+          <span class="mg-r-auto">Showing calls 1 to 10 of 10</span>
+          <nav aria-label="Page navigation example">
+            <ul class="pagination pagination-lead mg-b-0">
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+            </ul>
+          </nav>
+        </div><!-- content-navbar -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-new-lead fade" id="modalNewLead" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Add New Lead</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="row row-sm">
+              <div class="col-6">
+                <label class="form-label">Firstname</label>
+                <input type="text" class="form-control" placeholder="Enter firstname">
+              </div><!-- col -->
+              <div class="col-6">
+                <label class="form-label">Lastname</label>
+                <input type="text" class="form-control" placeholder="Enter lastname">
+              </div><!-- col -->
+              <div class="col-12 mg-t-20">
+                <label class="form-label">Email address</label>
+                <input type="text" class="form-control" placeholder="Enter email address">
+              </div><!-- col -->
+              <div class="col-12 mg-t-20">
+                <label class="form-label">Phone number</label>
+                <input type="text" class="form-control" placeholder="Enter phone number">
+              </div><!-- col -->
+              <div class="col-7 mg-t-20">
+                <label class="form-label">Source</label>
+                <div class="form-select">
+                  <select id="selectSource">
+                    <option label="Choose source"></option>
+                    <option value="1">ApartmentList.com</option>
+                    <option value="2">Apartments.com</option>
+                    <option value="3">Direct Mailer</option>
+                    <option value="4">Drive By</option>
+                    <option value="5">Employee</option>
+                  </select>
+                </div><!-- form-select -->
+              </div><!-- col -->
+              <div class="col-5 mg-t-20">
+                <label class="form-label">Move-in Date</label>
+                <input type="text" class="form-control" placeholder="Select date">
+              </div><!-- col -->
+              <div class="col-12 mg-t-20">
+                <label class="form-label">Floor plan</label>
+                <div class="form-select">
+                  <select id="selectFloorPlan">
+                    <option label="Select floor plan"></option>
+                    <option value="1">A1</option>
+                    <option value="2">A2</option>
+                    <option value="3">B1</option>
+                    <option value="4">B2</option>
+                    <option value="5">B3</option>
+                  </select>
+                </div><!-- form-select -->
+              </div><!-- col -->
+            </div><!-- row -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary">Add Lead</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-ext-lead fade" id="modalExtLead" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title mg-b-5-f">Link To Existing Lead</h5>
+              <span class="modal-subtitle">Link this call to an existing lead.</span>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <label class="form-label">Lead</label>
+            <div class="form-select">
+              <select id="selectLead">
+                <option label="Select lead"></option>
+                <option value="1">ApartmentList.com</option>
+                <option value="2">Apartments.com</option>
+                <option value="3">Direct Mailer</option>
+                <option value="4">Drive By</option>
+                <option value="5">Employee</option>
+              </select>
+            </div><!-- form-select -->
+
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary">Link Lead</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+    <script src="../lib/lucide/lucide.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        //$('[data-toggle="tooltip"]').tooltip();
+        lucide.createIcons();
+
+        $('.nav-item-communication .nav-link').addClass('active');
+
+        $('#selectSource').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select source',
+          width: '100%',
+          dropdownParent: $('#modalNewLead')
+        });
+
+        $('#selectFloorPlan').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select floor plan',
+          width: '100%',
+          dropdownParent: $('#modalNewLead')
+        });
+
+        $('#selectLead').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select lead',
+          width: '100%',
+          dropdownParent: $('#modalExtLead')
+        });
+
+        $('.call-play').on('click', function(e){
+          e.preventDefault();
+
+          $(this).toggleClass('active');
+          $(this).parent().addClass('active');
+
+          var sib = $(this).closest('tr').siblings();
+
+          sib.find('.call-playable').removeClass('active');
+          sib.find('.call-play').removeClass('active');
+          //sib.removeClass('active show');
+        });
+
+        $('.call-trans').on('click', function(e){
+          e.preventDefault();
+
+          var p = $(this).closest('tr');
+
+          p.next().toggleClass('show');
+          p.next().siblings().removeClass('show');
+
+          p.toggleClass('active');
+          p.siblings().removeClass('active');
+          p.siblings().find('.call-trans').removeClass('active');
+
+          $(this).toggleClass('active');
+        });
+
+        // speed control
+        $('.dropdown-speed .dropdown-item').on('click', function(e){
+          e.preventDefault();
+
+          var te = $(this).text();
+          var se = $(this).closest('.dropdown').find('.speed-control span');
+          se.text(te);
+        });
+
+        $('#ddCalls .dropdown-item').bind('click', function(e){
+          if($(this).hasClass('today')) {
+            $('.content-header').addClass('with-pager');
+            $('#showCompleted').removeClass('d-none');
+          } else {
+            $('.content-header').removeClass('with-pager');
+            $('#showCompleted').addClass('d-none');
+          }
+        });
+
+        $('#navNextTask').on('mouseenter', function(e) {
+          $(this).closest('.leadbar-pager').addClass('expand');
+        });
+
+        $('.content-header').on('mouseleave', function(e){
+          $('.leadbar-pager').removeClass('expand');
+        });
+
+        $('#cc1').on('click', function(){
+          var c = $(this).is(':checked');
+          $('#tableCalls tr.completed').toggleClass('hide', !c);
+        });
+
+        // Archiving a call
+        $('.nav-archive').on('click', function(e){
+          e.preventDefault();
+
+          var row = $(this).closest('tr');
+          row.addClass('removing');
+
+          setTimeout(function(){
+            row.remove();
+          }, 500);
+        });
+
+        // For displaying modal directly from url
+        // For demo use only
+        $.urlParam = function(name){
+        	var results = new RegExp('[\?&]' + name + '=([^&#]*)').exec(window.location.href);
+        	return (results!=null)? results[1] || 0 : 0;
+        }
+
+        if($.urlParam('filter')) {
+          if($.urlParam('filter') === 'today') {
+            $('#ddCalls .today').trigger('click');
+          }
+        };
+
+
+        //////////////////////////////////
+
+        $('#filterCallStatus .dropdown-item').on('click', function(){
+          var status = $(this).text();
+          if(status != 'Any Status') {
+            if(status == 'Answered') {
+              $('#tableCalls tbody tr:not(.trans-row)').each(function() {
+                var dataStatus = $(this).attr('data-status');
+                if(dataStatus != 'answered') $(this).addClass('d-none');
+                else $(this).removeClass('d-none');
+              });
+            } else if(status == 'Missed') {
+              $('#tableCalls tbody tr:not(.trans-row)').each(function() {
+                var dataStatus = $(this).attr('data-status');
+                if(dataStatus != 'missed') $(this).addClass('d-none');
+                else $(this).removeClass('d-none');
+              });
+            } else if(status == 'Missed w/ Voicemail') {
+              $('#tableCalls tbody tr:not(.trans-row)').each(function() {
+                var dataStatus = $(this).attr('data-status');
+                if(dataStatus != 'missed-voicemail') $(this).addClass('d-none');
+                else $(this).removeClass('d-none');
+              });
+            }
+          } else {
+            $('#tableCalls tbody tr').removeClass('d-none');
+          }
+        });
+
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+    <link href="../lib/quill/quill.core.css" rel="stylesheet">
+    <link href="../lib/quill/quill.snow.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="experimental">
+
+    <div class="content content-task">
+      <div class="container-fluid">
+        <div class="task-sidebar">
+          <label class="content-label">Tasks</label>
+          <ul class="nav nav-sidebar mg-b-20">
+            <li class="nav-item active"><a href="" class="nav-link"><i class="ri-file-list-2-line"></i> My Tasks</a></li>
+            <li class="nav-item show">
+              <a href="" class="nav-link has-sub"><i class="ri-file-list-2-line"></i> All Agents</a>
+              <nav class="nav nav-sub">
+                <a href="" class="sub-link">John Smith <span>3</span></a>
+                <a href="" class="sub-link">Jane Doe <span>3</span></a>
+                <a href="" class="sub-link">Ethan Lacey <span>2</span></a>
+              </nav>
+            </li>
+          </ul>
+          <a href="" class="btn btn-white btn-block btn-add-filter"><i class="ri-edit-box-line"></i> Add New Task</a>
+
+          <hr class="mg-y-15 op-0">
+
+          <label class="content-label">Pipeline</label>
+          <ul class="nav nav-sidebar nav-filter mg-b-10">
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i> <span>Active Leads</span><span>62</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>My Active Leads</span><span>16</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Leased</span><span>28</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Lost Leads</span><span>4</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>Tour Completed</span><span>68</span></a></li>
+            <li class="nav-item"><a href="" class="nav-link"><i class="ri-list-check-2"></i><span>All Leads</span><span>75</span></a></li>
+          </ul>
+
+          <a href="" class="btn btn-white btn-block btn-add-filter"><i class="ri-pencil-line"></i> Add New Filter</a>
+        </div><!-- task-sidebar -->
+        <div class="task-content">
+          <div class="task-content-header">
+            <h6>My Tasks <span>32</span></h6>
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input type="text" class="form-control" placeholder="Search tasks">
+            </div><!-- form-search -->
+          </div><!-- task-content-header -->
+          <div class="task-content-body">
+            <div class="task-content-title">
+              <h6>Today's Tours <span>12</span></h6>
+              <div class="custom-control custom-checkbox">
+                <input type="checkbox" class="custom-control-input" id="cc1" checked>
+                <label class="custom-control-label" for="cc1">Show completed <span>(1)</span></label>
+              </div>
+            </div><!-- task-content-title -->
+            <div class="table-responsive">
+              <table class="table table-tasks">
+                <thead>
+                  <tr>
+                    <th class="wd-10"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                    <th class="wd-20p"><span>Name</span></th>
+                    <th><span>Tour Date</span></th>
+                    <th class="text-right"><span>Tour Time</span></th>
+                    <th><span>Floor Plan</span></th>
+                    <th><span>Units</span></th>
+                    <th><span>Owner</span></th>
+                    <th><span>Status</span></th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Alina Loman</td>
+                    <td>Jan 15, 2021</td>
+                    <td class="text-right">2:30PM</td>
+                    <td>1A</td>
+                    <td>2145</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed">Tour Completed</a>
+                        <a href="" class="nav-check no-show">No Show</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Tour</a>
+                            <a href="" class="dropdown-item"><i class="ri-close-circle-line"></i> Cancel Tour</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Greg Muscof</td>
+                    <td>Jan 15, 2021</td>
+                    <td class="text-right">3:30PM</td>
+                    <td>2B</td>
+                    <td>1216</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed">Tour Completed</a>
+                        <a href="" class="nav-check no-show">No Show</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Tour</a>
+                            <a href="" class="dropdown-item"><i class="ri-close-circle-line"></i> Cancel Tour</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr class="tour-completed">
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Tina Adams</td>
+                    <td>Jan 15, 2021</td>
+                    <td class="text-right">11:00AM</td>
+                    <td>1F</td>
+                    <td>3120</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed active">Tour Completed</a>
+                        <a href="" class="nav-check no-show">No Show</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Tour</a>
+                            <a href="" class="dropdown-item"><i class="ri-close-circle-line"></i> Cancel Tour</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- table-responsive -->
+
+
+            <div class="task-content-title">
+              <h6>Prospect Tasks <span>3</span></h6>
+              <div class="custom-control custom-checkbox">
+                <input type="checkbox" class="custom-control-input" id="cc1" checked>
+                <label class="custom-control-label" for="cc1">Show completed <span>(1)</span></label>
+              </div>
+            </div><!-- task-content-title -->
+            <div class="table-responsive">
+              <table class="table table-tasks">
+                <thead>
+                  <tr>
+                    <th class="wd-10"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                    <th class="wd-20p"><span>Type</span></th>
+                    <th><span>Description</span></th>
+                    <th><span>Name</span></th>
+                    <th><span>Owner</span></th>
+                    <th><span>Due</span></th>
+                    <th><span>Status</span></th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>2nd Follow-up</td>
+                    <td>Call about 2 bed</td>
+                    <td>Courney Osborne</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 13, 2021</td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed">Task Completed</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                            <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>1st Follow-up</td>
+                    <td>Apartmentlist.com lead</td>
+                    <td>Clark Marquee</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 15, 2021</td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed">Task Completed</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                            <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr class="tour-completed">
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>1st Tour Follow-up</td>
+                    <td>Walked in, wanted to 1...</td>
+                    <td>Tina Adams</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 15, 2021</td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed active">Task Completed</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                            <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Send New Price/Av...</td>
+                    <td>Looking for sub $1500...</td>
+                    <td>Gerald Mendez</td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 15, 2021</td>
+                    <td>
+                      <nav class="nav nav-status">
+                        <a href="" class="nav-check tour-completed">Task Completed</a>
+                      </nav>
+                    </td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Call"><i class="ri-phone-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Email"><i class="ri-mail-send-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="SMS"><i class="ri-cellphone-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><i class="ri-more-2-fill"></i></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <a href="" class="dropdown-item"><i class="ri-pencil-line"></i> Edit Task</a>
+                            <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete Task</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- table-responsive -->
+
+            <div class="task-content-title">
+              <h6>Calls <span>3</span></h6>
+            </div><!-- task-content-title -->
+            <div class="table-responsive">
+              <table class="table table-tasks">
+                <thead>
+                  <tr>
+                    <th class="wd-5"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                    <th><span>Call Score</span></th>
+                    <th><span>Phone Number</span></th>
+                    <th><span>Audio</span></th>
+                    <th><span>Owner</span></th>
+                    <th><span>Call Date</span></th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Bing.com</td>
+                    <td>(517) 420-3297</td>
+                    <td>
+                      <div class="call-playable">
+                        <a href="" class="call-play">
+                          <i class="ri-play-circle-fill"></i>
+                          <i class="ri-pause-circle-line"></i>
+                        </a>
+                        <div class="time time-start">0:09</div>
+                        <div class="progress">
+                          <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <div class="time time-end">0:48</div>
+                        <div class="dropdown dropdown-speed">
+                          <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                          <div class="dropdown-menu">
+                            <a href="" class="dropdown-item">1x</a>
+                            <a href="" class="dropdown-item">1.25x</a>
+                            <a href="" class="dropdown-item">1.5x</a>
+                            <a href="" class="dropdown-item">1.75x</a>
+                            <a href="" class="dropdown-item">2x</a>
+                          </div><!-- dropdown-menu -->
+                        </div>
+                        <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                      </div><!-- call-playable -->
+                    </td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 13, 2021</td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Add as New Lead"><i class="ri-user-add-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Link"><i class="ri-links-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown dropdown-archive mg-l-5">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><span data-toggle="tooltip" data-title="Archive"><i class="ri-inbox-archive-line"></i></span></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <label class="dropdown-menu-title">Archive Reason</label>
+                            <span class="dropdown-menu-text">Only archive non-prospect emails</span>
+                            <a href="" class="dropdown-item selected">Resident Related</a>
+                            <a href="" class="dropdown-item">Vendor Related</a>
+                            <a href="" class="dropdown-item">Spam</a>
+                            <a href="" class="dropdown-item">Not Relevant</a>
+                            <a href="" class="dropdown-item">Other</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Standalone PPC</td>
+                    <td>(480) 937-2754</td>
+                    <td>
+                      <div class="call-playable">
+                        <a href="" class="call-play">
+                          <i class="ri-play-circle-fill"></i>
+                          <i class="ri-pause-circle-line"></i>
+                        </a>
+                        <div class="time time-start">0:09</div>
+                        <div class="progress">
+                          <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <div class="time time-end">0:48</div>
+                        <div class="dropdown dropdown-speed">
+                          <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                          <div class="dropdown-menu">
+                            <a href="" class="dropdown-item">1x</a>
+                            <a href="" class="dropdown-item">1.25x</a>
+                            <a href="" class="dropdown-item">1.5x</a>
+                            <a href="" class="dropdown-item">1.75x</a>
+                            <a href="" class="dropdown-item">2x</a>
+                          </div><!-- dropdown-menu -->
+                        </div>
+                        <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                      </div><!-- call-playable -->
+                    </td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 15, 2021</td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Add as New Lead"><i class="ri-user-add-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Link"><i class="ri-links-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown dropdown-archive mg-l-5">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><span data-toggle="tooltip" data-title="Archive"><i class="ri-inbox-archive-line"></i></span></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <label class="dropdown-menu-title">Archive Reason</label>
+                            <span class="dropdown-menu-text">Only archive non-prospect emails</span>
+                            <a href="" class="dropdown-item selected">Resident Related</a>
+                            <a href="" class="dropdown-item">Vendor Related</a>
+                            <a href="" class="dropdown-item">Spam</a>
+                            <a href="" class="dropdown-item">Not Relevant</a>
+                            <a href="" class="dropdown-item">Other</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Mark-Taylor.com</td>
+                    <td>(480) 207-1040</td>
+                    <td>
+                      <div class="call-playable">
+                        <a href="" class="call-play">
+                          <i class="ri-play-circle-fill"></i>
+                          <i class="ri-pause-circle-line"></i>
+                        </a>
+                        <div class="time time-start">0:09</div>
+                        <div class="progress">
+                          <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <div class="time time-end">0:48</div>
+                        <div class="dropdown dropdown-speed">
+                          <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                          <div class="dropdown-menu">
+                            <a href="" class="dropdown-item">1x</a>
+                            <a href="" class="dropdown-item">1.25x</a>
+                            <a href="" class="dropdown-item">1.5x</a>
+                            <a href="" class="dropdown-item">1.75x</a>
+                            <a href="" class="dropdown-item">2x</a>
+                          </div><!-- dropdown-menu -->
+                        </div>
+                        <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                      </div><!-- call-playable -->
+                    </td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 15, 2021</td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Add as New Lead"><i class="ri-user-add-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Link"><i class="ri-links-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown dropdown-archive mg-l-5">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><span data-toggle="tooltip" data-title="Archive"><i class="ri-inbox-archive-line"></i></span></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <label class="dropdown-menu-title">Archive Reason</label>
+                            <span class="dropdown-menu-text">Only archive non-prospect emails</span>
+                            <a href="" class="dropdown-item selected">Resident Related</a>
+                            <a href="" class="dropdown-item">Vendor Related</a>
+                            <a href="" class="dropdown-item">Spam</a>
+                            <a href="" class="dropdown-item">Not Relevant</a>
+                            <a href="" class="dropdown-item">Other</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                    <td>Google.com</td>
+                    <td>(623) 223-5381</td>
+                    <td>
+                      <div class="call-playable">
+                        <a href="" class="call-play">
+                          <i class="ri-play-circle-fill"></i>
+                          <i class="ri-pause-circle-line"></i>
+                        </a>
+                        <div class="time time-start">0:09</div>
+                        <div class="progress">
+                          <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <div class="time time-end">0:48</div>
+                        <div class="dropdown dropdown-speed">
+                          <a href="" class="time speed-control" data-toggle="dropdown" data-display="static"><span>1x</span></a>
+                          <div class="dropdown-menu">
+                            <a href="" class="dropdown-item">1x</a>
+                            <a href="" class="dropdown-item">1.25x</a>
+                            <a href="" class="dropdown-item">1.5x</a>
+                            <a href="" class="dropdown-item">1.75x</a>
+                            <a href="" class="dropdown-item">2x</a>
+                          </div><!-- dropdown-menu -->
+                        </div>
+                        <a href="" class="call-trans"><span data-toggle="tooltip" data-title="Call transcription"><i class="ri-voiceprint-line"></i></span></a>
+                      </div><!-- call-playable -->
+                    </td>
+                    <td>
+                      <div class="dropdown dropdown-owner">
+                        <a data-toggle="dropdown" class="task-email"><span>john.smith@mark-taylor.com</span> <i class="ri-arrow-down-s-fill"></i></a>
+                        <div class="dropdown-menu">
+                          <a href="#" class="dropdown-item active">john.smith@mark-taylor.com</a>
+                          <a href="#" class="dropdown-item">ethan@liftlytics.com</a>
+                          <a href="#" class="dropdown-item">janedoe@liftlytics.com</a>
+                        </div>
+                      </div><!-- dropdown -->
+                    </td>
+                    <td>Jan 18, 2021</td>
+                    <td>
+                      <div class="task-options">
+                        <nav class="nav nav-icon">
+                          <a href=""><span data-toggle="tooltip" data-title="Add as New Lead"><i class="ri-user-add-line"></i></span></a>
+                          <a href=""><span data-toggle="tooltip" data-title="Link"><i class="ri-links-line"></i></span></a>
+                        </nav>
+                        <div class="dropdown dropdown-archive mg-l-5">
+                          <a href="" class="dropdown-link" data-toggle="dropdown"><span data-toggle="tooltip" data-title="Archive"><i class="ri-inbox-archive-line"></i></span></a>
+                          <div class="dropdown-menu dropdown-menu-right">
+                            <label class="dropdown-menu-title">Archive Reason</label>
+                            <span class="dropdown-menu-text">Only archive non-prospect emails</span>
+                            <a href="" class="dropdown-item selected">Resident Related</a>
+                            <a href="" class="dropdown-item">Vendor Related</a>
+                            <a href="" class="dropdown-item">Spam</a>
+                            <a href="" class="dropdown-item">Not Relevant</a>
+                            <a href="" class="dropdown-item">Other</a>
+                          </div><!-- dropdown-menu -->
+                        </div><!-- dropdown -->
+                      </div><!-- task-options -->
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div><!-- table-responsive -->
+
+            <div class="task-content-title">
+              <h6>Followups <span>2</span></h6>
+            </div><!-- task-content-title -->
+            <div class="table-responsive">
+              <table class="table table-tasks">
+                <thead>
+                  <tr>
+                    <th class="wd-5"><div class="form-checkbox"><input type="checkbox" class="check-all"></div></th>
+                    <th><span>From</span></th>
+                    <th><span>Subject</span></th>
+                    <th><span>Body</span></th>
+                    <th><span>Owner</span></th>
+                    <th><span>Send Date</span></th>
+                    <th></th>
+                  </tr>
+                </thead>
+
+              </table>
+            </div><!-- table-responsive -->
+
+            <div class="ht-100 op-0"></div>
+          </div><!-- task-content-body -->
+        </div><!-- task-content -->
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      'use strict'
+
+      var kd;
+
+      $(window).on('keypress', function(e){
+        //e.preventDefault();
+        console.log(e);
+      });
+
+    </script>
+  </body>
+</html>

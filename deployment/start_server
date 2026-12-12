@@ -1,0 +1,5 @@
+#!/bin/bash
+cd /home/ubuntu/design
+cp /home/ubuntu/.env /home/ubuntu/design
+source /home/ubuntu/design/deployment/load_npm
+pm2 start pm2_config.json

@@ -1,0 +1,129 @@
+
+.site-body-hobbes {
+  .card-basic .card-body + .card-body {
+    border-top: 1px solid $color-bg-01;
+  }
+
+  .media {
+    align-items: center;
+    display: block;
+
+    @include media-breakpoint-up(lg) { display: flex; }
+  }
+
+  .media-left {
+    margin-bottom: 15px;
+
+    @include media-breakpoint-up(lg) {
+      width: 160px;
+      margin-bottom: 0;
+    }
+  }
+
+  .media-body {
+    @include media-breakpoint-up(lg) { padding-left: 25px; }
+  }
+
+  .form-row {
+    display: block;
+    flex-wrap: nowrap;
+
+    @include media-breakpoint-up(md) { display: flex; }
+
+    .col:first-child { max-width: 280px; }
+
+    label {
+      margin-bottom: 5px;
+      @include media-breakpoint-up(md) { margin-bottom: 0; }
+    }
+  }
+}
+
+.page-hobbes-question {
+  .modal .alert {
+    margin-bottom: 0;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: inline-block;
+
+    .link {
+      color: inherit;
+      font-weight: 500;
+
+      @include hover-focus() {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .alert-primary { color: $color-tx-01; }
+
+  textarea.form-control { padding-left: 10px; }
+
+  .custom-select {
+    border-color: $color-bg-03;
+    padding-left: 10px;
+  }
+
+  .select2-container--default {
+    .select2-selection--multiple {
+      min-height: 42px;
+      border-color: $color-bg-03;
+      border-radius: 5px;
+
+      .select2-selection__choice {
+        line-height: 1.82;
+      }
+
+      .select2-selection__choice__remove {
+        left: 6px;
+        font-size: 16px;
+        line-height: 1.34;
+      }
+    }
+  }
+
+  .form-unit {
+    background-color: rgba($color-bg-01, .2);
+    padding: 16px 20px 20px;
+    border: 1px solid rgba($color-bg-03, .75);
+    border-radius: 6px;
+  }
+}
+
+.chart-chat {
+  position: relative;
+  overflow: hidden;
+  width: calc(100% + 24px);
+
+
+  .apexcharts-canvas {
+    position: relative;
+    margin-left: -18px;
+    top: -23px;
+  }
+
+  .apexcharts-legend-marker {
+    width: 9px !important;
+    height: 9px !important;
+    border-radius: 0 !important;
+  }
+
+  .apexcharts-legend { display: none !important; }
+  .apexcharts-text { font-size: 11px; }
+
+  .apexcharts-yaxis-label {
+    font-size: 10px !important;
+    color: #9ca3af !important;
+  }
+
+}
+
+.chart-donut {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  min-height: 0 !important;
+
+  .apexcharts-legend { display: none; }
+}

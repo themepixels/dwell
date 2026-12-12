@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union Lease</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/lease.min.css">
+  </head>
+  <body class="user-logged">
+
+    <div class="ls-content">
+      <div class="ls-body">
+        <div class="container">
+          <h4 class="tx-semibold text-dark mb-2">Security Deposit</h4>
+          <p class="mb-5">Please select a deposit type - one large lump sum now or twelve small payments over time.</p>
+
+          <div class="row">
+            <div class="col-lg-10 col-xl-9">
+
+              <div class="row">
+                <div class="col-lg-6">
+                  <div class="card card-deposit">
+                    <div class="card-body d-block">
+                      <h6 class="card-title mb-3">Pay In Full - Refundable</h6>
+                      <h4 class="mb-0">$900 <span>Now</span></h4>
+                      <hr class="my-4">
+                      <ul class="list-unstyled">
+                        <li class="d-flex align-items-center"><i class="ri-circle-fill tx-10 lh-1 mg-b-3 mr-2"></i> Due before move-in: <strong class="ml-2">$900</strong></li>
+                        <li class="d-flex align-items-center mt-2"><i class="ri-circle-fill tx-10 lh-1 mg-b-3 mr-2"></i> Refunded back to you: <strong class="ml-2">$900</strong></li>
+                        <li class="d-flex align-items-center mt-2"><i class="ri-circle-fill tx-10 lh-1 mg-b-3 mr-2"></i> 1 large lump sum payment</li>
+                      </ul>
+                      <hr class="my-4">
+                      <small class="d-block mb-4 op-6">Applications with poor credit or low income may be required to pay a larger security fee.</small>
+                      <button class="btn btn-select">Select</button>
+                    </div><!-- card-body -->
+                  </div><!-- card -->
+                </div><!-- col -->
+                <div class="col-lg-6 mg-t-15 mg-lg-t-0">
+                  <div class="card card-deposit">
+                    <div class="card-body d-block">
+                      <h6 class="card-title mb-3">Pay Over Time - Refundable</h6>
+                      <h4 class="mb-0">$88 <span>/ Month</span></h4>
+                      <hr class="my-4">
+                      <ul class="list-unstyled">
+                        <li class="d-flex align-items-center"><i class="ri-circle-fill tx-10 lh-1 mg-b-3 mr-2"></i> Due before move-in: <strong class="ml-2">$88</strong></li>
+                        <li class="d-flex align-items-center mt-2"><i class="ri-circle-fill tx-10 lh-1 mg-b-3 mr-2"></i> Refunded back to you: <strong class="ml-2">$900</strong></li>
+                        <li class="d-flex align-items-center mt-2"><i class="ri-circle-fill tx-10 lh-1 mg-b-3 mr-2"></i> 12 small payments over time</li>
+                      </ul>
+                      <hr class="my-4">
+                      <small class="d-block mb-4 op-6">Applications with poor credit or low income may be required to pay a larger security fee.</small>
+                      <button class="btn btn-select">Select</button>
+
+                      <div class="card-ribbon"><span>Most Popular</span></div>
+                    </div><!-- card-body -->
+                  </div><!-- card -->
+                </div><!-- col -->
+              </div><!-- row -->
+              <hr class="mg-t-50 mg-b-30">
+
+              <div class="page-pager d-md-flex justify-content-end mg-b-80 mg-lg-b-0">
+                <a href="" class="btn btn-white mg-r-15">Save &amp; Exit</a>
+                <a href="security-review.html" class="btn btn-primary mg-md-t-0-f">Save &amp; Continue</a>
+              </div><!-- page-pager -->
+            </div><!-- col -->
+          </div><!-- row -->
+        </div><!-- container -->
+      </div><!-- ls-body -->
+    </div><!-- ls-content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+
+    <script src="../assets/js/lease.js"></script>
+    <script src="../assets/js/prospect-chat.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('.btn-select').on('click', function(e){
+          e.preventDefault();
+
+          if($(this).closest('.card').hasClass('selected')) {
+            $(this).text('Select');
+            $(this).closest('.card').removeClass('selected');
+          } else {
+            $(this).text('Selected');
+            $(this).closest('.card').addClass('selected');
+          }
+
+          $(this).closest('.col').siblings().find('.card').removeClass('selected');
+        })
+      });
+    </script>
+  </body>
+</html>

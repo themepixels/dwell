@@ -1,0 +1,335 @@
+// Local variables
+$section-border-width:                  2px;
+
+$section-border:                        #60a5fa;
+$section-border-selected:               #2563eb;
+
+$section-fixed-border:                  #fca5a5; //#fb7185;
+$section-fixed-border-selected:         #ef4444; //#f43f5e;
+
+
+.site-section {
+  position: relative;
+
+  + .site-section { margin-top: -$section-border-width; }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  &::before {
+    content: '';
+    border: $section-border-width solid $section-border;
+    background-color: rgba($section-border-selected, .1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+  }
+
+  &::after {
+    content: '' attr(data-label);
+    position: absolute;
+    z-index: 2;
+    top: $section-border-width;
+    right: $section-border-width;
+    font-size: 12px;
+    font-family: $font-family-sans-serif;
+    background-color: $section-border;
+    color: #fff;
+    padding: 1px 12px 4px;
+    display: none;
+  }
+
+  &.hover,
+  &:hover {
+    z-index: 3;
+
+    &::before,
+    &::after { display: block; }
+
+    .nav-section-menu {
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+
+  &.selected {
+    position: relative;
+    z-index: 1;
+
+    &::before {
+      background-color: transparent;
+      border-color: $section-border-selected;
+      display: block;
+    }
+
+    &::after {
+      background-color: $section-border-selected;
+      display: block;
+    }
+  }
+
+  &.fixed {
+    &::before {
+      background-color: rgba($section-fixed-border-selected, .06);
+      border-color: $section-fixed-border;
+    }
+
+    &::after { background-color: $section-fixed-border; }
+
+    &.selected {
+      &::before {
+        background-color: transparent;
+        border-color: $section-fixed-border-selected;
+      }
+
+      &::after { background-color: $section-fixed-border-selected; }
+    }
+  }
+
+  // Disable move section up for element below header
+  &:nth-child(2 of &:not(.d-none)) .nav-link-up { display: none; }
+
+  // Disable move section down for element above footer
+  &:nth-last-child(2 of &:not(.d-none)) .nav-link-down { display: none; }
+}
+
+.site-section-empty {
+  position: relative;
+  height: 140px;
+  background-color: lighten($primary, 48.5%);
+  border: $section-border-width solid $section-border-selected;
+  display: none;
+
+  &.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    border: 1px dashed $primary;
+    opacity: .75;
+  }
+}
+
+.nav-section-menu {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: $section-border-selected;
+  border-radius: 4px;
+  padding: 3px;
+  grid-gap: 3px;
+  box-shadow: 0 3px 10px rgba($gray-900, .1);
+  @include transition(all 0.25s);
+  visibility: hidden;
+  opacity: 0;
+
+  .nav-divider {
+    display: block;
+    width: 100%;
+    border-top: 1px solid rgba(#fff, .16);
+    margin: 4px 0;
+  }
+
+  .nav-link {
+    flex-shrink: 0;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(#fff, .75);
+    border-radius: 3px;
+    @include transition(all 0.2s);
+
+    @include hover-focus() {
+      color: #fff;
+      background-color: darken($section-border-selected, 5%);
+    }
+
+    i {
+      font-size: 18px;
+      line-height: 1;
+    }
+  }
+
+  &.fixed {
+    background-color: $section-fixed-border-selected;
+
+    .nav-link {
+      @include hover-focus() { background-color: darken($section-fixed-border-selected, 5%); }
+    }
+  }
+
+  &.flex-row {
+    .nav-divider {
+      width: auto;
+      height: 18px;
+      border-top: 0;
+      border-left: 1px solid rgba(#fff, .16);
+      margin: 0 4px;
+    }
+  }
+}
+
+.nav-section {
+  display: flex;
+  flex-direction: column;
+
+  .nav-item {
+    position: relative;
+    border: 1px solid $color-bd-02;
+    border-left-width: 0;
+    border-right-width: 0;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 14px;
+    display: flex;
+    align-items: center;
+
+    &.delete { @include transition(all 0.5s); }
+    &.deleting { opacity: 0; }
+
+    &::before {
+      content: '..';
+      position: absolute;
+      top: calc(50% - 17px);
+      left: 0;
+      font-size: 16px;
+      letter-spacing: .2px;
+      line-height: 1;
+      color: $color-tx-02;
+      text-shadow: 0 4px 0 $color-tx-02, 0 8px 0 $color-tx-02;
+      cursor: move;
+    }
+
+    + .nav-item { margin-top: -1px; }
+
+    &.fixed::before {
+      opacity: .25;
+      cursor: not-allowed;
+    }
+
+    &.sortable-chosen {
+      box-shadow: $shadow-base;
+      z-index: 1;
+      cursor: move;
+
+      &:hover .dropdown { opacity: 0; }
+    }
+
+    &.sortable-ghost { background-color: $body-bg; }
+
+    &:hover .dropdown { opacity: 1; }
+
+    // Disable move section up because up element is header and cannot be move
+    &:nth-child(1 of .draggable:not(.d-none)) .section-up { display: none; }
+
+    // Disable move section down because down element is footer and cannot be move
+    &:nth-last-child(1 of .draggable:not(.d-none)) .section-down { display: none; }
+  }
+
+  .nav-link {
+    position: relative;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    grid-gap: 5px;
+    color: rgba($secondary, .85);
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -34px;
+      border-left: 3px solid $primary;
+      display: none;
+    }
+
+    i {
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    @include hover-focus() {
+      color: $gray-700;
+    }
+
+    &.active {
+      font-weight: 500;
+      letter-spacing: -0.009rem;
+      color: $primary;
+
+      &::after { display: block; }
+    }
+  }
+
+  .nav-icon {
+    margin-left: auto;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+    border-radius: 100%;
+    color: $gray-400;
+    opacity: 0;
+
+    @include hover-focus() {
+      background-color: $color-bg-01;
+      color: $gray-600;
+      opacity: 1;
+    }
+  }
+}
+
+.nav-list-section {
+  .nav-link {
+    &::after {
+      content: '\ea6e';
+      font-family: 'remixicon';
+      font-size: 18px;
+      font-weight: 300;
+      line-height: 0;
+      position: absolute;
+      top: 50%;
+      right: -5px;
+      opacity: .5;
+    }
+  }
+}
+
+.section-link-item {
+  display: block;
+  border: 1px solid $gray-300;
+  @include transition(all 0.1s);
+
+  @include hover-focus() {
+    border-color: $primary;
+    border-width: 1.5px;
+    transform: scale(1.04);
+  }
+
+  + .section-link-item { margin-top: 10px; }
+}

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site page-hobbes-question">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="clients.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="customers.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="users.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="site-contents.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="hobbes-policies.html" class="nav-link active" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-site">
+      <div class="content-body content-body-site">
+        <div class="settings-sidebar">
+          <label class="content-label">Hobbes Settings</label>
+          <nav class="nav">
+            <a href="../templates/hobbes-policies.html" class="nav-link"><i class="ri-home-4-line"></i> Company Policies</a>
+            <a href="../hobbes/escalation.html" class="nav-link active"><i class="ri-home-4-line"></i> Escalation Topics</a>
+            <a href="../hobbes/insider-questions.html" class="nav-link"><i class="ri-survey-line"></i> Insider Questions</a>
+          </nav>
+        </div><!-- settings-sidebar -->
+        <div class="site-body site-body-hobbes">
+          <div class="card card-basic">
+            <div class="card-body">
+              <h5 class="content-title-sm mg-b-10">Escalation Topics</h5>
+              <p class="content-text mb-5 w-75">This is a list of topics that Hobbes will recognize and transfer to an agent right away when they are mentioned. You can add or remove any topic from the list below, or add new topic.</p>
+
+              <div class="d-flex justify-content-end mb-4">
+                <button type="button" class="btn btn-white btn-with-icon" data-toggle="modal" data-target="#modalNewTopic"><i class="ri-add-circle-fill"></i> Add Topic</button>
+              </div>
+
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Emergency</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Talk to an agent</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Call transfer</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Fraud</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Criminal activity</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Sign lease</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Change lease</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Negotiating rent</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Security deposit refund</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+              <div class="form-group form-group-bar mb-0">
+                <label class="mb-0">Moving out of the unit</label>
+                <nav class="nav nav-icon mg-l-auto">
+                  <a href="#modalEditTopic" data-toggle="modal"><span data-toggle="tooltip" data-title="Edit topic"><i class="ri-pencil-line"></i></span></a>
+                  <a href="#modalConfirmDelete" data-toggle="modal"><span data-toggle="tooltip" data-title="Delete"><i class="ri-delete-bin-5-line"></i></span></a>
+                </nav>
+              </div><!-- form-group -->
+            </div><!-- card-body -->
+          </div><!-- card -->
+        </div><!-- site-body -->
+      </div><!-- content-body -->
+    </div><!-- content -->
+
+    <div class="modal modal-site fade" id="modalNewTopic" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Add New Topic</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="form-group">
+              <label class="form-label">Topic:</label>
+              <textarea class="form-control" rows="5" placeholder="Write some topic..."></textarea>
+            </div><!-- form-group -->
+          </div><!-- modal-body -->
+          <div class="modal-footer pd-t-0-f">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Add Topic</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-site fade" id="modalEditTopic" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title">Edit Topic</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+
+            <div class="form-group">
+              <label class="form-label">Topic:</label>
+              <textarea class="form-control" rows="5" placeholder="Write some topic...">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</textarea>
+            </div><!-- form-group -->
+          </div><!-- modal-body -->
+          <div class="modal-footer pd-t-0-f">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Save changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <div class="modal modal-delete" id="modalConfirmDelete" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered mx-wd-400">
+        <div class="modal-content">
+          <div class="modal-body pd-20-f">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+            <h6 class="modal-title tx-16-f mb-2">Confirm Delete</h6>
+            <p class="modal-text tx-14-f mb-0">Are you sure you want to remove this topic?</p>
+          </div>
+          <div class="modal-footer pd-x-20-f pd-b-20-f pd-t-0-f border-0">
+            <button type="button" class="btn btn-sm btn-white px-3 m-0" data-dismiss="modal">No</button>
+            <button type="button" class="btn btn-sm btn-danger px-3 m-0 ml-2" data-dismiss="modal">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/site.js"></script>
+    <script>
+      $(function() {
+        'use strict'
+
+        // Add
+        $('#questionCategory').on('change', function(e){
+          var val = $(this).val();
+          if(val == 'units') $('#formUnit').removeClass('d-none');
+          else $('#formUnit').addClass('d-none');
+
+          if(val == 'property') {
+             $('#subProperty').removeClass('d-none');
+             $('#subProperty').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'neighborhood') {
+             $('#subNeighborhood').removeClass('d-none');
+             $('#subNeighborhood').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'amenities') {
+             $('#subAmenities').removeClass('d-none');
+             $('#subAmenities').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'leasing') {
+             $('#subLeasing').removeClass('d-none');
+             $('#subLeasing').siblings('.col-sub').addClass('d-none');
+          } else {
+            $('.col-sub').addClass('d-none');
+          }
+        });
+
+        $('#selectUnitTypes').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select unit types',
+          width: '100%',
+          dropdownParent: $('#paneUnitTypes')
+        });
+
+        $('#selectFloorPlans').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select floor plans',
+          width: '100%',
+          dropdownParent: $('#paneFloorPlan')
+        });
+
+        $('#selectUnits').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select units',
+          width: '100%',
+          dropdownParent: $('#paneUnits')
+        });
+
+        $('#selectFloorPlans').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+        $('#selectUnits').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+
+        // Edit
+        $('#questionCategoryEdit').on('change', function(e){
+          var val = $(this).val();
+          if(val == 'units') $('#formUnitEdit').removeClass('d-none');
+          else $('#formUnitEdit').addClass('d-none');
+
+          if(val == 'property') {
+             $('#subPropertyEdit').removeClass('d-none');
+             $('#subPropertyEdit').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'neighborhood') {
+             $('#subNeighborhoodEdit').removeClass('d-none');
+             $('#subNeighborhoodEdit').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'amenities') {
+             $('#subAmenitiesEdit').removeClass('d-none');
+             $('#subAmenitiesEdit').siblings('.col-sub').addClass('d-none');
+          } else if(val == 'leasing') {
+             $('#subLeasingEdit').removeClass('d-none');
+             $('#subLeasingEdit').siblings('.col-sub').addClass('d-none');
+          } else {
+            $('.col-sub').addClass('d-none');
+          }
+        });
+
+        $('#selectUnitTypesEdit').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select unit types',
+          width: '100%',
+          dropdownParent: $('#paneUnitTypesEdit')
+        });
+
+        $('#selectFloorPlansEdit').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select floor plans',
+          width: '100%',
+          dropdownParent: $('#paneFloorPlanEdit')
+        });
+
+        $('#selectUnitsEdit').select2({
+          minimumResultsForSearch: Infinity,
+          placeholder: 'Select units',
+          width: '100%',
+          dropdownParent: $('#paneUnitsEdit')
+        });
+
+        $('#selectFloorPlansEdit').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+        $('#selectUnitsEdit').on('select2:select', function(e) {
+          var id = e.params.data.id;
+          var val = $(this).val();
+
+          if(id == 'all') {
+            $(this).val(['all']).trigger('change');
+          } else {
+            if(val.includes('all')) {
+              val.shift();
+              $(this).val(val).trigger('change');
+            }
+          }
+        });
+
+        //------------------------------------------------
+
+        $('.form-switcher').bind('click', function(e) {
+          var alert = $(this).attr('data-alert');
+          var id = $(this).attr('id');
+
+          if(id == 'switcher1') {
+            if($(this).hasClass('inactive')) $(alert).removeClass('d-none');
+            else $(alert).addClass('d-none');
+          }
+
+          if(id == 'switcher1Edit') {
+            if(!$(this).hasClass('inactive')) $(alert).removeClass('d-none');
+            else $(alert).addClass('d-none');
+          }
+        });
+
+        //----------------------------------------------
+
+        $('.link-yes').on('click', function(e){
+          e.preventDefault();
+          $(this).closest('.alert').addClass('d-none');
+        });
+
+        $('.link-no').on('click', function(e){
+          e.preventDefault();
+
+          var switcher = $(this).closest('.alert').attr('data-switcher');
+          console.log(switcher);
+          $(this).closest('.alert').addClass('d-none');
+
+          if(switcher == '#switcher1') $(switcher).addClass('inactive');
+          else $(switcher).removeClass('inactive');
+
+          if(switcher == '#switcher1Edit') $(switcher).removeClass('inactive');
+          else $(switcher).addClass('inactive');
+        });
+
+        $('.question-wrapper').on('click', function(e){
+          $(this).parent().addClass('editing');
+
+          $(this).closest('tr').siblings().find('.editing').removeClass('editing');
+        });
+
+        $('.nav-edit .icon').on('click', function(e){
+          e.preventDefault();
+
+          $(this).closest('.editing').removeClass('editing');
+        });
+
+        $('.form-switcher-main').bind('click', function(e) {
+          var id = $(this).attr('id');
+
+          if($(this).hasClass('inactive')) {
+            $('#modalAllPropertyOn').modal('show');
+            $('#modalAllPropertyOn .btn-no').attr('data-switcher', id);
+
+          } else {
+            $('#modalAllPropertyOff').modal('show');
+            $('#modalAllPropertyOff .btn-no').attr('data-switcher', id);
+
+          }
+        });
+
+        $('.btn-no').on('click', function(e){
+          e.preventDefault();
+
+          var id = $(this).attr('data-switcher');
+          $('#'+id).toggleClass('inactive');
+
+          $(this).closest('.modal').modal('hide');
+        });
+
+      });
+    </script>
+  </body>
+</html>

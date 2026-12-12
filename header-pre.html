@@ -1,0 +1,555 @@
+<div class="dw-header">
+  <div class="dw-header-body">
+    <a id="dwAdminMenu" href="" class="dw-property-menu dw-admin-menu mg-r-5"><i class="ri-menu-5-line"></i></a>
+    <ul id="dwPropertyLogo" class="dwp-group"></ul>
+    <div id="dwExtraProperty" class="dropdown dropdown-property d-none">
+      <a href="" class="dw-property-menu" data-toggle="dropdown">+<span id="dwExtraPropertyCount"></span></a>
+      <div class="dropdown-menu"></div>
+    </div><!-- dropdown -->
+    <a id="dwPropertyMenu" href="" class="dw-property-menu"><i class="ri-menu-unfold-fill"></i><span>All Properties</span></a>
+    <a id="dwMainMenu" href="" class="dw-property-menu mr-auto d-md-none"><i class="ri-menu-line"></i></a>
+
+    <div class="dw-nav-wrapper">
+      <ul id="dwNav" class="nav nav-dw">
+        <li class="nav-item">
+          <a href="" class="nav-link has-sub">Pipeline</a>
+          <nav class="nav nav-sub">
+            <a href="../templates/pipeline-mytours.html" class="nav-sub-link">Leads</a>
+            <a href="../templates/manage-documents.html" class="nav-sub-link">Documents</a>
+          </nav>
+        </li>
+        <li class="nav-item">
+          <a href="" class="nav-link has-sub">Communication</a>
+          <nav class="nav nav-sub">
+            <a href="../templates/email-followups.html" class="nav-sub-link">Followups</a>
+            <a href="../templates/email-bulk.html" class="nav-sub-link">Bulk Email</a>
+            <a href="../templates/calls.html" class="nav-sub-link">Calls</a>
+          </nav>
+        </li>
+        <li class="nav-item"><a href="../reports/overview.html" class="nav-link">Reports</a></li>
+      </ul>
+      <ul class="nav nav-dw nav-payportal">
+        <li class="nav-item"><a href="../payment/overview.html" class="nav-link">Dashboard</a></li>
+        <li class="nav-item"><a href="" class="nav-link">Property</a></li>
+        <li class="nav-item"><a href="../payment/autopay.html" class="nav-link">Billing</a></li>
+        <li class="nav-item"><a href="" class="nav-link">Admin</a></li>
+      </ul>
+      <ul class="nav nav-dw nav-task-new">
+        <li class="nav-item"><a href="" class="nav-link">Pipeline</a></li>
+        <li class="nav-item"><a href="tasks.html" class="nav-link">Tasks</a></li>
+        <li class="nav-item">
+          <a href="" class="nav-link has-sub">Emails</a>
+          <nav class="nav nav-sub">
+            <a href="../templates/email-followups.html" class="nav-sub-link">Followups</a>
+            <a href="../templates/email-bulk.html" class="nav-sub-link">Bulk Email</a>
+          </nav>
+        </li>
+        <li class="nav-item"><a href="../templates/calls.html" class="nav-link">Calls</a></li>
+        <li class="nav-item"><a href="../reports/overview.html" class="nav-link">Reports</a></li>
+      </ul>
+      <ul class="nav nav-dw nav-catalog">
+        <li class="nav-item"><a href="" class="nav-link">Tasks</a></li>
+        <li class="nav-item"><a href="" class="nav-link">Pipeline</a></li>
+        <li class="nav-item"><a href="../templates/email-followups.html" class="nav-link">Emails</a></li>
+        <li class="nav-item"><a href="../templates/calls.html" class="nav-link">Calls</a></li>
+        <li class="nav-item"><a href="../reports/overview.html" class="nav-link">Reports</a></li>
+      </ul>
+    </div><!-- dw-nav-wrapper -->
+
+    <a id="menuPropertyProfile" href="" class="link-new-lead"><span data-toggle="tooltip" data-placement="bottom" data-title="Add New Lead"><i class="ri-layout-left-line"></i></span></a>
+    <a href="#modalNewLead" data-toggle="modal" class="link-new-lead menu-new-lead menu-pp"><span data-toggle="tooltip" data-placement="bottom" data-title="Add New Lead"><i class="ri-user-add-line"></i></span></a>
+
+    <div id="notificationDefault" class="dropdown dropdown-notification">
+      <a href="" class="header-link link-new" data-toggle="dropdown" data-display="static"><i class="ri-notification-3-line"></i></a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <div id="ddNotification" class="dropdown-menu-inner">
+          <div class="dropdown-header">
+            <h6>Notifications <span>9</span></h6>
+            <a href="">Mark All Read</a>
+          </div><!-- dropdown-header -->
+          <div class="list-group">
+            <div class="list-group-item new">
+              <div class="avatar"><i class="ri-notification-3-line"></i></div>
+              <div class="list-group-body">
+                <h6>Notification Title</h6>
+                <p>Notification body containing a small snippet of information.</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>20m</span>
+                <span>Apr 21, 2021 3:30pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-chat-1-line"></i></div>
+              <div class="list-group-body">
+                <h6>Chat Message Title</h6>
+                <p>Chat message containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 day ago</span>
+                <span>Apr 20, 2021 12:15am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-calendar-line"></i></div>
+              <div class="list-group-body">
+                <h6>Tour Created Title</h6>
+                <p>Tour body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>2 days ago</span>
+                <span>Apr 19, 2021 10:20am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-list-check-2"></i></div>
+              <div class="list-group-body">
+                <h6>Task Title</h6>
+                <p>Task body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>3 days ago</span>
+                <span>Apr 18, 2021 02:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-mail-line"></i></div>
+              <div class="list-group-body">
+                <h6>Email Title</h6>
+                <p>Email body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 week ago</span>
+                <span>Apr 11, 2021 04:00pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-bar-chart-2-line"></i></div>
+              <div class="list-group-body">
+                <h6>Compete Threshold Alert Title</h6>
+                <p>Compete threshold containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 month ago</span>
+                <span>Mar 15, 2021 11:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-chat-1-line"></i></div>
+              <div class="list-group-body">
+                <h6>Chat Message Title</h6>
+                <p>Chat message containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>1 day ago</span>
+                <span>Apr 20, 2021 12:15am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-calendar-line"></i></div>
+              <div class="list-group-body">
+                <h6>Tour Created Title</h6>
+                <p>Tour body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>2 days ago</span>
+                <span>Apr 19, 2021 10:20am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item">
+              <div class="avatar"><i class="ri-list-check-2"></i></div>
+              <div class="list-group-body">
+                <h6>Task Title</h6>
+                <p>Task body containing a small snippet of information</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>3 days ago</span>
+                <span>Apr 18, 2021 02:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+          </div><!-- list-group -->
+        </div><!-- dropdown-menu-inner -->
+        <a id="ddMore" href="" class="dd-more"><i class="ri-arrow-down-line"></i> 3 more</a>
+      </div><!-- dropdown-menu -->
+    </div><!-- dropdown -->
+
+    <div id="notificationPayPortal" class="dropdown dropdown-notification dropdown-payportal">
+      <a href="" class="header-link link-new" data-toggle="dropdown" data-display="static"><i class="ri-notification-3-line"></i></a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <div id="ddNotification2" class="dropdown-menu-inner">
+          <div class="dropdown-header">
+            <h6>Notifications <span>8</span></h6>
+            <a href="">Mark All Read</a>
+          </div><!-- dropdown-header -->
+          <div class="list-group">
+            <div class="list-group-item new" data-href="../payment/returns.html">
+              <div class="avatar"><i class="ri-refund-2-fill"></i></div>
+              <div class="list-group-body">
+                <h6>Returned Payment [Property Name]</h6>
+                <p>A payment made by [Resident Name] in [Unit #] for [$ Amount] has been returned.</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>4 days ago</span>
+                <span>Apr 21, 2021 3:30pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item" data-href="../payment/chargebacks.html">
+              <div class="avatar"><i class="ri-refund-2-fill"></i></div>
+              <div class="list-group-body">
+                <h6>Chargeback [Property Name]</h6>
+                <p>A payment made by [Resident Name] in [Unit #] for [$ Amount] has been charge back</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>5 days ago</span>
+                <span>Apr 20, 2021 12:15am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item" data-href="../payment/overview.html">
+              <div class="avatar"><i class="ri-currency-line"></i></div>
+              <div class="list-group-body">
+                <h6>Late Rent [Property Name]</h6>
+                <p>Rent for [Unit #] is [x days] late</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>5 days ago</span>
+                <span>Apr 19, 2021 10:20am</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+            <div class="list-group-item" data-href="../payment/overview.html">
+              <div class="avatar"><i class="ri-funds-line"></i></div>
+              <div class="list-group-body">
+                <h6>Autopay Off [Property Name]</h6>
+                <p>[Resident Name] in [Unit #] has just turned autopay off</p>
+              </div><!-- list-group-body -->
+              <div class="list-group-date">
+                <span>5 days ago</span>
+                <span>Apr 18, 2021 02:11pm</span>
+              </div>
+              <a href="" class="link-clear" data-toggle="tooltip" title="Clear"><i class="ri-close-fill"></i></a>
+            </div><!-- list-group-item -->
+          </div><!-- list-group -->
+        </div><!-- dropdown-menu-inner -->
+      </div><!-- dropdown-menu -->
+    </div><!-- dropdown -->
+
+    <div class="dropdown dropdown-profile">
+      <a href="" data-toggle="dropdown" class="dropdown-link"><span class="profile-initial">TE</span></a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <div class="dropdown-menu-header">
+          <div class="dropdown-profile-initial">TE</div>
+          <h6>Travis Espetia</h6>
+          <small>travis@gounion.com</small>
+          <small>Agent ID: 1234</small>
+          <a id="switchAccount" href="#modalSwitchAccount" data-toggle="modal">Switch Account</a>
+        </div><!-- dropdown-menu-header -->
+        <div class="dropdown-switch">
+          <i class="ri-moon-clear-line"></i>
+          <div>
+            <p>Do not disturb</p>
+            <small class="inactive-text">Accepting call requests</small>
+            <div class="dropdown active-text">
+              <a id="dropdownLinkDND" href="" class="dropdown-link"><small>Paused until 11:55am</small></a>
+              <div id="dropdownMenuDND" class="dropdown-menu">
+                <a href="" class="dropdown-item">15 minutes</a>
+                <a href="" class="dropdown-item">30 minutes</a>
+                <a href="" class="dropdown-item">1 hour</a>
+                <a href="" class="dropdown-item">2 hours</a>
+                <a href="" class="dropdown-item">4 hours</a>
+                <a href="" class="dropdown-item">Until further notice</a>
+              </div>
+            </div><!-- dropdown -->
+          </div>
+          <div class="form-onoff"><span></span></div>
+        </div><!-- dropdown-switch -->
+        <div class="dropdown-switch">
+          <i class="ri-chat-1-line"></i>
+          <div>
+            <p>Available to chat</p>
+            <small class="inactive-text">Not accepting chat requests</small>
+            <small class="active-text">Accepting chat requests</small>
+          </div>
+          <div class="form-onoff"><span></span></div>
+        </div><!-- dropdown-switch -->
+        <div class="dropdown-divider"></div>
+        <a id="myProfileLink" href="#modalMyProfile" data-toggle="modal" class="dropdown-item"><i class="ri-user-settings-line"></i> My Profile</a>
+        <a href="../templates/settings.html" class="dropdown-item"><i class="ri-settings-4-line"></i> Settings</a>
+        <div class="dropdown-divider"></div>
+        <a href="../templates/compete-home.html" class="dropdown-item"><i class="ri-bar-chart-2-line"></i> Compete</a>
+        <div class="dropdown-divider"></div>
+        <a id="hsMenu" href="../templates/hobbes-support.html" class="dropdown-item"><i class="ri-question-line"></i> Help &amp; Support</a>
+        <a href="../templates/login.html" class="dropdown-item"><i class="ri-logout-box-r-line"></i> Logout</a>
+      </div><!-- dropdown-menu-->
+    </div><!-- dropdown -->
+
+  </div><!-- dw-header-body -->
+</div><!-- dw-header -->
+
+<div id="dwProperty" class="dw-property">
+  <div class="dw-menu-item">
+    <div class="dw-property-header">
+      <a id="dwBackCustomer" href=""><i class="ri-arrow-left-line"></i> Back</a>
+    </div><!-- dw-property-header -->
+    <div class="dw-property-body">
+      <label class="dw-property-label d-flex justify-content-between">Select Customer</label>
+      <div class="dw-property-search">
+        <input type="text" class="form-control" placeholder="Search customers">
+      </div><!-- dw-property-search -->
+      <ul id="dwCustomerGroup" class="dw-property-group dw-customer-group">
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="media-body">
+              <h6><span>Mark Taylor</span></h6>
+              <p>Scottsdale, Arizona - 16 Properties</p>
+            </div>
+          </div><!-- media -->
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="media-body">
+              <h6><span>Simon Property</span></h6>
+              <p>Indianapolis, Indiana - 30 Properties</p>
+            </div>
+          </div><!-- media -->
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="media-body">
+              <h6><span>Avalon Bay Comm</span></h6>
+              <p>Arlington, Virginia - 24 Properties</p>
+            </div>
+          </div><!-- media -->
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="media-body">
+              <h6><span>American Tower</span></h6>
+              <p>Boston, Massachusetts - 22 Properties</p>
+            </div>
+          </div><!-- media -->
+        </li>
+      </ul>
+    </div><!-- dw-property-body -->
+  </div><!-- dw-menu-item -->
+  <div class="dw-menu-item">
+    <div class="dw-property-header">
+      <h6>Mark Taylor</h6>
+      <a id="dwSwitchCustomer" href="">Switch Customer <i class="ri-arrow-right-line"></i></a>
+    </div><!-- dw-property-header -->
+    <div id="dwPropertyBody" class="dw-property-body">
+      <label class="dw-property-label">Selected Properties (<span id="propCount">1</span>)</label>
+
+      <ul id="dwPropertySelected" class="dw-property-group" data-target="#dwPropertyAll">
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo"><i class="ri-building-line"></i></div>
+            <div class="media-body">
+              <h6><span>Union Commons</span><span>sp</span></h6>
+              <p>Scottsdale, Arizona 85253</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+      </ul>
+
+      <br>
+
+      <label class="dw-property-label d-flex justify-content-between">Select Properties <a href="">Select All</a></label>
+
+      <div class="dw-property-search">
+        <input type="text" class="form-control" placeholder="Search property">
+      </div><!-- dw-property-search -->
+
+      <ul id="dwPropertyAll" class="dw-property-group all" data-target="#dwPropertySelected">
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo"><i class="ri-home-8-line"></i></div>
+            <div class="media-body">
+              <h6><span>Union Quarters</span><span>uq</span></h6>
+              <p>Chandler, Arizona 85253</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo"><i class="ri-home-8-line"></i></div>
+            <div class="media-body">
+              <h6><span>Union Residences</span><span>ur</span></h6>
+              <p>Chandler, Arizona 85253</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo">
+              <i class="ri-home-8-line"></i>
+              <span class="badge">98</span>
+            </div>
+            <div class="media-body">
+              <h6><span>Arlo</span><span>ar</span></h6>
+              <p>Phoenix, Arizona 85008</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo">
+              <i class="ri-home-8-line"></i>
+              <span class="badge">2</span>
+            </div>
+            <div class="media-body">
+              <h6><span>Tempe Metro</span><span>tm</span></h6>
+              <p>Tempe, Arizona 85281</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo"><i class="ri-home-8-line"></i></div>
+            <div class="media-body">
+              <h6><span>Avenue 25</span><span>25</span></h6>
+              <p>Phoenix, Arizona 85023</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo">
+              <i class="ri-home-8-line"></i>
+              <span class="badge">99+</span>
+            </div>
+            <div class="media-body">
+              <h6><span>Retreat at the Raven</span><span>rr</span></h6>
+              <p>Phoenix, Arizona 85008</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo"><i class="ri-home-8-line"></i></div>
+            <div class="media-body">
+              <h6><span>Ravenwood Heights</span><span>rh</span></h6>
+              <p>Tempe, Arizona 85008</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+        <li class="dw-property-item">
+          <div class="media">
+            <div class="form-checkbox"></div>
+            <div class="dw-property-logo">
+              <i class="ri-home-8-line"></i>
+              <span class="badge">1</span>
+            </div>
+            <div class="media-body">
+              <h6><span>Waterside at Ocotillo</span><span>wo</span></h6>
+              <p>Chandler, Arizona 85008</p>
+            </div>
+          </div><!-- media -->
+          <nav class="nav">
+            <a href="" class="nav-link nav-only">Only</a>
+            <a href="" class="nav-link"><i class="ri-external-link-line"></i></a>
+          </nav>
+        </li>
+      </ul>
+    </div><!-- dw-property-body -->
+    <div class="dw-property-footer">
+      <button id="dwApplySelected" class="btn btn-primary btn-block">Apply Selected</button>
+    </div><!-- dw-property-footer -->
+  </div><!-- dw-menu-item -->
+</div><!-- dw-property -->
+
+<div id="dwBackdrop" class="dw-backdrop"></div>
+
+<script src="../assets/js/header.new.js"></script>
+<script>
+  $('#notificationPayPortal').on('click', '.list-group-item', function(e){
+    var href = $(this).attr('data-href');
+    window.location.href = href;
+  });
+
+  // show dropdown profile
+  $('#dropdownLinkProfile').on('click', function(e){
+    e.preventDefault();
+    $('#dropdownMenuProfile').toggleClass('show');
+    $('#dropdownMenuProfile').closest('.dropdown').toggleClass('show');
+  });
+
+  // hide dropdown profile
+  $(document).on('click touchstart', function(e){
+    e.stopPropagation();
+
+    if(!$(e.target).closest('#dropdownMenuProfile').length && !$(e.target).closest('#dropdownLinkProfile').length) {
+      $('#dropdownMenuProfile').removeClass('show');
+      $('#dropdownMenuProfile').closest('.dropdown').removeClass('show');
+      $('#dropdownMenuProfile').attr('aria-expanded', 'false');
+    }
+
+    if(!$(e.target).closest('#dropdownMenuDND').length && !$(e.target).closest('#dropdownLinkDND').length) {
+      $('#dropdownMenuDND').removeClass('show');
+      $('#dropdownMenuDND').closest('.dropdown').removeClass('show');
+      $('#dropdownMenuDND').attr('aria-expanded', 'false');
+    }
+  });
+
+  $('.dropdown-switch').on('click', '.form-onoff', function(){
+    $(this).toggleClass('active');
+    $(this).closest('.dropdown-switch').toggleClass('active');
+  });
+
+  $('.dropdown-switch').on('click', '#dropdownLinkDND', function(e){
+    e.preventDefault();
+    $('#dropdownMenuDND').toggleClass('show');
+    $('#dropdownMenuDND').closest('.dropdown').toggleClass('show');
+  });
+
+</script>

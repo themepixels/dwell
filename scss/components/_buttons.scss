@@ -1,0 +1,315 @@
+
+.btn {
+  min-height: $height-base;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: $border-radius-sm;
+
+  &:focus,
+  &:active { box-shadow: none; }
+
+  i { text-indent: -2px; }
+
+  &.disabled { cursor: default; }
+}
+
+.btn-border-md { border-width: 1.5px; }
+
+.btn:not(:disabled):not(.disabled):active:focus,
+.btn:not(:disabled):not(.disabled).active:focus,
+.show > .btn.dropdown-toggle:focus {
+  box-shadow: none;
+}
+
+.btn-sm {
+  min-height: 35px;
+  border-radius: 4px;
+  font-size: inherit;
+}
+
+.btn-xs {
+  min-height: 32px;
+  font-size: inherit;
+}
+
+.btn-secondary-light {
+  background-color: rgba($color-bg-02, .6);
+  border-color: transparent;
+  color: $color-tx-02;
+  transition: none;
+
+  @include hover-focus() {
+    background-color: $color-bg-02;
+    color: $color-tx-02;
+  }
+
+  &:active {
+    background-color: $color-bg-01;
+    border-color: $color-bg-03;
+  }
+}
+
+.btn-outline {
+  border-color: $gray-300;
+
+  @include hover-focus() {
+    border-color: $gray-400;
+    box-shadow: $shadow-base
+  }
+}
+
+.btn-primary-dark {
+  background-color: $blue-dark;
+  border-color: $blue-dark;
+  color: rgba(#fff, .85);
+
+  @include hover-focus() {
+    background-color: darken($blue-dark, 5%);
+    border-color: darken($blue-dark, 5%);
+    color: #fff;
+  }
+}
+
+.btn-transparent {
+  background-color: transparent;
+  color: $color-tx-02;
+
+  &:active {
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  &:active:hover,
+  &:hover {
+    border-color: transparent;
+    background-color: $color-bg-01;
+    color: $color-tx-02;
+  }
+}
+
+.btn-white {
+  background-color: #fff;
+  border-color: $color-bg-03;
+  color: $color-tx-02;
+
+  @include hover-focus() {
+    border-color: darken($color-bg-03, 8%);
+    color: $color-tx-01;
+  }
+
+  &.active {
+    background-color: rgba($blue, .1);
+    border-color: rgba($blue, .3);
+    color: $color-tx-01;
+  }
+}
+
+.btn-white-primary {
+  background-color: #fff;
+  border-color: $primary;
+  color: $primary;
+  display: flex;
+  align-items: center;
+  grid-gap: 3px;
+
+  &:hover,
+  &:focus {
+    background-color: lighten($primary, 48%);
+    border-color: darken($primary, 5%);
+    color: darken($primary, 5%);
+    box-shadow: none;
+  }
+}
+
+.btn-light {
+  background-color: $color-bg-02;
+  border-color: transparent;
+  color: $color-tx-02;
+
+  @include hover-focus() {
+    color: $color-tx-01;
+    background-color: $color-bg-02;
+    border-color: transparent;
+    box-shadow: none;
+  }
+
+  &.disabled { color: $gray-400; }
+}
+
+.btn-light-secondary {
+  background-color: $color-bg-02;
+  border-color: transparent;
+  color: $color-tx-02;
+
+  @include hover-focus() {
+    color: #fff;
+    background-color: $secondary;
+    border-color: transparent;
+    box-shadow: none;
+  }
+}
+
+.btn-teal {
+  background-color: $teal;
+  border-color: $teal;
+  color: #fff;
+
+  @include hover-focus() {
+    background-color: darken($teal, 5%);
+    border-color: darken($teal, 6%);
+    color: #fff;
+  }
+}
+
+.btn-icon {
+  width: $height-base;
+  height: $height-base;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  i {
+    font-size: 18px;
+    line-height: 1;
+    text-indent: 0;
+    @include transition(all 0.25s);
+  }
+
+  &.btn-sm {
+    width: $height-base - 3px;
+    height: $height-base - 3px;
+  }
+
+  &.btn-xs {
+    width: $height-base - 6px;
+    height: $height-base - 6px;
+  }
+}
+
+.btn-with-icon {
+  i {
+    font-size: 18px;
+    line-height: .7;
+
+    &:first-child { margin-right: 5px; }
+  }
+}
+
+.link-icon {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+
+  i {
+    font-size: 16px;
+    font-weight: 400;
+
+    &.ri-arrow-down-s-line {
+      position: relative;
+      top: 1.5px;
+    }
+  }
+}
+
+.btn-switch-group {
+  border-radius: 4px;
+  background-color: $color-bg-01;
+  box-shadow: inset 0 1px 2px 0 rgba($dark, .07);
+  padding: 0;
+  display: flex;
+  align-items: stretch;
+  user-select: none;
+
+  &:hover {
+    background-color: darken($color-bg-01, 2%);
+    box-shadow: inset 0 1px 2px 0 rgba($dark, .12);
+  }
+
+  a {
+    height: $height-base;
+    border-radius: 4px;
+    border: 1.5px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 15px;
+    color: $gray-500;
+    font-size: 14px;
+    min-width: 100px;
+    grid-gap: 5px;
+    white-space: nowrap;
+
+    &.btn-sm {
+      height: $height-sm;
+      min-height: inherit;
+    }
+
+    &.btn-xs {
+      height: $height-xs;
+      min-height: inherit;
+    }
+
+    &.active {
+      font-weight: 500;
+      letter-spacing: -0.009rem;
+      background-color: #fff;
+      border-color: $primary;
+      color: $primary;
+    }
+  }
+
+  i {
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  &.btn-switch-icon {
+    min-width: 0;
+    background-color: darken($color-bg-01, 2%);
+
+    &:hover { background-color: darken($color-bg-01, 4%); }
+
+    a {
+      min-width: 0;
+      width: 32px;
+      padding: 0;
+      flex: none;
+      color: $gray-500;
+
+      &.btn-sm { width: $height-sm; }
+      &.btn-xs { width: $height-xs; }
+
+      &.active {
+        background-color: #fff;
+        border-color: $gray-500;
+        color: $gray-700;
+      }
+    }
+  }
+}
+
+.btn-group-priority {
+  display: flex;
+  align-items: center;
+  grid-gap: 8px;
+
+  .icon-priority {
+    &.urgent::before {
+      top: 0;
+      text-indent: -1px;
+    }
+  }
+}
+
+.btn-mini {
+  min-height: 0;
+  height: 30px;
+  border-radius: 3.5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s;
+  color: $color-tx-03;
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/line-awesome/css/line-awesome.min.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-site page-payportal">
+
+    <div class="leftbar">
+      <div class="leftbar-header">
+        <a href="" id="headerMenu" class="header-switch-menu"><i class="ri-menu-2-line"></i></a>
+      </div><!--leftbar-header -->
+      <div class="leftbar-body">
+        <nav class="nav">
+          <a href="../templates/properties.html" class="nav-link" data-toggle="tooltip" data-placement="right" title="Properties"><i class="ri-home-7-fill"></i></a>
+          <a href="../templates/clients.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Clients"><i class="ri-home-smile-2-fill"></i></a>
+          <a href="../templates/customers.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Customers"><i class="ri-team-fill"></i></a>
+          <a href="../templates/users.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Users"><i class="ri-group-fill"></i></a>
+          <a href="../templates/site-contents.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Site Contents"><i class="ri-settings-fill"></i></a>
+          <a href="../templates/hobbes-policies.html" class="nav-link" data-toggle="tooltip"  data-placement="right" title="Hobbes Settings"><i class="ri-robot-fill"></i></a>
+          <a href="pay-dashboard.html" class="nav-link active" data-toggle="tooltip"  data-placement="right" title="Pay Portal"><i class="ri-wallet-3-fill"></i></a>
+        </nav>
+      </div><!-- leftbar-body -->
+    </div><!-- leftbar -->
+
+    <div class="content content-site">
+      <div class="content-body content-body-site">
+        <div class="settings-sidebar">
+          <nav class="nav">
+            <a href="overview.html" class="nav-link"><i class="ri-file-list-line"></i> Overview</a>
+            <a href="autopay.html" class="nav-link"><i class="ri-wallet-3-line"></i> Autopay</a>
+            <a href="payments.html" class="nav-link"><i class="ri-secure-payment-line"></i> Payments</a>
+            <a href="deposits.html" class="nav-link"><i class="ri-safe-2-line"></i> Deposits</a>
+            <a href="returns.html" class="nav-link"><i class="ri-refund-line"></i> Returns</a>
+            <a href="chargebacks.html" class="nav-link active"><i class="ri-exchange-box-line"></i> Chargebacks</a>
+            <a href="servicefee.html" class="nav-link"><i class="ri-funds-line"></i> Service Fees</a>
+          </nav>
+        </div><!-- settings-sidebar -->
+        <div class="site-body">
+          <div class="d-flex align-items-center justify-content-between mg-b-30">
+            <div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-payportal">
+                  <li class="breadcrumb-item"><a href="#">Pay Portal</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Chargebacks</li>
+                </ol>
+              </nav>
+              <h4 class="mg-b-0">Chargebacks</h4>
+            </div>
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input type="text" class="form-control" placeholder="Search...">
+            </div><!-- form-search -->
+          </div>
+
+          <div class="payportal-toolbar mg-b-30">
+
+            <div class="dropdown-select-group auto-cols">
+              <div class="date-select mg-r-10">
+                <div class="input-group">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">From:</span>
+                  </div>
+                  <input id="datepickerFrom" type="text" class="form-control" placeholder="mm/dd/yyyy">
+                </div><!-- input-group -->
+              </div>
+              <div class="date-select mg-r-10">
+                <div class="input-group">
+                  <div class="input-group-prepend">
+                    <span class="input-group-text">To:</span>
+                  </div>
+                  <input id="datepickerTo" type="text" class="form-control" placeholder="mm/dd/yyyy">
+                </div><!-- input-group -->
+              </div>
+              <a href="" class="btn btn-outline-primary ml-auto">Export</a>
+            </div>
+          </div><!-- payportal-toolbar -->
+
+          <div class="table-responsive">
+            <table class="table table-alpha table-bill-payments">
+              <thead>
+                <tr>
+                  <th class="wd-5p">&nbsp;</th>
+                  <th class="wd-5p">
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc0">
+                      <label class="custom-control-label" for="cc0"></label>
+                    </div>
+                  </th>
+                  <th><span>Reference #</span></th>
+                  <th><span>Community</span></th>
+                  <th><span>Resident Name</span></th>
+                  <th><span>Unit</span></th>
+                  <th><span>Chargeback Date</span></th>
+                  <th><span>Chargeback Amount</span></th>
+                  <th><span>Chargeback Reason</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc1">
+                      <label class="custom-control-label" for="cc1"></label>
+                    </div>
+                  </td>
+                  <td>000009543</td>
+                  <td>San Travesia</td>
+                  <td>Michael Diaz</td>
+                  <td>2049</td>
+                  <td>July 31, 2022</td>
+                  <td>$55.88</td>
+                  <td>Card not present fraud</td>
+                </tr>
+                <tr>
+                  <td><a href=""><i class="ri-arrow-down-s-line"></i></a></td>
+                  <td>
+                    <div class="custom-control custom-checkbox">
+                      <input type="checkbox" class="custom-control-input" id="cc2">
+                      <label class="custom-control-label" for="cc2"></label>
+                    </div>
+                  </td>
+                  <td>000009530</td>
+                  <td>Bellagio</td>
+                  <td>Alexa Lynam</td>
+                  <td>2020</td>
+                  <td>Dec 1, 2020</td>
+                  <td>$1,859.81</td>
+                  <td>Card not present fraud</td>
+                </tr>
+              </tbody>
+            </table>
+          </div><!-- table-responsive -->
+        </div><!-- site-body -->
+      </div><!-- content-body -->
+    </div><!-- content -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/jqueryui/jquery-ui.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/site.js"></script>
+    <script>
+      $(function() {
+        'use strict'
+
+        var dateFormat = "mm/dd/yy",
+        from = $("#datepickerFrom")
+        .datepicker()
+        .on( "change", function() {
+          to.datepicker( "option", "minDate", getDate( this ) );
+        }),
+        to = $("#datepickerTo").datepicker()
+        .on( "change", function() {
+          from.datepicker( "option", "maxDate", getDate( this ) );
+        });
+
+        function getDate( element ) {
+          var date;
+          try {
+            date = $.datepicker.parseDate( dateFormat, element.value );
+          } catch( error ) {
+            date = null;
+          }
+          return date;
+        }
+
+
+      });
+    </script>
+  </body>
+</html>

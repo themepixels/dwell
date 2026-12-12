@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Meta -->
+    <meta name="description" content="">
+    <meta name="author" content="ThemePixels">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="../assets/img/favicon.png">
+
+    <title>Union</title>
+
+    <!-- Vendor CSS -->
+    <link href="../lib/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link href="../lib/select2/css/select2.min.css" rel="stylesheet">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="../assets/css/core.min.css">
+    <link rel="stylesheet" href="../assets/css/main.min.css">
+  </head>
+  <body class="page-catalog">
+
+    <div class="content content-pipeline">
+      <div class="container-fluid">
+
+        <div class="navbar-one mb-4">
+          <div class="navbar-one-header">
+            <nav class="nav mr-auto">
+              <a href="prospects.html" class="nav-link"><i class="ri-contacts-line"></i> <span>Prospects</span> <small>75</small></a>
+              <a href="applications.html" class="nav-link"><i class="ri-file-list-3-line"></i> <span>Applications</span></a>
+              <a href="residents.html" class="nav-link active"><i class="ri-group-fill"></i> <span>Residents</span></a>
+              <a href="units.html" class="nav-link"><i class="ri-building-line"></i> <span>Units</span></a>
+            </nav>
+            <div class="form-search">
+              <i data-feather="search"></i>
+              <input id="inputSearch" type="text" class="form-control" placeholder="Search Residents">
+            </div><!-- form-search -->
+            <a href="#modalNewLead" data-toggle="modal" class="btn btn-primary mg-l-5 mg-lg-l-10"><i class="ri-add-circle-fill mr-2"></i> New lead</a>
+          </div><!-- navbar-one-header -->
+          <div class="navbar-one-body">
+            <label class="text-secondary mb-0 mr-2 op-8">Filter:</label>
+            <nav class="nav">
+              <a href="" data-toggle="tab" class="nav-link active">Current Residents</a>
+              <a href="" data-toggle="tab" class="nav-link">My Current Residents</a>
+              <a href="" data-toggle="tab" class="nav-link">All Residents</a>
+              <a href="" data-toggle="tab" class="nav-link more">More Filters</a>
+            </nav>
+          </div><!-- navbar-one-body -->
+        </div><!-- navbar-one -->
+
+        <div class="table-responsive">
+          <table class="table table-alpha table-lead table-tasks mg-b-0">
+            <thead>
+              <tr>
+                <th><div id="checkAll" class="form-checkbox"><input type="checkbox" name="checkall"></div></th>
+                <th><span class="sort">Name</span></th>
+                <th><span class="sort">Status</span></th>
+                <th><span class="sort">Unit</span></th>
+                <th><span class="sort">Owner</span></th>
+                <th><span class="sort">Property</span></th>
+                <th><span class="sort">Office</span></th>
+                <th><span class="sort">Move-in date</span></th>
+                <th><span class="sort">Next task</span></th>
+                <th><span class="sort">Task due</span></th>
+                <th><span class="sort">Last followup date</span></th>
+                <th><span class="sort">Last activity date</span></th>
+                <th class="text-right"><i class="ri-menu-2-line tx-18 lh-1 pos-relative t-3"></i></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Courtney Osborne</td>
+                <td>Occupied</td>
+                <td>2B</td>
+                <td>john.smith@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>Property</td>
+                <td>Feb 20, 2021</td>
+                <td>Approve Application</td>
+                <td>Jan 15, 2021</td>
+                <td>Jan 14, 2021</td>
+                <td>Jan 14, 2021</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tina Adams</td>
+                <td>Available</td>
+                <td>1F</td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Union Commons</td>
+                <td>Property</td>
+                <td>Feb 24, 2021</td>
+                <td>Maintenance</td>
+                <td>Jan 20, 2021</td>
+                <td>Jan 18, 2021</td>
+                <td>Jan 17, 2021</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Courtney Osborne</td>
+                <td>In renewal</td>
+                <td>2B</td>
+                <td>john.smith@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>Virtual</td>
+                <td>Feb 20, 2021</td>
+                <td>Approve Application</td>
+                <td>Jan 15, 2021</td>
+                <td>Jan 14, 2021</td>
+                <td>Jan 14, 2021</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Tina Adams</td>
+                <td>Lease update</td>
+                <td>1F</td>
+                <td>dustin.frye@mark-taylor.com</td>
+                <td>Union Commons</td>
+                <td>Property</td>
+                <td>Feb 24, 2021</td>
+                <td>Maintenance</td>
+                <td>Jan 20, 2021</td>
+                <td>Jan 18, 2021</td>
+                <td>Jan 17, 2021</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+              <tr>
+                <td><div class="form-checkbox"><input type="checkbox" name="checkitem"></div></td>
+                <td>Courtney Osborne</td>
+                <td>Available</td>
+                <td>2B</td>
+                <td>john.smith@mark-taylor.com</td>
+                <td>Union Residences</td>
+                <td>Virtual</td>
+                <td>Feb 20, 2021</td>
+                <td>Approve Application</td>
+                <td>Jan 15, 2021</td>
+                <td>Jan 14, 2021</td>
+                <td>Jan 14, 2021</td>
+                <td>
+                  <div class="dropdown">
+                    <a href="#" class="dropdown-link" data-toggle="dropdown" data-display="static"><i class="ri-more-2-fill"></i></a>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="" class="dropdown-item"><i class="ri-file-list-2-line"></i> View details</a>
+                      <a href="" class="dropdown-item"><i class="ri-delete-bin-line"></i> Delete</a>
+                    </div><!-- dropdown-menu -->
+                  </div><!-- dropdown -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- table-responsive -->
+
+        <div class="content-navbar flex-column flex-sm-row align-items-center pd-10 pd-l-20">
+          <div class="pager-num mg-sm-r-auto mg-b-10 mg-sm-b-0">
+            Show
+            <select class="custom-select">
+              <option value="10">10</option>
+              <option value="20">20</option>
+              <option value="30">30</option>
+              <option value="50">50</option>
+            </select>
+            items
+          </div><!-- pager-num -->
+          <nav aria-label="Page navigation example">
+            <ul class="pagination pagination-lead mg-b-0">
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#">4</a></li>
+              <li class="page-item"><a class="page-link" href="#">5</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next">
+                  <span aria-hidden="true"><i class="ri-arrow-right-s-line"></i></span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div><!-- content-navbar -->
+
+      </div><!-- container-fluid -->
+    </div><!-- content -->
+
+    <div class="modal modal-more-filter fade" id="modalBulkEdit" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h5 class="modal-title mg-b-0-f">Bulk Edit Leads</h5>
+            </div>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="ri-close-line"></i></button>
+          </div>
+          <div class="modal-body">
+            <div class="form-group">
+              <label class="form-label">Lead property to update</label>
+              <select class="custom-select">
+                  <option value="1" selected>Stage</option>
+                  <option value="2">Status</option>
+                  <option value="3">Owner</option>
+                </select>
+            </div><!-- form-group -->
+            <div class="form-group">
+              <label class="form-label">Stage value</label>
+              <select class="custom-select">
+                  <option value="">Choose one</option>
+                  <option value="1">Inquiry</option>
+                  <option value="2">Contact made</option>
+                  <option value="3">Tour set</option>
+                  <option value="4">Tour completed</option>
+                  <option value="5">Application pending</option>
+                </select>
+            </div><!-- form-group -->
+          </div><!-- modal-body -->
+          <div class="modal-footer">
+            <button type="button" class="btn btn-white" data-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">Save changes</button>
+          </div>
+        </div><!-- modal-content -->
+      </div><!-- modal-dialog -->
+    </div><!-- modal -->
+
+    <script src="../lib/jquery/jquery.min.js"></script>
+    <script src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../lib/feather-icons/feather.min.js"></script>
+    <script src="../lib/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+    <script src="../lib/select2/js/select2.min.js"></script>
+
+    <script src="../assets/js/script.js"></script>
+    <script>
+      $(document).ready(function() {
+        'use strict'
+
+        $('[data-toggle="tooltip"]').tooltip({
+          container: $('.content')
+        });
+
+        $('#inputSearch').on('keyup', function(e){
+          if(e.keyCode == 13) {
+            window.location.href = 'prospects-search.html';
+          }
+        });
+
+
+      });
+    </script>
+  </body>
+</html>

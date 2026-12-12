@@ -1,0 +1,517 @@
+.page-payportal {
+  .nav-payportal { display: flex; }
+  .nav-dw:not(.nav-payportal) { display: none; }
+
+  .site-body {
+    padding-left: 20px;
+    width: calc(100% - 230px);
+  }
+
+  .form-control { border-radius: 4px; }
+
+  .form-search {
+    min-width: 250px;
+    background-color: #fff;
+    border: 1px solid $border-color;
+    border-radius: 4px;
+  }
+}
+
+.nav-payportal {
+  display: none;
+}
+
+.breadcrumb-payportal {
+  padding: 0;
+  background-color: transparent;
+  padding: 0;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.payportal-toolbar {
+  label {
+    font-weight: 400;
+    font-size: 13px;
+    display: block;
+  }
+
+  .form-control,
+  .custom-select {
+    border-radius: 4px;
+    height: 40px;
+  }
+
+  .input-group {
+    border-radius: 4px;
+    height: 40px;
+
+    .form-control {
+      border-left-width: 0;
+      margin-left: 0;
+      padding-left: 7px;
+      color: $dark;
+
+      &:focus {
+        box-shadow: none;
+        border-color: $border-color;
+      }
+    }
+  }
+
+  .input-group-text {
+    background-color: #fff;
+    padding-right: 0;
+    @include border-left-radius(4px);
+    color: $secondary;
+  }
+
+  .dropdown-select-group {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    &.auto-cols {
+      justify-content: flex-start;
+
+      > div {
+        flex: none;
+        min-width: 0;
+      }
+
+      .dropdown-select { min-width: 130px; }
+      .date-select { max-width: 160px; }
+      .date-select.md { max-width: 230px; }
+    }
+
+
+
+    .dropdown-select {
+      white-space: nowrap;
+      margin-right: 10px;
+      position: relative;
+      min-width: 178px;
+
+      .dropdown-link {
+        border-color: $border-color;
+        border-radius: 4px;
+        height: 40px;
+
+        div { color: $secondary; }
+
+        span {
+          font-weight: 500;
+          color: $dark;
+        }
+      }
+    }
+
+    > div { flex: 1; }
+  }
+}
+
+.table-autopay,
+.table-bill-payments {
+  font-family: inherit;
+  white-space: nowrap;
+
+  thead th {
+    font-weight: 400;
+    font-size: 13px;
+    padding-top: 0;
+    border-top-width: 0;
+
+    span {
+      position: relative;
+      padding-right: 15px;
+
+      &::after {
+        content: '\EBA8';
+        font-family: 'remixicon';
+        font-size: 9px;
+        font-weight: 700;
+        transform: rotate(90deg);
+        position: absolute;
+        line-height: 0;
+        top: 50%;
+        right: 0;
+        color: $secondary;
+        opacity: .75;
+      }
+    }
+  }
+
+  tbody td {
+    color: $secondary;
+  }
+}
+
+.table-autopay {
+  > tbody > td {
+    vertical-align: middle;
+    line-height: 1.9;
+
+    &:first-child {
+      @include border-left-radius(4px);
+    }
+
+    &:last-child {
+      @include border-right-radius(4px);
+    }
+
+    &:nth-child(2) {
+      font-weight: 500;
+      color: $dark;
+    }
+  }
+
+  tbody tr.row-billing {
+    > td { padding: 15px; }
+
+    thead th,
+    tbody td { border-radius: 0; }
+
+    .card-bill {
+      border-radius: 4px;
+
+      .card-header {
+        background-color: transparent;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        display: flex;
+        align-items: center;
+        border-bottom-color: inherit;
+        grid-gap: 8px;
+      }
+
+      .link-collapse {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .switch-wrapper {
+    display: flex;
+    align-items: center;
+    grid-gap: 5px;
+    font-size: 13px;
+  }
+}
+
+.table-bill-payments {
+
+  thead th,
+  tbody td {
+    white-space: nowrap;
+    padding-right: 0;
+    vertical-align: middle;
+
+    &:first-child {
+      padding-left: 10px;
+      width: 20px;
+    }
+
+    &:nth-child(2) {
+      padding-right: 0;
+      width: 30px;
+    }
+  }
+
+  .badge {
+    font-weight: 400;
+    font-size: 13px;
+    display: block;
+    text-align: center;
+    padding: 7px 5px;
+    border-radius: 3px;
+  }
+}
+
+.service-info-item {
+  padding: 12px 15px 15px;
+  background-color: #fff;
+  border-radius: 4px;
+  border: 1px solid $color-bg-02;
+  @include shadow-diffuse($color-bg-02);
+
+  span {
+    display: block;
+    color: $secondary;
+    margin-bottom: 2px;
+  }
+
+  strong {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: $font-family-sans-serif;
+  }
+}
+
+.pp-chart-wrapper {
+  position: relative;
+
+  @include hover-focus() {
+    .chart-legend { display: block; }
+  }
+
+  .chart-legend {
+    position: absolute;
+    background-color: #fff;
+    border: 1px solid rgba($dark, .2);
+    padding: 15px;
+    z-index: 5;
+    @include shadow-dropdown();
+    display: none;
+
+    .legend-item + .legend-item { margin-top: 2px; }
+
+    &.cl-1 {
+      left: 50px;
+      bottom: 85px;
+    }
+
+    &.cl-2 {
+      left: 70px;
+      bottom: 90px;
+    }
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+
+    span:first-child {
+      display: inline-block;
+      width: 15px;
+      height: 4px;
+      margin-right: 8px;
+
+      &.square {
+        width: 12px;
+        height: 12px;
+      }
+    }
+
+    .report-symbol { margin-right: 3px; }
+  }
+}
+
+.flot-chart-1 {
+  position: relative;
+  height: 300px;
+  width: calc(100% + 16px);
+}
+
+.mtr-panel {
+  border: 1px solid $color-bg-02;
+  padding: 15px;
+}
+
+.btn-group-pp {
+  .btn {
+    border: 1px solid $color-bg-03;
+    background-color: #fff;
+    color: $gray-700;
+
+    &.active {
+      background-color: $gray-300;
+      color: $gray-700;
+    }
+
+    &:focus,
+    &:active,
+    &.focus { box-shadow: none; }
+  }
+}
+
+.flot-donut-1 {
+  position: relative;
+  height: 250px;
+}
+
+
+///// demo notification //////
+.dropdown-payportal {
+  display: none;
+
+  .dropdown-menu {
+    height: auto;
+    display: block;
+  }
+
+  .list-group-body p { max-width: 287px; }
+}
+
+.demo-notification {
+  .dropdown-notification:not(.dropdown-payportal) { display: none; }
+  .dropdown-payportal { display: block; }
+}
+
+.card-bill {
+  border-color: $color-bg-02;
+  margin-bottom: 5px;
+  @include shadow-dreamy($gray-400);
+
+  .badge {
+    font-size: 13px;
+    font-weight: 400;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    height: $height-base - 2px;
+
+    &.badge-warning {
+      background-color: rgba($warning, .1);
+      border: 1px solid $warning;
+      color: darken($warning, 20%);
+    }
+
+    &.badge-danger {
+      background-color: rgba($danger, .1);
+      border: 1px solid $danger;
+      color: darken($danger, 20%);
+    }
+  }
+
+  .link-collapse {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: $secondary;
+    margin-right: 8px;
+    text-indent: -5px;
+    margin-bottom: 4px;
+
+    &.collapsed i {
+      transform: rotate(-90deg);
+    }
+
+    i { @include transition(all 0.25s); }
+  }
+
+  .card-title {
+    margin-bottom: 0;
+    margin-right: auto;
+  }
+
+  .table {
+    margin-bottom: 0;
+    border-bottom: 1px solid $border-color;
+
+    thead th {
+      background-color: rgba($body-bg, .6);
+      padding-top: 8px;
+      padding-right: 15px;
+      padding-bottom: 8px;
+      padding-left: 15px;
+      border-bottom-width: 0;
+      font-weight: 500;
+      font-size: 14px;
+      background-color: $gray-100;
+    }
+
+    tbody tr { box-shadow: none; }
+
+    tbody td {
+      padding: 7px 15px;
+      border-bottom: 1px solid $color-bg-01;
+
+      &:first-child { @include border-left-radius(0); }
+      &:last-child { @include border-right-radius(0); }
+    }
+  }
+
+  .card-body {
+    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      width: 50%;
+    }
+
+    li {
+      padding-bottom: 8px;
+      border-bottom: 1px dotted $border-color;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 600;
+
+      + li { padding-top: 8px; }
+
+      &:last-child {
+        padding-bottom: 0;
+        border-bottom-width: 0;
+      }
+
+      &.muted {
+        font-weight: 400;
+      }
+    }
+
+    .btn { border-radius: 0; }
+  }
+}
+
+.modal-reference {
+  .modal-content {
+    border-radius: 6px;
+    border-width: 0;
+  }
+
+  .modal-body {
+    position: relative;
+    padding: 20px;
+
+    .row {
+      padding: 8px 0;
+
+      + .row { border-top: 1px solid $gray-200; }
+
+      &:last-child { padding-bottom: 0; }
+
+      > div:first-child { color: $secondary; }
+    }
+  }
+
+  .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+  }
+
+  .modal-footer {
+    border-top-width: 0;
+    padding: 0 20px 20px;
+  }
+}
+
+.payportal-marker {
+  display: none;
+  grid-gap: 10px;
+  //visibility: hidden;
+  //opacity: 0;
+
+  &.show {
+    display: flex;
+  }
+
+  .marker-item {
+    display: flex;
+    align-items: center;
+    grid-gap: 10px;
+    height: 40px;
+    background-color: #fff;
+    padding: 0 10px;
+    border: 1px solid $border-color;
+    border-radius: 4px;
+
+    > div { color: $secondary; }
+  }
+}

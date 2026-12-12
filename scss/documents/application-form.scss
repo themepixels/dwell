@@ -1,0 +1,219 @@
+@import "variables";
+
+$bg-dark: #d0d6e3;
+$bordercolor: #b4bcd2;
+
+.multipage-body {
+  color: #353f58;
+
+  .input-field {
+    border-bottom-width: 0;
+    line-height: inherit;
+  }
+
+  .page.mb-50 { margin-bottom: 0; }
+
+  &.to-pdf {
+    color: #000;
+    width: 435pt;
+    font-size: 8pt;
+    line-height: 1.25;
+    padding-left: 10pt;
+    word-spacing: -1pt;
+
+    .page {
+      padding: 0;
+      width: auto;
+      height: auto;
+      margin: 0;
+      height: 750px;
+
+      &:first-child {
+        padding-top: 10px;
+        margin-bottom: 50px;
+      }
+
+      &::after {
+        font-size: 7.2pt;
+        color: #50596e;
+      }
+
+      &:first-child::after { top: calc(100% - 10px); }
+
+      &:nth-child(2) {
+        &::after { top: calc(100% - 15px); }
+        .page-header { margin-bottom: 30px; }
+      }
+
+      &.mb-50 { margin-bottom: 50px; }
+
+      &:nth-child(3) {
+        &::after { top: calc(100% - 20px); }
+        .page-header { margin-bottom: 30px; }
+      }
+    }
+
+    .page-header {
+      margin-bottom: 15px;
+
+      .input-field {
+        border-bottom-width: 0;
+        font-size: inherit;
+      }
+
+      img { width: 80px !important; }
+    }
+
+    .page-footer { display: none; }
+
+    .content-title .input-field,
+    .content-text .input-field { border-bottom: 0; }
+
+    .content-subtitle { margin-bottom: 5px; }
+
+    .card-appform {
+      border-width: 0.5px;
+
+      .card-header {
+        font-size: 7.2pt;
+        font-weight: 700;
+        padding: 6px;
+        border-bottom-width: 0.5px;
+
+        &.light { background-color: #f5f6f9; }
+      }
+
+      .row { border-bottom-width: 0.5px; }
+      .row > .col {
+        padding: 5px 6px;
+
+        + .col { border-left-width: 0.5px; }
+
+        strong {
+          font-size: 5.5pt;
+          font-weight: 700;
+          white-space: nowrap;
+          line-height: 1;
+        }
+
+        span {
+          font-size: 7pt;
+          font-weight: 400;
+          color: #353f58;
+        }
+      }
+
+      + .card-appform { margin-top: -1px; }
+    }
+
+    .card-body-disclaimer {
+      font-size: 7.2pt;
+      line-height: 1.4;
+      color: #353f58;
+
+      h6 {
+        font-weight: 700;
+        color: #000;
+      }
+
+      img {
+        width: 14px;
+        margin-top: 2px;
+      }
+    }
+  }
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+
+  .input-field {
+    font-weight: 400;
+    font-size: 15px;
+  }
+}
+
+.card-appform {
+  border: 1px solid $bordercolor;
+  position: relative;
+
+  + .card-appform { margin-top: -1px; }
+
+  .card-header {
+    padding: 10px;
+    background-color: $bg-dark;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid $bordercolor;
+
+    &.light { background-color: rgba(#98a4c1, .1); }
+  }
+
+  .row {
+    border-bottom: 1px solid $bordercolor;
+
+    &:last-child { border-bottom: 0; }
+
+    > .col {
+      padding: 12px 10px 10px;
+
+      + .col { border-left: 1px solid $bordercolor; }
+
+      strong {
+        display: block;
+        margin-bottom: 2px;
+        text-transform: uppercase;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+
+      span {
+        display: block;
+        font-size: 14px;
+        font-weight: 400;
+        outline: none;
+      }
+    }
+  }
+}
+
+.card-body-disclaimer {
+  padding: 20px;
+  font-size: 14px;
+
+  h6 {
+    font-size: inherit;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+
+  p { margin-bottom: 15px; }
+
+  .submit {
+    display: flex;
+    align-items: center;
+
+    strong { padding: 0 3px; }
+  }
+
+  .check {
+    margin-right: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #19bc9b;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #19bc9b;
+    border-radius: 100%;
+    padding-right: 1px;
+  }
+}
